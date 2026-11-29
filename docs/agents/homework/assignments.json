@@ -1,7 +1,7 @@
 {
  "schema": "titan-homework/1",
  "about": "Assignment state of the research loop (tools/agents/homework.py; docs/agents/RESEARCH_LOOP.md). Generated: do not edit by hand. Assignments keep their items until answered or past the lease; `tried` remembers who could not do an item.",
- "updated": "2026-11-28T03:55:09Z",
+ "updated": "2026-11-29T03:03:28Z",
  "seq": {
   "grok-cite-20261009": 1,
   "grok-catno-20261009": 1,
@@ -216,7 +216,8 @@
   "muse-arbitrate-20261125": 1,
   "muse-verify-20261125": 1,
   "muse-story-check-20261125": 1,
-  "gemini-fill-20261128": 1
+  "gemini-fill-20261128": 1,
+  "gemini-api-verify-20261129": 1
  },
  "assignments": [
   {
@@ -35144,9 +35145,13 @@
    "kind": "verify",
    "issued": "2026-11-22T02:14:48Z",
    "lease_until": "2026-11-29T02:14:48Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "expired",
+   "closed": "2026-11-29T03:03:28Z",
+   "result": {
+    "items": 14,
+    "closed": 1,
+    "left": 13
+   },
    "items": [
     {
      "item": "verify:specimen:C078:issue.mint_marks",
@@ -36737,6 +36742,126 @@
      "entity": "type",
      "id": "GT.KM.277.6a",
      "field": null
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-api-verify-20261129-1",
+   "agent": "gemini-api",
+   "kind": "verify",
+   "issued": "2026-11-29T03:03:28Z",
+   "lease_until": "2026-12-06T03:03:28Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "verify:specimen:C078:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C078",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "verify:specimen:C246:issue.year",
+     "entity": "specimen",
+     "id": "C246",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:type:SE.KM.826a:denomination.value",
+     "entity": "type",
+     "id": "SE.KM.826a",
+     "field": "denomination.value"
+    },
+    {
+     "item": "verify:type:TT.KM.31:denomination.value",
+     "entity": "type",
+     "id": "TT.KM.31",
+     "field": "denomination.value"
+    },
+    {
+     "item": "verify:type:DE.KM.108:denomination.value",
+     "entity": "type",
+     "id": "DE.KM.108",
+     "field": "denomination.value"
+    },
+    {
+     "item": "verify:type:GB.KM.988:denomination.value",
+     "entity": "type",
+     "id": "GB.KM.988",
+     "field": "denomination.value"
+    },
+    {
+     "item": "verify:type:DE.KM.211:denomination.value",
+     "entity": "type",
+     "id": "DE.KM.211",
+     "field": "denomination.value"
+    },
+    {
+     "item": "verify:type:DE.KM.255:denomination.value",
+     "entity": "type",
+     "id": "DE.KM.255",
+     "field": "denomination.value"
+    },
+    {
+     "item": "verify:type:GB.KM.1110d:denomination.value",
+     "entity": "type",
+     "id": "GB.KM.1110d",
+     "field": "denomination.value"
+    },
+    {
+     "item": "verify:type:IT.KM.214:denomination.value",
+     "entity": "type",
+     "id": "IT.KM.214",
+     "field": "denomination.value"
+    },
+    {
+     "item": "verify:type:NL.KM.239:denomination.value",
+     "entity": "type",
+     "id": "NL.KM.239",
+     "field": "denomination.value"
+    },
+    {
+     "item": "verify:type:PT.KM.744:denomination.value",
+     "entity": "type",
+     "id": "PT.KM.744",
+     "field": "denomination.value"
+    },
+    {
+     "item": "verify:specimen:C079:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C079",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "verify:type:JM.X.10-cents:denomination.value",
+     "entity": "type",
+     "id": "JM.X.10-cents",
+     "field": "denomination.value"
+    },
+    {
+     "item": "verify:specimen:C344:issue.year",
+     "entity": "specimen",
+     "id": "C344",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:specimen:C273:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C273",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "verify:type:DE.KM.207:denomination.value",
+     "entity": "type",
+     "id": "DE.KM.207",
+     "field": "denomination.value"
+    },
+    {
+     "item": "verify:specimen:C351:issue.year",
+     "entity": "specimen",
+     "id": "C351",
+     "field": "issue.year"
     }
    ]
   }

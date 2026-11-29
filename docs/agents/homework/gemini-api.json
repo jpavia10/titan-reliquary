@@ -1,13 +1,13 @@
 {
  "agent": "gemini-api",
- "updated": "2026-11-28T03:55:09Z",
+ "updated": "2026-11-29T03:03:28Z",
  "assignments": [
   {
-   "id": "HW-gemini-api-verify-20261122-1",
+   "id": "HW-gemini-api-verify-20261129-1",
    "agent": "gemini-api",
    "kind": "verify",
-   "issued": "2026-11-22T02:14:48Z",
-   "lease_until": "2026-11-29T02:14:48Z",
+   "issued": "2026-11-29T03:03:28Z",
+   "lease_until": "2026-12-06T03:03:28Z",
    "status": "open",
    "closed": null,
    "result": null,
@@ -91,9 +91,33 @@
      "field": "issue.mint_marks"
     },
     {
-     "item": "verify:specimen:C220:issue.year",
+     "item": "verify:type:JM.X.10-cents:denomination.value",
+     "entity": "type",
+     "id": "JM.X.10-cents",
+     "field": "denomination.value"
+    },
+    {
+     "item": "verify:specimen:C344:issue.year",
      "entity": "specimen",
-     "id": "C220",
+     "id": "C344",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:specimen:C273:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C273",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "verify:type:DE.KM.207:denomination.value",
+     "entity": "type",
+     "id": "DE.KM.207",
+     "field": "denomination.value"
+    },
+    {
+     "item": "verify:specimen:C351:issue.year",
+     "entity": "specimen",
+     "id": "C351",
      "field": "issue.year"
     }
    ],
@@ -619,6 +643,197 @@
      "blind": true,
      "inputs": [
       "C079_obv.webp"
+     ]
+    },
+    {
+     "item": "verify:type:JM.X.10-cents:denomination.value",
+     "kind": "verify",
+     "entity": "type",
+     "id": "JM.X.10-cents",
+     "field": "denomination.value",
+     "coins": [
+      "C338"
+     ],
+     "label": "denomination of C338 · Jamaica · 1977",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "fact": "denomination",
+      "author": "Muse",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C338_obv.webp",
+        "file": "C338_obv.webp",
+        "original": "NOID_Jamaica_1977_10Cents_obv.jpeg",
+        "drive": "https://drive.google.com/file/d/1GTmo23WUktnhbRZjeXcO6eJVzuBgZqfJ/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C338_obv.webp"
+     ]
+    },
+    {
+     "item": "verify:specimen:C344:issue.year",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C344",
+     "field": "issue.year",
+     "coins": [
+      "C344"
+     ],
+     "label": "year of C344 · Japan · 10 yen · JPY",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "year",
+      "author": "Claude",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C344_obv.webp",
+        "file": "C344_obv.webp",
+        "original": "NOID_Japan_2002_10Yen_obv.jpeg",
+        "drive": "https://drive.google.com/file/d/1lneLJv0dvuH65FcKSFCM_0zfl-BFx6uR/view"
+       },
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C344_rev.webp",
+        "file": "C344_rev.webp",
+        "original": "NOID_Japan_2002_10Yen_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1ULcFQWzCunwD0HkExJmTjE-hpUdPNG66/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C344_obv.webp",
+      "C344_rev.webp"
+     ]
+    },
+    {
+     "item": "verify:specimen:C273:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C273",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C273"
+     ],
+     "label": "mint of C273 · Germany · 2005 · 1 euro cent · EUR",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Claude",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": true
+     },
+     "blind": true,
+     "inputs": []
+    },
+    {
+     "item": "verify:type:DE.KM.207:denomination.value",
+     "kind": "verify",
+     "entity": "type",
+     "id": "DE.KM.207",
+     "field": "denomination.value",
+     "coins": [
+      "C273"
+     ],
+     "label": "denomination of C273 · Germany · 2005",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "denomination",
+      "author": "Claude",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": true
+     },
+     "blind": true,
+     "inputs": []
+    },
+    {
+     "item": "verify:specimen:C351:issue.year",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C351",
+     "field": "issue.year",
+     "coins": [
+      "C351"
+     ],
+     "label": "year of C351 · France · 10 centimes · FRF",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "fact": "year",
+      "author": "Muse",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C351_obv.webp",
+        "file": "C351_obv.webp",
+        "original": "NOID_France_1867_10Centimes_obv.jpeg",
+        "drive": "https://drive.google.com/file/d/1kQH2ehDb_zFhY8CcHWn8aSuk3ih6tlr5/view"
+       },
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C351_rev.webp",
+        "file": "C351_rev.webp",
+        "original": "NOID_France_1867_10Centimes_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1Cno86aZ6OXDTW2UU8AuGcHCnY68GJEKG/view"
+       }
+      ],
+      "audit": false,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C351_obv.webp",
+      "C351_rev.webp"
      ]
     }
    ]
