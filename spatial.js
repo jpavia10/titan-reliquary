@@ -338,8 +338,8 @@
     specimen: null,        // { root, rec, halfH, radius, box }
     pieces: [],            // laid pieces [{ key, rec, wrap }]
     rec: null, format: "flip", lighting: "gallery", view: "specimen",
-    raf: null, running: false, needs: 0, lastT: 0,
-    offs: [], ro: null,
+    raf: null, bootRaf: null, openSeq: 0, running: false, needs: 0, lastT: 0,
+    offs: [], docAc: null, timers: [], ro: null, opens: 0, closes: 0,
     dpr: 1, dprMin: 0.75, perf: [], perfDone: false,
     drag: null, spin: { yaw: 0, pitch: 0 }, snap: null, lift: 0,
     tweens: [], lastFocus: null, arStream: null, arOn: false,
@@ -350,6 +350,37 @@
   var SPEC_Z = 6;          // where the plinth sits on the pad
 
   function on(t, type, fn, opt) { t.addEventListener(type, fn, opt); ST.offs.push(function () { t.removeEventListener(type, fn, opt); }); }
+  function later(fn, ms) {
+    var id = setTimeout(function () {
+      var idx = ST.timers.indexOf(id);
+      if (idx >= 0) ST.timers.splice(idx, 1);
+      fn();
+    }, ms);
+    ST.timers.push(id);
+    return id;
+  }
+  function clearTimers() {
+    while (ST.timers.length) clearTimeout(ST.timers.pop());
+  }
+  function bindSessionListeners() {
+    if (ST.docAc) return;
+    var ac = typeof AbortController === "function" ? new AbortController() : null;
+    ST.docAc = ac || { abort: function () {} };
+    var visFn = function () {
+      if (document.hidden) {
+        if (ST.raf) cancelAnimationFrame(ST.raf);
+        ST.raf = null; ST.running = false;
+      } else wake(2);
+    };
+    if (ac) {
+      window.addEventListener("keydown", onKey, { capture: true, signal: ac.signal });
+      document.addEventListener("visibilitychange", visFn, { signal: ac.signal });
+      ST.offs.push(function () { ac.abort(); });
+    } else {
+      on(window, "keydown", onKey, true);
+      on(document, "visibilitychange", visFn);
+    }
+  }
   function wake(frames) {
     ST.needs = Math.max(ST.needs, frames || 2);
     if (!ST.running && ST.open && ST.renderer && !document.hidden) { ST.running = true; ST.lastT = performance.now(); ST.raf = requestAnimationFrame(tick); }
@@ -966,6 +997,7 @@
   function disposeObject(root, keepShared) {
     if (!root) return;
     root.traverse(function (o) {
+      if (o.shadow && o.shadow.map) { o.shadow.map.dispose(); o.shadow.map = null; }
       if (o.geometry) o.geometry.dispose();
       if (o.material) {
         (Array.isArray(o.material) ? o.material : [o.material]).forEach(function (m) {
@@ -1417,7 +1449,7 @@
     });
   }
 
-  function announce(msg) { var el = $("trt-live"); if (el) { el.textContent = ""; setTimeout(function () { el.textContent = msg; }, 30); } }
+  function announce(msg) { var el = $("trt-live"); if (el) { el.textContent = ""; later(function () { if (ST.open && el) el.textContent = msg; }, 30); } }
 
   function updateHUD() {
     var rec = ST.rec; if (!rec || !$("trt-title")) return;
@@ -1452,7 +1484,7 @@
     d.hidden = !show;
     $("trt-browse").setAttribute("aria-expanded", String(show));
     ST.stageEl && ST.stageEl.parentNode && ST.stageEl.parentNode.classList.toggle("trt-drawer-open", show);
-    if (show) { renderDrawerList(); setTimeout(function () { try { $("trt-q").focus({ preventScroll: true }); } catch (e) { /* ignore */ } }, 30); }
+    if (show) { renderDrawerList(); later(function () { if (ST.open) try { $("trt-q").focus({ preventScroll: true }); } catch (e) { /* ignore */ } }, 30); }
     else { try { $("trt-browse").focus({ preventScroll: true }); } catch (e) { /* ignore */ } }
   }
 
@@ -1489,14 +1521,14 @@
     var box = $("trt-veil-actions"); box.innerHTML = "";
     (actions || []).forEach(function (a) { var b = document.createElement("button"); b.type = "button"; b.className = "trt-btn trt-btn-pill" + (a.primary ? " trt-primary" : ""); b.textContent = a.label; b.addEventListener("click", a.fn); box.appendChild(b); });
   }
-  function hideVeil() { var v = $("trt-veil"); if (!v) return; v.classList.add("is-gone"); setTimeout(function () { if (v.classList.contains("is-gone")) v.hidden = true; }, 450); }
+  function hideVeil() { var v = $("trt-veil"); if (!v) return; v.classList.add("is-gone"); later(function () { if (v.classList.contains("is-gone")) v.hidden = true; }, 450); }
   function showHint() {
     var h = $("trt-hint"); if (!h) return;
     h.textContent = isTouch() ? "Drag the piece to turn it · drag the table to look around · pinch to zoom · tap a piece on the pad to pick it up"
       : "Drag the piece to turn it · drag the table to look around · scroll to zoom · click a piece on the pad to pick it up";
     if (ST.hintShown) { h.classList.remove("is-on"); return; }
     ST.hintShown = true; h.classList.add("is-on");
-    setTimeout(function () { h.classList.remove("is-on"); }, 7000);
+    later(function () { h.classList.remove("is-on"); }, 7000);
   }
 
   // ---------------------------------------------------------------------------------------------
@@ -1625,8 +1657,12 @@
   }
 
   function teardown() {
-    if (ST.raf) cancelAnimationFrame(ST.raf);
-    ST.raf = null; ST.running = false;
+    ST.openSeq++;
+    if (ST.bootRaf) { cancelAnimationFrame(ST.bootRaf); ST.bootRaf = null; }
+    if (ST.raf) { cancelAnimationFrame(ST.raf); ST.raf = null; }
+    ST.running = false; ST.needs = 0;
+    clearTimers();
+    if (ST.docAc) { try { ST.docAc.abort(); } catch (e) { /* ignore */ } ST.docAc = null; }
     ST.offs.forEach(function (f) { try { f(); } catch (e) { /* ignore */ } }); ST.offs = [];
     if (ST.ro) { ST.ro.disconnect(); ST.ro = null; }
     stopCameraBackdrop();
@@ -1740,18 +1776,18 @@
       var rec = recOrScan && typeof recOrScan === "object" ? recOrScan : findRec(recOrScan);
       if (!rec) { var L = vaultLists(); rec = L.flips[0] || L.bullion[0] || L.sets[0] || null; }
       if (format === "slab" || format === "planchet" || format === "flip") ST.format = format;
-      if (!ST.open) ST.lastFocus = document.activeElement;
+      var wasOpen = ST.open;
+      if (!wasOpen) { ST.lastFocus = document.activeElement; ST.opens++; }
       ST.open = true;
       ST.rec = rec;
       modal.hidden = false;
       document.body.style.overflow = "hidden";
       document.body.classList.add("trt-open");
-      window.dispatchEvent(new CustomEvent("titan:overlay", { detail: { open: true } }));
-      on(window, "keydown", onKey, true);
-      on(document, "visibilitychange", function () { if (document.hidden) { if (ST.raf) cancelAnimationFrame(ST.raf); ST.raf = null; ST.running = false; } else wake(2); });
+      if (!wasOpen) window.dispatchEvent(new CustomEvent("titan:overlay", { detail: { open: true } }));
+      bindSessionListeners();
       // Focus the dialog itself (not a button) so Space/E/R reach the table instead of activating Exit.
       modal.setAttribute("tabindex", "-1");
-      setTimeout(function () { try { modal.focus({ preventScroll: true }); } catch (e) { /* ignore */ } }, 40);
+      later(function () { if (ST.open) try { modal.focus({ preventScroll: true }); } catch (e) { /* ignore */ } }, 40);
       updateHUDSafe();
 
       if (!rec) {
@@ -1761,27 +1797,34 @@
       if (ST.built && ST.renderer) { inspect(rec); return; }
       if (!THREE || !webglAvailable()) { failNoGL(!THREE ? "The 3D engine did not load." : null); return; }
       showVeil("loading");
-      var fontsReady = (document.fonts && document.fonts.load) ? Promise.race([document.fonts.load('600 64px "Fraunces"'), new Promise(function (r) { setTimeout(r, 900); })]) : Promise.resolve();
+      var seq = ++ST.openSeq;
+      if (ST.bootRaf) { cancelAnimationFrame(ST.bootRaf); ST.bootRaf = null; }
+      var fontsReady = (document.fonts && document.fonts.load) ? Promise.race([document.fonts.load('600 64px "Fraunces"'), new Promise(function (r) { later(r, 900); })]) : Promise.resolve();
       fontsReady.catch(function () { /* ignore */ }).then(function () {
-        requestAnimationFrame(function () { requestAnimationFrame(function () {
-          if (!ST.open || ST.built) return;
-          try {
-            var tb = performance.now();
-            if (!buildScene()) { failNoGL(); return; }
-            ST.built = true;
-            ST.view = "specimen";
-            setSpecimen(ST.rec);
-            setLayout(loadLayout());
-            frameSpecimen(true);
-            ST.buildMs = Math.round(performance.now() - tb);
-            showHint();
-            wake(3);
-          } catch (err) {
-            if (window.console) console.error("3D table build failed:", err);
-            teardown(); ST.built = false;
-            failNoGL("Something went wrong while building the scene.");
-          }
-        }); });
+        if (!ST.open || ST.built || seq !== ST.openSeq) return;
+        ST.bootRaf = requestAnimationFrame(function () {
+          if (!ST.open || ST.built || seq !== ST.openSeq) { ST.bootRaf = null; return; }
+          ST.bootRaf = requestAnimationFrame(function () {
+            ST.bootRaf = null;
+            if (!ST.open || ST.built || seq !== ST.openSeq) return;
+            try {
+              var tb = performance.now();
+              if (!buildScene()) { failNoGL(); return; }
+              ST.built = true;
+              ST.view = "specimen";
+              setSpecimen(ST.rec);
+              setLayout(loadLayout());
+              frameSpecimen(true);
+              ST.buildMs = Math.round(performance.now() - tb);
+              showHint();
+              wake(3);
+            } catch (err) {
+              if (window.console) console.error("3D table build failed:", err);
+              teardown(); ST.built = false;
+              failNoGL("Something went wrong while building the scene.");
+            }
+          });
+        });
       });
     },
 
@@ -1789,6 +1832,7 @@
       var modal = $("spatial-museum-modal");
       if (!ST.open && (!modal || modal.hidden)) return;
       ST.open = false;
+      ST.closes++;
       teardown();
       if (modal) modal.hidden = true;
       var d = $("trt-drawer"); if (d) d.hidden = true;
@@ -1827,6 +1871,9 @@
         });
       } else if (android || (isTouch() && isSmallScreen())) startCameraBackdrop();
       else showQR();
+    },
+    stats: function () {
+      return { open: ST.open, built: ST.built, running: ST.running, activeRaf: !!(ST.raf || ST.bootRaf), activeListeners: ST.offs.length, activeTimers: ST.timers.length, opens: ST.opens, closes: ST.closes };
     },
     get isOpen() { return ST.open; }
   };

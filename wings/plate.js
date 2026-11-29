@@ -198,12 +198,58 @@
   ].join("\n");
 
   /* ------------------------------------------------------------------ GL ------------------------------------------------------------------ */
-  var SOFT = false, cv = null, gl = null, prog = null, U = {}, tex = {}, blank = null, cur = null, loadSeq = 0, waiting = [];
+  var BLANK_PIXEL = new Uint8Array(4);
+  var SOFT = false, cv = null, gl = null, prog = null, vbo = null, U = {}, tex = {}, cur = null, desiredId = null, loadSeq = 0, waiting = [];
+  var mo = null, offs = [], cvOffs = [], started = false;
+  var statsState = { loads: 0, switches: 0, createdTextures: 0, deletedTextures: 0, activeTextures: 0,
+    activeBuffers: 0, activePrograms: 0, activeShaders: 0, contextLostCount: 0, contextRestoredCount: 0 };
   var st = { mode: "backdrop", pan: [0, 0], vel: [0, 0], zoom: 1.06, tilt: [0, 0], tap: [0, 0, -1], flash: 0, dim: BACK_DIM, expo: 0, swell: 1,
     acam: [0, 0], ptr: [0, 0], ptrT: [0, 0], scr: 0, scrT: 0, raf: 0, hold: 0, last: 0, frames: 0, t0: performance.now(), anim: null, lastMove: null };
-  function img(src) { return new Promise(function (ok, no) { var i = new Image(); i.decoding = "async"; i.onload = function () { ok(i); }; i.onerror = function () { no(new Error("could not load " + src)); }; i.src = src; }); }
+  function listen(target, type, fn, opts, bucket) {
+    target.addEventListener(type, fn, opts);
+    (bucket || offs).push(function () { target.removeEventListener(type, fn, opts); });
+  }
+  function img(src) {
+    return new Promise(function (ok, no) {
+      var i = new Image();
+      i.decoding = "async";
+      i.onload = function () { i.onload = i.onerror = null; ok(i); };
+      i.onerror = function () { i.onload = i.onerror = null; no(new Error("could not load " + src)); };
+      i.src = src;
+    });
+  }
+  function deleteTex(key) {
+    var old = tex[key];
+    if (!old) return;
+    delete tex[key];
+    if (gl && !gl.isContextLost()) {
+      try { gl.deleteTexture(old); } catch (e) { /* ignore */ }
+    }
+    statsState.deletedTextures++;
+    statsState.activeTextures = Math.max(0, statsState.activeTextures - 1);
+  }
+  function releaseTextures() {
+    Object.keys(tex).forEach(deleteTex);
+  }
+  function releaseGLObjects(lost) {
+    if (!lost) {
+      releaseTextures();
+      if (vbo && gl && !gl.isContextLost()) { try { gl.deleteBuffer(vbo); } catch (e) { /* ignore */ } }
+      if (prog && gl && !gl.isContextLost()) { try { gl.deleteProgram(prog); } catch (e) { /* ignore */ } }
+    } else {
+      var liveKeys = Object.keys(tex).length;
+      tex = {};
+      statsState.deletedTextures += liveKeys;
+    }
+    vbo = null; prog = null; building = null; U = {};
+    statsState.activeTextures = 0;
+    statsState.activeBuffers = 0;
+    statsState.activePrograms = 0;
+    statsState.activeShaders = 0;
+  }
   function ensure() {
-    if (cv) return !!gl;
+    if (!started && document.body) bindGlobalListeners();
+    if (cv) return !!(gl && !gl.isContextLost());
     if (!gl2()) return false;
     cv = document.createElement("canvas"); cv.id = "tr-plate"; cv.setAttribute("aria-hidden", "true");
     cv.style.cssText = "position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:0;transition:opacity .9s ease;contain:strict";
@@ -213,8 +259,20 @@
     /* a renderer with no graphics chip (SwiftShader, llvmpipe: a computer without a GPU, a test runner) draws on the CPU, and every frame
        of the photo there stalls the whole page: fewer, smaller frames. A real GPU never gets here (the owner's rule: no automatic downscaling) */
     try { var dbg = gl.getExtension("WEBGL_debug_renderer_info"), rn = String(gl.getParameter(dbg ? dbg.UNMASKED_RENDERER_WEBGL : gl.RENDERER) || ""); SOFT = /swiftshader|llvmpipe|softpipe|software rasterizer|microsoft basic render/i.test(rn); } catch (e) { SOFT = false; }
-    cv.addEventListener("webglcontextlost", function (e) { e.preventDefault(); stopLoop(); prog = null; building = null; tex = {}; blank = null; if (cur) cur.ready = false; }, false);
-    cv.addEventListener("webglcontextrestored", function () { if (cur) show(cur.id, true); }, false);
+    listen(cv, "webglcontextlost", function (e) {
+      e.preventDefault();
+      statsState.contextLostCount++;
+      stopLoop();
+      if (st.anim && st.anim.cancel) st.anim.cancel();
+      st.anim = null;
+      releaseGLObjects(true);
+      if (cur) cur.ready = false;
+    }, false, cvOffs);
+    listen(cv, "webglcontextrestored", function () {
+      statsState.contextRestoredCount++;
+      var restoreId = (cur && cur.id) || desiredId || (has(theme()) ? theme() : null);
+      if (restoreId && !off()) show(restoreId, true);
+    }, false, cvOffs);
     return true;
   }
   /* the shader is built in the background (KHR_parallel_shader_compile where the browser has it): asking for its status at once
@@ -223,21 +281,40 @@
   function build() {
     if (prog) return Promise.resolve(prog);
     if (building) return building;
+    if (!gl || gl.isContextLost()) return Promise.reject(new Error("context unavailable"));
     building = new Promise(function (ok, no) {
-      function sh(type, src) { var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; }
+      function sh(type, src) { var s = gl.createShader(type); statsState.activeShaders++; gl.shaderSource(s, src); gl.compileShader(s); return s; }
       var v = sh(gl.VERTEX_SHADER, VS), f = sh(gl.FRAGMENT_SHADER, FS), p = gl.createProgram();
+      statsState.activePrograms++;
       gl.attachShader(p, v); gl.attachShader(p, f); gl.linkProgram(p);
       var ext = gl.getExtension("KHR_parallel_shader_compile");
+      function cleanupShaders() {
+        if (gl && !gl.isContextLost()) {
+          try { gl.detachShader(p, v); gl.detachShader(p, f); gl.deleteShader(v); gl.deleteShader(f); } catch (e) { /* ignore */ }
+        }
+        statsState.activeShaders = Math.max(0, statsState.activeShaders - 2);
+      }
       function done() {
-        if (!gl.getProgramParameter(p, gl.LINK_STATUS)) { building = null; return no(new Error(gl.getShaderInfoLog(f) || gl.getProgramInfoLog(p))); }
+        if (!gl || gl.isContextLost()) { building = null; return no(new Error("context lost")); }
+        if (!gl.getProgramParameter(p, gl.LINK_STATUS)) {
+          var errMsg = gl.getShaderInfoLog(f) || gl.getProgramInfoLog(p);
+          cleanupShaders();
+          try { gl.deleteProgram(p); } catch (e) { /* ignore */ }
+          statsState.activePrograms = Math.max(0, statsState.activePrograms - 1);
+          building = null;
+          return no(new Error(errMsg));
+        }
+        cleanupShaders();
         gl.useProgram(p);
-        var buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+        if (vbo) { try { gl.deleteBuffer(vbo); } catch (e) { /* ignore */ } statsState.activeBuffers = Math.max(0, statsState.activeBuffers - 1); }
+        vbo = gl.createBuffer(); statsState.activeBuffers++;
+        gl.bindBuffer(gl.ARRAY_BUFFER, vbo); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
         var loc = gl.getAttribLocation(p, "p"); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
         ["uBack", "uFront", "uMap", "uRes", "uImg", "uPan", "uCam", "uZoom", "uTime", "uLight", "uParts", "uDepth", "uGrain", "uFrontD", "uFlash", "uFlick", "uHz",
           "uShaft", "uAur", "uCaus", "uDim", "uExpo", "uSharp", "uHasF", "uIt", "uLay", "uTint", "uTap", "uFx1", "uFx2"].forEach(function (n) { U[n] = gl.getUniformLocation(p, n); });
         gl.uniform1i(U.uBack, 0); gl.uniform1i(U.uFront, 1); gl.uniform1i(U.uMap, 2);
         gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
-        prog = p; ok(p);
+        prog = p; building = null; ok(p);
       }
       if (!ext) return done();
       (function poll() { if (!gl || gl.isContextLost()) { building = null; return no(new Error("context lost")); } if (gl.getProgramParameter(p, ext.COMPLETION_STATUS_KHR)) done(); else setTimeout(poll, 40); })();
@@ -245,10 +322,15 @@
     return building;
   }
   function upload(unit, key, src, mip) {
+    deleteTex(key);
     gl.activeTexture(gl.TEXTURE0 + unit);
-    var t = tex[key] || gl.createTexture(); tex[key] = t; gl.bindTexture(gl.TEXTURE_2D, t);
+    var t = gl.createTexture();
+    tex[key] = t;
+    statsState.createdTextures++;
+    statsState.activeTextures++;
+    gl.bindTexture(gl.TEXTURE_2D, t);
     if (src) gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, src);
-    else gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array(4));
+    else gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, BLANK_PIXEL);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, mip ? gl.LINEAR_MIPMAP_LINEAR : gl.LINEAR);
@@ -258,18 +340,25 @@
   /* show(id): fetch the theme's photograph, then swap it in. A photo already on screen dips to dark first and the new one comes up with
      a short push in (the "arrive"), so a theme change never flashes the page behind. */
   function show(id, now) {
-    var c = P[id]; if (!c || !ensure()) return Promise.resolve(false);
+    var c = P[id]; if (!c) return Promise.resolve(false);
+    desiredId = id;
+    if (!ensure()) return Promise.resolve(false);
     var seq = ++loadSeq, dir = BASE + "art/rooms/" + id + "/";
     var list = [img((c.hero ? BASE + "art/themes/" + id + ".webp" : dir + "back.webp") + VER), img(dir + "map.webp" + VER)];
     if (!c.hero) list.push(img(dir + "front.webp" + VER));
     list.push(build());
     return Promise.all(list).then(function (a) {
-      if (seq !== loadSeq) return false;                                  // a later theme won
+      if (seq !== loadSeq || !gl || gl.isContextLost() || !prog) { a.length = 0; return false; } // a later theme won or context lost
       return new Promise(function (ok) {
+        var settled = false;
+        function finish(val) { if (settled) return; settled = true; a.length = 0; ok(val); }
         function swap() {
-          if (seq !== loadSeq) return ok(false);
+          if (seq !== loadSeq || !gl || gl.isContextLost() || !prog) return finish(false);
+          var hadPrev = !!(cur && cur.ready);
           gl.useProgram(prog);
           upload(0, "back", a[0], false); upload(2, "map", a[1], true); upload(1, "front", c.hero ? null : a[2], false);
+          statsState.loads++;
+          if (hadPrev) statsState.switches++;
           cur = { id: id, c: c, size: [a[0].naturalWidth, a[0].naturalHeight], ready: true };
           gl.uniform3fv(U.uTint, c.tint); gl.uniform4fv(U.uFx1, c.fx1); gl.uniform4fv(U.uFx2, c.fx2);
           gl.uniform1f(U.uFlick, c.flick); gl.uniform1f(U.uHz, c.hz); gl.uniform1f(U.uShaft, c.shaft); gl.uniform1f(U.uAur, c.aurora); gl.uniform1f(U.uCaus, c.caustics);
@@ -279,9 +368,9 @@
           if (!now && st.mode === "backdrop" && !still()) arrive(); else if (!st.anim) st.expo = 1;
           cv.style.opacity = "1"; st.last = 0; draw(performance.now()); loop();
           waiting = waiting.filter(function (w) { if (w.id === id) { w.ok(true); return false; } return true; });
-          ok(true);
+          finish(true);
         }
-        if (cur && cur.ready && st.frames && !now && !still()) dip(swap); else swap();
+        if (cur && cur.ready && st.frames && !now && !still()) dip(swap, function () { finish(false); }); else swap();
       });
     }).catch(function (e) { if (window.console) console.warn("[plate]", e); return false; });
   }
@@ -332,7 +421,7 @@
   function resize() { var s = scale(), w = Math.max(2, Math.round(innerWidth * s)), h = Math.max(2, Math.round(innerHeight * s)); if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; } }
   function vis() { var s = Math.max(cv.width / cur.size[0], cv.height / cur.size[1]) * st.zoom; return [cv.width / (cur.size[0] * s), cv.height / (cur.size[1] * s)]; }
   function draw(now) {
-    if (!cur || !cur.ready || !prog) return;
+    if (!cur || !cur.ready || !prog || !gl || gl.isContextLost()) return;
     resize(); gl.viewport(0, 0, cv.width, cv.height);
     var id = cur.id, S = still(), t = S ? 4 : (now - st.t0) / 1000, room = st.mode !== "backdrop", idle = S ? 0 : room ? .12 : .2;
     var atm = html.classList.contains("tr-atmos"), back = !room && !atm;   /* the Atmosphere: no scroll camera, backdrop quality */
@@ -372,10 +461,18 @@
       var fn = A.kind === "open" ? A.o.onEnd : A.done; if (fn) try { fn(); } catch (e) { if (window.console) console.warn("[plate]", e); }
     }
   }
-  function dip(then) { st.anim = { kind: "dip", t: 0, dur: .22, from: st.expo || 1, done: then }; loop(); }
-  function arrive() { st.anim = { kind: "arrive", t: 0, dur: 1.5 }; st.expo = .2; loop(); }
+  function dip(then, cancel) {
+    if (st.anim && st.anim.cancel) st.anim.cancel();
+    st.anim = { kind: "dip", t: 0, dur: .22, from: st.expo || 1, done: then, cancel: cancel };
+    loop();
+  }
+  function arrive() {
+    if (st.anim && st.anim.cancel) st.anim.cancel();
+    st.anim = { kind: "arrive", t: 0, dur: 1.5 }; st.expo = .2; loop();
+  }
   function opening(o) {
     o = o || {}; st.mode = "opening";
+    if (st.anim && st.anim.cancel) st.anim.cancel();
     var A = st.anim = { kind: "open", t: 0, dur: o.dur || 5.6, o: o, titled: false };
     if (cur) st.pan = [upright() ? cur.c.pan0 : 0, 0];
     st.expo = 0; st.zoom = 1.55; st.dim = 1; st.last = 0; loop();
@@ -424,43 +521,93 @@
     };
   }
 
+  function stats() {
+    var expected = (cur && cur.ready && gl && !gl.isContextLost()) ? 3 : 0;
+    return {
+      currentTheme: cur ? cur.id : null,
+      loads: statsState.loads,
+      switches: statsState.switches,
+      createdTextures: statsState.createdTextures,
+      deletedTextures: statsState.deletedTextures,
+      activeTextures: statsState.activeTextures,
+      expectedTextures: expected,
+      leakedTextures: Math.max(0, statsState.activeTextures - expected),
+      activeBuffers: statsState.activeBuffers,
+      activePrograms: statsState.activePrograms,
+      activeShaders: statsState.activeShaders,
+      activeListeners: offs.length + cvOffs.length,
+      observerActive: !!mo,
+      contextLost: !!(gl && gl.isContextLost()),
+      contextLostCount: statsState.contextLostCount,
+      contextRestoredCount: statsState.contextRestoredCount
+    };
+  }
   function debug() {
     return { id: cur && cur.id, ready: !!(cur && cur.ready), soft: SOFT, hero: !!(cur && cur.c.hero), mode: st.mode, frames: st.frames, loop: !!st.raf, hold: !!st.hold,
       w: cv && cv.width, h: cv && cv.height, pan: st.pan.slice(), zoom: +st.zoom.toFixed(3), dim: +st.dim.toFixed(3), expo: +st.expo.toFixed(3),
-      anim: st.anim ? st.anim.kind : null, canvases: document.querySelectorAll("canvas#tr-plate").length, size: cur ? cur.size.slice() : null };
+      anim: st.anim ? st.anim.kind : null, canvases: document.querySelectorAll("canvas#tr-plate").length, size: cur ? cur.size.slice() : null,
+      leakedTextures: stats().leakedTextures };
   }
   function whenReady(id, ms) {
     if (cur && cur.ready && cur.id === id && st.frames > 0) return Promise.resolve(true);
     return new Promise(function (ok) { var w = { id: id, ok: ok }; waiting.push(w); setTimeout(function () { if (waiting.indexOf(w) >= 0) { waiting.splice(waiting.indexOf(w), 1); ok(false); } }, ms || 5000); });
   }
+  function dispose() {
+    loadSeq++;
+    stopLoop();
+    if (st.anim && st.anim.cancel) st.anim.cancel();
+    st.anim = null;
+    waiting.splice(0).forEach(function (w) { w.ok(false); });
+    if (mo) { mo.disconnect(); mo = null; }
+    offs.splice(0).forEach(function (fn) { try { fn(); } catch (e) { /* ignore */ } });
+    cvOffs.splice(0).forEach(function (fn) { try { fn(); } catch (e) { /* ignore */ } });
+    releaseGLObjects(false);
+    if (cv && cv.parentNode) cv.parentNode.removeChild(cv);
+    cv = null; gl = null; cur = null; desiredId = null; started = false;
+  }
 
   /* ------------------------------------------------------------------ boot ------------------------------------------------------------------ */
-  function start() {
-    if (has(theme()) && !off()) show(theme(), true);
-    new MutationObserver(function (ms) {
+  function bindGlobalListeners() {
+    if (started) return;
+    started = true;
+    mo = new MutationObserver(function (ms) {
       ms.forEach(function (m) {
-        if (m.attributeName === "data-atmo") { var id = theme(); if (has(id) && (!cur || cur.id !== id)) show(id); else if (!has(id) && cv) { cv.style.opacity = "0"; cur = null; } }
+        if (m.attributeName === "data-atmo") {
+          var id = theme();
+          if (has(id) && (!cur || cur.id !== id)) show(id);
+          else if (!has(id) && cv) { cv.style.opacity = "0"; stopLoop(); releaseTextures(); cur = null; desiredId = null; }
+        }
         else if (m.attributeName === "data-ui") { if (off()) { if (cv) cv.style.opacity = "0"; stopLoop(); } else if (cur) { cv.style.opacity = "1"; poke(); } else if (has(theme())) show(theme(), true); }
         else poke();
       });
-    }).observe(html, { attributes: true, attributeFilter: ["data-atmo", "data-motion", "data-ui", "class"] });
-    document.addEventListener("visibilitychange", function () { if (!document.hidden && cur) { st.last = 0; loop(); } });
-    addEventListener("resize", function () { if (cur) { if (st.mode === "backdrop") st.pan = [upright() ? cur.c.pan0 : 0, 0]; poke(); } });
-    addEventListener("titan:thunder", function () { if (cur && cur.c.lightning) { st.flash = st.mode === "backdrop" ? .6 : 1; loop(); } });
+    });
+    mo.observe(html, { attributes: true, attributeFilter: ["data-atmo", "data-motion", "data-ui", "class"] });
+    listen(document, "visibilitychange", function () { if (!document.hidden && cur) { st.last = 0; loop(); } });
+    listen(window, "resize", function () { if (cur) { if (st.mode === "backdrop") st.pan = [upright() ? cur.c.pan0 : 0, 0]; poke(); } });
+    listen(window, "titan:thunder", function () { if (cur && cur.c.lightning) { st.flash = st.mode === "backdrop" ? .6 : 1; loop(); } });
     /* behind the collection the photo answers the page: a scroll moves the camera down the room, the mouse leans it a little */
-    addEventListener("scroll", function (e) {
+    listen(window, "scroll", function (e) {
       var el = e.target && e.target.scrollHeight ? e.target : document.scrollingElement; if (!el) return;
       var span = el.scrollHeight - el.clientHeight; if (span < 40) return;
       st.scrT = Math.max(0, Math.min(1, el.scrollTop / span)); if (!still()) loop();
     }, { capture: true, passive: true });
-    if (!TOUCH) addEventListener("pointermove", function (e) { if (st.mode !== "backdrop") return; st.ptrT = [(e.clientX / innerWidth - .5) * .6, (e.clientY / innerHeight - .5) * .4]; }, { passive: true });
+    if (!TOUCH) listen(window, "pointermove", function (e) { if (st.mode !== "backdrop") return; st.ptrT = [(e.clientX / innerWidth - .5) * .6, (e.clientY / innerHeight - .5) * .4]; }, { passive: true });
   }
-  if (document.body) start(); else document.addEventListener("DOMContentLoaded", start);
+  function start() {
+    bindGlobalListeners();
+    if (has(theme()) && !off()) show(theme(), true);
+  }
+  if (document.body) start();
+  else {
+    var onDomReady = function () { document.removeEventListener("DOMContentLoaded", onDomReady); start(); };
+    document.addEventListener("DOMContentLoaded", onDomReady);
+  }
 
   window.TitanPlate = {
     has: has, list: Object.keys(P), cfg: function (id) { return P[id] || null; }, current: function () { return cur ? cur.id : null; },
     whenReady: whenReady, opening: opening, arrive: function (id) { if (id && cur && cur.id !== id) return show(id); if (!still()) arrive(); return Promise.resolve(true); },
-    hold: function (on) { held = !!on; if (!held) { st.last = 0; loop(); } }, room: room, show: show, look: LOOK, getLook: getLook, setLook: setLook, resetLook: resetLook, debug: debug
+    hold: function (on) { held = !!on; if (!held) { st.last = 0; loop(); } }, room: room, show: show, look: LOOK, getLook: getLook, setLook: setLook, resetLook: resetLook,
+    debug: debug, stats: stats, dispose: dispose
   };
   window.TitanRoomPlate = { has: has, mount: function (box, id) { return room(id); }, ROOMS: Object.keys(P) };
 })();
