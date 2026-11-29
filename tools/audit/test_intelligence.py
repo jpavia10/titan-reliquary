@@ -13,7 +13,8 @@ class TestTitanIntelligence(unittest.TestCase):
         self.assertEqual(rec["countries"], 55)
         self.assertEqual(rec["albumVolumes"], 33)
         self.assertEqual(rec["albumSlotsFilled"], 917)
-        self.assertEqual(rec["photosLive"], 308)
+        self.assertGreaterEqual(rec["photosLive"], 324)
+        self.assertEqual(len(rec["truthContradictions"]), 0)
         self.assertEqual(rec["photographedSpecimens"] + rec["reshootNeeded"], 356)
         self.assertEqual(rec["factsCited"] + rec["factsUncovered"], rec["factsTotal"])
 

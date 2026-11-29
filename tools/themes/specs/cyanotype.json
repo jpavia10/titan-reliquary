@@ -1,0 +1,30 @@
+{
+ "id": "cyanotype",
+ "name": "Cyanotype Print",
+ "collection": "Museum",
+ "mood": "19th-century Herschel and Anna Atkins Prussian-blue UV contact prints: luminous silver-ivory botanicals and crisp specimen impressions on rag paper.",
+ "pair": "Contact frame + Chamber strings",
+ "scheme": "dark",
+ "themeColor": "#071a30",
+ "station": "dark",
+ "ui": [],
+ "styles": [
+  "Prussian contact print"
+ ],
+ "fx": "style-cyanotype",
+ "fxIntensity": 0.85,
+ "tokens": "  --scheme: dark;\n  color-scheme: dark;\n  --bg: #071a30;\n  --bg2: #0b2340;\n  --surface: #102d50;\n  --surface2: #163963;\n  --ink: #f2f8ff;\n  --muted: #c7dcf2;\n  --faint: #9bbad9;\n  --cardmeta: #f2f8ff;\n  --gold: #8fd0ff;\n  --gold-soft: #cceaff;\n  --gold-deep: #25669c;\n  --on-gold: #041324;\n  --ink-soft: #c7dcf2;\n  --line: rgba(143, 208, 255, 0.14);\n  --line-strong: rgba(143, 208, 255, 0.45);\n  --ok: #7fe3a8;\n  --warn: #ffc56b;\n  --bad: #ff8a7a;\n  --shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 18px 50px rgba(0, 0, 0, 0.76);\n  --elev-1: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 2px 8px rgba(0, 0, 0, 0.5);\n  --elev-2: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 12px 30px rgba(0, 0, 0, 0.62);\n  --elev-3: inset 0 1px 0 rgba(255, 255, 255, 0.09), 0 28px 80px rgba(0, 0, 0, 0.8);\n  --scrim: rgba(3, 4, 8, 0.72);\n  --focus: #cceaff;\n  --th-bg: #163963;\n  --tabgrad1: #163963; --tabgrad2: #102d50;\n  --toastgrad1: #163963; --toastgrad2: #102d50;\n  --foot-bg: rgba(8, 10, 16, 0.92);\n  --drawerbar-bg: rgba(14, 18, 28, 0.94);\n  --ph-bg: #163963;\n  --sel-bg: rgba(143, 208, 255, 0.18);\n  --row-hover: rgba(143, 208, 255, 0.07);\n  --hold-bg: linear-gradient(160deg, #163963, #071a30 60%);\n  --skeleton1: #163963; --skeleton2: #071a30;\n  --grain-op: 0.024;\n  --wing-dur: 0.5s;\n  --wing-rise: 14px;\n  --text: var(--ink); --panel: var(--surface); --chip: var(--surface2); --missing: var(--faint);\n  --border: var(--line); --gold-dim: var(--gold-deep); --danger: var(--bad);\n  --serif: \"Cormorant Garamond\", \"Hoefler Text\", \"Iowan Old Style\", Georgia, serif;\n  --mono: ui-monospace, \"SFMono-Regular\", Menlo, Consolas, monospace;\n  --radius: 8px;",
+ "extra_css": "html[data-atmo=\"cyanotype\"] .card, html[data-atmo=\"cyanotype\"] .panel, html[data-atmo=\"cyanotype\"] .gx-card {\n  box-shadow: inset 0 1px 0 rgba(242,248,255,.16), inset 0 0 0 1px rgba(143,208,255,.22), 0 16px 42px rgba(2,10,22,.72);\n}\n",
+ "crest": "<rect x=\"34\" y=\"34\" width=\"132\" height=\"132\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\"/><path d=\"M100 152 C100 112, 100 76, 104 48 M100 130 L74 112 M101 112 L128 94 M102 94 L76 76 M103 76 L124 60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\" stroke-linecap=\"round\"/>",
+ "swatch": ".sw-cyanotype { --sw-ink: #f2f8ff; background: radial-gradient(circle at 70% 36%, rgba(242,248,255,.9) 0 8%, rgba(143,208,255,.35) 9% 16%, transparent 17%), linear-gradient(155deg, #164478, #071a30 74%); }",
+ "splash_pal": {
+  "bg": "#071a30",
+  "bg2": "#0b2340",
+  "surface": "#102d50",
+  "ink": "#f2f8ff",
+  "muted": "#c7dcf2",
+  "gold": "#8fd0ff",
+  "soft": "#cceaff"
+ },
+ "scene": "{ rec: \"conservator|darkroom\", world: true, name: \"Cyanotype Print\", icon: \"❖\", desc: \"Sunlit glass contact frames, washing trays and quiet archival study.\", atmo: \"cyanotype\",\n               beds: { library: 0.35, roomTone: 0.35 }, pad: 0.15, piano: true, bells: false, beat: false,\n               root: \"F\", mode: \"major\", prog: [0, 3, 4, 0], chordSec: 12, gap: [7, 12], vol: 0.5 }"
+}

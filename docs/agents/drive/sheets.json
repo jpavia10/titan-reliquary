@@ -18,7 +18,7 @@
      "kind": "verify",
      "due": "2026-12-02",
      "path": "docs/agents/homework/sheets/HW-muse-verify-20261125-1.jsonl",
-     "sha256": "8d7e5350291e3fb4fc64e066e11c34014cde452d6027db7495c2fe52966153dd",
+     "sha256": "829f45d817e3d2e94ea3e0e9358e86184759e52dd9fa83a27e48206a6a20fede",
      "lines": 80
     },
     {
@@ -41,6 +41,22 @@
      "path": "docs/agents/homework/sheets/HW-gemini-fill-20261128-1.jsonl",
      "sha256": "0c4bb9ae2aa2407a2c7f576a10e986eefeac14876e88a55b4312d6a6a3c23f85",
      "lines": 1
+    },
+    {
+     "id": "HW-gemini-read-mint-20261129-1",
+     "kind": "read-mint",
+     "due": "2026-12-06",
+     "path": "docs/agents/homework/sheets/HW-gemini-read-mint-20261129-1.jsonl",
+     "sha256": "feac518bcb9d9b880c92553417e38aba9e9cb0a8908260a76c7932f343bdce89",
+     "lines": 2
+    },
+    {
+     "id": "HW-gemini-verify-20261129-1",
+     "kind": "verify",
+     "due": "2026-12-06",
+     "path": "docs/agents/homework/sheets/HW-gemini-verify-20261129-1.jsonl",
+     "sha256": "50ced3841f50b90f5331032aa7bd7d46c3fc216e5afdaa626bbaa1063017fa8d",
+     "lines": 20
     }
    ]
   },

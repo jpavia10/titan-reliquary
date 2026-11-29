@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-29T03:03:28Z",
+ "updated": "2026-11-29T17:07:33Z",
  "pools": {
   "cite": 26,
   "story-check": 13,
   "research": 1,
   "value": 1,
-  "read-mint": 3,
+  "read-mint": 4,
   "arbitrate": 46,
   "fill": 41,
-  "verify": 305
+  "verify": 325
  },
  "agents": {
   "claude": {
@@ -361,7 +361,7 @@
  "open_assignments": {
   "grok": 0,
   "muse": 3,
-  "gemini": 1,
+  "gemini": 3,
   "chatgpt": 0,
   "gemini-api": 1
  }

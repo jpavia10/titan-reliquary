@@ -154,7 +154,11 @@
     sahel:      { bg: "#0c0806", bg2: "#140e0a", surface: "#1d140f", ink: "#f6efe6", muted: "#d4c3b0", gold: "#f2b852", soft: "#fbe0a2" },
     saltflat:   { bg: "#070b12", bg2: "#0b111c", surface: "#101826", ink: "#eef4fc", muted: "#b8cae0", gold: "#8fd4ff", soft: "#c4e9ff" },
     lightwell:  { bg: "#0a0a0b", bg2: "#101012", surface: "#161619", ink: "#f2efe9", muted: "#c8c3b8", gold: "#ecc468", soft: "#f7df9e" },
-    obsidian:   { bg: "#080709", bg2: "#0e0c10", surface: "#141218", ink: "#f4efe6", muted: "#cfc4b4", gold: "#f0bc58", soft: "#fae0a0" }
+    obsidian:   { bg: "#080709", bg2: "#0e0c10", surface: "#141218", ink: "#f4efe6", muted: "#cfc4b4", gold: "#f0bc58", soft: "#fae0a0" },
+    chronos:    { bg: "#090d18", bg2: "#0e1424", surface: "#131b30", ink: "#f5f1e6", muted: "#d2cbb8", gold: "#e8bf6a", soft: "#f7dfa4" },
+    borealis:   { bg: "#071118", bg2: "#0b1922", surface: "#10222e", ink: "#ecf8f4", muted: "#bed6cf", gold: "#58e6a9", soft: "#a3f7d0" },
+    cyanotype:  { bg: "#071a30", bg2: "#0b2340", surface: "#102d50", ink: "#f2f8ff", muted: "#c7dcf2", gold: "#8fd0ff", soft: "#cceaff" },
+    magma:      { bg: "#110907", bg2: "#190d0a", surface: "#22130f", ink: "#f8efe9", muted: "#d9c4b8", gold: "#ff9a47", soft: "#ffc994" }
   };
   function palette(id, tableOnly) {
     var base = PAL[id] || PAL.afterhours, out = {}, k;
@@ -338,7 +342,7 @@
   /* The themes' own scenes (js/intros/<id>.js, on the shared js/intros/kit.js) load when they are needed, not at boot: the opening of the
      theme on screen, a theme switch, a test. need(id) resolves once the scene is registered, or after 2.5 s (then the built-in style plays).
      A new scene file goes in INTROS (tools/themes/test_registry.py checks the list against the folder). */
-  var INTROS = ["zen", "arcade", "construct", "neon", "notepad", "terminal", "valhalla", "xeno", "marbled", "drafting", "solaris", "conservator", "cathedral", "dynasty", "alchemist", "cursedwing", "samadhi", "abyss", "bauhaus", "odyssey", "kaleido", "y2k", "ferro", "lumen", "rift", "horizon", "kintsugi", "supercell", "tourbillon", "darkroom", "silverscreen", "canopy", "obsidian", "lightwell", "saltflat", "glasshouse", "orbit", "sahel", "nocturne", "silkroad", "diorama", "contour", "afterhours", "pulp", "glacier", "papercut", "colossus", "freefall", "sketch", "banknote"];
+  var INTROS = ["zen", "arcade", "construct", "neon", "notepad", "terminal", "valhalla", "xeno", "marbled", "drafting", "solaris", "conservator", "cathedral", "dynasty", "alchemist", "cursedwing", "samadhi", "abyss", "bauhaus", "odyssey", "kaleido", "y2k", "ferro", "lumen", "rift", "horizon", "kintsugi", "supercell", "tourbillon", "darkroom", "silverscreen", "canopy", "obsidian", "lightwell", "saltflat", "glasshouse", "orbit", "sahel", "nocturne", "silkroad", "diorama", "contour", "afterhours", "pulp", "glacier", "papercut", "colossus", "freefall", "sketch", "banknote", "chronos", "borealis", "cyanotype", "magma"];
   var loads = {};
   function src(f) { var v = (document.querySelector('script[src*="js/motion-splash.js"]') || {}).src || ""; v = (v.split("?")[1] || ""); return "js/intros/" + f + ".js" + (v ? "?" + v : ""); }
   function load(f) {

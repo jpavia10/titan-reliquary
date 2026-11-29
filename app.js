@@ -6839,6 +6839,10 @@
     diorama:     { name: "Clay Diorama",      themeColor: "#f3ece4", preset: "diorama",   station: "lofi",      pair: "Birds and stream + Lo-fi" },
     bauhaus:     { name: "Bauhaus",           themeColor: "#f2efe6", preset: "bauhaus",   station: "classical", pair: "Studio + Classical" },
     terminal:    { name: "Grand Terminal",    themeColor: "#0d0f12", preset: "terminal",  station: "adventure", pair: "Trains and the hall + Adventure" },
+    magma:       { name: "Magma Caldera", themeColor: "#110907", preset: "magma", station: "dark", pair: "Caldera hearth + Deep sub-bass" },
+    cyanotype:   { name: "Cyanotype Print", themeColor: "#071a30", preset: "cyanotype", station: "dark", pair: "Contact frame + Chamber strings" },
+    borealis:    { name: "Aurora Borealis", themeColor: "#071118", preset: "borealis", station: "dark", pair: "Polar aurora + Glass choir" },
+    chronos:     { name: "Chronos Astrolabe", themeColor: "#090d18", preset: "chronos", station: "dark", pair: "Astrolabe gearwork + Cello" },
     obsidian:    { name: "Obsidian Sun", themeColor: "#080709", preset: "obsidian", station: "dark", pair: "Obsidian mirror + Clay flute & Guitar" },
     lightwell:   { name: "Light Well", themeColor: "#0a0a0b", preset: "lightwell", station: "dark", pair: "Concrete rotunda + Choir & Organ" },
     saltflat:    { name: "Salt Mirror", themeColor: "#070b12", preset: "saltflat", station: "dark", pair: "Flooded salt flat + Piano" },
@@ -6868,7 +6872,7 @@
     "afterhours", "conservator", "colossus", "nocturne", "odyssey", "cursedwing", "kaleido", "abyss",
     "neon", "notepad", "construct", "xeno", "solaris", "alchemist", "glacier", "valhalla",
     "dynasty", "zen", "samadhi", "silkroad",
-    "arcade", "pulp", "drafting", "diorama", "bauhaus", "terminal", "y2k", "papercut", "sketch", "freefall", "banknote", "contour", "cathedral", "marbled", "ferro", "lumen", "rift", "horizon", "kintsugi", "supercell", "tourbillon", "darkroom", "silverscreen", "canopy", "glasshouse", "orbit", "sahel", "saltflat", "lightwell", "obsidian"
+    "arcade", "pulp", "drafting", "diorama", "bauhaus", "terminal", "y2k", "papercut", "sketch", "freefall", "banknote", "contour", "cathedral", "marbled", "ferro", "lumen", "rift", "horizon", "kintsugi", "supercell", "tourbillon", "darkroom", "silverscreen", "canopy", "glasshouse", "orbit", "sahel", "saltflat", "lightwell", "obsidian", "chronos", "borealis", "cyanotype", "magma"
   ];
   function currentAtmo() {
     const a = document.documentElement.getAttribute("data-atmo");

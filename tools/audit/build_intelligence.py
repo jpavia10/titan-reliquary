@@ -218,7 +218,7 @@ def build_intelligence(root=ROOT):
             "photographedSpecimens": status["photos"]["specimens_with_any"],
             "bothSidesConfirmed": status["photos"]["specimens_with_both_sides"],
             "missingOrReshoot": status["photos"]["still_needed"],
-            "driveStagingReady": 11,
+            "driveStagingReady": 0,
             "phase1Completed": status["phase1"]["done"],
             "factsCited": status["trust"]["cited_or_confirmed"],
             "factsTotal": status["trust"]["facts"],
@@ -237,8 +237,12 @@ def build_intelligence(root=ROOT):
             "note": f"Separated cleanly by valuation basis: itemized cataloged coins ({itemized_sum:.2f} USD across 356 specimens), precious metal melt ({silver_melt + gold_melt:,.2f} USD), and policy album slot estimates (2,031 USD across 917 filled slots).",
         },
         "topActions": [
-            {"id": "tr-staging", "label": "Ingest 11 Oct photos in Drive STAGING (covers 8 unphotographed coins)", "href": "https://jpavia10.github.io/titan-reliquary-preview/#audit"},
-            {"id": "tr-truth", "label": "Reconcile 3 copy_differs mintage contradictions (C314, C318, C344)", "href": "https://jpavia10.github.io/titan-reliquary-preview/#audit"},
+            *(
+                [{"id": "tr-truth", "label": f"Reconcile {truth['summary']['total']} mintage/copy contradictions", "href": "https://jpavia10.github.io/titan-reliquary-preview/#audit"}]
+                if truth["summary"]["total"] > 0 else []
+            ),
+            {"id": "tr-reshoot", "label": f"Photograph {status['photos']['still_needed']} remaining single-flip specimens on priority queue", "href": "https://jpavia10.github.io/titan-reliquary-preview/#audit"},
+            {"id": "tr-questions", "label": f"Settle {status['research']['open_questions']} open research attributions & mintmarks", "href": "https://jpavia10.github.io/titan-reliquary-preview/#audit"},
             {"id": "tr-exhibits", "label": "Explore 6 curated Digital Museum exhibitions", "href": "https://jpavia10.github.io/titan-reliquary-preview/#exhibitions"},
         ],
     }

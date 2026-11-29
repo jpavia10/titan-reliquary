@@ -1,0 +1,56 @@
+/* ============================================================================
+   Atmosphere: AURORA BOREALIS (borealis) · Geomagnetic curtains
+   A polar slate terrace beneath sweeping curtains of 557.7 nm emerald and sub-auroral violet plasma, frost crystals catching northern light.
+   Token-only (Signature rule 1, notes/agents/theme-pot.md): the shared treatments in styles/style-layer.css are switched on by
+   the theme's `ui` list in wings/themes/manifest.js (html[data-ui]); the effect is style-borealis (wings/fx/styles-e.js).
+   Legibility: checked with tools/themes/check_theme.js (ink 7:1, muted 6:1, faint 4.5:1, accent 4.5:1).
+   ========================================================================== */
+html[data-atmo="borealis"] {
+  --scheme: dark;
+  color-scheme: dark;
+  --bg: #071118;
+  --bg2: #0b1922;
+  --surface: #10222e;
+  --surface2: #162d3c;
+  --ink: #ecf8f4;
+  --muted: #bed6cf;
+  --faint: #93b0a8;
+  --cardmeta: #ecf8f4;
+  --gold: #58e6a9;
+  --gold-soft: #a3f7d0;
+  --gold-deep: #187a52;
+  --on-gold: #03170e;
+  --ink-soft: #bed6cf;
+  --line: rgba(88, 230, 169, 0.14);
+  --line-strong: rgba(88, 230, 169, 0.45);
+  --ok: #7fe3a8;
+  --warn: #ffc56b;
+  --bad: #ff8a7a;
+  --shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 18px 50px rgba(0, 0, 0, 0.76);
+  --elev-1: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 2px 8px rgba(0, 0, 0, 0.5);
+  --elev-2: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 12px 30px rgba(0, 0, 0, 0.62);
+  --elev-3: inset 0 1px 0 rgba(255, 255, 255, 0.09), 0 28px 80px rgba(0, 0, 0, 0.8);
+  --scrim: rgba(3, 4, 8, 0.72);
+  --focus: #a3f7d0;
+  --th-bg: #162d3c;
+  --tabgrad1: #162d3c; --tabgrad2: #10222e;
+  --toastgrad1: #162d3c; --toastgrad2: #10222e;
+  --foot-bg: rgba(8, 10, 16, 0.92);
+  --drawerbar-bg: rgba(14, 18, 28, 0.94);
+  --ph-bg: #162d3c;
+  --sel-bg: rgba(88, 230, 169, 0.18);
+  --row-hover: rgba(88, 230, 169, 0.07);
+  --hold-bg: linear-gradient(160deg, #162d3c, #071118 60%);
+  --skeleton1: #162d3c; --skeleton2: #071118;
+  --grain-op: 0.024;
+  --wing-dur: 0.5s;
+  --wing-rise: 14px;
+  --text: var(--ink); --panel: var(--surface); --chip: var(--surface2); --missing: var(--faint);
+  --border: var(--line); --gold-dim: var(--gold-deep); --danger: var(--bad);
+  --serif: "Cormorant Garamond", "Hoefler Text", "Iowan Old Style", Georgia, serif;
+  --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --radius: 8px;
+}
+html[data-atmo="borealis"] .card, html[data-atmo="borealis"] .panel, html[data-atmo="borealis"] .gx-card {
+  box-shadow: inset 0 1px 0 rgba(163,247,208,.14), inset 0 0 0 1px rgba(88,230,169,.16), 0 18px 46px rgba(0,0,0,.74);
+}

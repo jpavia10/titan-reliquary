@@ -1,6 +1,6 @@
 {
  "schema": "intelligence/1",
- "generated_at": "2026-11-29T03:03:28Z",
+ "generated_at": "2026-11-29T17:07:33Z",
  "build": "tr282",
  "reconciled": {
   "catalogedSpecimens": 356,
@@ -13,45 +13,26 @@
   "albumFamilies": 12,
   "albumSlotsFilled": 917,
   "albumSlotsTotal": 1775,
-  "photoRecords": 310,
-  "photosLive": 308,
-  "photographedSpecimens": 277,
-  "bothSidesConfirmed": 31,
-  "reshootNeeded": 79,
+  "photoRecords": 326,
+  "photosLive": 324,
+  "photographedSpecimens": 291,
+  "bothSidesConfirmed": 33,
+  "reshootNeeded": 65,
   "reshootBreakdown": {
-   "none": 29,
-   "together": 29,
+   "none": 28,
+   "together": 31,
    "unusable": 6,
-   "too_big": 15,
+   "too_big": 0,
    "not_round": 0
   },
-  "phase1Done": 274,
-  "phase1Pct": 77.0,
+  "phase1Done": 287,
+  "phase1Pct": 80.6,
   "factsTotal": 3988,
   "factsCited": 3090,
   "factsUncovered": 898,
   "provenancePct": 77.5,
   "openQuestions": 19,
-  "truthContradictions": [
-   {
-    "rule": "copy_differs",
-    "id": "C314",
-    "field": "issue.mintage",
-    "detail": "coin None vs type KR.KM.103 370000000"
-   },
-   {
-    "rule": "copy_differs",
-    "id": "C318",
-    "field": "issue.mintage",
-    "detail": "coin None vs type GB.KM.1110d 490202020"
-   },
-   {
-    "rule": "copy_differs",
-    "id": "C344",
-    "field": "issue.mintage",
-    "detail": "coin None vs type JP.X.10-yen 455425000"
-   }
-  ],
+  "truthContradictions": [],
   "orphanTypeWarnings": [
    "type CH.KM.24a has no specimen or lot",
    "type DE-EMP.X.20-pfennig has no specimen or lot",
@@ -138,6 +119,18 @@
    "essay": "Specimens struck before 1945—spanning classic European silver, Swiss Confederation issues from 1883, Mexican Revolutionary coinage, and wartime alloys when empires rationed copper and nickel.",
    "specimens": [
     {
+     "id": "C114",
+     "ser": "NA-MX-001",
+     "label": "Mexico (Chihuahua) · 1914 · 5 Centavos",
+     "country": "Mexico (Chihuahua)",
+     "iso": "MX",
+     "year": "1914",
+     "denom": "5 centavos",
+     "mint": "revived Casa de Moneda de Chihuahua (closed 1895; machinery reused 1914–15)",
+     "est": 13.0,
+     "thumb": "photos/p1/C114_rev.webp?v=c0a22720"
+    },
+    {
      "id": "C235",
      "ser": "NA-GT-001",
      "label": "Guatemala · 1934 · 10 Centavos",
@@ -184,6 +177,18 @@
      "mint": "no mint mark read — the area below the date is too dark in the photos to call",
      "est": 3.4,
      "thumb": "photos/p1/C347_obv.webp?v=babbbc54"
+    },
+    {
+     "id": "C255",
+     "ser": "EU-NL-001",
+     "label": "Netherlands · 1892 · 1 Cent",
+     "country": "Netherlands",
+     "iso": "NL",
+     "year": "1892",
+     "denom": "1 cent",
+     "mint": "Utrecht (caduceus / halberd privy; soft on shown lion side)",
+     "est": 1.6,
+     "thumb": "photos/p1/C255_obv.webp?v=d7337daf"
     },
     {
      "id": "C242",
@@ -256,30 +261,6 @@
      "mint": "Mo",
      "est": 0.68,
      "thumb": "photos/p1/C259_rev.webp?v=9b951ac1"
-    },
-    {
-     "id": "C309",
-     "ser": "EU-GB-057",
-     "label": "United Kingdom · 1937 · ½ Penny",
-     "country": "United Kingdom",
-     "iso": "GB",
-     "year": "1937",
-     "denom": "½ penny",
-     "mint": "no mint mark on type",
-     "est": 0.67,
-     "thumb": "photos/p1/C309_rev.webp?v=fd7f3ae1"
-    },
-    {
-     "id": "C160",
-     "ser": "NA-CA-001",
-     "label": "Canada · 1939 · 5 Cents",
-     "country": "Canada",
-     "iso": "CA",
-     "year": "1939",
-     "denom": "5 cents",
-     "mint": "Royal Canadian Mint",
-     "est": 0.67,
-     "thumb": "photos/p1/C160_rev.webp?v=0bab1a86"
     }
    ]
   },
@@ -336,6 +317,18 @@
      "mint": "Monnaie de Paris",
      "est": 2.38,
      "thumb": "photos/p1/C072_obv.webp?v=1dbd56e4"
+    },
+    {
+     "id": "C255",
+     "ser": "EU-NL-001",
+     "label": "Netherlands · 1892 · 1 Cent",
+     "country": "Netherlands",
+     "iso": "NL",
+     "year": "1892",
+     "denom": "1 cent",
+     "mint": "Utrecht (caduceus / halberd privy; soft on shown lion side)",
+     "est": 1.6,
+     "thumb": "photos/p1/C255_obv.webp?v=d7337daf"
     },
     {
      "id": "C238",
@@ -420,18 +413,6 @@
      "mint": "no mint mark visible",
      "est": 0.95,
      "thumb": "photos/p1/C281_rev.webp?v=9e3d3259"
-    },
-    {
-     "id": "C050",
-     "ser": "EU-DE-013",
-     "label": "Germany · 1982 · 1 Deutsche Mark",
-     "country": "Germany",
-     "iso": "DE",
-     "year": "1982",
-     "denom": "1 Deutsche Mark",
-     "mint": "unknown (letter under date unclear (soft D/G candidate))",
-     "est": 0.73,
-     "thumb": "photos/p1/C050_rev.webp?v=417e4cc4"
     }
    ]
   },
@@ -441,6 +422,18 @@
    "kicker": "Gallery III · New World & Caribbean",
    "essay": "From Canadian silver and Mexican pesos to Central American, Andean, and Caribbean island issues reflecting decimalization, dollar pegs, and post-colonial national heraldry.",
    "specimens": [
+    {
+     "id": "C114",
+     "ser": "NA-MX-001",
+     "label": "Mexico (Chihuahua) · 1914 · 5 Centavos",
+     "country": "Mexico (Chihuahua)",
+     "iso": "MX",
+     "year": "1914",
+     "denom": "5 centavos",
+     "mint": "revived Casa de Moneda de Chihuahua (closed 1895; machinery reused 1914–15)",
+     "est": 13.0,
+     "thumb": "photos/p1/C114_rev.webp?v=c0a22720"
+    },
     {
      "id": "C235",
      "ser": "NA-GT-001",
@@ -572,18 +565,6 @@
      "mint": "no mint mark (Royal Mint, Llantrisant)",
      "est": 0.57,
      "thumb": "photos/p1/C215_obv.webp?v=0046c76b"
-    },
-    {
-     "id": "C257",
-     "ser": "NA-MX-007",
-     "label": "Mexico · 1967 · 20 Centavos",
-     "country": "Mexico",
-     "iso": "MX",
-     "year": "1967",
-     "denom": "20 centavos",
-     "mint": "Mo",
-     "est": 0.56,
-     "thumb": "photos/p1/C257_rev.webp?v=2e729186"
     }
    ]
   },
@@ -652,6 +633,18 @@
      "mint": "none — Mint of Finland (Suomen Rahapaja), Vantaa; struck under contract for the State Bank of Vietnam; no mint mark on the coin",
      "est": 0.67,
      "thumb": "photos/p1/C232_obv.webp?v=9ebd07de"
+    },
+    {
+     "id": "C231",
+     "ser": "AS-SA-001",
+     "label": "Saudi Arabia · AH 1378 · 1 Qirsh",
+     "country": "Saudi Arabia",
+     "iso": "SA",
+     "year": "AH 1378 (1958)",
+     "denom": "1 qirsh",
+     "mint": "not clear on shown value side",
+     "est": 0.62,
+     "thumb": "photos/p1/C231_rev.webp?v=f0a333c7"
     },
     {
      "id": "C349",
@@ -724,18 +717,6 @@
      "mint": "no mint mark on type",
      "est": 0.32,
      "thumb": "photos/p1/C331_obv.webp?v=56795fa0"
-    },
-    {
-     "id": "C210",
-     "ser": "AS-KR-002",
-     "label": "South Korea · 2000 · 100 Won",
-     "country": "South Korea",
-     "iso": "KR",
-     "year": "2000",
-     "denom": "100 won",
-     "mint": "none — Korea Minting and Security Printing Corporation (KOMSCO), Daejeon; no mint mark used on this type",
-     "est": 0.32,
-     "thumb": "photos/p1/C210_rev.webp?v=42c95132"
     }
    ]
   },
@@ -898,6 +879,18 @@
    "essay": "The top photographed individual specimens ranked by numismatic estimate, historical scarcity, and two-sided visual documentation.",
    "specimens": [
     {
+     "id": "C114",
+     "ser": "NA-MX-001",
+     "label": "Mexico (Chihuahua) · 1914 · 5 Centavos",
+     "country": "Mexico (Chihuahua)",
+     "iso": "MX",
+     "year": "1914",
+     "denom": "5 centavos",
+     "mint": "revived Casa de Moneda de Chihuahua (closed 1895; machinery reused 1914–15)",
+     "est": 13.0,
+     "thumb": "photos/p1/C114_rev.webp?v=c0a22720"
+    },
+    {
      "id": "C235",
      "ser": "NA-GT-001",
      "label": "Guatemala · 1934 · 10 Centavos",
@@ -1028,18 +1021,6 @@
      "mint": "n/a",
      "est": 3.16,
      "thumb": "photos/p1/T006_obv.webp?v=84f5a49e"
-    },
-    {
-     "id": "C258",
-     "ser": "AS-VN-001",
-     "label": "Vietnam (State of Vietnam) · 1953 · 20 Su",
-     "country": "Vietnam (State of Vietnam)",
-     "iso": "VN",
-     "year": "1953",
-     "denom": "20 su",
-     "mint": "none (the date 1953 is on the three-women side)",
-     "est": 2.8,
-     "thumb": "photos/p1/C258_rev.webp?v=b92a7eb8"
     }
    ]
   }
@@ -1084,16 +1065,6 @@
    "reason": "none",
    "score": 0.22,
    "est_usd": 0.25
-  },
-  {
-   "id": "C231",
-   "ser": "AS-SA-001",
-   "country": "Saudi Arabia",
-   "year": "AH 1378 (1958)",
-   "denom": "1 qirsh · SAR",
-   "reason": "none",
-   "score": 0.52,
-   "est_usd": 0.62
   },
   {
    "id": "C186",
@@ -1256,16 +1227,6 @@
    "est_usd": 0.01
   },
   {
-   "id": "C114",
-   "ser": "NA-MX-001",
-   "country": "Mexico (Chihuahua)",
-   "year": "1914",
-   "denom": "5 centavos · MXN revolutionary peso (Chihuahua · 1913–1915)",
-   "reason": "too_big",
-   "score": 13.59,
-   "est_usd": 13.0
-  },
-  {
    "id": "T004",
    "ser": "NA-US-006",
    "country": "USA",
@@ -1286,14 +1247,34 @@
    "est_usd": 2.46
   },
   {
-   "id": "C115",
-   "ser": "EU-CH-007",
-   "country": "Switzerland",
-   "year": "1968",
-   "denom": "2 francs · CHF",
-   "reason": "too_big",
-   "score": 1.9,
-   "est_usd": 2.46
+   "id": "C120",
+   "ser": "EU-IE-003",
+   "country": "Ireland",
+   "year": "2013",
+   "denom": "5 euro cent · EUR",
+   "reason": "unusable",
+   "score": 0.48,
+   "est_usd": 0.56
+  },
+  {
+   "id": "C017",
+   "ser": "EU-FR-021",
+   "country": "France",
+   "year": "1999",
+   "denom": "1 franc · FRF (nouveau franc)",
+   "reason": "none",
+   "score": 0.33,
+   "est_usd": 0.43
+  },
+  {
+   "id": "C161",
+   "ser": "NA-MX-004",
+   "country": "Mexico",
+   "year": "1945",
+   "denom": "10 centavos · MXP",
+   "reason": "unusable",
+   "score": 0.26,
+   "est_usd": 0.48
   }
  ]
 }

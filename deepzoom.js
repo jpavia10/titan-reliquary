@@ -15,7 +15,138 @@
   let activeFilter = "optical"; // 'optical' | 'relief' | 'negative' | 'toning'
   let activeRakingAngle = 45; // degrees 0-360
   let isReticleVisible = true;
+  let isScaleRingVisible = true;
   let varietyPins = [];
+  const imgCache = {};
+
+  function getCoinDiamMm(f) {
+    if (!f) return 24.26;
+    if (Number(f.dia) > 4) return Number(f.dia);
+    if (Number(f.diameter_mm) > 4) return Number(f.diameter_mm);
+    if (f.asw_oz && Number(f.asw_oz) >= 0.7) return 38.1;
+    if (f.asw_oz && Number(f.asw_oz) >= 0.3) return 30.6;
+    return 24.26;
+  }
+
+  function getDieAxisInfo(f) {
+    if (f && f.die_axis) return String(f.die_axis).includes("0") || /medal/i.test(f.die_axis) ? "↑↑ MEDAL TURN (0°)" : "↑↓ COIN TURN (180°)";
+    const iso = String((f && f.iso) || "").toUpperCase();
+    const medalIsos = new Set(["GB", "CA", "AU", "NZ", "ZA", "DE", "AT", "NL", "PL", "RU", "CN", "JP", "VA", "IE"]);
+    if (/^T\d+/i.test((f && f.scan) || "") || medalIsos.has(iso)) return "↑↑ MEDAL TURN (0°)";
+    return "↑↓ COIN TURN (180°)";
+  }
+
+  function drawScaleOverlay(ctx, f) {
+    if (!isScaleRingVisible) return;
+    const coinMm = getCoinDiamMm(f);
+    const pxPerMm = 1760 / Math.max(coinMm, 24.26);
+    const quarterR = (24.26 * pxPerMm) / 2;
+    const coinR = (coinMm * pxPerMm) / 2;
+
+    ctx.save();
+    // Degree bezel ticks at outer perimeter
+    for (let deg = 0; deg < 360; deg += 15) {
+      const a = ((deg - 90) * Math.PI) / 180;
+      const rIn = deg % 90 === 0 ? 962 : 978;
+      ctx.strokeStyle = deg % 90 === 0 ? "rgba(232,191,106,0.55)" : "rgba(255,255,255,0.16)";
+      ctx.lineWidth = deg % 90 === 0 ? 3 : 1.5;
+      ctx.beginPath();
+      ctx.moveTo(1024 + Math.cos(a) * rIn, 1024 + Math.sin(a) * rIn);
+      ctx.lineTo(1024 + Math.cos(a) * 994, 1024 + Math.sin(a) * 994);
+      ctx.stroke();
+    }
+    // 24.26mm US Quarter physical reference ring
+    ctx.setLineDash([14, 10]);
+    ctx.strokeStyle = "rgba(88, 230, 169, 0.65)";
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.arc(1024, 1024, quarterR, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.setLineDash([]);
+
+    ctx.font = "600 28px ui-monospace, Menlo, Consolas, monospace";
+    ctx.fillStyle = "rgba(163, 247, 208, 0.9)";
+    ctx.textAlign = "center";
+    ctx.fillText(`US QUARTER REF (24.26 mm) · SPECIMEN ${coinMm.toFixed(1)} mm`, 1024, 1024 - Math.max(quarterR, coinR) - 24);
+
+    // 10mm physical calibration bar at bottom
+    const barW = 10 * pxPerMm;
+    const by = 1990;
+    ctx.strokeStyle = "rgba(232, 191, 106, 0.9)";
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.moveTo(1024 - barW / 2, by);
+    ctx.lineTo(1024 + barW / 2, by);
+    ctx.moveTo(1024 - barW / 2, by - 12);
+    ctx.lineTo(1024 - barW / 2, by + 12);
+    ctx.moveTo(1024 + barW / 2, by - 12);
+    ctx.lineTo(1024 + barW / 2, by + 12);
+    ctx.stroke();
+    ctx.fillStyle = "rgba(247, 223, 164, 0.95)";
+    ctx.fillText("10.0 mm CALIBRATED", 1024, by - 16);
+    ctx.restore();
+  }
+
+  function resolvePhotoCandidates(f, side) {
+    if (!f) return [];
+    const id = f.scan || f.id || "";
+    const list = [];
+    if (side === "obv" && f.obv) list.push(f.obv);
+    if (side === "rev" && f.rev) list.push(f.rev);
+    if (f.thumb && f.thumb_side === side) list.push(f.thumb.replace(/^photos\/p1\//, "photos/cut/"), f.thumb);
+    if (id) {
+      if (!f.awaiting_phase2) list.push(`photos/p2/${id}_${side}.webp`);
+      list.push(`photos/cut/${id}_${side}.webp`);
+      list.push(`photos/p1/${id}_${side}.webp`);
+    }
+    return [...new Set(list.filter(Boolean))];
+  }
+
+  function loadSpecimenPhoto(f, side) {
+    const cands = resolvePhotoCandidates(f, side);
+    const key = (f && (f.scan || f.ser || "x")) + ":" + side;
+    if (key in imgCache) return Promise.resolve(imgCache[key]);
+    return new Promise((resolve) => {
+      let idx = 0;
+      function next() {
+        if (idx >= cands.length) { imgCache[key] = null; resolve(null); return; }
+        const im = new Image();
+        im.crossOrigin = "anonymous";
+        im.onload = () => { imgCache[key] = im; resolve(im); };
+        im.onerror = () => { idx++; next(); };
+        im.src = cands[idx];
+      }
+      next();
+    });
+  }
+
+  function renderPhotographicStage(f, side, img) {
+    const canvas = document.createElement("canvas");
+    canvas.width = 2048;
+    canvas.height = 2048;
+    const ctx = canvas.getContext("2d");
+    ctx.fillStyle = "#06080c";
+    ctx.fillRect(0, 0, 2048, 2048);
+
+    const coinMm = getCoinDiamMm(f);
+    const pxPerMm = 1760 / Math.max(coinMm, 24.26);
+    const drawDiam = Math.round(coinMm * pxPerMm);
+    const x0 = Math.round(1024 - drawDiam / 2);
+    const y0 = Math.round(1024 - drawDiam / 2);
+
+    ctx.save();
+    ctx.shadowColor = "rgba(0, 0, 0, 0.85)";
+    ctx.shadowBlur = 42;
+    ctx.shadowOffsetY = 18;
+    ctx.beginPath();
+    ctx.arc(1024, 1024, drawDiam * 0.49, 0, Math.PI * 2);
+    ctx.clip();
+    ctx.drawImage(img, x0, y0, drawDiam, drawDiam);
+    ctx.restore();
+
+    drawScaleOverlay(ctx, f);
+    return canvas.toDataURL("image/jpeg", 0.93);
+  }
 
   function generateHighResDiePlate(f, side = "obv") {
     // Generate an ultra-high-resolution 2048x2048 forensic inspection canvas
@@ -153,6 +284,7 @@
       ctx.fillText(f.km ? `KM# ${f.km} · REVERSE DIE` : "TITAN ARCHIVAL REPOSITORY", 0, 750);
     }
     ctx.restore();
+    drawScaleOverlay(ctx, f);
 
     return canvas.toDataURL("image/jpeg", 0.92);
   }
@@ -298,11 +430,28 @@
     if (dialVal) dialVal.textContent = `${deg}°`;
   }
 
-  function updateHUD(f) {
+  function updateHUD(f, hasRealPhoto) {
     const titleEl = document.getElementById("deepzoom-title");
     const subEl = document.getElementById("deepzoom-subtitle");
+    const axisEl = document.getElementById("deepzoom-axis-hud");
     if (titleEl) titleEl.textContent = `${f.year || ''} ${f.country || 'Specimen'} ${f.denom || ''}`.trim();
-    if (subEl) subEl.textContent = `SER: ${f.ser || f.scan || '—'} · Mint: ${f.mint || 'National Mint'} · Side: ${activeSide.toUpperCase()}`;
+    const srcTag = hasRealPhoto ? "AUTHENTIC SPECIMEN PHOTO" : "ENGRAVED PROXY PLATE (UNPHOTOGRAPHED SIDE)";
+    if (subEl) subEl.textContent = `SER: ${f.ser || f.scan || '—'} · Mint: ${f.mint || 'National Mint'} · Side: ${activeSide.toUpperCase()} · ${srcTag}`;
+    if (axisEl) axisEl.textContent = getDieAxisInfo(f);
+  }
+
+  function mountSpecimenSide(f, side) {
+    const container = document.getElementById("deepzoom-viewer-container");
+    if (!container) return;
+    loadSpecimenPhoto(f, side).then((img) => {
+      const modal = document.getElementById("deepzoom-forensic-modal");
+      if (!modal || modal.hidden || activeSpecimen !== f || activeSide !== side) return;
+      const dataUrl = img ? renderPhotographicStage(f, side, img) : generateHighResDiePlate(f, side);
+      initOpenSeadragon(container, dataUrl);
+      updateHUD(f, !!img);
+      setFilter(activeFilter);
+      setRakingAngle(activeRakingAngle);
+    });
   }
 
   // ==========================================
@@ -327,13 +476,8 @@
 
       modal.hidden = false;
       document.body.style.overflow = "hidden";
-
-      const container = document.getElementById("deepzoom-viewer-container");
-      const highResDataUrl = generateHighResDiePlate(f, activeSide);
-      initOpenSeadragon(container, highResDataUrl);
-      updateHUD(f);
-      setFilter(activeFilter);
-      setRakingAngle(activeRakingAngle);
+      updateHUD(f, false);
+      mountSpecimenSide(f, activeSide);
     },
 
     close: function() {
@@ -355,11 +499,21 @@
     flip: function() {
       activeSide = activeSide === "obv" ? "rev" : "obv";
       if (!activeSpecimen) return;
-      const container = document.getElementById("deepzoom-viewer-container");
-      const highResDataUrl = generateHighResDiePlate(activeSpecimen, activeSide);
-      initOpenSeadragon(container, highResDataUrl);
-      updateHUD(activeSpecimen);
-      setFilter(activeFilter);
+      mountSpecimenSide(activeSpecimen, activeSide);
+    },
+
+    pingAlloy: function() {
+      if (window.TitanUISounds && typeof window.TitanUISounds.pingAlloy === "function") {
+        return window.TitanUISounds.pingAlloy(activeSpecimen);
+      }
+      return null;
+    },
+
+    toggleScaleRing: function() {
+      isScaleRingVisible = !isScaleRingVisible;
+      const btn = document.getElementById("deepzoom-btn-scale");
+      if (btn) btn.classList.toggle("active", isScaleRingVisible);
+      if (activeSpecimen) mountSpecimenSide(activeSpecimen, activeSide);
     },
 
     setFilter: setFilter,
@@ -397,13 +551,11 @@
       });
     }
 
-    // Flip side button
+    // Ping, Scale, Flip, Reticle, Close buttons
+    document.getElementById("deepzoom-btn-ping")?.addEventListener("click", () => window.TitanDeepZoom.pingAlloy());
+    document.getElementById("deepzoom-btn-scale")?.addEventListener("click", () => window.TitanDeepZoom.toggleScaleRing());
     document.getElementById("deepzoom-btn-flip")?.addEventListener("click", () => window.TitanDeepZoom.flip());
-
-    // Reticle toggle button
     document.getElementById("deepzoom-btn-reticle")?.addEventListener("click", () => window.TitanDeepZoom.toggleReticle());
-
-    // Close button
     document.getElementById("deepzoom-btn-close")?.addEventListener("click", () => window.TitanDeepZoom.close());
 
     // Keyboard shortcuts
@@ -418,6 +570,10 @@
         window.TitanDeepZoom.flip();
       } else if (e.key.toLowerCase() === "r") {
         window.TitanDeepZoom.toggleReticle();
+      } else if (e.key.toLowerCase() === "s") {
+        window.TitanDeepZoom.toggleScaleRing();
+      } else if (e.key.toLowerCase() === "p") {
+        window.TitanDeepZoom.pingAlloy();
       }
     });
   });

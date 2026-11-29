@@ -6,8 +6,27 @@
   let cachedIntel = null;
   let activeTab = "exhibitions";
 
+  const GUEST_KEY = "tr_hide_values_v1";
+  const isGuestMode = () => {
+    try { return localStorage.getItem(GUEST_KEY) === "1"; } catch (e) { return false; }
+  };
+  function syncGuestAttr() {
+    if (isGuestMode()) document.documentElement.setAttribute("data-guest-mode", "1");
+    else document.documentElement.removeAttribute("data-guest-mode");
+    const gb = root && root.querySelector("[data-guest-toggle]");
+    if (gb) {
+      gb.classList.toggle("guest-on", isGuestMode());
+      gb.textContent = isGuestMode() ? "Guest Mode: Values Hidden" : "Guest Showcase Mode";
+    }
+  }
+  function setGuestMode(on) {
+    try { if (on) localStorage.setItem(GUEST_KEY, "1"); else localStorage.removeItem(GUEST_KEY); } catch (e) {}
+    syncGuestAttr();
+    if (root && !root.hidden && cachedIntel) renderView(cachedIntel);
+  }
+
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const usd = (n) => "$" + Number(n || 0).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const usd = (n) => isGuestMode() ? "•••• USD" : ("$" + Number(n || 0).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }));
 
   async function loadIntel() {
     if (cachedIntel) return cachedIntel;
@@ -159,7 +178,8 @@
           <div class="tr-ex-tabs">
             <button type="button" class="tr-ex-tab on" data-tab="exhibitions">6 Exhibitions</button>
             <button type="button" class="tr-ex-tab" data-tab="audit">Provenance &amp; Value Audit</button>
-            <button type="button" class="tr-ex-tab" data-tab="reshoot">Reshoot Queue (79)</button>
+            <button type="button" class="tr-ex-tab" data-tab="reshoot" id="tr-ex-reshoot-tab">Reshoot Queue (65)</button>
+            <button type="button" class="tr-ex-btn" data-guest-toggle title="Hide dollar &amp; bullion values when showing guests (Shift+V)">Guest Showcase Mode</button>
             <button type="button" class="tr-ex-btn" data-close>Back to Hall</button>
           </div>
         </header>
@@ -167,8 +187,13 @@
       </div>
     `;
     document.body.appendChild(root);
+    syncGuestAttr();
 
     root.addEventListener("click", (e) => {
+      if (e.target.closest("[data-guest-toggle]")) {
+        setGuestMode(!isGuestMode());
+        return;
+      }
       const tb = e.target.closest("[data-tab]");
       if (tb) {
         activeTab = tb.dataset.tab;
@@ -227,13 +252,51 @@
     document.body.appendChild(btn);
   }
 
+  /* Modal GPU Performance Governor (TR-003): pauses background WebGL FX when opaque full-screen modals cover the Hall */
+  let fxPrevLevel = null;
+  function syncModalPause() {
+    const ids = ["tr-exhibitions-view", "health-view", "deepzoom-forensic-modal"];
+    const anyOpen = ids.some((id) => {
+      const el = document.getElementById(id);
+      return el && !el.hidden && getComputedStyle(el).display !== "none";
+    });
+    if (anyOpen) {
+      document.documentElement.setAttribute("data-modal-paused", "1");
+      if (window.TitanFX && window.TitanFX.state && fxPrevLevel === null) {
+        try {
+          const st = window.TitanFX.state();
+          if (st && st.level && st.level !== "off") { fxPrevLevel = st.level; window.TitanFX.setLevel("off"); }
+        } catch (e) {}
+      }
+    } else {
+      document.documentElement.removeAttribute("data-modal-paused");
+      if (fxPrevLevel && window.TitanFX && window.TitanFX.setLevel) {
+        const restore = fxPrevLevel; fxPrevLevel = null;
+        try { window.TitanFX.setLevel(restore); } catch (e) {}
+      }
+    }
+  }
+  function initGovernor() {
+    syncGuestAttr();
+    window.addEventListener("keydown", (e) => {
+      if (e.shiftKey && e.key.toLowerCase() === "v" && !/INPUT|TEXTAREA|SELECT/.test((e.target && e.target.tagName) || "")) {
+        e.preventDefault();
+        setGuestMode(!isGuestMode());
+      }
+    });
+    const obs = new MutationObserver(syncModalPause);
+    obs.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["hidden", "style", "class"] });
+    syncModalPause();
+  }
+
   window.addEventListener("hashchange", route);
-  window.TitanExhibitions = { open, close };
+  window.TitanExhibitions = { open, close, setGuestMode, isGuestMode, syncModalPause };
 
   if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", () => { mountLauncher(); route(); });
+    document.addEventListener("DOMContentLoaded", () => { mountLauncher(); initGovernor(); route(); });
   } else {
     mountLauncher();
+    initGovernor();
     route();
   }
 })();

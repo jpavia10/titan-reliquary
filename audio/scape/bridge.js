@@ -15,7 +15,7 @@
     alchemist: "lava", glacier: "blizzard", valhalla: "fire", dynasty: "waterfall", zen: "sand", samadhi: "fluid", silkroad: "sandstorm",
     arcade: "fireworks", pulp: "rainforest", drafting: "storm", diorama: "bubbles", bauhaus: "crystal", terminal: "neon", lumen: "plasma",
     ferro: "metal", marbled: "fluid", cathedral: "cathedral", contour: "waterfall", banknote: "metal", freefall: "sandstorm", sketch: "rainforest",
-    papercut: "bubbles", y2k: "fireworks", rift: "plasma", horizon: "blackhole", kintsugi: "storm", supercell: "storm", tourbillon: "movement", darkroom: "darkroom", silverscreen: "picturehouse", canopy: "rainforest", obsidian: "lava", lightwell: "cathedral", saltflat: "sand", glasshouse: "rainforest", orbit: "aurora", sahel: "sand"
+    papercut: "bubbles", y2k: "fireworks", rift: "plasma", horizon: "blackhole", kintsugi: "storm", supercell: "storm", tourbillon: "movement", darkroom: "darkroom", silverscreen: "picturehouse", canopy: "rainforest", obsidian: "lava", lightwell: "cathedral", saltflat: "sand", glasshouse: "rainforest", orbit: "aurora", sahel: "sand", chronos: "movement", borealis: "aurora", cyanotype: "fluid", magma: "lava"
   };
   /* per-theme variants: where themes share a scape each gets its own room, tone, speed and layer balance (+ numeric params) */
   var PARAMS = {
@@ -40,7 +40,11 @@
     y2k: { rate: 1.15, space: "open", layers: { crowd: 1.6 } },
     sketch: { rain: .8, tod: 15, tone: 5000, layers: { birds: .5, cicadas: 0 } },
     papercut: { wind: .6, tod: 17, layers: { birds: 1.6, blow: .4 } },
-    freefall: { wind: 1.5, rate: 1.3, space: "open", layers: { debris: 0, body: 1.5 } }
+    freefall: { wind: 1.5, rate: 1.3, space: "open", layers: { debris: 0, body: 1.5 } },
+    chronos: { space: "hall", tone: 6200 },
+    borealis: { space: "open", tone: 4800 },
+    cyanotype: { rate: .65, space: "hall", tone: 3400 },
+    magma: { rate: .85, space: "cave", tone: 1900 }
   };
   var V = window.TITAN_BUILD || "", root = document.documentElement, loadP = null, TS = null, out = null, unside = null, taken = null, cur = null, lvl = .7, volT = 0, curKey = null;
   function src(u) { return new Promise(function (ok, no) { var s = document.createElement("script"); s.src = u + (V ? "?v=" + V : ""); s.onload = ok; s.onerror = no; document.head.appendChild(s); }); }

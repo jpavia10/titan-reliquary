@@ -1,6 +1,6 @@
 {
  "agent": "muse",
- "updated": "2026-11-29T03:03:28Z",
+ "updated": "2026-11-29T17:07:33Z",
  "assignments": [
   {
    "id": "HW-muse-arbitrate-20261125-1",
@@ -3244,14 +3244,32 @@
       "value": null,
       "their_source": null,
       "links": [],
-      "photos": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C272_obv.webp",
+        "file": "C272_obv.webp",
+        "original": "C272_Austria_1925_2Groschen_obv.jpeg",
+        "drive": null
+       },
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C272_rev.webp",
+        "file": "C272_rev.webp",
+        "original": "C272_Austria_1925_2Groschen_rev.jpeg",
+        "drive": null
+       }
+      ],
       "audit": true,
       "lookup_blind": false,
       "recheck": false,
       "ai_guess": false
      },
      "blind": true,
-     "inputs": []
+     "inputs": [
+      "C272_obv.webp",
+      "C272_rev.webp"
+     ]
     },
     {
      "item": "verify:type:AT.X.2-groschen:denomination.value",
@@ -3273,14 +3291,32 @@
       "value": null,
       "their_source": null,
       "links": [],
-      "photos": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C272_obv.webp",
+        "file": "C272_obv.webp",
+        "original": "C272_Austria_1925_2Groschen_obv.jpeg",
+        "drive": null
+       },
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C272_rev.webp",
+        "file": "C272_rev.webp",
+        "original": "C272_Austria_1925_2Groschen_rev.jpeg",
+        "drive": null
+       }
+      ],
       "audit": true,
       "lookup_blind": false,
       "recheck": false,
       "ai_guess": false
      },
      "blind": true,
-     "inputs": []
+     "inputs": [
+      "C272_obv.webp",
+      "C272_rev.webp"
+     ]
     },
     {
      "item": "verify:type:AU.X.10-cents.2:catalogs",
@@ -3714,7 +3750,7 @@
        "refs": "Y#97 · Numista#3047",
        "metal": "Bronze (95% Copper, 3-4% Zinc, 1-2% Tin) · 4.50 g · 23.5 mm · Plain",
        "specs": "thickness 1.5 mm · medal alignment",
-       "mintage": "unknown",
+       "mintage": "455,425,000",
        "ruler": "Heisei",
        "period": "Heisei era"
       }

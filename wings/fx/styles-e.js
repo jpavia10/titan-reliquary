@@ -709,4 +709,123 @@
     ].join("\n") + "\n",
     passes: [{ frag: "vec4 fx(vec2 fc){ return kal(fc); }" }]
   });
+
+  /* =====================================================================================================================
+     9. style-chronos · Chronos Astrolabe (chronos). Concentric engraved brass planetary rings, zodiacal degree ticks and
+        blued-steel pointers turning at astronomical gear ratios in the corners; moment "conjunction": planetary nodes align.
+     ===================================================================================================================== */
+  FX.register("style-chronos", {
+    layer: "front", still: 6.0, safe: 0.96, fps: 30,
+    moments: [{ name: "conjunction", every: [26, 48], dur: 6 }],
+    glsl: H + [
+      "vec4 chronos(vec2 fc){",
+      "  vec2 p = P(fc); float a = asp(); float I = clamp(uInt,0.,1.3); float t = uTime; float me = mEnv();",
+      "  float R = a < .8 ? .24 : .33;",
+      "  vec2 C1 = vec2(a*.5 - R*.38, .5 - R*.38), C2 = vec2(-a*.5 + R*.30, -.5 + R*.30);",
+      "  vec2 d = length(p - C1) < length(p - C2) ? (p - C1) : (p - C2) * 1.18;",
+      "  float r = length(d) / R; if (r > 1.18) return vec4(0.);",
+      "  float ang = atan(d.y, d.x);",
+      "  float ring1 = exp(-sq((r - .96)/.014)) + exp(-sq((r - .74)/.012)) + exp(-sq((r - .48)/.011));",
+      "  float ticks = (exp(-sq((r - .85)/.055)) * smoothstep(.86, .98, abs(cos(ang*36. + t*.08)))) * .75;",
+      "  float gear = exp(-sq((r - .61)/.035)) * smoothstep(.35, .85, sin(ang*24. - t*.22));",
+      "  float arm1 = exp(-sq(sin(ang - t*.11)*r/.012)) * step(r, .96);",
+      "  float arm2 = exp(-sq(sin(ang + t*.037)*r/.010)) * step(r, .74);",
+      "  vec3 brass = mix(vec3(.78,.60,.28), vec3(1.,.88,.56), .5 + .5*sin(ang*3. + t*.2));",
+      "  vec3 steel = vec3(.46,.66,.98);",
+      "  vec3 col = brass*(ring1 + ticks*.7 + gear*.55) + steel*(arm1*.7 + arm2*.55);",
+      "  float glow = exp(-sq((r - .74)/.09))*(.18 + .55*me);",
+      "  col += vec3(1.,.86,.52)*glow;",
+      "  float fade = 1. - smoothstep(.98, 1.16, r);",
+      "  float A = clamp((ring1*.65 + ticks*.4 + gear*.35 + (arm1+arm2)*.45 + glow)*fade, 0., .82)*I;",
+      "  return vec4(col*A, A);",
+      "}"
+    ].join("\n") + "\n",
+    passes: [{ frag: "vec4 fx(vec2 fc){ return chronos(fc); }" }]
+  });
+
+  /* =====================================================================================================================
+     10. style-borealis · Aurora Borealis (borealis). Multi-curtain geomagnetic ribbons (557.7nm emerald to 630nm sub-auroral
+         violet) swaying along the upper sky vault with vertical field-aligned rays; moment "substorm": coronal flare.
+     ===================================================================================================================== */
+  FX.register("style-borealis", {
+    layer: "back", still: 7.5, safe: 0.94, fps: 30,
+    moments: [{ name: "aurora-flare", every: [24, 45], dur: 7 }],
+    glsl: H + [
+      "vec4 borealis(vec2 fc){",
+      "  vec2 p = P(fc); float a = asp(); float I = clamp(uInt,0.,1.3); float t = uTime*.14; float me = mEnv();",
+      "  float sky = smoothstep(-.12, .48, p.y);",
+      "  if (sky <= .002) return vec4(0.);",
+      "  float colSum = 0.; vec3 rgb = vec3(0.);",
+      "  for (int i = 0; i < 3; i++) {",
+      "    float fi = float(i);",
+      "    float wave = .14*sin(p.x*(2.4 + fi*.7) + t*(.8 + fi*.25) + fi*2.1) + .06*sin(p.x*6.2 - t*1.1 + fi);",
+      "    float yBand = (p.y - (.20 + fi*.08 + wave)) * 5.2;",
+      "    float curtain = exp(-sq(yBand)) * (.55 + .45*vn(vec2(p.x*28. + fi*9., t*1.6)));",
+      "    vec3 tint = mix(vec3(.14,.92,.58), vec3(.56,.26,.96), clamp(yBand*.5 + .35 + fi*.18, 0., 1.));",
+      "    rgb += tint * curtain * (.52 - fi*.1);",
+      "    colSum += curtain * .38;",
+      "  }",
+      "  float edgeBoost = .45 + .55*smoothstep(.12, a*.5, abs(p.x)) + .45*me;",
+      "  float A = clamp(colSum * sky * edgeBoost, 0., .78) * I;",
+      "  return vec4(rgb * sky * edgeBoost * I, A);",
+      "}"
+    ].join("\n") + "\n",
+    passes: [{ frag: "vec4 fx(vec2 fc){ return borealis(fc); }" }]
+  });
+
+  /* =====================================================================================================================
+     11. style-cyanotype · Cyanotype Print (cyanotype). 19th-century Herschel/Atkins UV contact-print margin botanicals &
+         optical plate registration marks in luminous silver-ivory over Prussian ferric ferrocyanide; moment "uv-expose".
+     ===================================================================================================================== */
+  FX.register("style-cyanotype", {
+    layer: "front", still: 8.0, safe: 0.97, fps: 24,
+    moments: [{ name: "rescan", every: [28, 52], dur: 6 }],
+    glsl: H + [
+      "vec4 cyanotype(vec2 fc){",
+      "  vec2 p = P(fc); float a = asp(); float I = clamp(uInt,0.,1.3); float t = uTime*.08; float me = mEnv();",
+      "  float cw = a < .8 ? a*.5 - .05 : min(a*.5 - .08, .58);",
+      "  float margin = smoothstep(cw - .03, cw + .06, abs(p.x));",
+      "  if (margin <= .01 && abs(p.y) < .42) return vec4(0.);",
+      "  vec2 q = vec2(abs(p.x) - cw, p.y + .04*sin(t + p.y*2.));",
+      "  float stem = exp(-sq((q.x - .02*sin(q.y*7. + t))/.005));",
+      "  float frondY = fract(q.y*9.5) - .5;",
+      "  float leaflet = exp(-sq((frondY - .18*abs(q.x)*8.)/.14)) * step(abs(q.x), .065);",
+      "  float regCross = (exp(-sq((abs(p.x) - (a*.5 - .035))/.002))*step(abs(abs(p.y)-.44), .022))",
+      "                 + (exp(-sq((abs(p.y) - .44)/.002))*step(abs(abs(p.x)-(a*.5 - .035)), .022));",
+      "  float tooth = .75 + .25*vn(fc*.65);",
+      "  float ink = clamp((stem*.7 + leaflet*.52)*margin + regCross*.85, 0., 1.) * tooth * (1. + .4*me);",
+      "  vec3 ivory = mix(vec3(.62,.84,.98), vec3(.94,.98,1.), ink);",
+      "  float A = clamp(ink*.68, 0., .75)*I;",
+      "  return vec4(ivory*A, A);",
+      "}"
+    ].join("\n") + "\n",
+    passes: [{ frag: "vec4 fx(vec2 fc){ return cyanotype(fc); }" }]
+  });
+
+  /* =====================================================================================================================
+     12. style-magma · Magma Caldera (magma). Cooled Voronoi basalt plates along the margins with glowing subsurface
+         convection fissures and rising volcanic sparks; moment "log-crack": magma pulse through the crust.
+     ===================================================================================================================== */
+  FX.register("style-magma", {
+    layer: "front", still: 6.5, safe: 0.96, fps: 30,
+    moments: [{ name: "log-crack", every: [22, 42], dur: 6 }],
+    glsl: H + [
+      "vec4 magma(vec2 fc){",
+      "  vec2 p = P(fc); float a = asp(); float I = clamp(uInt,0.,1.3); float t = uTime*.12; float me = mEnv();",
+      "  float cw = a < .8 ? a*.5 - .055 : min(a*.5 - .08, .56);",
+      "  float rim = max(smoothstep(cw - .04, cw + .07, abs(p.x)), smoothstep(.34, .49, -p.y));",
+      "  if (rim <= .005) return vec4(0.);",
+      "  vec2 q = p*5.4 + vec2(0., -t*.18);",
+      "  vec3 v = vor(q); float crack = 1. - smoothstep(.015, .075 + .03*me, v.y - v.x);",
+      "  float heat = (.55 + .45*sin(t*2.2 + v.z*12.)) * (1. + .65*me);",
+      "  vec3 lava = mix(vec3(.82,.16,.03), vec3(1.,.76,.22), clamp(crack*heat, 0., 1.));",
+      "  vec2 sp = p*vec2(18., 14.) - vec2(sin(t + p.y*4.)*.4, t*1.9); vec2 sc = floor(sp);",
+      "  float ember = step(.92, h21(sc)) * (1. - smoothstep(.0, .055, length(fract(sp) - h22(sc))));",
+      "  vec3 col = lava*crack*heat + vec3(1.,.68,.24)*ember*.85;",
+      "  float A = clamp((crack*.68 + ember*.55)*rim, 0., .82)*I;",
+      "  return vec4(col*A, A);",
+      "}"
+    ].join("\n") + "\n",
+    passes: [{ frag: "vec4 fx(vec2 fc){ return magma(fc); }" }]
+  });
 })();

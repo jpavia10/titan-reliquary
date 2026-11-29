@@ -83,7 +83,11 @@
     freefall: C("The physics lab", 0, [1, .95, .85], { d: .4, fd: .807 }),
     sketch: C("The attic studio", 0, [1, 1, 1], { light: 1, d: .3, dep: .8, lit: .5, fd: .626 }),
     papercut: C("The paper hills", 0, [1, .95, .85], { light: 1, d: .15, dep: .7, lit: .6, fd: .631 }),
-    y2k: C("The chrome lounge", -.1, [1, .92, 1], { light: 1, d: .2, dep: .8, lit: .5, fd: .821 })
+    y2k: C("The chrome lounge", -.1, [1, .92, 1], { light: 1, d: .2, dep: .8, lit: .5, fd: .821 }),
+    chronos: C("The astrolabe table", -.15, [1, .86, .56], { d: .35, sh: .4 }),
+    borealis: C("The polar terrace", .05, [.55, 1, .82], { d: .3, au: 1 }),
+    cyanotype: C("The contact-print studio", 0, [.75, .9, 1], { d: .35, sh: .3 }),
+    magma: C("The caldera rim", -.2, [1, .58, .28], { e: .45, d: .35, fl: .12, hz: 2 })
   };
   var LOOK = [
     { id: "light", label: "Light", min: 0, max: 1.6, def: 1 },

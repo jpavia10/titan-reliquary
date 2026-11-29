@@ -152,7 +152,8 @@
     cathedral: [262, "sine", [1, 2, 3, 4.2], 0.9, 1400, [0, 7, 12, 16, 19]], contour: [587, "triangle", [1, 2], 0.15, 3000, [0, 5, 7]],
     banknote: [784, "sine", [1, 3.2], 0.12, 6500, [0, 4, 7]], freefall: [659, "sine", [1, 2.5], 0.3, 4000, [0, 5, 10, 15]],
     sketch: [880, "triangle", [1], 0.05, 6000, [0, 7]], papercut: [523, "triangle", [1, 2], 0.08, 2500, [0, 4, 7]],
-    y2k: [1046, "sine", [1, 2, 3], 0.2, 7000, [0, 4, 7, 11, 14]], ferro: [147, "sine", [1, 2.01, 5.6], 0.25, 3200, [0, 1, 7, 13]], lumen: [220, "square", [1, 2, 3.01], 0.18, 4200, [0, 7, 12, 19]], rift: [185, "triangle", [1, 1.5, 4.2], 0.22, 3000, [0, 3, 6, 10]], horizon: [110, "sine", [1, 2.003, 3.01], 0.4, 2400, [0, 7, 14, 19]], kintsugi: [523, "sine", [1, 2.76, 5.4], 0.5, 5000, [0, 2, 7, 9]], supercell: [98, "triangle", [1, 2.01, 3.03], 0.35, 1800, [0, 3, 7, 10]], tourbillon: [1318, "sine", [1, 2.76, 5.4], 0.12, 9000, [0, 5, 7, 12]], darkroom: [523, "sine", [1, 2.4], 0.18, 2600, [0, 3, 7, 10]], silverscreen: [392, "triangle", [1, 2, 3], 0.2, 3400, [0, 4, 7, 9]], canopy: [587, "sine", [1, 2.01, 3.2], 0.35, 4200, [0, 2, 7, 9]], obsidian: [330, "sine", [1, 2.76, 5.4], 0.45, 4400, [0, 3, 7, 10]], lightwell: [440, "sine", [1, 2.01, 3.98], 0.5, 5200, [0, 5, 7, 12]], saltflat: [659, "sine", [1, 2.4, 4.1], 0.45, 6000, [0, 2, 7, 9, 14]], glasshouse: [523, "sine", [1, 2.76, 5.4], 0.4, 5200, [0, 4, 7, 11]], orbit: [196, "sine", [1, 2, 3.01], 0.3, 3000, [0, 7, 12, 19]], sahel: [294, "triangle", [1, 2, 3.02], 0.3, 3600, [0, 1, 5, 7, 8]], kaleido: [698, "sine", [1, 2.5, 3.75], 0.4, 6000, [0, 4, 8, 12]]
+    y2k: [1046, "sine", [1, 2, 3], 0.2, 7000, [0, 4, 7, 11, 14]], ferro: [147, "sine", [1, 2.01, 5.6], 0.25, 3200, [0, 1, 7, 13]], lumen: [220, "square", [1, 2, 3.01], 0.18, 4200, [0, 7, 12, 19]], rift: [185, "triangle", [1, 1.5, 4.2], 0.22, 3000, [0, 3, 6, 10]], horizon: [110, "sine", [1, 2.003, 3.01], 0.4, 2400, [0, 7, 14, 19]], kintsugi: [523, "sine", [1, 2.76, 5.4], 0.5, 5000, [0, 2, 7, 9]], supercell: [98, "triangle", [1, 2.01, 3.03], 0.35, 1800, [0, 3, 7, 10]], tourbillon: [1318, "sine", [1, 2.76, 5.4], 0.12, 9000, [0, 5, 7, 12]], darkroom: [523, "sine", [1, 2.4], 0.18, 2600, [0, 3, 7, 10]], silverscreen: [392, "triangle", [1, 2, 3], 0.2, 3400, [0, 4, 7, 9]], canopy: [587, "sine", [1, 2.01, 3.2], 0.35, 4200, [0, 2, 7, 9]], obsidian: [330, "sine", [1, 2.76, 5.4], 0.45, 4400, [0, 3, 7, 10]], lightwell: [440, "sine", [1, 2.01, 3.98], 0.5, 5200, [0, 5, 7, 12]], saltflat: [659, "sine", [1, 2.4, 4.1], 0.45, 6000, [0, 2, 7, 9, 14]], glasshouse: [523, "sine", [1, 2.76, 5.4], 0.4, 5200, [0, 4, 7, 11]], orbit: [196, "sine", [1, 2, 3.01], 0.3, 3000, [0, 7, 12, 19]], sahel: [294, "triangle", [1, 2, 3.02], 0.3, 3600, [0, 1, 5, 7, 8]], kaleido: [698, "sine", [1, 2.5, 3.75], 0.4, 6000, [0, 4, 8, 12]],
+    chronos: [587, "sine", [1, 2.76, 5.4], 0.32, 6800, [0, 5, 7, 12]], borealis: [659, "sine", [1, 2.01, 3.99], 0.55, 5400, [0, 4, 7, 11]], cyanotype: [523, "triangle", [1, 2, 3.2], 0.28, 4200, [0, 4, 7, 12]], magma: [131, "triangle", [1, 2.02, 4.1], 0.42, 2200, [0, 1, 5, 7]]
   };
   function curAtmo() { return document.documentElement.dataset.atmo || "afterhours"; }
   function voiceOf(id) { return VOICE[id] || VOICE.afterhours; }
@@ -197,6 +198,7 @@
     drop: { dur: 0.7, fn: function (c, o, t) { tone(c, o, t + 0.25, 320, 0.06, 0.004, 0.2, "sine", 120); puff(c, o, t + 0.25, 0.08, 0.03, "lowpass", 900, 300, 0.7, 0.002); } },
     redraw: { dur: 1.2, fn: function (c, o, t) { for (var i = 0; i < 3; i++) puff(c, o, t + i * 0.28, 0.18, 0.018, "bandpass", 3200, 2600, 2.5, 0.02); } },
     compose: { dur: 0.8, fn: function (c, o, t) { tone(c, o, t, 880, 0.02, 0.002, 0.12, "triangle"); tone(c, o, t + 0.18, 660, 0.02, 0.002, 0.12, "triangle"); tone(c, o, t + 0.36, 990, 0.02, 0.002, 0.16, "triangle"); } },
+    conjunction: { dur: 2.2, fn: function (c, o, t) { tone(c, o, t, 587.3, 0.03, 0.03, 1.8); tone(c, o, t + 0.08, 880, 0.022, 0.03, 1.6); tone(c, o, t + 0.16, 1760, 0.012, 0.02, 1.4); } },
     /* styles-20 moments (wings/fx/styles-a.js, styles-c.js) */
     gather: { dur: 3, fn: function (c, o, t) { puff(c, o, t, 2.4, 0.02, "bandpass", 1800, 6400, 2, 1.4); var n = [1047, 1319, 1568, 2093]; for (var i = 0; i < n.length; i++) tone(c, o, t + 0.5 + i * 0.35, n[i], 0.008, 0.2, 1.2); } },
     drip: { dur: 0.6, fn: function (c, o, t) { tone(c, o, t, 1300, 0.03, 0.002, 0.16, "sine", 420); tone(c, o, t + 0.04, 2400, 0.006, 0.002, 0.08, "sine", 900); } },
@@ -307,8 +309,40 @@
     vol.addEventListener("input", function () { S.vol = vol.value / 100; save(); clearTimeout(tm); tm = setTimeout(function () { play("flip"); }, 160); });
   }
 
+  /* Numismatic Alloy Acoustic Ping: simulates free-edge nodal ring of silver (.900/.999 ~6.1-6.4 kHz sustained bell),
+     gold (dense warm 4.2 kHz harmonic), or base/clad bronze-nickel (short damped 2.7 kHz click). */
+  function pingAlloy(spec) {
+    gestured = true;
+    if (!S.on || muted) return false;
+    var r = route(); if (!r) return false;
+    var ctx = r.ctx; if (ctx.state === "suspended") { try { ctx.resume(); } catch (e) {} }
+    var metal = String((spec && (spec.metal || spec.comp)) || "").toLowerCase();
+    var isGold = !!(spec && (spec.is_gold || spec.agw_oz)) || /gold/.test(metal);
+    var isSilver = !!(spec && (spec.is_silver || spec.asw_oz)) || /silver|ag\b|\.999|\.925|\.900|\.835|\.800/.test(metal);
+    var dur = isSilver ? 2.6 : (isGold ? 1.9 : 0.55);
+    if (!voiceStart(ctx, dur)) return false;
+    var t = ctx.currentTime + 0.01, gainScale = S.vol;
+    duck(2, Math.round(dur * 650));
+    if (isSilver) {
+      var f0 = 3180, modes = [1, 2.02, 2.98, 4.14], amps = [0.075, 0.062, 0.028, 0.014], decs = [2.4, 2.1, 1.3, 0.75];
+      for (var i = 0; i < modes.length; i++) tone(ctx, r.out, t, f0 * modes[i], amps[i] * gainScale, 0.0015, decs[i], "sine");
+      puff(ctx, r.out, t, 0.015, 0.025 * gainScale, "highpass", 4800, 0, 0.9, 0.001);
+      return "silver";
+    }
+    if (isGold) {
+      var fg = 2120, gm = [1, 1.98, 2.86], ga = [0.08, 0.05, 0.02], gd = [1.75, 1.35, 0.8];
+      for (var j = 0; j < gm.length; j++) tone(ctx, r.out, t, fg * gm[j], ga[j] * gainScale, 0.002, gd[j], "sine");
+      puff(ctx, r.out, t, 0.015, 0.02 * gainScale, "bandpass", 3200, 0, 1.0, 0.001);
+      return "gold";
+    }
+    var fb = 2680, bm = [1, 1.74, 2.63], ba = [0.065, 0.035, 0.018], bd = [0.36, 0.18, 0.09];
+    for (var k = 0; k < bm.length; k++) tone(ctx, r.out, t, fb * bm[k], ba[k] * gainScale, 0.0015, bd[k], "triangle");
+    puff(ctx, r.out, t, 0.018, 0.03 * gainScale, "bandpass", 2900, 0, 0.9, 0.001);
+    return "clad";
+  }
+
   window.TitanUISounds = {
-    play: play, mount: mount, voices: function () { return Object.keys(VOICE); }, kinds: function () { return Object.keys(SOUNDS); },
+    play: play, pingAlloy: pingAlloy, mount: mount, voices: function () { return Object.keys(VOICE); }, kinds: function () { return Object.keys(SOUNDS); },
     setHaptics: function (v) { S.haptics = !!v; save(); }, playMoment: playMoment, moments: function () { return Object.keys(MOMENT).concat(Object.keys(MOMENT_ALIAS)); },
     setEnabled: function (v) { S.on = !!v; save(); if (S.on) { gestured = true; play("wing"); } }, isEnabled: function () { return S.on; },
     setMomentSounds: function (v) { S.moments = !!v; save(); }, momentSounds: function () { return S.moments; },

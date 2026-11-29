@@ -75,3 +75,16 @@
 @media (max-width: 520px) {
   .tr-ex-coins { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+.tr-ex-btn.guest-on { background: rgba(127, 227, 168, 0.22); border-color: #7fe3a8; color: #b9f5d2; }
+html[data-guest-mode="1"] [data-usd],
+html[data-guest-mode="1"] .gx-val,
+html[data-guest-mode="1"] .gxd-val,
+html[data-guest-mode="1"] #vault-total,
+html[data-guest-mode="1"] .vault-val,
+html[data-guest-mode="1"] .lot-val {
+  filter: blur(7px);
+  user-select: none;
+}
+html[data-modal-paused="1"] canvas.titan-fx-canvas {
+  visibility: hidden !important;
+}

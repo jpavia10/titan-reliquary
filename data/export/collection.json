@@ -1,10 +1,10 @@
 {
  "about": "Titan Reliquary full export (fix list #104): the master record of collection/ in one file, plus certainty per piece.",
- "generated_at": "2026-11-29T03:03:28Z",
- "content_hash": "1c92a2df76a027dc",
+ "generated_at": "2026-11-29T17:07:33Z",
+ "content_hash": "a204d36d65e9a158",
  "schema": 2,
  "board": {
-  "ledger_version": "v3:1c92a2df76a027dc",
+  "ledger_version": "v3:a204d36d65e9a158",
   "vault": 1636,
   "next_soft_beat": 1700,
   "grand": 5411.22,
@@ -20230,7 +20230,10 @@
     "weight_g": null
    },
    "notes": "Phase 1 by Grok from both sides of the owner chat photos (2026-10-01). Austria was added to the issuer list with this coin.",
-   "photos": [],
+   "photos": [
+    "C272-obv-p1",
+    "C272-rev-p1"
+   ],
    "provenance_chain": null,
    "related_specimens": null,
    "research": {
@@ -23981,7 +23984,9 @@
     "weight_g": null
    },
    "notes": "SER EU-CH-007. Reverse wreath · 2 Fr. · 1968 · B · user shorthand 1968 and 1981 + photo (left). Second 1968 2 Fr after C003 / EU-CH-006 — first CuNi year for the denomination (silver ended 1967), so no melt premium, just alpine FX face. Same Helvetia standing type that opened this vault’s Swiss lane. Twin drip with C116 / EU-CH-017 (1981). Tram ticket / café coffee weight the year Switzerland quietly retired silver francs. Switzerland flips now 24.",
-   "photos": [],
+   "photos": [
+    "C115-rev-p1"
+   ],
    "provenance_chain": null,
    "related_specimens": null,
    "research": {
@@ -24069,7 +24074,9 @@
     "weight_g": null
    },
    "notes": "SER EU-CH-017. Reverse wreath · 2 Fr. · 1981 · B · user shorthand 1968 and 1981 + photo (right). Second 1981 2 Fr after C067 / EU-CH-016 — same CuNi type as C003 / EU-CH-006 · C014 / EU-CH-012 · C115 / EU-CH-007. Early-80s alpine pocket weight while German 10 Pf stack and Marks still jingled across the border. Pair the drip: first CuNi year + a 1981 twin. Switzerland flips now 24.",
-   "photos": [],
+   "photos": [
+    "C116-rev-p1"
+   ],
    "provenance_chain": null,
    "related_specimens": null,
    "research": {
@@ -24250,7 +24257,9 @@
     "weight_g": null
    },
    "notes": "SER EU-CH-002. Photo confirmed · Joseph: 20 Rappen. Obverse Libertas right · CONFOEDERATIO HELVETICA · ★ 1959 ★ (wreath 20 reverse not shown). Continues the 20 Rp Libertas ladder with C068 / EU-CH-003 (1963) · C078 / EU-CH-009 (1969) · C076 / EU-CH-021 (1989) · C079 / EU-CH-023 (1991) — earliest dated 20 Rp in the flips, decades after oldest flip C242 / EU-CH-001 (1883 10 Rp). Still legal tender — tram / Migros / café odd-rappen. Switzerland flips now 24.",
-   "photos": [],
+   "photos": [
+    "C256-obv-p1"
+   ],
    "provenance_chain": null,
    "related_specimens": null,
    "research": {
@@ -33558,7 +33567,9 @@
     "weight_g": null
    },
    "notes": "SER EU-FR-013. Reverse 1 FRANC · olive branch · LIBERTE · EGALITE · FRATERNITE · 1977 · user shorthand 60 60 77 + photo (right). New year for the franc 1 Fr set — joins C059/C117/C118 (1960) · C012 (1962) · C025 (1965) · C017 (1999). Giscard years — same nickel Semeuse still ringing in tills while your UK C024 1977 2p was Jubilee-year pocket change across the Channel. Nouveau franc nickel from first issue 1960 — no Ag/CuNi transition on this type (pre-1960 silver francs are a different chapter). SER siblings: EU-FR-002…005 / 007 / 013 / 021 (nickel 1 Fr Semeuse ladder). France flips now 33.",
-   "photos": [],
+   "photos": [
+    "C119-rev-p1"
+   ],
    "provenance_chain": null,
    "related_specimens": null,
    "research": {
@@ -35514,7 +35525,9 @@
     "weight_g": null
    },
    "notes": "SER EU-GB-010. Obverse Maklouf portrait · ELIZABETH II · 1987 · user shorthand Top to bottom and left to right + photo (top-3 of nine). Late Thatcher Maklouf penny — still solid bronze before the 1992 steel switch. Joins UK decimal bronze/steel small-change with C013 1971 2p · C020 1973 ½p · C024 1977 2p and the new 1p run C105–C106. SER siblings: EU-GB-003…005 / 007 / 010…011 / 021…023 / 026 / 028 / 033…034 / 038 (1p ladder). United Kingdom flips now 50.",
-   "photos": [],
+   "photos": [
+    "C107-obv-p1"
+   ],
    "provenance_chain": null,
    "related_specimens": null,
    "research": {
@@ -35959,7 +35972,9 @@
     "weight_g": null
    },
    "notes": "SER EU-GB-033. Obverse Rank-Broadley portrait · ELIZABETH II · 2003 · user shorthand Top to bottom and left to right + photo (bottom-4 of nine). Rank-Broadley portrait — early Blair years, steel 1p still legal tender odd-cent. Joins UK decimal bronze/steel small-change with C013 1971 2p · C020 1973 ½p · C024 1977 2p and the new 1p run C105–C111. SER siblings: EU-GB-003…005 / 007 / 010…011 / 021…023 / 026 / 028 / 033…034 / 038 (1p ladder). United Kingdom flips now 50.",
-   "photos": [],
+   "photos": [
+    "C112-obv-p1"
+   ],
    "provenance_chain": null,
    "related_specimens": null,
    "research": {
@@ -36048,7 +36063,9 @@
     "weight_g": null
    },
    "notes": "SER EU-GB-034. Obverse Rank-Broadley portrait · ELIZABETH II · 2007 · user shorthand Top to bottom and left to right + photo (bottom-right of nine). Late Rank-Broadley — bright steel penny from the year before the financial crisis hit Main Street. Joins UK decimal bronze/steel small-change with C013 1971 2p · C020 1973 ½p · C024 1977 2p and the new 1p run C105–C112. SER siblings: EU-GB-003…005 / 007 / 010…011 / 021…023 / 026 / 028 / 033…034 / 038 (1p ladder). United Kingdom flips now 50.",
-   "photos": [],
+   "photos": [
+    "C113-obv-p1"
+   ],
    "provenance_chain": null,
    "related_specimens": null,
    "research": {
@@ -39427,7 +39444,9 @@
     "weight_g": null
    },
    "notes": "SER EU-GB-026. Photo confirmed · user shorthand UK 1 1997. Obverse Maklouf Elizabeth II · ELIZABETH II · D·G·REG·F·D·1997 (portcullis reverse not shown). New year on the 1p ladder after C111 (1996) and before C112 (2003) / C217 (1998). Late Major / early Blair steel penny — bus / shop odd-pence. SER siblings: EU-GB-003…005 / 007 / 010…011 / 021…023 / 026 / 028 / 033…034 / 038 (1p ladder). United Kingdom flips now 50.",
-   "photos": [],
+   "photos": [
+    "C241-obv-p1"
+   ],
    "provenance_chain": null,
    "related_specimens": null,
    "research": {
@@ -40181,7 +40200,7 @@
    "issue": {
     "mint_marks": [],
     "mint_text": "no mint mark on type",
-    "mintage": null,
+    "mintage": 490202020,
     "mintage_text": null,
     "qualifier": null,
     "year": 2014
@@ -40461,7 +40480,9 @@
     "weight_g": null
    },
    "notes": "SER EU-GR-001. Photo confirmed · user shorthand 1970. Reverse royal arms · crowned cross shield · Heracles supporters with clubs · ΒΑΣΙΛΕΙΟΝ ΤΗΣ ΕΛΛΑΔΟΣ · big 2 · ΔΡΑΧΜΑΙ · 1970 (Constantine II portrait obverse not shown). Late Kingdom CuNi — café / ferry / market change in the junta years, three years before the monarchy fell. Country #41 — first Greece in the vault. SER sibling: EU-GR-002 (1982 Republic 2 ΔΡΑΧΜΕΣ). Greece flips now 2.",
-   "photos": [],
+   "photos": [
+    "C245-rev-p1"
+   ],
    "provenance_chain": null,
    "related_specimens": null,
    "research": {
@@ -43753,7 +43774,7 @@
    "issue": {
     "mint_marks": [],
     "mint_text": "Japan Mint (no mint mark on this type)",
-    "mintage": null,
+    "mintage": 455425000,
     "mintage_text": null,
     "qualifier": null,
     "year": 2007
@@ -44459,7 +44480,7 @@
    "issue": {
     "mint_marks": [],
     "mint_text": "no mint mark on type",
-    "mintage": null,
+    "mintage": 370000000,
     "mintage_text": null,
     "qualifier": null,
     "year": 2012
@@ -45456,7 +45477,9 @@
     "weight_g": null
    },
    "notes": "SER NA-MX-001. User shorthand 1914 + photo — and this one earns the long card. 1914 Chihuahua copper struck for the Ejército Constitucionalista while Francisco Villa’s División del Norte held the north: the old Chihuahua mint’s leftover presses, quiet since 1895, suddenly among the best-struck coinage of the whole Revolution. Engravers J. Salazar and M. Revilla cut the dies; Walrafen later mapped dozens of die marriages — common in absolute terms, endlessly variable up close. The copper itself is the story collectors retell from Fehrenbach: torn from telegraph and telephone wire across the vast Luis Terrazas estates after villistas seized the latifundio — wires that once carried a cattle baron’s messages, melted into pocket change for an army. Same calendar year Europe marched into WWI; in Chihuahua the Constitucionalista legend and a sword through a 5 bought tortillas and cartridges. First Mexico flip in this vault (silver Libertad is B007). Was once oldest flip (now Switzerland 1883 C242 / EU-CH-001). SER siblings: NA-MX-002…NA-MX-009. Mexico flips now 9.",
-   "photos": [],
+   "photos": [
+    "C114-rev-p1"
+   ],
    "provenance_chain": null,
    "related_specimens": null,
    "research": {
@@ -48334,7 +48357,9 @@
     "weight_g": null
    },
    "notes": "SER EU-NL-001. Photo confirmed · Joseph: year 1892 · denom 1 cent (was misread 1792 Austrian NL, then mis-filed as ½¢). Lion left with sword & arrows in beaded circle · KONINGRIJK DER NEDERLANDEN · 1892 (Wilhelmina portrait / 1 CENT value side not shown). Early Wilhelmina bronze — market / tram odd-change. Year twin lane with postwar C198 / EU-NL-002 (1948 1¢); not silver C223 / EU-NL-003. Netherlands flips now 10.",
-   "photos": [],
+   "photos": [
+    "C255-obv-p1"
+   ],
    "provenance_chain": null,
    "related_specimens": null,
    "research": {
@@ -48875,7 +48900,8 @@
    },
    "notes": "Phase 1 from the portrait side only (owner photo).",
    "photos": [
-    "C279-obv-p1"
+    "C279-obv-p1",
+    "C279-rev-p1"
    ],
    "provenance_chain": null,
    "related_specimens": null,
@@ -49229,7 +49255,9 @@
     "weight_g": null
    },
    "notes": "SER AS-SA-001. Photo confirmed (no text drip). Value side قرش واحد · big ١ · Hijri ١٣٧٨ (AH 1378 ≈ 1958 CE) · المملكة العربية السعودية on rim. Saud-era small change — suq / café / mosque-district odd-qirsh while oil money was remaking the peninsula. Country #38 — first Saudi Arabia / first Arabian Peninsula (after Turkey C208). Saudi Arabia flips now 1.",
-   "photos": [],
+   "photos": [
+    "C231-rev-p1"
+   ],
    "provenance_chain": null,
    "related_specimens": null,
    "research": {
@@ -51213,7 +51241,9 @@
     "weight_g": null
    },
    "notes": "SER EU-VA-001. Photo confirmed · Joseph year correction 1951 (was misread 1962). Reverse standing Prudentia · CITTA' DEL VATICANO · 1951 · L. 10 · PRVDENTIA (Pius XII portrait obverse not shown). Aluminum virtue series under Pope Pius XII — Holy Year aftermath / early 1950s Vatican change weight while Italian lire still ruled Roman tills. Country #45 — first Vatican in the vault; Italy neighbors C011/C199/C211/C240 / EU-IT-. Sole Vatican · SER EU-VA-001. Vatican City flips now 1.",
-   "photos": [],
+   "photos": [
+    "C254-rev-p1"
+   ],
    "provenance_chain": null,
    "related_specimens": null,
    "research": {
@@ -83522,6 +83552,486 @@
    "sha256": "7b133f3f647d4e4773ec13c95bae505611022cf1d548e95aab8a20babda74583",
    "side": "rev",
    "specimen": "C354",
+   "superseded_by": null,
+   "width": 512
+  },
+  {
+   "captured_at": null,
+   "crop": {
+    "cx": 888,
+    "cy": 2124,
+    "method": "crop_coin.py circle v1",
+    "out_px": 512,
+    "pad_pct": 3.0,
+    "r": 405,
+    "rotation_deg": 3,
+    "source_file": "C231_Saudi-Arabia_1958_1Qirsh_rev.jpeg",
+    "source_sha256": "4ec31b83ef4c5941a13e5c72adb9050772f4c80debabe05d8c32206dc212aac5",
+    "tool_version": "1",
+    "ts": "2026-11-29T17:06:45Z"
+   },
+   "height": 512,
+   "id": "C231-rev-p1",
+   "kind": "crop_circle",
+   "path": "photos/p1/C231_rev.webp",
+   "phase": 1,
+   "review": {
+    "reason": "rim-safe circle cut checked edge by edge (N/E/S/W zooms) and reviewed by Claude",
+    "status": "approved"
+   },
+   "sha256": "f0a333c7bf7aeec12866f2a789c5202766c24178b4e6c9fbec5d3b4dcb39c673",
+   "side": "rev",
+   "specimen": "C231",
+   "superseded_by": null,
+   "width": 512
+  },
+  {
+   "captured_at": null,
+   "crop": {
+    "cx": 742,
+    "cy": 2166,
+    "method": "crop_coin.py circle v1",
+    "out_px": 512,
+    "pad_pct": 3.0,
+    "r": 447,
+    "rotation_deg": 8,
+    "source_file": "C241_United-Kingdom_1997_1Penny_obv.jpeg",
+    "source_sha256": "a1a234405957607320984ce9386dd353e244961f3cac9304a043f322e71aaca5",
+    "tool_version": "1",
+    "ts": "2026-11-29T17:06:45Z"
+   },
+   "height": 512,
+   "id": "C241-obv-p1",
+   "kind": "crop_circle",
+   "path": "photos/p1/C241_obv.webp",
+   "phase": 1,
+   "review": {
+    "reason": "rim-safe circle cut checked edge by edge (N/E/S/W zooms) and reviewed by Claude",
+    "status": "approved"
+   },
+   "sha256": "48c6531e2e0e3eb586df9130f0fc6d06d1b39a9b6d7dbdd7010b2e82c985803e",
+   "side": "obv",
+   "specimen": "C241",
+   "superseded_by": null,
+   "width": 512
+  },
+  {
+   "captured_at": null,
+   "crop": {
+    "cx": 899,
+    "cy": 1942,
+    "method": "crop_coin.py circle v1",
+    "out_px": 512,
+    "pad_pct": 3.0,
+    "r": 326,
+    "rotation_deg": 6,
+    "source_file": "C245_Greece_1970_2Drachmai_rev.jpeg",
+    "source_sha256": "98f2d4bf46b3dc643756003bc00f2324aa9736108f351f9bea7e1045d0077220",
+    "tool_version": "1",
+    "ts": "2026-11-29T17:06:45Z"
+   },
+   "height": 512,
+   "id": "C245-rev-p1",
+   "kind": "crop_circle",
+   "path": "photos/p1/C245_rev.webp",
+   "phase": 1,
+   "review": {
+    "reason": "rim-safe circle cut checked edge by edge (N/E/S/W zooms) and reviewed by Claude",
+    "status": "approved"
+   },
+   "sha256": "e0779548fb86fa0e25a674dc683c4f7020a9d5bd9b08b72fb0f93bcf5a0dcada",
+   "side": "rev",
+   "specimen": "C245",
+   "superseded_by": null,
+   "width": 512
+  },
+  {
+   "captured_at": null,
+   "crop": {
+    "cx": 876,
+    "cy": 2074,
+    "method": "crop_coin.py circle v1",
+    "out_px": 512,
+    "pad_pct": 3.0,
+    "r": 342,
+    "rotation_deg": 2,
+    "source_file": "C254_Vatican-City_1951_10Lire_rev.jpeg",
+    "source_sha256": "a26564155c67a6c56313a6d0400d4be26463e91dbffeae57835c9e0dfb049e79",
+    "tool_version": "1",
+    "ts": "2026-11-29T17:06:45Z"
+   },
+   "height": 512,
+   "id": "C254-rev-p1",
+   "kind": "crop_circle",
+   "path": "photos/p1/C254_rev.webp",
+   "phase": 1,
+   "review": {
+    "reason": "rim-safe circle cut checked edge by edge (N/E/S/W zooms) and reviewed by Claude",
+    "status": "approved"
+   },
+   "sha256": "76373c95adb486fe621e9d49c92398897100899f69b00a42baf8ac5eb02433a2",
+   "side": "rev",
+   "specimen": "C254",
+   "superseded_by": null,
+   "width": 512
+  },
+  {
+   "captured_at": null,
+   "crop": {
+    "cx": 962,
+    "cy": 2046,
+    "method": "crop_coin.py circle v1",
+    "out_px": 512,
+    "pad_pct": 3.0,
+    "r": 276,
+    "rotation_deg": -3,
+    "source_file": "C255_Netherlands_1892_1Cent_obv.jpeg",
+    "source_sha256": "72561ff2b9661819609d90032f39a65dc38a0ffa00f811dab4b561a87d0ede20",
+    "tool_version": "1",
+    "ts": "2026-11-29T17:06:45Z"
+   },
+   "height": 512,
+   "id": "C255-obv-p1",
+   "kind": "crop_circle",
+   "path": "photos/p1/C255_obv.webp",
+   "phase": 1,
+   "review": {
+    "reason": "rim-safe circle cut checked edge by edge (N/E/S/W zooms) and reviewed by Claude",
+    "status": "approved"
+   },
+   "sha256": "d7337daf79006afd49e17a3dbee71c4a73e4ef4698fea1db0195fcd788bb756b",
+   "side": "obv",
+   "specimen": "C255",
+   "superseded_by": null,
+   "width": 512
+  },
+  {
+   "captured_at": null,
+   "crop": {
+    "cx": 826,
+    "cy": 2010,
+    "method": "crop_coin.py circle v1",
+    "out_px": 512,
+    "pad_pct": 3.0,
+    "r": 268,
+    "rotation_deg": -2,
+    "source_file": "C256_Switzerland_1959_20Rappen_obv.jpeg",
+    "source_sha256": "61df8be0046993788af293dcaa52599c10105fc2b919452a865b40deda26dfa3",
+    "tool_version": "1",
+    "ts": "2026-11-29T17:06:45Z"
+   },
+   "height": 512,
+   "id": "C256-obv-p1",
+   "kind": "crop_circle",
+   "path": "photos/p1/C256_obv.webp",
+   "phase": 1,
+   "review": {
+    "reason": "rim-safe circle cut checked edge by edge (N/E/S/W zooms) and reviewed by Claude",
+    "status": "approved"
+   },
+   "sha256": "73db061e21d54b07dc96f0352133f0fdb714c8973d9e630360174cfd1220b075",
+   "side": "obv",
+   "specimen": "C256",
+   "superseded_by": null,
+   "width": 512
+  },
+  {
+   "captured_at": null,
+   "crop": {
+    "cx": 832,
+    "cy": 1740,
+    "method": "crop_coin.py circle v1",
+    "out_px": 512,
+    "pad_pct": 3.0,
+    "r": 272,
+    "rotation_deg": 3,
+    "source_file": "C272_Austria_1925_2Groschen_obv.jpeg",
+    "source_sha256": "9e1677cae72e7fbae07478d05f5c718a77151f6eae84278bb973dba20f58c09a",
+    "tool_version": "1",
+    "ts": "2026-11-29T17:06:45Z"
+   },
+   "height": 512,
+   "id": "C272-obv-p1",
+   "kind": "crop_circle",
+   "path": "photos/p1/C272_obv.webp",
+   "phase": 1,
+   "review": {
+    "reason": "rim-safe circle cut checked edge by edge (N/E/S/W zooms) and reviewed by Claude",
+    "status": "approved"
+   },
+   "sha256": "1484659f54a2ec37026cdf8ff29736a4d0a2ce4df2cecb88beb26ab9ca784029",
+   "side": "obv",
+   "specimen": "C272",
+   "superseded_by": null,
+   "width": 512
+  },
+  {
+   "captured_at": null,
+   "crop": {
+    "cx": 765,
+    "cy": 1835,
+    "method": "crop_coin.py circle v1",
+    "out_px": 512,
+    "pad_pct": 3.0,
+    "r": 372,
+    "rotation_deg": -12,
+    "source_file": "C272_Austria_1925_2Groschen_rev.jpeg",
+    "source_sha256": "c23dd17174a4da2ec0061e8365664a6060f735534e981f6cc9842b9d9d29037c",
+    "tool_version": "1",
+    "ts": "2026-11-29T17:06:45Z"
+   },
+   "height": 512,
+   "id": "C272-rev-p1",
+   "kind": "crop_circle",
+   "path": "photos/p1/C272_rev.webp",
+   "phase": 1,
+   "review": {
+    "reason": "rim-safe circle cut checked edge by edge (N/E/S/W zooms) and reviewed by Claude",
+    "status": "approved"
+   },
+   "sha256": "41ff01b57a84ec377a19f790d192bf4225f1b257ed85fcde155a567b2d60d99c",
+   "side": "rev",
+   "specimen": "C272",
+   "superseded_by": null,
+   "width": 512
+  },
+  {
+   "captured_at": null,
+   "crop": {
+    "cx": 1276,
+    "cy": 578,
+    "method": "crop_coin.py circle v1",
+    "out_px": 512,
+    "pad_pct": 3.0,
+    "r": 250,
+    "rotation_deg": -90,
+    "source_file": "C279_Mexico_1981_20Pesos_rev.jpg",
+    "source_sha256": "5ec94e5330dffef53a8703fbe2d18366013d0e89adfd5a6fc547f8db70fdba52",
+    "tool_version": "1",
+    "ts": "2026-11-29T17:06:45Z"
+   },
+   "height": 512,
+   "id": "C279-rev-p1",
+   "kind": "crop_circle",
+   "path": "photos/p1/C279_rev.webp",
+   "phase": 1,
+   "review": {
+    "reason": "rim-safe circle cut checked edge by edge (N/E/S/W zooms) and reviewed by Claude",
+    "status": "approved"
+   },
+   "sha256": "c98e90a5f3c0ebcf5ec74f3c8d8d994e7058a3351cfb50f12ff4da9f72308407",
+   "side": "rev",
+   "specimen": "C279",
+   "superseded_by": null,
+   "width": 512
+  },
+  {
+   "captured_at": null,
+   "crop": {
+    "cx": 1738,
+    "cy": 1444,
+    "method": "crop_coin.py circle v1",
+    "out_px": 512,
+    "pad_pct": 3.0,
+    "r": 374,
+    "rotation_deg": 4,
+    "source_file": "C114_Mexico_Chihuahua_1914_5Centavos_rev.jpeg",
+    "source_sha256": "a64ed449f33957dc9f7fd21b7cbfdd3dfc42d79bca2377080db72a3b31b68499",
+    "tool_version": "1",
+    "ts": "2026-11-29T17:06:45Z"
+   },
+   "height": 512,
+   "id": "C114-rev-p1",
+   "kind": "crop_circle",
+   "path": "photos/p1/C114_rev.webp",
+   "phase": 1,
+   "review": {
+    "reason": "rim-safe circle cut checked edge by edge (N/E/S/W zooms) and reviewed by Claude",
+    "status": "approved"
+   },
+   "sha256": "c0a22720da9fb0e77299f34934734423547fb16bbb28a59ff0d200b2eca2d40d",
+   "side": "rev",
+   "specimen": "C114",
+   "superseded_by": null,
+   "width": 512
+  },
+  {
+   "captured_at": null,
+   "crop": {
+    "cx": 932,
+    "cy": 1510,
+    "method": "crop_coin.py circle v1",
+    "out_px": 512,
+    "pad_pct": 3.0,
+    "r": 378,
+    "rotation_deg": 1,
+    "source_file": "C115_C116_Switzerland_2Franc_rev.jpg",
+    "source_sha256": "6d11a1dd9f06f81083de60b036c419bd58cba7e74568f38721d7bda482eed547",
+    "tool_version": "1",
+    "ts": "2026-11-29T17:06:45Z"
+   },
+   "height": 512,
+   "id": "C115-rev-p1",
+   "kind": "crop_circle",
+   "path": "photos/p1/C115_rev.webp",
+   "phase": 1,
+   "review": {
+    "reason": "rim-safe circle cut checked edge by edge (N/E/S/W zooms) and reviewed by Claude",
+    "status": "approved"
+   },
+   "sha256": "c1081e3584f8e15ab66794fffe8f3ac5a2bb9828973a06974d19583e325c1e11",
+   "side": "rev",
+   "specimen": "C115",
+   "superseded_by": null,
+   "width": 512
+  },
+  {
+   "captured_at": null,
+   "crop": {
+    "cx": 2790,
+    "cy": 1514,
+    "method": "crop_coin.py circle v1",
+    "out_px": 512,
+    "pad_pct": 3.0,
+    "r": 366,
+    "rotation_deg": -1,
+    "source_file": "C115_C116_Switzerland_2Franc_rev.jpg",
+    "source_sha256": "6d11a1dd9f06f81083de60b036c419bd58cba7e74568f38721d7bda482eed547",
+    "tool_version": "1",
+    "ts": "2026-11-29T17:06:45Z"
+   },
+   "height": 512,
+   "id": "C116-rev-p1",
+   "kind": "crop_circle",
+   "path": "photos/p1/C116_rev.webp",
+   "phase": 1,
+   "review": {
+    "reason": "rim-safe circle cut checked edge by edge (N/E/S/W zooms) and reviewed by Claude",
+    "status": "approved"
+   },
+   "sha256": "d602487e43809a1d705cec829b581996711f2a9cb09d4f5d241f1e0ce4db0021",
+   "side": "rev",
+   "specimen": "C116",
+   "superseded_by": null,
+   "width": 512
+  },
+  {
+   "captured_at": null,
+   "crop": {
+    "cx": 3116,
+    "cy": 1568,
+    "method": "crop_coin.py circle v1",
+    "out_px": 512,
+    "pad_pct": 3.0,
+    "r": 302,
+    "rotation_deg": 6,
+    "source_file": "C117_C118_C119_France_1Franc_rev.jpg",
+    "source_sha256": "29f37a25d457cd9025d7e0d5e8da3dc29cea30b10c5b9468f9d3d9ae8d676951",
+    "tool_version": "1",
+    "ts": "2026-11-29T17:06:45Z"
+   },
+   "height": 512,
+   "id": "C119-rev-p1",
+   "kind": "crop_circle",
+   "path": "photos/p1/C119_rev.webp",
+   "phase": 1,
+   "review": {
+    "reason": "rim-safe circle cut checked edge by edge (N/E/S/W zooms) and reviewed by Claude",
+    "status": "approved"
+   },
+   "sha256": "3112a16cae9afb6c187388fa58b73c380982972e345a39830268eb953169eb6a",
+   "side": "rev",
+   "specimen": "C119",
+   "superseded_by": null,
+   "width": 512
+  },
+  {
+   "captured_at": null,
+   "crop": {
+    "cx": 2099,
+    "cy": 1094,
+    "method": "crop_coin.py circle v1",
+    "out_px": 512,
+    "pad_pct": 3.0,
+    "r": 107,
+    "rotation_deg": 12,
+    "source_file": "C105_C106_C107_C108_C109_C110_C111_C112_C113_United-Kingdom_1Penny_obv.jpg",
+    "source_sha256": "5b57688c7f7cf254299cb724617daedcc7dc0173cf0b0eded0437c52276351d3",
+    "tool_version": "1",
+    "ts": "2026-11-29T17:06:45Z"
+   },
+   "height": 512,
+   "id": "C107-obv-p1",
+   "kind": "crop_circle",
+   "path": "photos/p1/C107_obv.webp",
+   "phase": 1,
+   "review": {
+    "reason": "rim-safe circle cut checked edge by edge (N/E/S/W zooms) and reviewed by Claude",
+    "status": "approved"
+   },
+   "sha256": "60e8e2e875bc9c00448d4e9f1f8ca2bfef34fcc59b142c8b23c110b463f1ca30",
+   "side": "obv",
+   "specimen": "C107",
+   "superseded_by": null,
+   "width": 512
+  },
+  {
+   "captured_at": null,
+   "crop": {
+    "cx": 2403,
+    "cy": 1616,
+    "method": "crop_coin.py circle v1",
+    "out_px": 512,
+    "pad_pct": 3.0,
+    "r": 107,
+    "rotation_deg": -5,
+    "source_file": "C105_C106_C107_C108_C109_C110_C111_C112_C113_United-Kingdom_1Penny_obv.jpg",
+    "source_sha256": "5b57688c7f7cf254299cb724617daedcc7dc0173cf0b0eded0437c52276351d3",
+    "tool_version": "1",
+    "ts": "2026-11-29T17:06:45Z"
+   },
+   "height": 512,
+   "id": "C112-obv-p1",
+   "kind": "crop_circle",
+   "path": "photos/p1/C112_obv.webp",
+   "phase": 1,
+   "review": {
+    "reason": "rim-safe circle cut checked edge by edge (N/E/S/W zooms) and reviewed by Claude",
+    "status": "approved"
+   },
+   "sha256": "dbea5101c2aa266be7c925af0d307128fc0b5e699407aff0deece68a7a0226cf",
+   "side": "obv",
+   "specimen": "C112",
+   "superseded_by": null,
+   "width": 512
+  },
+  {
+   "captured_at": null,
+   "crop": {
+    "cx": 3006,
+    "cy": 1562,
+    "method": "crop_coin.py circle v1",
+    "out_px": 512,
+    "pad_pct": 3.0,
+    "r": 128,
+    "rotation_deg": 12,
+    "source_file": "C105_C106_C107_C108_C109_C110_C111_C112_C113_United-Kingdom_1Penny_obv.jpg",
+    "source_sha256": "5b57688c7f7cf254299cb724617daedcc7dc0173cf0b0eded0437c52276351d3",
+    "tool_version": "1",
+    "ts": "2026-11-29T17:06:45Z"
+   },
+   "height": 512,
+   "id": "C113-obv-p1",
+   "kind": "crop_circle",
+   "path": "photos/p1/C113_obv.webp",
+   "phase": 1,
+   "review": {
+    "reason": "rim-safe circle cut checked edge by edge (N/E/S/W zooms) and reviewed by Claude",
+    "status": "approved"
+   },
+   "sha256": "3dad0f4f119d899f55ecf0b018ca5583bd18c3e2d493270366231c20d20dd696",
+   "side": "obv",
+   "specimen": "C113",
    "superseded_by": null,
    "width": 512
   }

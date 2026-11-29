@@ -24,6 +24,9 @@ html[data-world-art] .hero {
 
 /* ---------- Themes tab v3 (2026-10-20): filter chips, the current theme on top, six groups of compact tiles ---------- */
 .th-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 2px 0 12px; }
+.th-search { flex: 1 1 200px; min-height: 42px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--ss-line); background: var(--ss-panel); color: var(--ss-ink); font: inherit; font-size: 15px; }
+.th-search::placeholder { color: var(--ss-dim); }
+.th-search:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
 .th-filter, .th-surprise { min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--ss-line); background: var(--ss-panel); color: var(--ss-ink);
   font: inherit; font-size: 16px; font-weight: 700; cursor: pointer; }
 .th-filter span { color: var(--ss-dim); font-weight: 600; }

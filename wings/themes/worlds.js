@@ -69,14 +69,14 @@
      the manifest's collections (one of them, "Studio", had become a pile of 14 unrelated themes). A theme not listed here (a new one)
      lands in "New and more" until it is given a group. Filter chips: All / Light / Dark. The current theme sits on top, big. */
   var GROUPS = [
-    { name: "Museum and study", note: "Calm rooms for looking closely", ids: ["afterhours", "conservator", "drafting", "sketch", "marbled", "banknote", "notepad", "darkroom", "silverscreen"] },
-    { name: "Vaults and treasure", note: "Gold, silver and hoards", ids: ["colossus", "glacier", "valhalla", "dynasty", "abyss", "alchemist", "obsidian"] },
+    { name: "Museum and study", note: "Calm rooms for looking closely", ids: ["afterhours", "conservator", "cyanotype", "drafting", "sketch", "marbled", "banknote", "notepad", "darkroom", "silverscreen"] },
+    { name: "Vaults and treasure", note: "Gold, silver and hoards", ids: ["colossus", "glacier", "valhalla", "dynasty", "abyss", "alchemist", "obsidian", "magma"] },
     { name: "Journeys", note: "Maps, ships, stations and stars", ids: ["odyssey", "silkroad", "terminal", "contour", "solaris", "sahel"] },
     { name: "Calm and quiet", note: "Slow, soft and still", ids: ["nocturne", "zen", "samadhi", "cathedral", "kintsugi", "glasshouse", "lightwell"] },
     { name: "Neon and otherworld", note: "Glow, code and strange places", ids: ["kaleido", "neon", "construct", "xeno", "cursedwing", "lumen", "horizon"] },
     { name: "Playful and retro", note: "Games, comics, paper and toys", ids: ["arcade", "pulp", "diorama", "bauhaus", "y2k", "papercut", "freefall"] },
-    { name: "Matter and machines", note: "Liquids, metals and moving parts", ids: ["ferro", "rift", "tourbillon"] },
-    { name: "Weather and sky", note: "Storms, light and open air", ids: ["supercell", "canopy", "orbit", "saltflat"] }
+    { name: "Matter and machines", note: "Liquids, metals and moving parts", ids: ["ferro", "rift", "tourbillon", "chronos"] },
+    { name: "Weather and sky", note: "Storms, light and open air", ids: ["supercell", "canopy", "orbit", "saltflat", "borealis"] }
   ];
   var LIGHT = { banknote: 1, bauhaus: 1, conservator: 1, diorama: 1, marbled: 1, notepad: 1, papercut: 1, pulp: 1, sketch: 1, y2k: 1 };
   function isLight(w) { return w.scheme ? w.scheme === "light" : !!LIGHT[w.id]; }
@@ -109,21 +109,42 @@
       (st.length ? '<span class="th-styles">' + st.map(function (x) { return '<span class="th-style">' + esc(x) + '</span>'; }).join("") + '</span>' : "") +
       '<span class="th-mood">' + esc(w.mood) + '</span><button type="button" class="th-surprise" data-th-surprise="1">Surprise me</button></span>';
   }
+  function matchQuery(w, q) {
+    if (!q) return true;
+    var hay = (w.id + " " + w.name + " " + (w.collection || "") + " " + (w.mood || "") + " " + (w.styles || []).join(" ")).toLowerCase();
+    return hay.indexOf(q) >= 0;
+  }
   function render(el) {
-    var cur = root.getAttribute("data-atmo"), f = el.dataset.filter || "all";
+    var cur = root.getAttribute("data-atmo"), f = el.dataset.filter || "all", q = (el.dataset.query || "").trim().toLowerCase();
     var nL = W.filter(isLight).length, chip = function (k, label, n) {
       return '<button type="button" class="th-filter" data-th-filter="' + k + '" aria-pressed="' + (f === k) + '">' + label + ' <span>' + n + '</span></button>';
     };
     var h = '<div class="th-bar" role="group" aria-label="Show themes">' + chip("all", "All", W.length) + chip("light", "Light", nL) + chip("dark", "Dark", W.length - nL) +
+      '<input type="search" class="th-search" id="th-search" value="' + esc(el.dataset.query || "") + '" placeholder="Filter all ' + W.length + ' worlds by name, mood, or style…" aria-label="Filter atmospheres">' +
       '</div>' +
-      '<div class="th-hero" id="th-hero">' + hero(cur) + '</div>';
+      '<div class="th-hero" id="th-hero">' + hero(cur) + '</div><div id="th-groups-wrap">';
+    h += renderGroupsHtml(cur, f, q) + '</div>';
+    el.innerHTML = h;
+    var inp = el.querySelector("#th-search");
+    if (inp && !inp._wired) {
+      inp._wired = true;
+      inp.addEventListener("input", function () {
+        el.dataset.query = inp.value;
+        var wrap = el.querySelector("#th-groups-wrap");
+        if (wrap) wrap.innerHTML = renderGroupsHtml(root.getAttribute("data-atmo"), el.dataset.filter || "all", inp.value.trim().toLowerCase());
+      });
+    }
+  }
+  function renderGroupsHtml(cur, f, q) {
+    var out = "";
     groups().forEach(function (g) {
-      var l = g.list.filter(function (w) { return pass(w, f); });
+      var l = g.list.filter(function (w) { return pass(w, f) && matchQuery(w, q); });
       if (!l.length) return;
-      h += '<section class="th-group"><h3 class="th-coll">' + esc(g.name) + ' <span class="th-note">' + esc(g.note) + '</span></h3><div class="th-grid">' +
+      out += '<section class="th-group"><h3 class="th-coll">' + esc(g.name) + ' <span class="th-note">' + esc(g.note) + '</span></h3><div class="th-grid">' +
         l.map(function (w) { return tile(w, cur); }).join("") + '</div></section>';
     });
-    el.innerHTML = h;
+    if (!out) out = '<p class="th-note" style="padding:14px 4px">No worlds match that search — clear the filter to view all ' + W.length + ' atmospheres.</p>';
+    return out;
   }
   /* mark the current theme (the tile ring and the big card on top); id = the theme just picked, before data-atmo has switched */
   function mark(el, id) {
