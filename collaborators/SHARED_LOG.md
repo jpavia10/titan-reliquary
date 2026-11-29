@@ -5,6 +5,10 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-11-29] Gemini Carbon: tr283, 54 worlds, 16 Drive photos, zero truth diffs & real-photo 40x loupe
+- Unpaused Titan per Joseph's instruction with zero worlds removed (`50 -> 54` worlds: added `chronos`, `borealis`, `cyanotype`, `magma` with painted portraits, depth/light plates, shaders, intros, soundscapes, UI voices, and live picker search).
+- Processed and published 16 new specimen photographs from Drive `STAGING` + `_raw_capture` (`livePhotos: 308 -> 324`, `photographed: 277 -> 291`, `bothSides: 31 -> 33`, `phase1: 274 -> 287`, `truthDiffs: 3 -> 0`), fixed `plate.js` WebGL texture disposal, and shipped `#exhibitions`, `#audit`, Guest Showcase Mode (`Shift+V`), Alloy Ping, and real-photo 40x loupe with `24.26 mm` US Quarter scale ring.
+
 ### [2026-11-26] Drive clean-up: Titan's AI inboxes sorted (Claude)
 - Every file in Titan's Drive inboxes was checked against the repo: collection-incoming (209 change files, all merged; copies in `collection/_incoming/applied`), art-requests, design-incoming, reviews-incoming, sound-incoming, music-requests, motion-lab-incoming, `_raw_capture/_DUPLICATES` and STAGING's photos_grok. Nothing unprocessed is listed for trash.
 - Drive only lets Claude trash files it created, so Joseph has the step-by-step list (Drive Clean-Up artifact). Keep: art-incoming, photos, bakeoff, `_locked`, Claude's Corner and every README / START HERE / WORK QUEUE / FEEDBACK / API KEYS file. The app stays paused; nothing in the repo changed.

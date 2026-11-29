@@ -1,10 +1,10 @@
-/* Titan Reliquary service worker · build tr282
+/* Titan Reliquary service worker · build tr283
    - App shell precached per build (versioned cache names; old caches deleted on activate)
    - version.json + data/*: network-first (no-store) so a new publish always wins; cache = offline fallback, and after 4 s on a hung connection
    - audio/ambience/ + audio/cuts/: runtime cache-first (filled the first time a sound is played; not precached)
    - thumbs/: cache-first (URLs carry ?v=<file hash>, so a changed image is a new URL)
    NOTE: publish_all.sh regenerates the build stamp on merge — update BUILD + SHELL_URLS then. */
-const BUILD = "tr282";
+const BUILD = "tr283";
 const SHELL = "titan-shell-" + BUILD;
 const DATA = "titan-data-" + BUILD;
 const IMG = "titan-thumbs-v1";
@@ -87,6 +87,7 @@ const WING_URLS = [
   "styles/vault.css?v=" + BUILD,
   "styles/simple.css?v=" + BUILD,
   "styles/health.css?v=" + BUILD,
+  "styles/exhibitions.css?v=" + BUILD,
   "styles/questions.css?v=" + BUILD,
   "styles/wants.css?v=" + BUILD,
   "wings/albums-data.js?v=" + BUILD,
@@ -171,6 +172,7 @@ const WING_URLS = [
   "wings/vault.js?v=" + BUILD,
   "wings/simple.js?v=" + BUILD,
   "wings/health.js?v=" + BUILD,
+  "wings/exhibitions.js?v=" + BUILD,
   "wings/questions.js?v=" + BUILD,
   "wings/scan.js?v=" + BUILD,
   "wings/wants.js?v=" + BUILD,
