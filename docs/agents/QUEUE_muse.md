@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Muse) -->
-# WORK QUEUE for Muse (updated 2026-12-01 10:56 UTC)
+# WORK QUEUE for Muse (updated 2026-12-02 17:28 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -35,13 +35,13 @@ How homework works (read once):
 9. A type id (e.g. MX.KM.433) is a permanent name, not always the catalogue number: find the coin by its country, year, denomination and the record's `catalogs` (MX.KM.433 is KM#432). A line on `issues.N` is one year (and mint): the sheet names it; read that row only.
 10. Keep the sheet's lines as they are: `provenance.assignment` stays, `old` stays as the sheet has it, `verified` stays false. Work you were not assigned (a bonus pass) goes in its own file without an assignment id, never on facts another AI is checking, and never changes the style of a field (stories stay short) without asking Claude first.
 
-### 1. HW-muse-arbitrate-20261125-1 · Arbiter · Settle 11 disagreements between two AIs · due 2026-12-02  (fix list #18)
+### 1. HW-muse-arbitrate-20261202-1 · Arbiter · Settle 11 disagreements between two AIs · due 2026-12-09  (fix list #18)
 
 Two contributors disagree; you are neither of them. Read both sources and find a third if you can. Send the field with the value your source supports (the record's, the other claim's, or a third value), with your exact source. Leave it out if the sources really disagree and say so in your note.
 
 **Done when:** One change file; unsettled items left out.
 
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/homework/sheets/HW-muse-arbitrate-20261125-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/homework/sheets/HW-muse-arbitrate-20261202-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
 
 Items:
 - **D0164 C004 issue.mint_marks**: record `[]` (None: «null») vs claim `["caduceus", "bunch of grapes"]` (model:gemini: «photo C004_obv.webp: two small privy marks flank the date 2000 at the bottom, read on an enlarged crop - a caduceus (Ut…»)
@@ -56,16 +56,16 @@ Items:
 - **D0173 C180 issue.mintage**: record `339802350` (None: «null») vs claim `339802000` (model:gemini: «Numista N#25766 (https://en.numista.com/catalogue/pieces25766.html), 2012 mintage row: 339,802,000»)
 - **D0174 C221 issue.mintage**: record `110003011` (None: «null») vs claim `109988000` (model:gemini: «Numista N#5 (https://en.numista.com/catalogue/pieces5.html), 1986 mintage row: 109,988,000»)
 
-### 2. HW-muse-verify-20261125-1 · Second reader · Check 80 facts another AI wrote · due 2026-12-02  (fix list #18)
+### 2. HW-muse-verify-20261202-1 · Second reader · Check 80 facts another AI wrote · due 2026-12-09  (fix list #18)
 
 Each fact was written by ANOTHER contributor with one source. Find your own source for it: a different page is best, the same entry read again is fine. If your source agrees, send the value back unchanged with YOUR source: the fact becomes 'Checked' (two independent sources). If it disagrees, put your value in `new` with your source: nothing is overwritten; it is filed as a disagreement for a third reader or Joseph. Blind items (photo readings) do not show the current value: read the photo yourself.
 
 **Done when:** One change file; a fact you could not check is left out.
 
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/homework/sheets/HW-muse-verify-20261125-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/homework/sheets/HW-muse-verify-20261202-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
 
 Items:
-- **period of C114 · Mexico (Chihuahua) · 1914 · 5 centavos · MXN revolutionary peso (Chihuahua · 1913–1915)** `type MX-CHI.KM.612 period` = `Mexican Revolution` (written by Gemini: «https://en.numista.com/catalogue/pieces32634.html ("Issuer: Chihuahua (Mexican revolutionary states) · Period: Mexican Revolution (1913-1917») [audit sample]
+- **period of C114 · Mexico (Chihuahua) · 1914 · 5 centavos · MXN revolutionary peso (Chihuahua · 1913–1915)** `type MX-CHI.KM.612 period` = `Heisei era` (written by Gemini: «https://en.numista.com/catalogue/pieces32634.html ("Issuer: Chihuahua (Mexican revolutionary states) · Period: Mexican Revolution (1913-1917») [audit sample]
 - **design of C235 · Guatemala · 1934 · 10 centavos · GTQ** `type GT.KM.239.2 design.text` = `Obverse: Coat of arms, with legend at top, fineness and date at bottom. Reverse: Quetzal …` (written by Gemini: «Numista N#5128 https://en.numista.com/catalogue/pieces5128.html, Obverse and Reverse description (item 44: C235)») [audit sample]
 - **period of C223 · Netherlands · 1967 · 1 gulden · NLG** `type NL.KM.184 period` = `Kingdom of the Netherlands` (written by Gemini: «https://en.numista.com/catalogue/pieces737.html ("Issuer: Netherlands · Queen: Juliana (1948-1980) · Currency: Gulden (1817-2001)")») [audit sample]
 - **catalog of C347 · Guernsey · 1893 · 8 doubles · GGP** (blind: look it up yourself in your own exact source; the first value is not shown) `type GG.X.8-doubles catalogs` [audit sample]
@@ -76,15 +76,15 @@ Items:
 - **mintage of C305 · Vatican City · 1958 · 20 lire · VAL** (blind: look it up yourself in your own exact source; the first value is not shown) `type VA.X.20-lire issues.0.mintage` [audit sample]
 - **composition of C305 · Vatican City · 1958 · 20 lire · VAL** `type VA.X.20-lire composition.text` = `Aluminium bronze` (written by Gemini: «https://en.numista.com/catalogue/pieces33337.html ("Composition: Aluminium bronze")») [audit sample]
 - **design of C255 · Netherlands · 1892 · 1 cent · NLG** `type NL.KM.107.2 design.text` = `Obverse: Crowned rampant lion left on a field of 15 small shields all within beaded circl…` (written by Gemini: «Numista N#1070 https://en.numista.com/catalogue/pieces1070.html, Obverse and Reverse description (item 51: C255)») [audit sample]
-- **period of C255 · Netherlands · 1892 · 1 cent · NLG** `type NL.KM.107.2 period` = `Independent Jamaica` (written by Gemini: «https://en.numista.com/catalogue/pieces1070.html ("Issuer: Netherlands · Queen: Wilhelmina (1890-1948) · KONINGRIJK DER NEDERLANDEN")») [audit sample]
+- **period of C255 · Netherlands · 1892 · 1 cent · NLG** `type NL.KM.107.2 period` = `Kingdom of the Netherlands` (written by Gemini: «https://en.numista.com/catalogue/pieces1070.html ("Issuer: Netherlands · Queen: Wilhelmina (1890-1948) · KONINGRIJK DER NEDERLANDEN")») [audit sample]
 - **composition of C082 · Switzerland · 1979 · 10 rappen · CHF** `type CH.KM.27 composition.text` = `CuNi 75/25` (written by Gemini: «Numista N#173 Switzerland 10 Rappen KM#27 (https://en.numista.com/173, read 2026-11-21): Composition = Copper-nickel (75% copper, 25% nickel») [audit sample]
 - **mintage of C308 · Switzerland · 1968 · 1 franc · CHF** (blind: look it up yourself in your own exact source; the first value is not shown) `type CH.KM.24a.1 issues.3.mintage` [audit sample]
 - **mintage of C328 · Switzerland · 1976 · 1 franc · CHF** (blind: look it up yourself in your own exact source; the first value is not shown) `type CH.KM.24a.1 issues.4.mintage` [audit sample]
-- **design of C094 · Switzerland · 1986 · 1 franc · CHF** `type CH.KM.24a.3 design.text` = `Obverse: The national emblem of Mexico (a Mexican golden eagle perched on a prickly pear …` (written by Gemini: «Numista N#185 https://en.numista.com/catalogue/pieces185.html, Obverse and Reverse description (item 14: C094)») [audit sample]
+- **design of C094 · Switzerland · 1986 · 1 franc · CHF** `type CH.KM.24a.3 design.text` = `Obverse: Full-length figure of Helvetia, standing, facing left, wearing toga, holding spe…` (written by Gemini: «Numista N#185 https://en.numista.com/catalogue/pieces185.html, Obverse and Reverse description (item 14: C094)») [audit sample]
 - **period of C254 · Vatican City · 1951 · 10 lire · VAL** `type VA.KM.52.1 period` = `Vatican City` (written by Gemini: «https://en.numista.com/catalogue/pieces3935.html ("Issuer: Vatican City · Pope: Pius XII (1939-1958) · CITTA' DEL VATICANO")») [audit sample]
 - **catalog of C340 · Japan · 2015 · 100 yen · JPY** (blind: look it up yourself in your own exact source; the first value is not shown) `type JP.X.100-yen catalogs` [audit sample]
 - **mintage of C340 · Japan · 2015 · 100 yen · JPY** (blind: look it up yourself in your own exact source; the first value is not shown) `type JP.X.100-yen issues.0.mintage` [audit sample]
-- **composition of C340 · Japan · 2015 · 100 yen · JPY** `type JP.X.100-yen composition.text` = `copper-nickel clad nickel` (written by Gemini: «https://en.numista.com/catalogue/pieces2121.html ("Composition: Copper-nickel (75% Copper, 25% Nickel) | Weight: 4.8 g")») [audit sample]
+- **composition of C340 · Japan · 2015 · 100 yen · JPY** `type JP.X.100-yen composition.text` = `copper-nickel (75% copper, 25% nickel)` (written by Gemini: «https://en.numista.com/catalogue/pieces2121.html ("Composition: Copper-nickel (75% Copper, 25% Nickel) | Weight: 4.8 g")») [audit sample]
 - **period of C340 · Japan · 2015 · 100 yen · JPY** `type JP.X.100-yen period` = `Heisei era` (written by Gemini: «https://en.numista.com/catalogue/pieces2121.html ("Emperor: Heisei (1989-2019) | Years: 1-31 (1989-2019) | Dating: Japan - Heisei era")») [audit sample]
 - **design of C042 · USSR · 1962 · 1 kopek · SUR** `type SU.Y.126a design.text` = `Obverse: The arms of the Soviet Union (15 ribbons on the wreath, 7 + 1 + 7). Reverse: Val…` (written by Gemini: «Numista N#767 https://en.numista.com/catalogue/pieces767.html, Obverse and Reverse description (items 6-7: C042, C044)») [audit sample]
 - **design of C277 · Bermuda · 2004 · 10 cents · BMD** `type BM.X.10-cents design.text` = `Obverse: Head of Queen Elizabeth II wearing a tiara facing right. Reverse: Bermuda lily, …` (written by Gemini: «Numista N#3214 https://en.numista.com/catalogue/pieces3214.html, Obverse and Reverse sections (KM# 109)») [audit sample]
@@ -109,7 +109,7 @@ Items:
 - **design of C291 · Bahamas · 1984 · 5 cents · BSD** `type BS.X.5-cents design.text` = `obverse coat of arms of the Bahamas · COMMONWEALTH OF THE BAHAMAS · FORWARD, UPWARD, ONWA…` (written by Gemini: «uCoin.net, 5 cents 1974-2006 - Elizabeth II, Bahamas (KM# 60), Reverse Creators: Arnold Machin») [audit sample]
 - **catalog of C352 · Mexico · 1943 · 20 centavos · MXP** (blind: look it up yourself in your own exact source; the first value is not shown) `type MX.X.20-centavos catalogs` [audit sample]
 - **composition of C352 · Mexico · 1943 · 20 centavos · MXP** `type MX.X.20-centavos composition.text` = `Bronze (95% Copper, 5% Zinc)` (written by Gemini: «https://en.numista.com/3933 ("Composition Bronze (95% Copper, 5% Zinc)")») [audit sample]
-- **period of C164 · United Kingdom · 1932 · ½ penny · GBP** `type GB.KM.837 period` = `Greek junta era` (written by Gemini: «https://en.numista.com/catalogue/pieces4004.html ("Issuer: United Kingdom · King: George V (1910-1936) · Currency: Pound sterling (1158-1970») [audit sample]
+- **period of C164 · United Kingdom · 1932 · ½ penny · GBP** `type GB.KM.837 period` = `British pre-decimal` (written by Gemini: «https://en.numista.com/catalogue/pieces4004.html ("Issuer: United Kingdom · King: George V (1910-1936) · Currency: Pound sterling (1158-1970») [audit sample]
 - **period of C185 · Cayman Islands · 1996 · 5 cents · KYD** `type KY.KM.88a period` = `Cayman Islands (British Overseas Territory)` (written by Gemini: «https://en.numista.com/catalogue/pieces10222.html ("Issuer: Cayman Islands (British Overseas Territories) · Queen: Elizabeth II (1952-2022)"») [audit sample]
 - **catalog of C310 · France · 1979 · 2 francs · FRF** (blind: look it up yourself in your own exact source; the first value is not shown) `type FR.X.2-francs catalogs` [audit sample]
 - **catalog of C324 · Mexico · 2005 · 5 pesos · MXN** (blind: look it up yourself in your own exact source; the first value is not shown) `type MX.X.5-pesos catalogs` [audit sample]
@@ -146,13 +146,13 @@ Items:
 - **mintage of C311 · South Korea · 1997 · 100 won · KRW** (blind: look it up yourself in your own exact source; the first value is not shown) `type KR.KM.35.2 issues.2.mintage` [audit sample]
 - **mintage of C335 · South Korea · 1994 · 100 won · KRW** (blind: look it up yourself in your own exact source; the first value is not shown) `type KR.KM.35.2 issues.3.mintage` [audit sample]
 
-### 3. HW-muse-story-check-20261125-1 · Fact-checker · Fact-check 7 coin stories · due 2026-12-02  (fix list #73)
+### 3. HW-muse-story-check-20261202-1 · Fact-checker · Fact-check 7 coin stories · due 2026-12-09  (fix list #73)
 
 Check each story against its own record (below) and the exact catalogue entry. If every claim holds, send the story back unchanged with source 'checked against <entry URL>: all claims hold'. If a claim is wrong, change only that sentence and say in source what was wrong and which entry shows it. You never get a story you wrote.
 
 **Done when:** One change file covering every story you could check.
 
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/homework/sheets/HW-muse-story-check-20261125-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/homework/sheets/HW-muse-story-check-20261202-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
 
 Items:
 - **C305 · Vatican City · 1958 · 20 lire · VAL**: «A 1958 Vatican 20 lire showing Charity (Caritas) standing with children. It was struck in Rome for Pope Pius XII as a standard circulation issue with a mintage of 60,000.» Record: «{"country": "Vatican City", "year": "1958", "denom": "20 lire · VAL", "mint": "no mint letter visible on the shown reverse; Rome mint", "refs": "KM#A52 · Berman#3409 · Numista#33337", "metal": "Aluminium bronze · 3.60 g · 21.25 mm · Reeded", "specs": "thickness unknown · coin alignment", "mintage": "60,000", "ruler": "Pius XII"}»
@@ -181,6 +181,6 @@ Whenever NOID photos appear in STAGING: Phase 1 change file per AI_START_HERE, w
 
 ## Your numbers (measured, not self-reported)
 
-- Assignments answered: 75; expired: 13.
+- Assignments answered: 75; expired: 16.
 - Your facts checked by another contributor: 1054 (1031 confirmed, 23 wrong; error rate 2.2 %, 95 % range 2-3 %). Checks you did for others: 442. Open disagreements you are part of: 35. Values planted wrong on purpose in your checks: you caught 11 of 11.
 - Share of your new facts that get checked first: 15 %.

@@ -1,13 +1,13 @@
 {
  "agent": "muse",
- "updated": "2026-12-01T10:56:18Z",
+ "updated": "2026-12-02T17:28:51Z",
  "assignments": [
   {
-   "id": "HW-muse-arbitrate-20261125-1",
+   "id": "HW-muse-arbitrate-20261202-1",
    "agent": "muse",
    "kind": "arbitrate",
-   "issued": "2026-11-25T17:15:47Z",
-   "lease_until": "2026-12-02T17:15:47Z",
+   "issued": "2026-12-02T17:28:51Z",
+   "lease_until": "2026-12-09T17:28:51Z",
    "status": "open",
    "closed": null,
    "result": null,
@@ -434,11 +434,11 @@
    ]
   },
   {
-   "id": "HW-muse-verify-20261125-1",
+   "id": "HW-muse-verify-20261202-1",
    "agent": "muse",
    "kind": "verify",
-   "issued": "2026-11-25T17:15:47Z",
-   "lease_until": "2026-12-02T17:15:47Z",
+   "issued": "2026-12-02T17:28:51Z",
+   "lease_until": "2026-12-09T17:28:51Z",
    "status": "open",
    "closed": null,
    "result": null,
@@ -3523,11 +3523,11 @@
    ]
   },
   {
-   "id": "HW-muse-story-check-20261125-1",
+   "id": "HW-muse-story-check-20261202-1",
    "agent": "muse",
    "kind": "story-check",
-   "issued": "2026-11-25T17:15:47Z",
-   "lease_until": "2026-12-02T17:15:47Z",
+   "issued": "2026-12-02T17:28:51Z",
+   "lease_until": "2026-12-09T17:28:51Z",
    "status": "open",
    "closed": null,
    "result": null,
