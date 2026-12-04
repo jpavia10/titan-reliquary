@@ -32,7 +32,7 @@ Current build, counts and collection hash: `data/status.json` (generated on ever
 |---|---|
 | Code | `github.com/jpavia10/titan-reliquary` (branch `main`), live at `jpavia10.github.io/titan-reliquary/` |
 | Drive | Google Drive folder `Titan Reliquary` is the one home (consolidated; contents under "Data master" below) |
-| Old/original app | `jpavia10.github.io/titan-reliquary` (Grok's): retired as the source; this repo is the official app |
+| Old Grok app | Was `jpavia10/titan-reliquary` until 2026-12-04, then deleted by the owner (full git history in Drive `Titan Reliquary/_archive/`). Since then `titan-reliquary` is this repo, renamed from `titan-reliquary-preview`; the old `/titan-reliquary-preview/` address forwards here from the repo `jpavia10.github.io` |
 | Photo shard sites | `titan-photos-{as,eu,na}` GitHub Pages repos |
 | Intake bridge (#92) | `docs/INTAKE_BRIDGE.md` (install + how it works); state and Claude's inbox in `docs/agents/bridge/`; Drive side `tools/drive/intake_bridge.gs`, GitHub side `tools/bridge/` + `.github/workflows/intake.yml` (repo secrets DRIVE_BRIDGE_URL + DRIVE_BRIDGE_KEY) |
 | Theme framework | `docs/design/THEME_FRAMEWORK.md` (normative), status `docs/themes/FRAMEWORK_STATUS.md`, the photograph engine `wings/plate.js` (backdrop, opening, room for all 50 themes), opening + room shell `wings/room.js` + `wings/room-shell.js`, gate `tools/smoke/test_regress_cl_world_contract.py` (CL-WORLD-02), layer sets `tools/rooms/prep_plates.py` (interim: `tools/rooms/prep_hero_plates.py`) |

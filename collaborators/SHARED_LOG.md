@@ -5,6 +5,10 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-04] Claude: Titan is the main app at jpavia10/titan-reliquary
+- Owner: the preview is the main Titan, the old Grok repo goes, Titan is not paused. He deleted `jpavia10/titan-reliquary` (Grok's app; full history backed up to Drive `Titan Reliquary/_archive/` first), renamed `titan-reliquary-preview` to `titan-reliquary` and created `jpavia10.github.io`, whose pages forward the old `/titan-reliquary-preview/` address (deep links too). Live references in code, tools, workflows and the normative docs use the new name; history keeps the old one. The hub follows in the same hour.
+- Audit against the Prometheus Hub standards: `docs/audit/2026-12-04-hub-standards.md` (8 gaps, 6-step plan).
+
 ### [2026-11-29] Gemini Carbon: tr283, 54 worlds, 16 Drive photos, zero truth diffs & real-photo 40x loupe
 - Unpaused Titan per Joseph's instruction with zero worlds removed (`50 -> 54` worlds: added `chronos`, `borealis`, `cyanotype`, `magma` with painted portraits, depth/light plates, shaders, intros, soundscapes, UI voices, and live picker search).
 - Processed and published 16 new specimen photographs from Drive `STAGING` + `_raw_capture` (`livePhotos: 308 -> 324`, `photographed: 277 -> 291`, `bothSides: 31 -> 33`, `phase1: 274 -> 287`, `truthDiffs: 3 -> 0`), fixed `plate.js` WebGL texture disposal, and shipped `#exhibitions`, `#audit`, Guest Showcase Mode (`Shift+V`), Alloy Ping, and real-photo 40x loupe with `24.26 mm` US Quarter scale ring.
