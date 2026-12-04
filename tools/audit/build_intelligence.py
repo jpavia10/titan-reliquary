@@ -199,10 +199,10 @@ def build_intelligence(root=ROOT):
 
     bridge = {
         "schema": 1,
-        "project": "titan-reliquary-preview",
+        "project": "titan-reliquary",
         "build": status.get("build", "tr282"),
         "generatedAt": now_iso,
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/",
+        "url": "https://jpavia10.github.io/titan-reliquary/",
         "metrics": {
             "specimens": status["specimens"]["total"],
             "coins": status["specimens"]["coins"],
@@ -238,12 +238,12 @@ def build_intelligence(root=ROOT):
         },
         "topActions": [
             *(
-                [{"id": "tr-truth", "label": f"Reconcile {truth['summary']['total']} mintage/copy contradictions", "href": "https://jpavia10.github.io/titan-reliquary-preview/#audit"}]
+                [{"id": "tr-truth", "label": f"Reconcile {truth['summary']['total']} mintage/copy contradictions", "href": "https://jpavia10.github.io/titan-reliquary/#audit"}]
                 if truth["summary"]["total"] > 0 else []
             ),
-            {"id": "tr-reshoot", "label": f"Photograph {status['photos']['still_needed']} remaining single-flip specimens on priority queue", "href": "https://jpavia10.github.io/titan-reliquary-preview/#audit"},
-            {"id": "tr-questions", "label": f"Settle {status['research']['open_questions']} open research attributions & mintmarks", "href": "https://jpavia10.github.io/titan-reliquary-preview/#audit"},
-            {"id": "tr-exhibits", "label": "Explore 6 curated Digital Museum exhibitions", "href": "https://jpavia10.github.io/titan-reliquary-preview/#exhibitions"},
+            {"id": "tr-reshoot", "label": f"Photograph {status['photos']['still_needed']} remaining single-flip specimens on priority queue", "href": "https://jpavia10.github.io/titan-reliquary/#audit"},
+            {"id": "tr-questions", "label": f"Settle {status['research']['open_questions']} open research attributions & mintmarks", "href": "https://jpavia10.github.io/titan-reliquary/#audit"},
+            {"id": "tr-exhibits", "label": "Explore 6 curated Digital Museum exhibitions", "href": "https://jpavia10.github.io/titan-reliquary/#exhibitions"},
         ],
     }
 

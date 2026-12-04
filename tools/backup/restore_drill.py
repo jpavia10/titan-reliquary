@@ -15,7 +15,7 @@ Writes a short report (stdout + --report FILE). Never touches the working reposi
 import glob, hashlib, http.server, json, os, shutil, socket, subprocess, sys, tempfile, threading, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
-ASSET = "repos/jpavia10/titan-reliquary-preview/releases"
+ASSET = "repos/jpavia10/titan-reliquary/releases"
 
 
 def arg(name, default=None):
@@ -50,7 +50,7 @@ def main():
     with zipfile.ZipFile(z) as zf:
         bad = zf.testzip(); say("zip is intact" if bad is None else f"zip is damaged at {bad}", bad is None)
         zf.extractall(os.path.join(work, "x"))
-    site = os.path.join(work, "x", "titan-reliquary-preview")
+    site = os.path.join(work, "x", "titan-reliquary")
     # 1. files
     need = ["index.html", "app.js", "sw.js", "version.json", "collection/manifest.json", "collection/changes.jsonl", "data/index.json", "data/status.json", "tools/pipeline/publish.py"]
     miss = [n for n in need if not os.path.exists(os.path.join(site, n))]

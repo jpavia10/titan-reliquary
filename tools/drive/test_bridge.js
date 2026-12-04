@@ -73,7 +73,7 @@ const sandbox = {
 vm.createContext(sandbox);
 vm.runInContext(fs.readFileSync(path.join(__dirname, "intake_bridge.gs"), "utf8"), sandbox, { filename: "intake_bridge.gs" });
 const B = sandbox;
-const RAW = "https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/";
+const RAW = "https://raw.githubusercontent.com/jpavia10/titan-reliquary/";
 const page = ai => fs.readFileSync(path.join(ROOT, "docs", "agents", "drive", `QUEUE_${ai}.txt`), "utf8");
 for (const ai of ["grok", "muse", "gemini"]) raw[RAW + `main/docs/agents/drive/QUEUE_${ai}.txt`] = page(ai);
 

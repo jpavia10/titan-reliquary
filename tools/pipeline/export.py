@@ -116,7 +116,7 @@ def build(coll, data):
     wp = os.path.join(data, "wants.json"); wants = B.load(wp) if os.path.exists(wp) else None
     st = B.load(os.path.join(data, "status.json")) if os.path.exists(os.path.join(data, "status.json")) else {}
     idx = B.load(os.path.join(data, "index.json"))
-    pages = "https://jpavia10.github.io/titan-reliquary-preview/"
+    pages = "https://jpavia10.github.io/titan-reliquary/"
     out = {}
     h, r = coin_rows(col, det, pages); out["coins.csv"] = _csv(r, h); n = len(r)
     h, r = hole_rows(col, wants); out["album_holes.csv"] = _csv(r, h)

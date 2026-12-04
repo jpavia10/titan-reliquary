@@ -30,7 +30,7 @@ Current build, counts and collection hash: `data/status.json` (generated on ever
 ## Where things live
 | Thing | Location |
 |---|---|
-| Code | `github.com/jpavia10/titan-reliquary-preview` (branch `main`), live at `jpavia10.github.io/titan-reliquary-preview/` |
+| Code | `github.com/jpavia10/titan-reliquary` (branch `main`), live at `jpavia10.github.io/titan-reliquary/` |
 | Drive | Google Drive folder `Titan Reliquary` is the one home (consolidated; contents under "Data master" below) |
 | Old/original app | `jpavia10.github.io/titan-reliquary` (Grok's): retired as the source; this repo is the official app |
 | Photo shard sites | `titan-photos-{as,eu,na}` GitHub Pages repos |

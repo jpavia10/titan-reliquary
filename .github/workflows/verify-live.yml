@@ -23,7 +23,7 @@ jobs:
           fetch-depth: 1
       - name: Compare the live site with the deployed commit
         env:
-          SITE: https://jpavia10.github.io/titan-reliquary-preview
+          SITE: https://jpavia10.github.io/titan-reliquary
           SHA: ${{ github.event.deployment.sha || github.sha }}
         run: |
           python3 - <<'EOF'

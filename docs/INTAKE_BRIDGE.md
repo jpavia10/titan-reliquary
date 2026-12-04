@@ -10,8 +10,8 @@
 This one Apps Script project also installs the daily Drive backup (site zip, `collection/` mirror, coin photos). That backup was never installed until now.
 
 1. Open https://script.google.com, signed in with the Google account that owns the Titan Reliquary folder, and click **New project**. Name it **Titan Reliquary**.
-2. In `Code.gs`, delete what is there and paste the whole of https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/tools/drive/sync_to_drive.gs.
-3. Click **+** next to Files, then **Script**, and name it **Bridge**. Paste the whole of https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/tools/drive/intake_bridge.gs. Click **Save** (the disk icon).
+2. In `Code.gs`, delete what is there and paste the whole of https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/tools/drive/sync_to_drive.gs.
+3. Click **+** next to Files, then **Script**, and name it **Bridge**. Paste the whole of https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/tools/drive/intake_bridge.gs. Click **Save** (the disk icon).
 4. In the function menu at the top, pick **installAll**, then click **Run**. Google asks for permission:
    - Click **Review permissions** and pick your account.
    - On "Google hasn't verified this app", click **Advanced**, then **Go to Titan Reliquary (unsafe)**. It is your own script, so this warning is normal.
@@ -19,7 +19,7 @@ This one Apps Script project also installs the daily Drive backup (site zip, `co
 
    The first run copies the backup and may take a few minutes. If it stops with "Exceeded maximum execution time", run **installAll** again: it skips what is already copied.
 5. Click **Deploy**, then **New deployment**. Click the gear and choose **Web app**. Set **Execute as: Me** and **Who has access: Anyone**, then click **Deploy**. Copy the **Web app URL** (it ends in `/exec`).
-6. On GitHub, open the repo **titan-reliquary-preview**, then **Settings**, then **Secrets and variables**, then **Actions**, then **New repository secret**:
+6. On GitHub, open the repo **titan-reliquary**, then **Settings**, then **Secrets and variables**, then **Actions**, then **New repository secret**:
    - Name: `DRIVE_BRIDGE_URL`. Secret: the Web app URL from step 5. Click **Add secret**.
 7. Back in Apps Script, pick **showSecret** in the function menu and click **Run**. The log shows `DRIVE_BRIDGE_KEY = ...`. Make a second repository secret:
    - Name: `DRIVE_BRIDGE_KEY`. Secret: everything after `DRIVE_BRIDGE_KEY = `. Click **Add secret**.

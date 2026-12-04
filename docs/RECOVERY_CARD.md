@@ -6,13 +6,13 @@ Printed on ____________ (date). Keep it with the coins. If something is lost, st
 ## Where everything lives
 | What | Where | Owned by |
 |---|---|---|
-| The app | https://jpavia10.github.io/titan-reliquary-preview/ | GitHub account **jpavia10** |
-| The code and the master record of every coin | https://github.com/jpavia10/titan-reliquary-preview (folder `collection/`) | GitHub account **jpavia10** |
-| Daily backup of the whole site (about 25 MB) | https://github.com/jpavia10/titan-reliquary-preview/releases/download/site-backup/titan-reliquary-site.zip | GitHub account **jpavia10** |
+| The app | https://jpavia10.github.io/titan-reliquary/ | GitHub account **jpavia10** |
+| The code and the master record of every coin | https://github.com/jpavia10/titan-reliquary (folder `collection/`) | GitHub account **jpavia10** |
+| Daily backup of the whole site (about 25 MB) | https://github.com/jpavia10/titan-reliquary/releases/download/site-backup/titan-reliquary-site.zip | GitHub account **jpavia10** |
 | Original coin photos, album page photos, the AIs' files | Google Drive folder **Titan Reliquary** | Joseph's Google account |
 | Copy of the backup on Drive | Drive `Titan Reliquary/site-backups/` (only after the one-time Apps Script install, fix list #92; until then the newest Drive copy is from 2026-09-28) | Joseph's Google account |
-| The collection as a spreadsheet | https://jpavia10.github.io/titan-reliquary-preview/data/export/coins.csv (also `album_holes.csv`, `lots.csv`, `collection.json` with every source) | rebuilt on every publish |
-| A printable list for insurance | https://jpavia10.github.io/titan-reliquary-preview/data/inventory.html | rebuilt on every publish |
+| The collection as a spreadsheet | https://jpavia10.github.io/titan-reliquary/data/export/coins.csv (also `album_holes.csv`, `lots.csv`, `collection.json` with every source) | rebuilt on every publish |
+| A printable list for insurance | https://jpavia10.github.io/titan-reliquary/data/inventory.html | rebuilt on every publish |
 
 The AIs (Claude, Grok, Muse, Gemini, ChatGPT) are helpers only. Losing any of their accounts loses nothing: everything they make lands in GitHub or Drive.
 

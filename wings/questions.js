@@ -14,7 +14,7 @@
 (function () {
   "use strict";
   if (window.TitanQuestions) return;
-  const KEY = "titan.answers", SENT = "titan.answers.sent", REPO = "jpavia10/titan-reliquary-preview";
+  const KEY = "titan.answers", SENT = "titan.answers.sent", REPO = "jpavia10/titan-reliquary";
   let root = null, lastFocus = null, data = null, loading = null, received = null;
 
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));

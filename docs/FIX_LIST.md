@@ -151,7 +151,7 @@ Parked (owner, 2026-10-10: "Chatgpt is too manual so I dont expect stuff to come
 
 - Test Blind photo test, the main pack (30 coins) #4
 
-Measured: None of its facts checked by another AI yet. Gets work: Its page is https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/QUEUE_chatgpt.md; it takes part only when it can save its files to Drive itself (ChatGPT's Google Drive connector). Joseph never pastes anything for it (owner, 2026-10-23).
+Measured: None of its facts checked by another AI yet. Gets work: Its page is https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/QUEUE_chatgpt.md; it takes part only when it can save its files to Drive itself (ChatGPT's Google Drive connector). Joseph never pastes anything for it (owner, 2026-10-23).
 
 
 ## Your calls (only you can do these; each takes minutes)

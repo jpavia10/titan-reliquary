@@ -26,7 +26,7 @@ def now(): return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%
 
 def get(path, key, params=None):
     url = API + path + ("?" + urllib.parse.urlencode(params) if params else "")
-    req = urllib.request.Request(url, headers={"Numista-API-Key": key, "User-Agent": "titan-reliquary coin values (+github.com/jpavia10/titan-reliquary-preview)"})
+    req = urllib.request.Request(url, headers={"Numista-API-Key": key, "User-Agent": "titan-reliquary coin values (+github.com/jpavia10/titan-reliquary)"})
     with urllib.request.urlopen(req, timeout=30) as r: return json.loads(r.read().decode("utf-8"))
 
 

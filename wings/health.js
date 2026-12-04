@@ -138,7 +138,7 @@
     return out;
   }
   /* ---------- background jobs (fix list #49): the repo's GitHub Actions, read from the public API (no sign-in, 60 requests/hour) ---------- */
-  const REPO = "jpavia10/titan-reliquary-preview";
+  const REPO = "jpavia10/titan-reliquary";
   const JOBS = [
     { name: "prices", label: "Daily gold and silver price", what: "Fetches today's price every evening" },
     { name: "pages build and deployment", label: "Publishing the app", what: "Puts each new version online" },

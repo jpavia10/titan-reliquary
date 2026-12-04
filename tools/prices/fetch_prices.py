@@ -26,7 +26,7 @@ nothing could be written AND a source returned garbage). Everything it did is pr
 import csv, datetime, glob, io, json, math, os, sys, urllib.request, urllib.error
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
-UA = {"User-Agent": "Mozilla/5.0 (titan-reliquary price script; +https://github.com/jpavia10/titan-reliquary-preview)"}
+UA = {"User-Agent": "Mozilla/5.0 (titan-reliquary price script; +https://github.com/jpavia10/titan-reliquary)"}
 RANGES = {"xag_usd": (5.0, 500.0), "xau_usd": (500.0, 20000.0)}
 MAX_MOVE = 0.15
 STOOQ = "https://stooq.com/q/d/l/?s={sym}&i=d"

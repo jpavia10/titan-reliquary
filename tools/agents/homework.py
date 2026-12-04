@@ -33,8 +33,8 @@ sys.path.insert(0, os.path.join(ROOT, "tools", "pipeline"))
 import provenance as PV  # noqa: E402
 import canary as CAN  # noqa: E402
 
-PAGES = "https://jpavia10.github.io/titan-reliquary-preview/"
-RAW = "https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/"
+PAGES = "https://jpavia10.github.io/titan-reliquary/"
+RAW = "https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/"
 MIN_OPEN = 3
 FILL = "FILL"                      # answer-sheet placeholder: a line whose source still starts with it is left out, never an error
 STATES_OPEN = ("now", "next", "later", "always")
@@ -954,7 +954,7 @@ def agent_page(agent, roles, queues, state, pool, metrics, now):
               "checked first, and both photo tests are due again so we know how the new model reads coins (fix list #100).", ""]
     for pk in calibration_due(roles, P_ROOT[0], agent, now, mc.get("changed")):
         L += [f"## Calibration test due: the {pk['id']} photo pack ({pk['photos']} coins)  (fix list {'#19' if pk['id'] == 'locked' else '#4'})", "",
-              f"Open {PAGES.replace('jpavia10.github.io/titan-reliquary-preview/', 'github.com/jpavia10/titan-reliquary-preview/tree/main/')}{pk['dir']} and follow its PROMPT.md "
+              f"Open {PAGES.replace('jpavia10.github.io/titan-reliquary/', 'github.com/jpavia10/titan-reliquary/tree/main/')}{pk['dir']} and follow its PROMPT.md "
               f"(raw: {RAW}{pk['dir']}/PROMPT.md). Answer ONLY from the photos: never search this repository or its data for the coins. "
               f"Save `bakeoff_{agent}_YYYYMMDD-HHMM.json` in Drive `Titan Reliquary/bakeoff (blind photo test)/` (or reply with it in chat). "
               + ("Last taken " + pk["last"] + "; it is retaken every " + str(pk["every_days"]) + " days, so the numbers show whether you are getting better." if pk.get("last")

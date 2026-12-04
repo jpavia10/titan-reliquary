@@ -136,7 +136,7 @@
     const name = fileName();
     const out = new File([shot.file], name, { type: shot.file.type || "image/jpeg" });
     const prompt = `Titan Reliquary, Phase 1 photo read. Photo: ${name}. Read only what you can see: country, year (Western), denomination, mint mark (or none), `
-      + `and write a Phase 1 change file as https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/AI_START_HERE.md says ${pick.isNew ? "(a new coin: NEW-1)" : "(coin " + pick.id + " is already in the master: check it, do not create it)"}. `
+      + `and write a Phase 1 change file as https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/AI_START_HERE.md says ${pick.isNew ? "(a new coin: NEW-1)" : "(coin " + pick.id + " is already in the master: check it, do not create it)"}. `
       + "Upload the photo to Drive STAGING under this exact name first. Say null for anything you are not sure of.";
     if (how !== "save" && navigator.canShare && navigator.canShare({ files: [out] })) {
       try {

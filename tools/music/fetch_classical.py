@@ -23,7 +23,7 @@ every candidate and why it was kept or refused. Nothing is merged without Claude
 import datetime, json, os, re, subprocess, sys, tempfile, time, unicodedata, urllib.parse, urllib.request
 
 API = "https://commons.wikimedia.org/w/api.php"
-UA = "TitanReliquaryMusicIntake/1.0 (https://github.com/jpavia10/titan-reliquary-preview; private collection app; GitHub Actions)"
+UA = "TitanReliquaryMusicIntake/1.0 (https://github.com/jpavia10/titan-reliquary; private collection app; GitHub Actions)"
 OK_LIC = re.compile(r"^\s*(public domain|pd\b|pd-|cc0|cc-zero|cc[ -]by(-sa)?[ -][1-4](\.[05])?)", re.I)
 BAD = re.compile(r"\bmidi\b|\.mid\b|synth|musescore|sibelius|finale\b|8-?bit|chiptune|ringtone|karaoke|lilypond|timidity|fluidsynth|soundfont|"
                  r"virtual piano|computer[- ]generated|rendered|vocaloid|music box|ocarina|whistl|kazoo|ukulele|harmonica|recorder|"

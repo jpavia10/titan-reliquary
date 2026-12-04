@@ -5,7 +5,7 @@ Rule of thumb: the coin record changes only through the pipeline (`tools/pipelin
 append-only (hash chain, `collection/changes.chain`) and refuses anything without a source. Everything below is a way in, how wide it is, and
 what guards it.
 
-## GitHub (repo jpavia10/titan-reliquary-preview, branch main = the live site)
+## GitHub (repo jpavia10/titan-reliquary, branch main = the live site)
 | Who / what | Can do | Guard | Wider than needed? |
 |---|---|---|---|
 | Joseph (account jpavia10) | everything | two-factor (recovery card) | no: the owner |

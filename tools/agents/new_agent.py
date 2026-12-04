@@ -15,7 +15,7 @@ KINDS = ["verify", "read-mint", "story-check", "contradiction", "research", "val
 
 
 def access_task(name, aid):
-    raw = "https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/"
+    raw = "https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/"
     return {"n": 1, "title": "Proof of access (3 quick questions)", "fix": "#97", "state": "now",
             "what": (f"Before any homework, show that you can open the files. Open these three links and quote ONE exact line from each: "
                      f"(1) {raw}docs/agents/QUEUE_{aid}.md (this page), (2) {raw}data/status.json (the line with \"build\"), "

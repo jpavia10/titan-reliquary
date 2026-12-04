@@ -1,6 +1,6 @@
 {
  "schema": "intelligence/1",
- "generated_at": "2026-11-29T23:29:26Z",
+ "generated_at": "2026-12-04T11:03:49Z",
  "build": "tr283",
  "reconciled": {
   "catalogedSpecimens": 356,
@@ -54,10 +54,10 @@
   },
   "silverOz": 62.8265,
   "goldOz": 0.1322,
-  "spotSilverUsd": 43.23,
-  "spotGoldUsd": 3650.0,
-  "silverMeltUsd": 2715.99,
-  "goldMeltUsd": 482.53,
+  "spotSilverUsd": 43.451,
+  "spotGoldUsd": 3645.969971,
+  "silverMeltUsd": 2729.87,
+  "goldMeltUsd": 482.0,
   "albumsNonBullionUsd": 4121.28,
   "basisNote": "Never conflate spot bullion melt, policy album slot estimates, and itemized flip specimens without naming the basis."
  },

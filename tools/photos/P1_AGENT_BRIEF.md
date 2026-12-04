@@ -7,7 +7,7 @@ output must include the ENTIRE coin out to its outside edge, centred, upright, w
 Paths (P = a scratch working folder, e.g. your session scratchpad + /p1; the integrator makes jobs/batchN.json from docs/photos/raw_capture_index.json):
 - Your job list: `P/jobs/batchN.json` (file, drive_id, asset, note, local).
 - Raw photos go in `P/raw/` (files marked `local: true` are already there).
-- Tool: `python3 /home/user/titan-reliquary-preview/tools/photos/crop_coin.py` (detect | check | cut; read its docstring).
+- Tool: `python3 /home/user/titan-reliquary/tools/photos/crop_coin.py` (detect | check | cut; read its docstring).
 - Check sheets: `P/check/`. Final cuts: `P/out/`. Results: append JSON lines to `P/results_batchN.jsonl`.
 - Do NOT touch the git repo, Drive (other than downloading), or other batches' files.
 
@@ -34,7 +34,7 @@ Paths (P = a scratch working folder, e.g. your session scratchpad + /p1; the int
    emblem (for euro coins the national side is the obverse, the common map/value side is the reverse). If the filename has no side
    or is clearly wrong, use what you see and note it.
 6. **Identity**: the file name gives the coin id(s). Confirm against the record: Read
-   `/home/user/titan-reliquary-preview/data/detail/{ISO}.json` (key = coin id; `year`, `denom`, `country`, `year_line` has the mint mark).
+   `/home/user/titan-reliquary/data/detail/{ISO}.json` (key = coin id; `year`, `denom`, `country`, `year_line` has the mint mark).
    If what you can read on the coin (date, denomination, country, mint mark) contradicts the record, still crop it, but set
    `status: "mismatch"` and say what you read. Never guess a date you cannot read; say "unreadable".
 7. **Photos with several coins** (file names listing several ids like `C091_C092_...`, or `_x26`): crop a coin only if you can
