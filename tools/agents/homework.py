@@ -228,12 +228,19 @@ def _author(entry):
     """A certainty entry's 'by' (a display name) -> the contributor id. A sub-source shows as 'Gemini API (3.6 Flash)': that is the source
     'gemini-api' (2026-11-01: without this the API was handed its own mint mark to check)."""
     rev = {v: k for k, v in PV.NAMES.items()}
+    if entry.get("readers"): return entry["readers"][0]["a"]           # 2026-12-05: entries name their readers (and each reader's model)
     by = re.sub(r" \([^)]*\)$", "", entry.get("by") or "")
     return rev.get(by, by.lower())
 
 
 RECHECK_DAYS = 365          # fix list #94: a fact cited more than a year ago goes back to a second reader (pages change, links die)
 RECHECK_PER_MONTH = 12      # a small sample each month, picked by a hash of the item and the month
+# Model rotation (owner, 2026-12-05: "as time goes on also the models within gemini will improve and it can change the answer so ... the recursive
+# learning and fact checking should be on a rotation that resubmit them into the pipeline"): a checked photo fact (year, mint, face value) whose
+# Gemini reading came from another model than the current one (or from a model not recorded) is read again, blind, by the current Gemini API
+# model (roles.json "rotation"), a sample each month. Its answer goes through the pipeline like any file: the same answer refreshes that reader's
+# model on the fact (the Gemini app and API stay one reader), a different one opens a disagreement for a third reader.
+ROTATE_PER_MONTH = 30
 
 
 def pool_verify(ctx, audit_rate):
@@ -243,6 +250,7 @@ def pool_verify(ctx, audit_rate):
     today = datetime.date.fromisoformat((ctx.get("now") or now_utc())[:10]); month = today.isoformat()[:7]
     rev = {v: k for k, v in PV.NAMES.items()}
     others = {}                 # fix list #99: the real values of a shown field, for planting a plausible wrong one
+    rot = ctx.get("rotation") or {}; rot_model = rot.get("model"); rot_for = rot.get("agent", "gemini-api"); rotq = {}
     for sid, s in sorted(ctx["live"].items()):
         cert = (det.get(sid) or {}).get("certainty") or {}
         t = col["types"].get(s["type"]) or {}
@@ -254,6 +262,27 @@ def pool_verify(ctx, audit_rate):
                 # the ledger was never checked (the first 3 ledger facts checked were all wrong), so these go first; a second blind read makes it Checked
                 if fact not in BLIND or not photos_of(ctx, sid): continue
                 e = {"level": "imported", "by": "ledger", "source": "Grok's ledger v254 (imported 2026-09-30, never checked)"}; ledger = True
+            if rot_model and not ledger and fact in BLIND and e.get("level") == "checked":
+                gem = [r for r in e.get("readers") or [] if PV.family(r.get("a")) == "gemini"]
+                if gem and all(r.get("m") != rot_model for r in gem):
+                    rid0 = s["type"] if ent == "type" else sid; fld0 = field
+                    if "{N}" in field:
+                        n0 = next((i for i, x in enumerate(t.get("issues") or []) if PV._issue_key(x) == PV._issue_key(s["issue"])), None)
+                        fld0 = None if n0 is None else field.replace("{N}", str(n0))
+                    val0 = get_path(t if ent == "type" else s, fld0) if fld0 else None
+                    pics0 = photos_of(ctx, sid)
+                    if fld0 and val0 not in (None, "", []) and pics0 and (ent, rid0, fld0) not in open_d:
+                        iid0 = f"rotate:{ent}:{rid0}:{fld0}"
+                        if iid0 not in rotq:
+                            prev = sorted({r.get("m") or "not recorded" for r in gem})
+                            it0 = _item("verify", iid0, ent, rid0, fld0, [sid], f"{fact} of {coin_line(ctx, sid, {fact})} (model rotation: read before by {', '.join(prev)})",
+                                        (0, order.index(fact), iid0), authors=[r["a"] for r in e.get("readers") or [] if PV.family(r.get("a")) != "gemini"] or ["owner"],
+                                        blind=True, inputs=[p["file"] for p in pics0],
+                                        payload={"fact": fact, "author": e.get("by"), "ledger": False, "value": None, "their_source": None, "links": [], "photos": pics0,
+                                                 "audit": True, "lookup_blind": False, "recheck": False, "decoy": None, "ai_guess": False,
+                                                 "rotation": True, "rotation_for": rot_for, "rotation_model": rot_model, "previous_models": prev},
+                                        lines=[(ent, rid0, fld0, val0)])
+                            rotq[iid0] = (_h(f"{iid0}|{month}", "rotate-v1"), iid0, it0)
             recheck = False
             ai_guess = not ledger and e.get("level") == "ai"   # owner, 2026-11-05 ("load up gemini"): an AI's unsourced guess goes to a second reader, who finds its own exact source
             if not ledger and not ai_guess and e.get("level") not in PV.SOURCED:
@@ -261,7 +290,7 @@ def pool_verify(ctx, audit_rate):
                 if e.get("level") != "checked" or not ts or (today - datetime.date.fromisoformat(ts)).days <= RECHECK_DAYS: continue
                 recheck = True
             author = "ledger" if ledger else _author(e)
-            if recheck: author = ",".join(rev.get(n, n.lower()) for n in (e.get("by") or "").split(" + "))
+            if recheck: author = ",".join(r["a"] for r in e.get("readers") or []) or ",".join(rev.get(re.sub(r" \([^)]*\)$", "", n), n.lower()) for n in (e.get("by") or "").split(" + "))
             if author in ("owner", "ledger", "") and not ledger: continue
             if "{N}" in field:
                 n = next((i for i, x in enumerate(t.get("issues") or []) if PV._issue_key(x) == PV._issue_key(s["issue"])), None)
@@ -294,6 +323,8 @@ def pool_verify(ctx, audit_rate):
                 else: old[iid] = (_h(f"{iid}|{month}", "recheck-v1"), iid, it)
             else: out[iid] = it
     for _, iid, it in sorted(old.values(), key=lambda x: (x[0], x[1]))[:RECHECK_PER_MONTH]:
+        out.setdefault(iid, it)
+    for _, iid, it in sorted(rotq.values(), key=lambda x: (x[0], x[1]))[:int(rot.get("per_month", ROTATE_PER_MONTH))]:
         out.setdefault(iid, it)
     return out
 
@@ -484,6 +515,7 @@ def reservations(queues):
 def pools(ctx, roles, queues, metrics=None):
     reserved = reservations(queues)
     rate = lambda a: audit_rate(a, roles, metrics or {})
+    ctx["rotation"] = roles.get("rotation") or {}
     out = {}
     for f in (pool_cite(ctx), pool_catno(ctx), pool_contradiction(ctx), pool_story(ctx, reserved), pool_plain(ctx, reserved), pool_research(ctx),
               pool_value(ctx, ctx.get("now")), pool_read_mint(ctx), pool_arbitrate(ctx), pool_fill(ctx)):
@@ -530,8 +562,8 @@ def measure(ctx):
             key = (fact, ((ctx["col"]["specs"].get(sid) or {}).get("type") if fact not in ("year", "mint", "value", "story") else sid), e.get("source"))
             if key in seen: continue
             seen.add(key)
-            for nm in (e.get("by") or "").split(" + "):
-                row(rev.get(nm, nm.lower()))["confirmed"] += 1
+            names = [r["a"] for r in e.get("readers") or []] or [rev.get(re.sub(r" \([^)]*\)$", "", nm), re.sub(r" \([^)]*\)$", "", nm).lower()) for nm in (e.get("by") or "").split(" + ")]
+            for a in names: row(a)["confirmed"] += 1       # per contributor, whatever model (labels carry the model since 2026-12-05)
     for d in ctx["disagreements"]:
         if d.get("status") == "open":
             for side in ("record", "claim"): row(PV.agent_of(d[side].get("by")))["disagreements_open"] += 1
@@ -600,7 +632,7 @@ def model_watch(ctx, state, now, log=None):
     for e in ctx["col"]["events"]:
         pv = e.get("provenance") if isinstance(e.get("provenance"), dict) else {}
         m = str(pv.get("model") or "").strip().lower()
-        if not m: continue
+        if not m or m.startswith("fill"): continue      # a sheet's placeholder, not a model
         a = PV.agent_of(e.get("by"))
         if a in PV.SUB_SOURCES: continue            # each of its models is a sub-source, measured on its own (measure() "models"): a new one never resets the source
         names.setdefault(a, set()).add(m)
@@ -675,6 +707,8 @@ def answered(ctx, owners=None):
 
 def eligible(agent, item, roles, state, metrics):
     ag = roles["agents"][agent]; k = roles["kinds"][item["kind"]]
+    pl = item.get("payload") or {}
+    if pl.get("rotation"): return agent == pl.get("rotation_for")                    # a model-rotation re-read goes to the current model only (2026-12-05)
     if PV.family(agent) in {PV.family(a) for a in item["authors"]}: return False      # never its own facts, nor its family's (the Gemini app and API)
     if any(c not in ag.get("caps", []) for c in k.get("needs", [])): return False
     if item["blind"] and "vision" not in ag.get("caps", []): return False
@@ -948,6 +982,10 @@ def agent_page(agent, roles, queues, state, pool, metrics, now):
     if first:
         L += ["## Finish first", ""]
         for t in first: L += [f"### {t['title']}  (fix list {t['fix']})", "", t["what"], "", f"**Done when:** {t['done_when']}", ""]
+    if agent in ("gemini", "muse", "grok"):
+        L += ["**Name your model on every line** (owner, 2026-12-05): put the exact model your app used in `provenance.model` (Gemini: the name at the top of "
+              "the chat, e.g. Gemini 3 Pro). Answers are re-checked when models change, so a fact must show which model gave it; a line still saying "
+              "FILL there is recorded as \"model not recorded\".", ""]
     mc = (state.get("models") or {}).get(agent) or {}
     if mc.get("changed") and (datetime.date.fromisoformat(now[:10]) - datetime.date.fromisoformat(mc["changed"])).days <= MODEL_RECHECK_DAYS:
         L += [f"**Your model changed** ({mc.get('from')} → {mc.get('current')}, {mc['changed']}): for {MODEL_RECHECK_DAYS} days every new fact you write is "

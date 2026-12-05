@@ -1,6 +1,6 @@
 {
  "agent": "muse",
- "updated": "2026-12-05T03:39:16Z",
+ "updated": "2026-12-05T04:01:38Z",
  "assignments": [
   {
    "id": "HW-muse-arbitrate-20261202-1",
@@ -940,7 +940,7 @@
      ],
      "payload": {
       "fact": "period",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Mexican Revolution",
       "their_source": "https://en.numista.com/catalogue/pieces32634.html (\"Issuer: Chihuahua (Mexican revolutionary states) · Period: Mexican Revolution (1913-1917",
@@ -971,7 +971,7 @@
      ],
      "payload": {
       "fact": "design",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Obverse: Coat of arms, with legend at top, fineness and date at bottom. Reverse: Quetzal on pillar, with value number at left and unit at bottom of pillar. With legend around.",
       "their_source": "Numista N#5128 https://en.numista.com/catalogue/pieces5128.html, Obverse and Reverse description (item 44: C235)",
@@ -1002,7 +1002,7 @@
      ],
      "payload": {
       "fact": "period",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Kingdom of the Netherlands",
       "their_source": "https://en.numista.com/catalogue/pieces737.html (\"Issuer: Netherlands · Queen: Juliana (1948-1980) · Currency: Gulden (1817-2001)\")",
@@ -1033,7 +1033,7 @@
      ],
      "payload": {
       "fact": "catalog",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1062,7 +1062,7 @@
      ],
      "payload": {
       "fact": "composition",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Bronze",
       "their_source": "https://en.numista.com/5044 (\"Composition Bronze Weight 9.6 g\")",
@@ -1093,7 +1093,7 @@
      ],
      "payload": {
       "fact": "period",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "State of Vietnam",
       "their_source": "https://en.numista.com/catalogue/pieces5904.html (\"Issuer: Vietnam · Period: State of Vietnam (1949-1955) · Emperor: Bảo Đại\")",
@@ -1124,7 +1124,7 @@
      ],
      "payload": {
       "fact": "period",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Eurozone",
       "their_source": "https://en.numista.com/catalogue/pieces152.html (\"Issuer: Netherlands · Queen: Beatrix (1980-2013) · Currency: Euro (1999-date)\")",
@@ -1155,7 +1155,7 @@
      ],
      "payload": {
       "fact": "catalog",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1184,7 +1184,7 @@
      ],
      "payload": {
       "fact": "mintage",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1220,7 +1220,7 @@
      ],
      "payload": {
       "fact": "composition",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Aluminium bronze",
       "their_source": "https://en.numista.com/catalogue/pieces33337.html (\"Composition: Aluminium bronze\")",
@@ -1251,7 +1251,7 @@
      ],
      "payload": {
       "fact": "design",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Obverse: Crowned rampant lion left on a field of 15 small shields all within beaded circle, date below. Reverse: Value within wreath",
       "their_source": "Numista N#1070 https://en.numista.com/catalogue/pieces1070.html, Obverse and Reverse description (item 51: C255)",
@@ -1282,7 +1282,7 @@
      ],
      "payload": {
       "fact": "period",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Kingdom of the Netherlands",
       "their_source": "https://en.numista.com/catalogue/pieces1070.html (\"Issuer: Netherlands · Queen: Wilhelmina (1890-1948) · KONINGRIJK DER NEDERLANDEN\")",
@@ -1315,7 +1315,7 @@
      ],
      "payload": {
       "fact": "composition",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "CuNi 75/25",
       "their_source": "Numista N#173 Switzerland 10 Rappen KM#27 (https://en.numista.com/173, read 2026-11-21): Composition = Copper-nickel (75% copper, 25% nickel",
@@ -1347,7 +1347,7 @@
      ],
      "payload": {
       "fact": "mintage",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1385,7 +1385,7 @@
      ],
      "payload": {
       "fact": "mintage",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1421,7 +1421,7 @@
      ],
      "payload": {
       "fact": "design",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Obverse: Full-length figure of Helvetia, standing, facing left, wearing toga, holding spear in right hand, and supporting shield with coat of arms of Switzerland with left hand. 22 stars around, representing the 22 cantons of the Swiss confederation. In 1983, a 23rd star was added for the Canton of Jura, which was founded in 1979. Reverse: Wreath formed of oak and alpine rose branches tied with a ribbon below.",
       "their_source": "Numista N#185 https://en.numista.com/catalogue/pieces185.html, Obverse and Reverse description (item 14: C094)",
@@ -1452,7 +1452,7 @@
      ],
      "payload": {
       "fact": "period",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Vatican City",
       "their_source": "https://en.numista.com/catalogue/pieces3935.html (\"Issuer: Vatican City · Pope: Pius XII (1939-1958) · CITTA' DEL VATICANO\")",
@@ -1483,7 +1483,7 @@
      ],
      "payload": {
       "fact": "catalog",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1512,7 +1512,7 @@
      ],
      "payload": {
       "fact": "mintage",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1548,7 +1548,7 @@
      ],
      "payload": {
       "fact": "composition",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "copper-nickel (75% copper, 25% nickel)",
       "their_source": "https://en.numista.com/catalogue/pieces2121.html (\"Composition: Copper-nickel (75% Copper, 25% Nickel) | Weight: 4.8 g\")",
@@ -1579,7 +1579,7 @@
      ],
      "payload": {
       "fact": "period",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Heisei era",
       "their_source": "https://en.numista.com/catalogue/pieces2121.html (\"Emperor: Heisei (1989-2019) | Years: 1-31 (1989-2019) | Dating: Japan - Heisei era\")",
@@ -1611,7 +1611,7 @@
      ],
      "payload": {
       "fact": "design",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Obverse: The arms of the Soviet Union (15 ribbons on the wreath, 7 + 1 + 7). Reverse: Value and date within wheat sprigs.",
       "their_source": "Numista N#767 https://en.numista.com/catalogue/pieces767.html, Obverse and Reverse description (items 6-7: C042, C044)",
@@ -1642,7 +1642,7 @@
      ],
      "payload": {
       "fact": "design",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Obverse: Head of Queen Elizabeth II wearing a tiara facing right. Reverse: Bermuda lily, date above, denomination below.",
       "their_source": "Numista N#3214 https://en.numista.com/catalogue/pieces3214.html, Obverse and Reverse sections (KM# 109)",
@@ -1673,7 +1673,7 @@
      ],
      "payload": {
       "fact": "design",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Obverse: The arms of the Soviet Union. Reverse: The value above the date flanked by wheat sprigs",
       "their_source": "Numista N#4042 https://en.numista.com/catalogue/pieces4042.html, Obverse and Reverse sections (Y# 93)",
@@ -1704,7 +1704,7 @@
      ],
      "payload": {
       "fact": "design",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Obverse: The phrase \"Estados Unidos Mexicanos\" on the top of the coin around the rim above an older version of the Mexican coat of arms (A Mexican golden eagle standing on a prickly pear cactus devouring a rattlesnake). At the base of the cactus, there is a holm oak (Encina) branch on one side and a laurel branch on the other. Reverse: The year at the top and the denomination over the cent symbol in the center surrounded by a wreath and the mintmark below",
       "their_source": "Numista N#5133 https://en.numista.com/catalogue/pieces5133.html, Obverse and Reverse sections (KM# 415)",
@@ -1735,7 +1735,7 @@
      ],
      "payload": {
       "fact": "catalog",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1764,7 +1764,7 @@
      ],
      "payload": {
       "fact": "mintage",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1800,7 +1800,7 @@
      ],
      "payload": {
       "fact": "composition",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Bronze",
       "their_source": "https://en.numista.com/catalogue/pieces870.html (\"Composition: Bronze\")",
@@ -1831,7 +1831,7 @@
      ],
      "payload": {
       "fact": "period",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Kingdom of Saudi Arabia",
       "their_source": "https://en.numista.com/catalogue/pieces2940.html (\"Issuer: Saudi Arabia · King: Saud (1953-1964) · المملكة العربية السعودية (Kingdom of Saud",
@@ -1862,7 +1862,7 @@
      ],
      "payload": {
       "fact": "catalog",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1891,7 +1891,7 @@
      ],
      "payload": {
       "fact": "mintage",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1929,7 +1929,7 @@
      ],
      "payload": {
       "fact": "composition",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Bimetallic: aluminium bronze centre in stainless steel ring",
       "their_source": "https://en.numista.com/catalogue/pieces586.html (\"Composition: Bimetallic: aluminium bronze centre in stainless steel ring\")",
@@ -1961,7 +1961,7 @@
      ],
      "payload": {
       "fact": "period",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Cayman Islands (British Overseas Territory)",
       "their_source": "https://en.numista.com/catalogue/pieces2698.html (\"Issuer: Cayman Islands (British Overseas Territories) · Queen: Elizabeth II (1952-2022)\")",
@@ -1992,7 +1992,7 @@
      ],
      "payload": {
       "fact": "catalog",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -2021,7 +2021,7 @@
      ],
      "payload": {
       "fact": "composition",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Copper-nickel (75% Copper, 25% Nickel)",
       "their_source": "https://en.numista.com/5524 (\"Composition Copper-nickel (75% Copper, 25% Nickel)\")",
@@ -2052,7 +2052,7 @@
      ],
      "payload": {
       "fact": "design",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Obverse: Coat of arms of Jamaica. Reverse: Bust of Marcus Garvey facing front-right.",
       "their_source": "Numista N#7457 https://en.numista.com/catalogue/pieces7457.html, Obverse and Reverse description (item 10: C069)",
@@ -2084,7 +2084,7 @@
      ],
      "payload": {
       "fact": "design",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Obverse: The Mexican coat of arms with the bigger emblem at the top, supported at the bottom by a wreath and an eagle facing left. Reverse: The value is at the top with the radiant Liberty cap in between, and the mintmark underneath. The pyramid in the center motive of the landscape along with volcanoes and flora is under the sun which divides the denomination and is above the mintmark. The location of the pyramid, Teotihuacán, is written at the pyramid's base. The volcanoes Ixtaccihuatl and Popocatepetl are in the background.",
       "their_source": "Numista N#959 https://en.numista.com/catalogue/pieces959.html, Obverse and Reverse description (items 47, 52: C244, C257)",
@@ -2115,7 +2115,7 @@
      ],
      "payload": {
       "fact": "period",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Independent Jamaica",
       "their_source": "https://en.numista.com/catalogue/pieces7457.html (\"Issuer: Jamaica · Period: Commonwealth realm (1962-date)\")",
@@ -2146,7 +2146,7 @@
      ],
      "payload": {
       "fact": "design",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Obverse: Coat of arms of Jamaica. Reverse: Bust of Paul Bogle facing forward.",
       "their_source": "Numista N#2617 https://en.numista.com/catalogue/pieces2617.html, Obverse and Reverse description (item 50: C253)",
@@ -2177,7 +2177,7 @@
      ],
      "payload": {
       "fact": "period",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Hong Kong SAR",
       "their_source": "https://en.numista.com/catalogue/pieces2118.html (\"Issuer: Hong Kong (China) · Period: Special Administrative Region (1997-date)\")",
@@ -2208,7 +2208,7 @@
      ],
      "payload": {
       "fact": "period",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Independent Jamaica",
       "their_source": "https://en.numista.com/catalogue/pieces2617.html (\"Issuer: Jamaica · Period: Commonwealth realm (1962-date)\")",
@@ -2239,7 +2239,7 @@
      ],
      "payload": {
       "fact": "design",
-      "author": "Gemini",
+      "author": "Gemini (Task Mode)",
       "ledger": false,
       "value": "obverse coat of arms of the Bahamas · COMMONWEALTH OF THE BAHAMAS · FORWARD, UPWARD, ONWARD TOGETHER · reverse pineapple above garland · FIVE CENTS",
       "their_source": "uCoin.net, 5 cents 1974-2006 - Elizabeth II, Bahamas (KM# 60), Reverse Creators: Arnold Machin",
@@ -2268,7 +2268,7 @@
      ],
      "payload": {
       "fact": "catalog",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -2297,7 +2297,7 @@
      ],
      "payload": {
       "fact": "composition",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Bronze (95% Copper, 5% Zinc)",
       "their_source": "https://en.numista.com/3933 (\"Composition Bronze (95% Copper, 5% Zinc)\")",
@@ -2328,7 +2328,7 @@
      ],
      "payload": {
       "fact": "period",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "British pre-decimal",
       "their_source": "https://en.numista.com/catalogue/pieces4004.html (\"Issuer: United Kingdom · King: George V (1910-1936) · Currency: Pound sterling (1158-1970",
@@ -2360,7 +2360,7 @@
      ],
      "payload": {
       "fact": "period",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Cayman Islands (British Overseas Territory)",
       "their_source": "https://en.numista.com/catalogue/pieces10222.html (\"Issuer: Cayman Islands (British Overseas Territories) · Queen: Elizabeth II (1952-2022)\"",
@@ -2391,7 +2391,7 @@
      ],
      "payload": {
       "fact": "catalog",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -2420,7 +2420,7 @@
      ],
      "payload": {
       "fact": "catalog",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -2449,7 +2449,7 @@
      ],
      "payload": {
       "fact": "mintage",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -2485,7 +2485,7 @@
      ],
      "payload": {
       "fact": "mintage",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -2521,7 +2521,7 @@
      ],
      "payload": {
       "fact": "mintage",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -2559,7 +2559,7 @@
      ],
      "payload": {
       "fact": "composition",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "nickel",
       "their_source": "https://en.numista.com/catalogue/pieces7.html (\"Features: Composition Nickel\")",
@@ -2590,7 +2590,7 @@
      ],
      "payload": {
       "fact": "composition",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Bimetallic: aluminium bronze centre in stainless steel ring",
       "their_source": "https://en.numista.com/catalogue/pieces589.html (\"Composition: Bimetallic: aluminium bronze centre in stainless steel ring\")",
@@ -2621,7 +2621,7 @@
      ],
      "payload": {
       "fact": "period",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "British decimal",
       "their_source": "https://en.numista.com/catalogue/pieces865.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
@@ -2652,7 +2652,7 @@
      ],
      "payload": {
       "fact": "catalog",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -2681,7 +2681,7 @@
      ],
      "payload": {
       "fact": "catalog",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -2710,7 +2710,7 @@
      ],
      "payload": {
       "fact": "mintage",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -2746,7 +2746,7 @@
      ],
      "payload": {
       "fact": "composition",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "copper-nickel (75% Cu, 25% Ni)",
       "their_source": "https://en.numista.com/catalogue/pieces882.html (\"Features: Composition Copper-nickel (75% Cu, 25% Ni)\")",
@@ -2777,7 +2777,7 @@
      ],
      "payload": {
       "fact": "composition",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Copper-nickel",
       "their_source": "https://en.numista.com/catalogue/pieces4077.html (\"Composition: Copper-nickel\")",
@@ -2808,7 +2808,7 @@
      ],
      "payload": {
       "fact": "design",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "obverse bust of Elizabeth II right · ELIZABETH II AUSTRALIA · reverse platypus swimming left · 20 · Stuart Devlin / Arnold Machin",
       "their_source": "https://en.numista.com/catalogue/pieces1003.html (\"Obverse: Second portrait of Queen Elizabeth II right, ELIZABETH II AUSTRALIA (Arnold Mach",
@@ -2839,7 +2839,7 @@
      ],
      "payload": {
       "fact": "catalog",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -2868,7 +2868,7 @@
      ],
      "payload": {
       "fact": "mintage",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -2904,7 +2904,7 @@
      ],
      "payload": {
       "fact": "mintage",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -2942,7 +2942,7 @@
      ],
      "payload": {
       "fact": "composition",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "nickel brass (79% copper, 20% zinc, 1% nickel)",
       "their_source": "https://en.numista.com/catalogue/pieces3159.html (\"Features: Composition Nickel brass (79% Copper, 20% Zinc, 1% Nickel)\")",
@@ -2973,7 +2973,7 @@
      ],
      "payload": {
       "fact": "design",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Obverse: Rose of Sharon (Hibiscus syriacus), South Korea national flower. Reverse: Denomination",
       "their_source": "Numista N#5993 https://en.numista.com/catalogue/pieces5993.html, Obverse and Reverse description (item 49: C247)",
@@ -3004,7 +3004,7 @@
      ],
      "payload": {
       "fact": "catalog",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -3033,7 +3033,7 @@
      ],
      "payload": {
       "fact": "mintage",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -3069,7 +3069,7 @@
      ],
      "payload": {
       "fact": "composition",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Copper-nickel",
       "their_source": "https://en.numista.com/catalogue/pieces1457.html (\"Composition: Copper-nickel\")",
@@ -3101,7 +3101,7 @@
      ],
      "payload": {
       "fact": "period",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "British decimal",
       "their_source": "https://en.numista.com/catalogue/pieces2236.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (deci",
@@ -3132,7 +3132,7 @@
      ],
      "payload": {
       "fact": "period",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": "Cayman Islands (British Overseas Territory)",
       "their_source": "https://en.numista.com/catalogue/pieces7364.html (\"Issuer: Cayman Islands (British Overseas Territories) · Queen: Elizabeth II (1952-2022)\")",
@@ -3163,7 +3163,7 @@
      ],
      "payload": {
       "fact": "mintage",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -3201,7 +3201,7 @@
      ],
      "payload": {
       "fact": "mintage",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -3239,7 +3239,7 @@
      ],
      "payload": {
       "fact": "year",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -3286,7 +3286,7 @@
      ],
      "payload": {
       "fact": "denomination",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -3333,7 +3333,7 @@
      ],
      "payload": {
       "fact": "catalog",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -3362,7 +3362,7 @@
      ],
      "payload": {
       "fact": "catalog",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -3391,7 +3391,7 @@
      ],
      "payload": {
       "fact": "mintage",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -3427,7 +3427,7 @@
      ],
      "payload": {
       "fact": "mintage",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -3463,7 +3463,7 @@
      ],
      "payload": {
       "fact": "mintage",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -3499,7 +3499,7 @@
      ],
      "payload": {
       "fact": "mintage",
-      "author": "Gemini",
+      "author": "Gemini (model not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,

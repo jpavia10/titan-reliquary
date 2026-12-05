@@ -19,7 +19,7 @@
   "photos": 326,
   "valuations": 746,
   "spot_days": 86,
-  "changes": 11173,
+  "changes": 11174,
   "lots_by_kind": {
    "bullion": 21,
    "housing": 4,
@@ -45,7 +45,7 @@
    "total": 0.1322
   }
  },
- "content_hash": "c71a79d3bb0fc26c8e163e14c2232d4ef01e88ca4513b29f25a0d4b799b1dc56",
+ "content_hash": "7187c2bae8ff760fa5d76a4b8c6f3c0cc297e7e3b0e7ead53c36444aeacfa593",
  "files": [
   {
    "path": "CURATION_OPEN.md",
@@ -79,13 +79,13 @@
   },
   {
    "path": "changes.chain",
-   "sha256": "0d314b4e7dfe20cabd1114fe19ad38a112f4b20eda39d49354cef0fd7e1dd41b",
-   "bytes": 441142
+   "sha256": "01fb4ed9838969bd6b9d2b2fd836d12d0bd151f164fedbfe12e69ba741d1513e",
+   "bytes": 441182
   },
   {
    "path": "changes.jsonl",
-   "sha256": "89b46652b8d3fa694b7bfc027359b496a0380c63a96dabf3eb11508520d9e354",
-   "bytes": 8311094
+   "sha256": "fc748c3c50352e5251b33f8b233b54d62855215088edc1ea31387e565148e46a",
+   "bytes": 8311708
   },
   {
    "path": "disagreements.jsonl",
@@ -339,8 +339,8 @@
   },
   {
    "path": "specimens/JP.json",
-   "sha256": "cb217b8231b1bc3d6c6b5550cf23e17b7481d2ef87e6a6415eefa438a46c008f",
-   "bytes": 15865
+   "sha256": "6b05349c8e65fcefcd9374801d2c1a7d1bd2868a2fd222e72d1ba2c4f8abddcf",
+   "bytes": 15886
   },
   {
    "path": "specimens/KR.json",

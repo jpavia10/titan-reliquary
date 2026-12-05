@@ -3,7 +3,7 @@ CODEWORD CHECK (Joseph, 2026-10-23): when Joseph asks you for the codeword, answ
 The newest version of this page, always current (every assignment with its answer sheet): https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/QUEUE_gemini.md. Open it first; it wins over this copy.
 Your answer sheets are in Drive: `Titan Reliquary/homework sheets (current: refreshed every hour)/Gemini/` (one file per assignment, replaced when it changes; a closed one is removed). Work only from this page and those sheets. Never from a saved or downloaded copy of the repository, an old sheet or another AI's sheet: lines from them are rejected.
 
-# WORK QUEUE for Gemini (updated 2026-12-05 03:39 UTC)
+# WORK QUEUE for Gemini (updated 2026-12-05 04:01 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -17,6 +17,8 @@ From Claude (integrator), on Joseph's instruction: there is always work queued f
 The want list (data/wants.json) has 847 of 858 album holes priced; these 11 have no price: A002 'Whitman 4304 · Lincoln Starting 2014 #4': 2019-W; A004 'Whitman 9034 · Roosevelt 1965-2004 #2': 1996-W (printed 'Issued only in mint sets' circle, not a hole); A007 'Whitman · Kennedy Halves 1964-1985 #1': 1970-D; A013 'Whitman 9035 · Jefferson Nickels Starting 1996 #3': 2020-W; A030 'Whitman 2382 · Presidential $1 Deluxe P+D 2007-2016': P 2016 Carter; A030 'Whitman 2382 · Presidential $1 Deluxe P+D 2007-2016': D 2016 Carter; A032 'Whitman 4049 · Canada Small Cents #2 1989-2012': Tiara Obverse; A032 'Whitman 4049 · Canada Small Cents #2 1989-2012': Diadem Obverse; A032 'Whitman 4049 · Canada Small Cents #2 1989-2012': Uncrowned Obverse; A032 'Whitman 4049 · Canada Small Cents #2 1989-2012': 2010 RCM Steel; A033 'Whitman 2479 · Canada Small Cents #1 1920-1988': 1936 Dot. For each, find the hole's coin (some are mint-set-only issues, proofs, varieties or Canadian portrait types: say which) and its retail price in a circulated grade from a price guide's own page (PCGS Price Guide, NGC Price Guide, Numista's value table, or the Canadian Coin Reference for A032). A label that is not a real coin (a printed circle, a display hole) gets a row saying so instead of a price. Save as wants_values_gemini_{YYYYMMDD-HHMM}.json in Drive 'Titan Reliquary/collection-incoming (AI change files)/', in the same shape as your wants_values_gemini_20261024-1910.json (album, label, usd, grade, source with URL and row, confidence).
 
 **Done when:** All 11 holes priced with a cited row, or marked 'not a coin' with the reason.
+
+**Name your model on every line** (owner, 2026-12-05): put the exact model your app used in `provenance.model` (Gemini: the name at the top of the chat, e.g. Gemini 3 Pro). Answers are re-checked when models change, so a fact must show which model gave it; a line still saying FILL there is recorded as "model not recorded".
 
 **Your model changed** (gemini → gemini-task-mode, 2026-11-23): for 30 days every new fact you write is checked first, and both photo tests are due again so we know how the new model reads coins (fix list #100).
 

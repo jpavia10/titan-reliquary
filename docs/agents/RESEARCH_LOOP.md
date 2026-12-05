@@ -162,3 +162,20 @@ Every new AI comes in the same way; `python3 tools/agents/new_agent.py ID "Name"
    3.5 Flash Lite and Gemma 4 misread real years, face values and mint marks and take no photo work (`NO_PHOTO`); 3.8 Flash stalls.
    Text-only sheets (plain stories) go to 3.5 Flash Lite (owner, 2026-11-01: "Flash lite should probably be used for text only stuff";
    `TEXT_MODEL`, `model_for()`), photo sheets to 3.6 Flash; `--model` overrides both. The 2.5 models are retired for new keys (404).
+
+## 10. Models: named on every fact, re-read on a rotation (owner, 2026-12-05)
+Owner: "Moving forward for gemini at the least include which model the facts etc are checked ... as time goes on also the models within
+gemini will improve and it can change the answer so as this occurs the recursive learning and fact checking should be on a rotation that
+resubmit them into the pipeline as appropriate."
+- **Named:** every fact's certainty entry lists its readers with their models (`readers: [{a, m, ts}]`), and its label shows them:
+  "Gemini API (3.6 Flash) + Grok + Muse (Spark)". The model comes from the sub-source (`model:gemini-api:<model>`) or the file's
+  `provenance.model`; a Gemini read without one shows "Gemini (model not recorded)" (`tools/pipeline/provenance.py` `reader_label`).
+  Gemini's, Muse's and Grok's pages ask for the exact model on every line; Gemini's sheets pre-fill `provenance.model` with FILL, and a
+  line left at FILL is recorded as "not recorded".
+- **Rotated:** each month up to `rotation.per_month` checked photo facts (year, mint, face value) whose Gemini reading came from another
+  model than `rotation.model` (or from an unrecorded one) go to `rotation.agent` (the Gemini API) for a blind re-read by that model
+  (`tools/agents/homework.py` `pool_verify`, items `rotate:*`; `docs/agents/roles.json` `rotation`). The answer goes through the
+  pipeline: the same answer records the newer model on the fact (the Gemini app and API stay one reader, so it never counts as a second
+  one), a different answer opens a disagreement for a third reader. When a better free model passes the blind photo test (9.6), set
+  `rotation.model` to it and the rotation starts over. Free-tier quota for photo reads is small (about 20 a day across the two free keys),
+  so `tools/gemini/run_homework.py` resumes the next day where it stopped.

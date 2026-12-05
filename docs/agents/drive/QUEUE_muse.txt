@@ -3,7 +3,7 @@ MODEST LOAD (Joseph, 2026-11-23: Gemini does most of the work now). Your open wo
 The newest version of this page, always current (every assignment with its answer sheet): https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/QUEUE_muse.md. Open it first; it wins over this copy.
 Your answer sheets are in Drive: `Titan Reliquary/homework sheets (current: refreshed every hour)/Muse/` (one file per assignment, replaced when it changes; a closed one is removed). Work only from this page and those sheets. Never from a saved or downloaded copy of the repository, an old sheet or another AI's sheet: lines from them are rejected.
 
-# WORK QUEUE for Muse (updated 2026-12-05 03:39 UTC)
+# WORK QUEUE for Muse (updated 2026-12-05 04:01 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -23,6 +23,8 @@ MODEST LOAD (2026-11-23): do the first 25 items in file order only; leave the re
 Grok's two spot-checks, folded into one small one (Grok is being phased out). Open Gemini's change files in Drive 'Titan Reliquary/collection-incoming (AI change files)/' whose lines carry run_id GT-AIFACTS (pick 10 lines at random) and GT-SECOND (pick 10 at random). For each, open the source the line names and say agree, or what the page actually says. Never send new facts here: only agree/differ lines. Save as changes_muse_{YYYYMMDD-HHMM}.jsonl in the same folder, provenance on every line with run_id 'GT-SPOT-GEMINI'; same line form as your other change files (AI_START_HERE): entity, id and field of Gemini's line, new = the value the page shows, source = the page and the row you read.
 
 **Done when:** 20 lines, each agree or differ with the page's own value.
+
+**Name your model on every line** (owner, 2026-12-05): put the exact model your app used in `provenance.model` (Gemini: the name at the top of the chat, e.g. Gemini 3 Pro). Answers are re-checked when models change, so a fact must show which model gave it; a line still saying FILL there is recorded as "model not recorded".
 
 ## Homework (generated from the data)
 

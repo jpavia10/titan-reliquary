@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:39:16Z",
+ "updated": "2026-12-05T04:01:38Z",
  "pools": {
   "cite": 26,
   "story-check": 13,
@@ -8,17 +8,17 @@
   "read-mint": 4,
   "arbitrate": 46,
   "fill": 41,
-  "verify": 325
+  "verify": 354
  },
  "agents": {
   "claude": {
-   "confirmed": 406,
+   "confirmed": 407,
    "wrong": 3,
    "checks_done": 220,
    "disagreements_open": 0,
    "canaries_caught": 0,
    "canaries_missed": 0,
-   "checked_n": 409,
+   "checked_n": 410,
    "error_rate": 0.007,
    "error_ci95": [
     0.002,
@@ -69,9 +69,9 @@
    ]
   },
   "gemini-api": {
-   "confirmed": 3,
+   "confirmed": 4,
    "wrong": 8,
-   "checks_done": 6,
+   "checks_done": 7,
    "disagreements_open": 1,
    "canaries_caught": 0,
    "canaries_missed": 0,
@@ -79,7 +79,7 @@
     "gemini-3.6-flash": {
      "confirmed": 0,
      "wrong": 8,
-     "checks_done": 3,
+     "checks_done": 4,
      "checked_n": 8,
      "error_rate": 1.0,
      "error_ci95": [
@@ -88,11 +88,11 @@
      ]
     }
    },
-   "checked_n": 11,
-   "error_rate": 0.727,
+   "checked_n": 12,
+   "error_rate": 0.667,
    "error_ci95": [
-    0.434,
-    0.903
+    0.391,
+    0.862
    ]
   },
   "ledger": {
@@ -221,6 +221,8 @@
   "verify:specimen:C060:issue.year",
   "verify:specimen:C070:issue.year",
   "verify:specimen:C071:issue.mint_marks",
+  "verify:specimen:C078:issue.mint_marks",
+  "verify:specimen:C079:issue.mint_marks",
   "verify:specimen:C080:issue.mint_marks",
   "verify:specimen:C090:issue.mint_marks",
   "verify:specimen:C100:issue.mint_marks",
@@ -252,14 +254,17 @@
   "verify:specimen:C237:issue.mint_marks",
   "verify:specimen:C240:issue.mint_marks",
   "verify:specimen:C242:issue.mint_marks",
+  "verify:specimen:C246:issue.year",
   "verify:specimen:C249:issue.year",
   "verify:specimen:C252:issue.year",
   "verify:specimen:C258:issue.year",
   "verify:specimen:C259:issue.mint_marks",
   "verify:specimen:C263:issue.mint_marks",
+  "verify:specimen:C273:issue.mint_marks",
   "verify:specimen:C293:issue.year",
   "verify:specimen:C301:issue.year",
   "verify:specimen:C303:issue.year",
+  "verify:specimen:C351:issue.year",
   "verify:specimen:T006:issue.year",
   "verify:type:AU.KM.37:design.text",
   "verify:type:AU.X.1-cent:denomination.value",
@@ -283,12 +288,15 @@
   "verify:type:DE.KM.105:denomination.value",
   "verify:type:DE.KM.106a:denomination.value",
   "verify:type:DE.KM.107:denomination.value",
+  "verify:type:DE.KM.108:denomination.value",
   "verify:type:DE.KM.109.1:denomination.value",
   "verify:type:DE.KM.109.2:denomination.value",
   "verify:type:DE.KM.140.1:denomination.value",
+  "verify:type:DE.KM.207:denomination.value",
   "verify:type:DE.KM.208:denomination.value",
   "verify:type:DE.KM.209:denomination.value",
   "verify:type:DE.KM.210:denomination.value",
+  "verify:type:DE.KM.211:denomination.value",
   "verify:type:DE.KM.211:design.text",
   "verify:type:DE.KM.212:denomination.value",
   "verify:type:DE.KM.212:design.text",
@@ -296,6 +304,7 @@
   "verify:type:DE.KM.213:design.text",
   "verify:type:DE.KM.214:denomination.value",
   "verify:type:DE.KM.214:design.text",
+  "verify:type:DE.KM.255:denomination.value",
   "verify:type:DE.KM.255:design.text",
   "verify:type:ES.KM.1042:denomination.value",
   "verify:type:ES.KM.1144:denomination.value",
@@ -311,6 +320,7 @@
   "verify:type:GB.KM.1107:denomination.value",
   "verify:type:GB.KM.1109:denomination.value",
   "verify:type:GB.KM.1109d:denomination.value",
+  "verify:type:GB.KM.1110d:denomination.value",
   "verify:type:GB.KM.1334:denomination.value",
   "verify:type:GB.KM.912:denomination.value",
   "verify:type:GB.KM.914:denomination.value",
@@ -319,6 +329,7 @@
   "verify:type:GB.KM.936:denomination.value",
   "verify:type:GB.KM.937b:denomination.value",
   "verify:type:GB.KM.986:denomination.value",
+  "verify:type:GB.KM.988:denomination.value",
   "verify:type:GB.KM.989:denomination.value",
   "verify:type:GB.X.20-pence:denomination.value",
   "verify:type:HN.X.50-centavos:design.text",
@@ -326,8 +337,10 @@
   "verify:type:IE.X.10-pence:denomination.value",
   "verify:type:IT.KM.211:denomination.value",
   "verify:type:IT.KM.213:denomination.value",
+  "verify:type:IT.KM.214:denomination.value",
   "verify:type:IT.KM.215:denomination.value",
   "verify:type:IT.KM.216:denomination.value",
+  "verify:type:JM.X.10-cents:denomination.value",
   "verify:type:KY.KM.132:denomination.value",
   "verify:type:KY.KM.87:denomination.value",
   "verify:type:KY.KM.88a:denomination.value",
@@ -341,10 +354,13 @@
   "verify:type:MX.X.10-centavos:denomination.value",
   "verify:type:NG.KM.10.1:design.text",
   "verify:type:NL.KM.236:denomination.value",
+  "verify:type:NL.KM.239:denomination.value",
   "verify:type:NL.KM.241:denomination.value",
   "verify:type:NL.KM.346:denomination.value",
   "verify:type:PH.X.1-piso:design.text",
+  "verify:type:PT.KM.744:denomination.value",
   "verify:type:PT.X.20-centavos:denomination.value",
+  "verify:type:SE.KM.826a:denomination.value",
   "verify:type:SE.X.1-krona:denomination.value",
   "verify:type:SK.KM.96:denomination.value",
   "verify:type:SK.X.5-euro-cent:denomination.value",
@@ -352,6 +368,7 @@
   "verify:type:SU.Y.126a:issues.0.mintage",
   "verify:type:SU.Y.126a:issues.1.mintage",
   "verify:type:TH.KM.183:design.text",
+  "verify:type:TT.KM.31:denomination.value",
   "verify:type:TW.KM.551:catalogs",
   "verify:type:US.KM.195:denomination.value",
   "verify:type:VN.KM.71:denomination.value",
@@ -359,7 +376,7 @@
   "verify:type:YU.X.50-para:design.text"
  ],
  "open_assignments": {
-  "grok": 0,
+  "grok": 8,
   "muse": 3,
   "gemini": 3,
   "chatgpt": 0,

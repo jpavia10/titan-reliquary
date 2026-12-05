@@ -113,6 +113,32 @@ def friendly(by):
     if sub != a: return f"{NAMES.get(a, a)} ({model_label(sub)})"
     return NAMES.get(a) or (by.split(":")[-1].capitalize() or "Unknown")
 
+def model_of(ev):
+    """The model behind one event (owner, 2026-12-05: "at the least include which model the facts etc are checked"): the sub-source's model
+    ('model:gemini-api:gemini-3.6-flash' -> 'gemini-3.6-flash'), else the file's provenance.model, else None (not recorded)."""
+    sub = sub_of(ev.get("by"))
+    if ":" in sub: return sub.split(":", 1)[1]
+    pv = ev.get("provenance") if isinstance(ev.get("provenance"), dict) else {}
+    m = _s(pv.get("model")).strip()
+    if m.upper().startswith("FILL") or m.lower() in ("gemini", "muse", "grok", "chatgpt"): return None   # the sheet's placeholder or just the AI's name
+    return m or None
+
+def show_model(m):
+    """A model id reads like the API's ('gemini-3.6-flash' -> '3.6 Flash'); a name an app wrote ('Gemini 3 Pro') stays as written."""
+    return model_label(m) if re.fullmatch(r"[a-z0-9.:_-]+", m) else m
+
+def reader_label(ev):
+    """Who read a fact, with the model when it is known (2026-12-05): 'Gemini API (3.6 Flash)', 'Gemini (Gemini 3 Pro)', 'Grok (grok-4)'.
+    A Gemini read with no model on file says so: models change the answers, so a fact must show which one read it."""
+    base = friendly(ev.get("by")); by = _s(ev.get("by")); a = agent_of(by)
+    if base.endswith(")") or by.startswith(("owner", "person:", "script:")): return base
+    m = model_of(ev)
+    if m:
+        d = show_model(m); low = d.lower(); name = base.lower()
+        if low.startswith(name): d = d[len(base):].strip(" -:")          # 'Muse Spark' under Muse -> 'Spark', 'Gemini 3 Pro' under Gemini -> '3 Pro'
+        if d: return f"{base} ({d})"
+    return f"{base} (model not recorded)" if family(a) == "gemini" else base
+
 def classify(ev):
     """One event -> its certainty level. Owner first, then the evidence its source cites."""
     by, src = _s(ev.get("by")), _s(ev.get("source"))
@@ -134,7 +160,8 @@ def _match(field, prefixes):
 def _entry(ev, fact=None):
     level = level_for(ev, fact) if fact else classify(ev)
     if level == "imported": return None
-    return {"level": level, "by": friendly(ev.get("by")), "ts": _s(ev.get("ts"))[:10], "source": TAIL_RE.sub("", _s(ev.get("source")))[:SRC_MAX]}
+    return {"level": level, "by": reader_label(ev), "ts": _s(ev.get("ts"))[:10], "source": TAIL_RE.sub("", _s(ev.get("source")))[:SRC_MAX],
+            "readers": [{"a": agent_of(ev.get("by")), "m": model_of(ev), "ts": _s(ev.get("ts"))[:10]}]}
 
 # ---------------------------------------------------------------------------------------------- what an event claims about a fact
 _MISSING = object()
@@ -290,7 +317,9 @@ def certainty(sid, type_id, ix, facts, questions=(), tokens=None, legacy=False, 
                 who = sorted({agent_of(c[2].get("by")) for c in srcd}); fams = {family(a) for a in who}     # the Gemini app and API are one reader (FAMILY)
                 if ent["level"] in SOURCED and len(fams) >= 2:
                     last = max(srcd, key=lambda c: (c[0], c[1]))[2]
-                    ent.update({"level": "checked", "by": " + ".join(NAMES.get(a, a.capitalize()) for a in who), "n": len(fams), "ts": _s(last.get("ts"))[:10],
+                    newest = {a: max((c for c in srcd if agent_of(c[2].get("by")) == a), key=lambda c: (c[0], c[1]))[2] for a in who}   # each reader's latest read
+                    ent.update({"level": "checked", "by": " + ".join(reader_label(newest[a]) for a in who), "n": len(fams), "ts": _s(last.get("ts"))[:10],
+                                "readers": [{"a": a, "m": model_of(newest[a]), "ts": _s(newest[a].get("ts"))[:10]} for a in who],
                                 "source": TAIL_RE.sub("", _s(last.get("source")))[:SRC_MAX], "links": links(*[c[2].get("source") for c in sorted(srcd, key=lambda c: (c[0], c[1]), reverse=True)])})
                 if not ent["links"]: del ent["links"]
         else:
