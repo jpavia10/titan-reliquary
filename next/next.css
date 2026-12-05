@@ -26,6 +26,7 @@ html:not(.ready) #top, html:not(.ready) #nav, html:not(.ready) #stage { opacity:
 #top > * { pointer-events: auto; }
 .mark { font: 500 13px var(--serif); letter-spacing: .34em; text-transform: uppercase; color: var(--ink-2); min-height: 44px; display: inline-flex; align-items: center; gap: .5em; }
 .mark b { font-weight: 600; color: var(--gold-2); }
+.top-r { display: inline-flex; gap: 8px; align-items: center; }
 .round { width: 44px; height: 44px; flex: none; display: inline-grid; place-items: center; border-radius: 50%; color: var(--ink-2); background: rgba(17, 13, 9, .5); border: 1px solid var(--line); }
 #stage { position: fixed; inset: 0; z-index: 2; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; padding: var(--top) 0 calc(var(--bottom) + 16px); outline: none;
   -webkit-mask-image: linear-gradient(180deg, transparent calc(var(--top) - 24px), #000 calc(var(--top) + 6px), #000 calc(100% - var(--bottom)), transparent calc(100% - 14px)); mask-image: linear-gradient(180deg, transparent calc(var(--top) - 24px), #000 calc(var(--top) + 6px), #000 calc(100% - var(--bottom)), transparent calc(100% - 14px)); }

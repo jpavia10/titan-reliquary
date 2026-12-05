@@ -5,6 +5,10 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-05] Claude: tr284: Titan joins Prometheus (audit step 2)
+- A Prometheus button (back to the hub) in both fronts: the old app's top bar (icon on a phone, the word from 560 px) and the new front's header beside Worlds. Release stamps by `tools/release/bump.py --next` (tr284, --check all good).
+- The hub's Titan card now reads this repo's own `data/titan-bridge.json` (fresh with every publish), and the hub's device backup now carries Titan's on-device settings and unsent answers (`titan.*`, `tr_*`); see the hub's log.
+
 ### [2026-12-04] Claude: Titan is the main app at jpavia10/titan-reliquary
 - Owner: the preview is the main Titan, the old Grok repo goes, Titan is not paused. He deleted `jpavia10/titan-reliquary` (Grok's app; full history backed up to Drive `Titan Reliquary/_archive/` first), renamed `titan-reliquary-preview` to `titan-reliquary` and created `jpavia10.github.io`, whose pages forward the old `/titan-reliquary-preview/` address (deep links too). Live references in code, tools, workflows and the normative docs use the new name; history keeps the old one. The hub follows in the same hour.
 - Audit against the Prometheus Hub standards: `docs/audit/2026-12-04-hub-standards.md` (8 gaps, 6-step plan).

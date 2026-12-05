@@ -26,6 +26,10 @@
   font: inherit; font-size: 16px; font-weight: 700; line-height: 1.1; cursor: pointer;
   border-radius: 12px; -webkit-tap-highlight-color: transparent; white-space: nowrap;
 }
+/* the way home to Prometheus (hub standard, 2026-12-05): an icon on a phone, the word from 560 px */
+.sb-home { flex: 0 0 auto; background: transparent; color: var(--ink); border: 1.5px solid var(--line-strong, rgba(200, 169, 74, 0.5)); text-decoration: none; padding: 0 12px; }
+.sb-home .sb-lbl { display: none; }
+@media (min-width: 560px) { .sb-home .sb-lbl { display: inline; } }
 .sb-search { flex: 0 0 auto; background: transparent; color: var(--ink); border: 1.5px solid var(--line-strong, rgba(200, 169, 74, 0.5)); }
 .sb-scene { flex: 1 1 auto; min-width: 0; background: #e3b85a; color: #1a1408; border: 1.5px solid #a87b25; justify-content: flex-start; }
 .sb-scene .sb-lbl { flex: 0 0 auto; }
