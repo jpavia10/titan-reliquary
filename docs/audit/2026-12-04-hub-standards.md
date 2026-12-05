@@ -28,6 +28,12 @@ Titan 7.1/10 from a partial scan (3.5k lines); this audit reads the whole app (a
 | 7 | Touch targets (S24 first) | 5 controls on the first screen of the old front are smaller than 32 px | small |
 | 8 | Explicit errors (charter 10) | 23 empty `catch {}` blocks in app.js and the wings | small |
 
+## Progress
+- 2026-12-04: step 1 (the address) done: `jpavia10/titan-reliquary`, the old address forwards.
+- 2026-12-05: step 2 done (tr284): a Prometheus button in both fronts; the hub's Titan card reads `data/titan-bridge.json` directly; the device backup carries Titan's settings and unsent answers.
+- 2026-12-05: step 3 closed by the owner ("1": keep the opening film as it is, a random film every open).
+- 2026-12-05: step 4 done (tr285): films, music and score (655 MB, 199 files) moved to `jpavia10/titan-media`; this site is about 140 MB.
+
 ## Plan (each step small, checked in a phone-size browser and by the live checks before the next)
 1. **The address** (in progress): `titan-reliquary` is the main repo, the old address forwards (prepared on `claude/titan-reliquary-7nkug7` and the hub's `claude/titan-main-address`).
 2. **Into the system:** a "Prometheus" link in Titan's header; Titan publishes its live summary (specimens, metals, value, open questions) for the hub's card (`prometheus.bridge.titan`, the expedition's contract, rewritten for this app); Titan's settings join the device backup.

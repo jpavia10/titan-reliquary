@@ -5,6 +5,10 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-05] Claude: tr285: films, music and score moved to jpavia10/titan-media
+- Owner: "move what you want on media repo". `art/splash` (260 MB), `audio/music` (220 MB) and `audio/score` (176 MB), 199 files, now live in `jpavia10/titan-media` and load from `/titan-media/` (same site); this repo's published tree drops from about 800 MB to 142 MB. `splash.js`, `next/app.js`, `wings/score.js`, `wings/music-recorded.js` and `js/playlist.js` read from there; `smoke.yml` clones the media into `./titan-media/` (gitignored) so the tests serve it like the live site; the score tools and `fetch_classical.py` write into that copy, and `music-intake.yml` now uploads new tracks for review instead of pushing a branch. Checked: both fronts play a film and load the music and score manifests from `/titan-media/`, no 404s.
+- The opening film stays as it is (owner, "1": a random film every open).
+
 ### [2026-12-05] Claude: tr284: Titan joins Prometheus (audit step 2)
 - A Prometheus button (back to the hub) in both fronts: the old app's top bar (icon on a phone, the word from 560 px) and the new front's header beside Worlds. Release stamps by `tools/release/bump.py --next` (tr284, --check all good).
 - The hub's Titan card now reads this repo's own `data/titan-bridge.json` (fresh with every publish), and the hub's device backup now carries Titan's on-device settings and unsent answers (`titan.*`, `tr_*`); see the hub's log.

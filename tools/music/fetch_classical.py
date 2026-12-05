@@ -204,7 +204,7 @@ def main(argv):
     def opt(name, dflt):
         return argv[argv.index(name) + 1] if name in argv else dflt
     wanted = json.load(open(pos[0] if pos else "docs/music/wanted.json", encoding="utf-8"))
-    out = opt("--out", "audio/music"); rep_path = opt("--report", "docs/music/intake_report.json"); dry = "--dry" in argv
+    out = opt("--out", "titan-media/audio/music");   # the titan-media repo, cloned into the checkout (2026-12-05) rep_path = opt("--report", "docs/music/intake_report.json"); dry = "--dry" in argv
     os.makedirs(out, exist_ok=True)
     report, tracks = [], []
     for w in wanted["pieces"]:

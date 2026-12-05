@@ -9,7 +9,7 @@
 (() => {
   "use strict";
   if (window.TitanRecMusic) return;
-  const BASE = "audio/music/";
+  const BASE = "/titan-media/" + "audio/music/";   // titan-media repo on the live site (moved 2026-12-05)
   let man = null, loading = null, current = null;
   const recent = [];
 

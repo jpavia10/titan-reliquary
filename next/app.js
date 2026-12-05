@@ -185,7 +185,7 @@ function opening() {
     let seen = false; try { seen = !!sessionStorage.getItem("tn_opened"); sessionStorage.setItem("tn_opened", "1"); } catch (e) { /* private mode: play it */ }
     if (params.has("nosplash") || seen || reduced()) return done();
     const tall = innerHeight >= innerWidth; const films = tall ? ["titan_9x16", "hoard_9x16", "cathedral_9x16", "forge1_9x16", "coinrain_9x16", "zoom1_9x16"] : ["hoard_16x9", "cathedral_16x9", "forge_16x9", "zoom1_16x9"];
-    const v = h("video", { src: `art/splash/${films[Math.floor(Math.random() * films.length)]}.mp4`, playsinline: true, muted: true, autoplay: true, preload: "auto", poster: "art/splash_poster.webp" }); v.muted = true;
+    const v = h("video", { src: `/titan-media/art/splash/${films[Math.floor(Math.random() * films.length)]}.mp4`, playsinline: true, muted: true, autoplay: true, preload: "auto", poster: "art/splash_poster.webp" }); v.muted = true;
     const title = h("div.open-title", h("p.eyebrow", "Titan Reliquary"), h("h1", ""));
     const layer = h("div.opening", { onclick: () => stepTwo() }, v, h("small.skip", "Tap to continue")); document.body.append(layer); let two = false, over = false; loadPlate();
     const end = () => { if (over) return; over = true; layer.classList.add("out"); setTimeout(() => layer.remove(), 700); done(); };

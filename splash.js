@@ -463,7 +463,7 @@
     if (!src) return false;
     var v = document.createElement("video");
     if (!v.canPlayType || !v.canPlayType('video/mp4; codecs="avc1.640028, mp4a.40.2"')) return false;
-    if (!resume) src += ".mp4";
+    if (!resume) src = "/titan-media/" + src + ".mp4";   // the films live in the titan-media repo (moved 2026-12-05): live at /titan-media/, a local copy in ./titan-media/ for local runs and CI
     if (resume && resume.t > 0.5) v.addEventListener("loadedmetadata", function () { try { v.currentTime = Math.min(resume.t, (v.duration || 99) - 2); } catch (e) {} }, { once: true });
     var lastSave = 0;
     v.className = "ts-film"; v.muted = true; v.defaultMuted = true; v.playsInline = true; v.setAttribute("playsinline", ""); v.setAttribute("muted", "");

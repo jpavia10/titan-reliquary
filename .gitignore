@@ -6,3 +6,6 @@ art/_incoming_review/
 docs/agents/bridge/.commit_message
 smoke-shots/
 world-shots/
+
+# Titan media (films, music, score) live in the jpavia10/titan-media repo; local runs and CI clone it here (2026-12-05)
+/titan-media
