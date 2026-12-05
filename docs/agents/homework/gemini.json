@@ -1,6 +1,6 @@
 {
  "agent": "gemini",
- "updated": "2026-12-04T11:03:49Z",
+ "updated": "2026-12-05T03:39:16Z",
  "assignments": [
   {
    "id": "HW-gemini-fill-20261128-1",
@@ -75,7 +75,7 @@
       "photos": [
        {
         "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C231_rev.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C231_rev.webp",
         "file": "C231_rev.webp",
         "original": "C231_Saudi-Arabia_1958_1Qirsh_rev.jpeg",
         "drive": null
@@ -246,7 +246,7 @@
       "photos": [
        {
         "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C114_rev.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C114_rev.webp",
         "file": "C114_rev.webp",
         "original": "C114_Mexico_Chihuahua_1914_5Centavos_rev.jpeg",
         "drive": "https://drive.google.com/file/d/1VxB0PV73NDLSp43OnQnMNYwvFu5MPTor/view"
@@ -285,7 +285,7 @@
       "photos": [
        {
         "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C115_rev.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C115_rev.webp",
         "file": "C115_rev.webp",
         "original": "C115_C116_Switzerland_2Franc_rev.jpg",
         "drive": "https://drive.google.com/file/d/1cpm_e_nz2VsnjtUI6O8RobyFfLduZ6u2/view"
@@ -324,7 +324,7 @@
       "photos": [
        {
         "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C116_rev.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C116_rev.webp",
         "file": "C116_rev.webp",
         "original": "C115_C116_Switzerland_2Franc_rev.jpg",
         "drive": "https://drive.google.com/file/d/1cpm_e_nz2VsnjtUI6O8RobyFfLduZ6u2/view"
@@ -363,7 +363,7 @@
       "photos": [
        {
         "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C115_rev.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C115_rev.webp",
         "file": "C115_rev.webp",
         "original": "C115_C116_Switzerland_2Franc_rev.jpg",
         "drive": "https://drive.google.com/file/d/1cpm_e_nz2VsnjtUI6O8RobyFfLduZ6u2/view"
@@ -402,7 +402,7 @@
       "photos": [
        {
         "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C255_obv.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C255_obv.webp",
         "file": "C255_obv.webp",
         "original": "C255_Netherlands_1892_1Cent_obv.jpeg",
         "drive": null
@@ -441,7 +441,7 @@
       "photos": [
        {
         "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C255_obv.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C255_obv.webp",
         "file": "C255_obv.webp",
         "original": "C255_Netherlands_1892_1Cent_obv.jpeg",
         "drive": null
@@ -480,7 +480,7 @@
       "photos": [
        {
         "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C254_rev.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C254_rev.webp",
         "file": "C254_rev.webp",
         "original": "C254_Vatican-City_1951_10Lire_rev.jpeg",
         "drive": null
@@ -519,7 +519,7 @@
       "photos": [
        {
         "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C254_rev.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C254_rev.webp",
         "file": "C254_rev.webp",
         "original": "C254_Vatican-City_1951_10Lire_rev.jpeg",
         "drive": null
@@ -558,7 +558,7 @@
       "photos": [
        {
         "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C231_rev.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C231_rev.webp",
         "file": "C231_rev.webp",
         "original": "C231_Saudi-Arabia_1958_1Qirsh_rev.jpeg",
         "drive": null
@@ -597,7 +597,7 @@
       "photos": [
        {
         "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C231_rev.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C231_rev.webp",
         "file": "C231_rev.webp",
         "original": "C231_Saudi-Arabia_1958_1Qirsh_rev.jpeg",
         "drive": null
@@ -636,7 +636,7 @@
       "photos": [
        {
         "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C256_obv.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C256_obv.webp",
         "file": "C256_obv.webp",
         "original": "C256_Switzerland_1959_20Rappen_obv.jpeg",
         "drive": null
@@ -675,7 +675,7 @@
       "photos": [
        {
         "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C256_obv.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C256_obv.webp",
         "file": "C256_obv.webp",
         "original": "C256_Switzerland_1959_20Rappen_obv.jpeg",
         "drive": null
@@ -714,7 +714,7 @@
       "photos": [
        {
         "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C119_rev.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C119_rev.webp",
         "file": "C119_rev.webp",
         "original": "C117_C118_C119_France_1Franc_rev.jpg",
         "drive": "https://drive.google.com/file/d/1rR2Qlbp7MzfusVEe4BNwutA9boG7IMvD/view"
@@ -753,7 +753,7 @@
       "photos": [
        {
         "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C245_rev.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C245_rev.webp",
         "file": "C245_rev.webp",
         "original": "C245_Greece_1970_2Drachmai_rev.jpeg",
         "drive": null
@@ -792,7 +792,7 @@
       "photos": [
        {
         "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C245_rev.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C245_rev.webp",
         "file": "C245_rev.webp",
         "original": "C245_Greece_1970_2Drachmai_rev.jpeg",
         "drive": null
@@ -831,7 +831,7 @@
       "photos": [
        {
         "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C113_obv.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C113_obv.webp",
         "file": "C113_obv.webp",
         "original": "C105_C106_C107_C108_C109_C110_C111_C112_C113_United-Kingdom_1Penny_obv.jpg",
         "drive": "https://drive.google.com/file/d/1HkdYwHrtrG8ncXRbOrkLfL8yaANeAWbg/view"
@@ -870,7 +870,7 @@
       "photos": [
        {
         "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C107_obv.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C107_obv.webp",
         "file": "C107_obv.webp",
         "original": "C105_C106_C107_C108_C109_C110_C111_C112_C113_United-Kingdom_1Penny_obv.jpg",
         "drive": "https://drive.google.com/file/d/1HkdYwHrtrG8ncXRbOrkLfL8yaANeAWbg/view"
@@ -909,7 +909,7 @@
       "photos": [
        {
         "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C112_obv.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C112_obv.webp",
         "file": "C112_obv.webp",
         "original": "C105_C106_C107_C108_C109_C110_C111_C112_C113_United-Kingdom_1Penny_obv.jpg",
         "drive": "https://drive.google.com/file/d/1HkdYwHrtrG8ncXRbOrkLfL8yaANeAWbg/view"
@@ -948,7 +948,7 @@
       "photos": [
        {
         "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C241_obv.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C241_obv.webp",
         "file": "C241_obv.webp",
         "original": "C241_United-Kingdom_1997_1Penny_obv.jpeg",
         "drive": null
@@ -987,7 +987,7 @@
       "photos": [
        {
         "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C241_obv.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C241_obv.webp",
         "file": "C241_obv.webp",
         "original": "C241_United-Kingdom_1997_1Penny_obv.jpeg",
         "drive": null

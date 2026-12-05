@@ -7,7 +7,7 @@
   "content_hash": "ce9ece4795560e9e",
   "ledger_repo": "https://github.com/jpavia10/titan-reliquary",
   "note": "import origin of the v2 master (ledger v254); the master now lives in master_repo",
-  "master_repo": "https://github.com/jpavia10/titan-reliquary-preview"
+  "master_repo": "https://github.com/jpavia10/titan-reliquary"
  },
  "counts": {
   "specimens": 356,
@@ -18,7 +18,7 @@
   "countries": 55,
   "photos": 326,
   "valuations": 746,
-  "spot_days": 85,
+  "spot_days": 86,
   "changes": 11173,
   "lots_by_kind": {
    "bullion": 21,
@@ -45,7 +45,7 @@
    "total": 0.1322
   }
  },
- "content_hash": "e2c61e194eb5b6547fc272688a8b9d783510b88c9c68d029647da4daa6152d58",
+ "content_hash": "c71a79d3bb0fc26c8e163e14c2232d4ef01e88ca4513b29f25a0d4b799b1dc56",
  "files": [
   {
    "path": "CURATION_OPEN.md",
@@ -119,8 +119,8 @@
   },
   {
    "path": "prices/latest.json",
-   "sha256": "cee6e204db6322102eb695bab6b4d53880f4590ccbab303ed3cf59763b22183a",
-   "bytes": 145
+   "sha256": "0efb0ed32845c5f9dff7ba601bf44c5c23d18e14e58c50edc035b4d72e3bcd35",
+   "bytes": 146
   },
   {
    "path": "prices/numista_values.json",
@@ -129,8 +129,8 @@
   },
   {
    "path": "prices/spot_daily.jsonl",
-   "sha256": "0b421d93801e5066a6c70cda3c93684a3451e18743f929c20f7bfab2c9b235c5",
-   "bytes": 14188
+   "sha256": "9fa7bb78c75bcb66fb2de83e2c8a72af931f6c5b6cb90c1c19acd31c88f97940",
+   "bytes": 14351
   },
   {
    "path": "prices/wants_values_gemini_20261024-1910.json",

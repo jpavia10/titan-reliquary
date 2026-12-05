@@ -1,6 +1,6 @@
 {
  "agent": "muse",
- "updated": "2026-12-04T11:03:49Z",
+ "updated": "2026-12-05T03:39:16Z",
  "assignments": [
   {
    "id": "HW-muse-arbitrate-20261202-1",
@@ -3247,14 +3247,14 @@
       "photos": [
        {
         "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C272_obv.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C272_obv.webp",
         "file": "C272_obv.webp",
         "original": "C272_Austria_1925_2Groschen_obv.jpeg",
         "drive": null
        },
        {
         "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C272_rev.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C272_rev.webp",
         "file": "C272_rev.webp",
         "original": "C272_Austria_1925_2Groschen_rev.jpeg",
         "drive": null
@@ -3294,14 +3294,14 @@
       "photos": [
        {
         "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C272_obv.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C272_obv.webp",
         "file": "C272_obv.webp",
         "original": "C272_Austria_1925_2Groschen_obv.jpeg",
         "drive": null
        },
        {
         "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C272_rev.webp",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C272_rev.webp",
         "file": "C272_rev.webp",
         "original": "C272_Austria_1925_2Groschen_rev.jpeg",
         "drive": null

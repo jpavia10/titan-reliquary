@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Gemini) -->
-# WORK QUEUE for Gemini (updated 2026-12-04 11:03 UTC)
+# WORK QUEUE for Gemini (updated 2026-12-05 03:39 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -37,7 +37,7 @@ Each coin type below has Phase 2 facts that are still blank (listed per type). O
 
 **Done when:** One change file answering this assignment; the lines you left as FILL go back to the pool.
 
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/homework/sheets/HW-gemini-fill-20261128-1.jsonl (save your edited copy as changes_gemini_YYYYMMDD-HHMM.jsonl)
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-gemini-fill-20261128-1.jsonl (save your edited copy as changes_gemini_YYYYMMDD-HHMM.jsonl)
 
 Items:
 - **C202 · Guatemala · 2010 · 10 centavos · GTQ (GT.KM.277.6a)**: blank: designers. Entry on record: https://en.numista.com/catalogue/pieces42670.html
@@ -54,10 +54,10 @@ Phase 1 cannot finish until every coin's mint mark is read. Open each coin's pho
 
 **Done when:** One change file; unreadable coins left out.
 
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/homework/sheets/HW-gemini-read-mint-20261129-1.jsonl (save your edited copy as changes_gemini_YYYYMMDD-HHMM.jsonl)
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-gemini-read-mint-20261129-1.jsonl (save your edited copy as changes_gemini_YYYYMMDD-HHMM.jsonl)
 
 Items:
-- **C231 · Saudi Arabia · AH 1378 (1958) · 1 qirsh · SAR**: mint text now «not clear on shown value side». Photos: rev: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C231_rev.webp. Look up where this country puts its mint mark (the Numista entry shows it); many coins carry none.
+- **C231 · Saudi Arabia · AH 1378 (1958) · 1 qirsh · SAR**: mint text now «not clear on shown value side». Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C231_rev.webp. Look up where this country puts its mint mark (the Numista entry shows it); many coins carry none.
 
 Answer sheet (the same as the link):
 
@@ -72,29 +72,29 @@ Each fact was written by ANOTHER contributor with one source. Find your own sour
 
 **Done when:** One change file; a fact you could not check is left out.
 
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/homework/sheets/HW-gemini-verify-20261129-1.jsonl (save your edited copy as changes_gemini_YYYYMMDD-HHMM.jsonl)
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-gemini-verify-20261129-1.jsonl (save your edited copy as changes_gemini_YYYYMMDD-HHMM.jsonl)
 
 Items:
-- **year of C114 · Mexico (Chihuahua) · 5 centavos · MXN revolutionary peso (Chihuahua · 1913–1915)** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C114 issue.year`. Photos: rev: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C114_rev.webp (original: https://drive.google.com/file/d/1VxB0PV73NDLSp43OnQnMNYwvFu5MPTor/view)
-- **year of C115 · Switzerland · 2 francs · CHF** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C115 issue.year`. Photos: rev: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C115_rev.webp (original: https://drive.google.com/file/d/1cpm_e_nz2VsnjtUI6O8RobyFfLduZ6u2/view)
-- **year of C116 · Switzerland · 2 francs · CHF** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C116 issue.year`. Photos: rev: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C116_rev.webp (original: https://drive.google.com/file/d/1cpm_e_nz2VsnjtUI6O8RobyFfLduZ6u2/view)
-- **mint of C115 · Switzerland · 1968 · 2 francs · CHF** (blind: read it yourself; `new` = the mint letters as a list, e.g. ["D"], or [] when the coin has none) `specimen C115 issue.mint_marks`. Photos: rev: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C115_rev.webp (original: https://drive.google.com/file/d/1cpm_e_nz2VsnjtUI6O8RobyFfLduZ6u2/view)
-- **year of C255 · Netherlands · 1 cent · NLG** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C255 issue.year`. Photos: obv: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C255_obv.webp
-- **denomination of C255 · Netherlands · 1892** (blind: read it yourself; `new` = the face value as a number, e.g. 50 for 50 centavos, 0.5 for a half franc) `type NL.KM.107.2 denomination.value`. Photos: obv: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C255_obv.webp
-- **year of C254 · Vatican City · 10 lire · VAL** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C254 issue.year`. Photos: rev: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C254_rev.webp
-- **denomination of C254 · Vatican City · 1951** (blind: read it yourself; `new` = the face value as a number, e.g. 50 for 50 centavos, 0.5 for a half franc) `type VA.KM.52.1 denomination.value`. Photos: rev: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C254_rev.webp
-- **year of C231 · Saudi Arabia · 1 qirsh · SAR** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C231 issue.year`. Photos: rev: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C231_rev.webp
-- **denomination of C231 · Saudi Arabia · AH 1378 (1958)** (blind: read it yourself; `new` = the face value as a number, e.g. 50 for 50 centavos, 0.5 for a half franc) `type SA.KM.20 denomination.value`. Photos: rev: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C231_rev.webp
-- **year of C256 · Switzerland · 20 rappen · CHF** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C256 issue.year`. Photos: obv: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C256_obv.webp
-- **mint of C256 · Switzerland · 1959 · 20 rappen · CHF** (blind: read it yourself; `new` = the mint letters as a list, e.g. ["D"], or [] when the coin has none) `specimen C256 issue.mint_marks`. Photos: obv: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C256_obv.webp
-- **year of C119 · France · 1 franc · FRF (nouveau franc)** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C119 issue.year`. Photos: rev: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C119_rev.webp (original: https://drive.google.com/file/d/1rR2Qlbp7MzfusVEe4BNwutA9boG7IMvD/view)
-- **year of C245 · Greece · 2 drachmai · GRD** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C245 issue.year`. Photos: rev: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C245_rev.webp
-- **denomination of C245 · Greece · 1970** (blind: read it yourself; `new` = the face value as a number, e.g. 50 for 50 centavos, 0.5 for a half franc) `type GR.KM.90 denomination.value`. Photos: rev: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C245_rev.webp
-- **year of C113 · United Kingdom · 1 penny · GBP (decimal)** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C113 issue.year`. Photos: obv: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C113_obv.webp (original: https://drive.google.com/file/d/1HkdYwHrtrG8ncXRbOrkLfL8yaANeAWbg/view)
-- **year of C107 · United Kingdom · 1 penny · GBP (decimal)** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C107 issue.year`. Photos: obv: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C107_obv.webp (original: https://drive.google.com/file/d/1HkdYwHrtrG8ncXRbOrkLfL8yaANeAWbg/view)
-- **year of C112 · United Kingdom · 1 penny · GBP (decimal)** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C112 issue.year`. Photos: obv: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C112_obv.webp (original: https://drive.google.com/file/d/1HkdYwHrtrG8ncXRbOrkLfL8yaANeAWbg/view)
-- **year of C241 · United Kingdom · 1 penny · GBP (decimal)** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C241 issue.year`. Photos: obv: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C241_obv.webp
-- **denomination of C241 · United Kingdom · 1997** (blind: read it yourself; `new` = the face value as a number, e.g. 50 for 50 centavos, 0.5 for a half franc) `type GB.KM.935a denomination.value`. Photos: obv: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C241_obv.webp
+- **year of C114 · Mexico (Chihuahua) · 5 centavos · MXN revolutionary peso (Chihuahua · 1913–1915)** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C114 issue.year`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C114_rev.webp (original: https://drive.google.com/file/d/1VxB0PV73NDLSp43OnQnMNYwvFu5MPTor/view)
+- **year of C115 · Switzerland · 2 francs · CHF** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C115 issue.year`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C115_rev.webp (original: https://drive.google.com/file/d/1cpm_e_nz2VsnjtUI6O8RobyFfLduZ6u2/view)
+- **year of C116 · Switzerland · 2 francs · CHF** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C116 issue.year`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C116_rev.webp (original: https://drive.google.com/file/d/1cpm_e_nz2VsnjtUI6O8RobyFfLduZ6u2/view)
+- **mint of C115 · Switzerland · 1968 · 2 francs · CHF** (blind: read it yourself; `new` = the mint letters as a list, e.g. ["D"], or [] when the coin has none) `specimen C115 issue.mint_marks`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C115_rev.webp (original: https://drive.google.com/file/d/1cpm_e_nz2VsnjtUI6O8RobyFfLduZ6u2/view)
+- **year of C255 · Netherlands · 1 cent · NLG** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C255 issue.year`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C255_obv.webp
+- **denomination of C255 · Netherlands · 1892** (blind: read it yourself; `new` = the face value as a number, e.g. 50 for 50 centavos, 0.5 for a half franc) `type NL.KM.107.2 denomination.value`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C255_obv.webp
+- **year of C254 · Vatican City · 10 lire · VAL** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C254 issue.year`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C254_rev.webp
+- **denomination of C254 · Vatican City · 1951** (blind: read it yourself; `new` = the face value as a number, e.g. 50 for 50 centavos, 0.5 for a half franc) `type VA.KM.52.1 denomination.value`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C254_rev.webp
+- **year of C231 · Saudi Arabia · 1 qirsh · SAR** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C231 issue.year`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C231_rev.webp
+- **denomination of C231 · Saudi Arabia · AH 1378 (1958)** (blind: read it yourself; `new` = the face value as a number, e.g. 50 for 50 centavos, 0.5 for a half franc) `type SA.KM.20 denomination.value`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C231_rev.webp
+- **year of C256 · Switzerland · 20 rappen · CHF** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C256 issue.year`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C256_obv.webp
+- **mint of C256 · Switzerland · 1959 · 20 rappen · CHF** (blind: read it yourself; `new` = the mint letters as a list, e.g. ["D"], or [] when the coin has none) `specimen C256 issue.mint_marks`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C256_obv.webp
+- **year of C119 · France · 1 franc · FRF (nouveau franc)** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C119 issue.year`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C119_rev.webp (original: https://drive.google.com/file/d/1rR2Qlbp7MzfusVEe4BNwutA9boG7IMvD/view)
+- **year of C245 · Greece · 2 drachmai · GRD** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C245 issue.year`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C245_rev.webp
+- **denomination of C245 · Greece · 1970** (blind: read it yourself; `new` = the face value as a number, e.g. 50 for 50 centavos, 0.5 for a half franc) `type GR.KM.90 denomination.value`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C245_rev.webp
+- **year of C113 · United Kingdom · 1 penny · GBP (decimal)** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C113 issue.year`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C113_obv.webp (original: https://drive.google.com/file/d/1HkdYwHrtrG8ncXRbOrkLfL8yaANeAWbg/view)
+- **year of C107 · United Kingdom · 1 penny · GBP (decimal)** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C107 issue.year`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C107_obv.webp (original: https://drive.google.com/file/d/1HkdYwHrtrG8ncXRbOrkLfL8yaANeAWbg/view)
+- **year of C112 · United Kingdom · 1 penny · GBP (decimal)** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C112 issue.year`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C112_obv.webp (original: https://drive.google.com/file/d/1HkdYwHrtrG8ncXRbOrkLfL8yaANeAWbg/view)
+- **year of C241 · United Kingdom · 1 penny · GBP (decimal)** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C241 issue.year`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C241_obv.webp
+- **denomination of C241 · United Kingdom · 1997** (blind: read it yourself; `new` = the face value as a number, e.g. 50 for 50 centavos, 0.5 for a half franc) `type GB.KM.935a denomination.value`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C241_obv.webp
 
 Answer sheet (the same as the link):
 

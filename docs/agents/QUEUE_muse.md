@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Muse) -->
-# WORK QUEUE for Muse (updated 2026-12-04 11:03 UTC)
+# WORK QUEUE for Muse (updated 2026-12-05 03:39 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -41,7 +41,7 @@ Two contributors disagree; you are neither of them. Read both sources and find a
 
 **Done when:** One change file; unsettled items left out.
 
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/homework/sheets/HW-muse-arbitrate-20261202-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-arbitrate-20261202-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
 
 Items:
 - **D0164 C004 issue.mint_marks**: record `[]` (None: «null») vs claim `["caduceus", "bunch of grapes"]` (model:gemini: «photo C004_obv.webp: two small privy marks flank the date 2000 at the bottom, read on an enlarged crop - a caduceus (Ut…»)
@@ -62,7 +62,7 @@ Each fact was written by ANOTHER contributor with one source. Find your own sour
 
 **Done when:** One change file; a fact you could not check is left out.
 
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/homework/sheets/HW-muse-verify-20261202-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-verify-20261202-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
 
 Items:
 - **period of C114 · Mexico (Chihuahua) · 1914 · 5 centavos · MXN revolutionary peso (Chihuahua · 1913–1915)** `type MX-CHI.KM.612 period` = `Heisei era` (written by Gemini: «https://en.numista.com/catalogue/pieces32634.html ("Issuer: Chihuahua (Mexican revolutionary states) · Period: Mexican Revolution (1913-1917») [audit sample]
@@ -137,8 +137,8 @@ Items:
 - **period of C269 · Cayman Islands · 1990 · 1 cent · KYD** `type KY.KM.87 period` = `Cayman Islands (British Overseas Territory)` (written by Gemini: «https://en.numista.com/catalogue/pieces7364.html ("Issuer: Cayman Islands (British Overseas Territories) · Queen: Elizabeth II (1952-2022)")») [audit sample]
 - **mintage of C325 · Italy · 1955 · 50 lire · ITL** (blind: look it up yourself in your own exact source; the first value is not shown) `type IT.KM.95.1 issues.5.mintage` [audit sample]
 - **mintage of C315 · Mexico · 1998 · 2 pesos · MXN** (blind: look it up yourself in your own exact source; the first value is not shown) `type MX.KM.604 issues.2.mintage` [audit sample]
-- **year of C272 · Austria · 2 groschen · ATS** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C272 issue.year`. Photos: obv: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C272_obv.webp; rev: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C272_rev.webp
-- **denomination of C272 · Austria · 1925** (blind: read it yourself; `new` = the face value as a number, e.g. 50 for 50 centavos, 0.5 for a half franc) `type AT.X.2-groschen denomination.value`. Photos: obv: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C272_obv.webp; rev: https://jpavia10.github.io/titan-reliquary-preview/photos/p1/C272_rev.webp
+- **year of C272 · Austria · 2 groschen · ATS** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C272 issue.year`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C272_obv.webp; rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C272_rev.webp
+- **denomination of C272 · Austria · 1925** (blind: read it yourself; `new` = the face value as a number, e.g. 50 for 50 centavos, 0.5 for a half franc) `type AT.X.2-groschen denomination.value`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C272_obv.webp; rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C272_rev.webp
 - **catalog of C331 · Australia · 1966 · 10 cents · AUD** (blind: look it up yourself in your own exact source; the first value is not shown) `type AU.X.10-cents.2 catalogs` [audit sample]
 - **catalog of C322 · Portugal · 1970 · 20 centavos · PTE** (blind: look it up yourself in your own exact source; the first value is not shown) `type PT.X.20-centavos catalogs` [audit sample]
 - **mintage of C331 · Australia · 1966 · 10 cents · AUD** (blind: look it up yourself in your own exact source; the first value is not shown) `type AU.X.10-cents.2 issues.0.mintage` [audit sample]
@@ -152,7 +152,7 @@ Check each story against its own record (below) and the exact catalogue entry. I
 
 **Done when:** One change file covering every story you could check.
 
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/homework/sheets/HW-muse-story-check-20261202-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-story-check-20261202-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
 
 Items:
 - **C305 · Vatican City · 1958 · 20 lire · VAL**: «A 1958 Vatican 20 lire showing Charity (Caritas) standing with children. It was struck in Rome for Pope Pius XII as a standard circulation issue with a mintage of 60,000.» Record: «{"country": "Vatican City", "year": "1958", "denom": "20 lire · VAL", "mint": "no mint letter visible on the shown reverse; Rome mint", "refs": "KM#A52 · Berman#3409 · Numista#33337", "metal": "Aluminium bronze · 3.60 g · 21.25 mm · Reeded", "specs": "thickness unknown · coin alignment", "mintage": "60,000", "ruler": "Pius XII"}»

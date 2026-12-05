@@ -1,9 +1,9 @@
 MODEST LOAD (Joseph, 2026-11-23: Gemini does most of the work now). Your open work is short on purpose: the three research-loop sheets below, task 15 (20 spot-checks of Gemini's lines), the first 25 items of task 14, and new coin photos when they appear. You are the second reader Gemini cannot be for itself, so checking is your job, not new facts. FLEET COMMAND IS PAUSED: write nothing for it. Standing rules: open each answer sheet from its GitHub link below; read the coin's year before you answer; time stamps need seconds (2026-10-23T14:05:00Z).
 
-The newest version of this page, always current (every assignment with its answer sheet): https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/QUEUE_muse.md. Open it first; it wins over this copy.
+The newest version of this page, always current (every assignment with its answer sheet): https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/QUEUE_muse.md. Open it first; it wins over this copy.
 Your answer sheets are in Drive: `Titan Reliquary/homework sheets (current: refreshed every hour)/Muse/` (one file per assignment, replaced when it changes; a closed one is removed). Work only from this page and those sheets. Never from a saved or downloaded copy of the repository, an old sheet or another AI's sheet: lines from them are rejected.
 
-# WORK QUEUE for Muse (updated 2026-12-04 11:03 UTC)
+# WORK QUEUE for Muse (updated 2026-12-05 03:39 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -29,11 +29,11 @@ Grok's two spot-checks, folded into one small one (Grok is being phased out). Op
 Each assignment below has a pre-filled answer sheet; the full instructions and every item are on the page linked above. Some check items show a value that is wrong on purpose: copy nothing, check every value against your own source. Keep each sheet line's provenance.assignment, old and verified as they are; a line on issues.N is the year the sheet names, and a type id is a name, not always the KM number.
 
 - 1. HW-muse-arbitrate-20261202-1 · Arbiter · Settle 11 disagreements between two AIs · due 2026-12-09  (fix list #18)
-  **Answer sheet:** Drive `Titan Reliquary/homework sheets (current: refreshed every hour)/Muse/HW-muse-arbitrate-20261202-1.jsonl` (the same file: https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/homework/sheets/HW-muse-arbitrate-20261202-1.jsonl)
+  **Answer sheet:** Drive `Titan Reliquary/homework sheets (current: refreshed every hour)/Muse/HW-muse-arbitrate-20261202-1.jsonl` (the same file: https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-arbitrate-20261202-1.jsonl)
 - 2. HW-muse-verify-20261202-1 · Second reader · Check 80 facts another AI wrote · due 2026-12-09  (fix list #18)
-  **Answer sheet:** Drive `Titan Reliquary/homework sheets (current: refreshed every hour)/Muse/HW-muse-verify-20261202-1.jsonl` (the same file: https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/homework/sheets/HW-muse-verify-20261202-1.jsonl)
+  **Answer sheet:** Drive `Titan Reliquary/homework sheets (current: refreshed every hour)/Muse/HW-muse-verify-20261202-1.jsonl` (the same file: https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-verify-20261202-1.jsonl)
 - 3. HW-muse-story-check-20261202-1 · Fact-checker · Fact-check 7 coin stories · due 2026-12-09  (fix list #73)
-  **Answer sheet:** Drive `Titan Reliquary/homework sheets (current: refreshed every hour)/Muse/HW-muse-story-check-20261202-1.jsonl` (the same file: https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/homework/sheets/HW-muse-story-check-20261202-1.jsonl)
+  **Answer sheet:** Drive `Titan Reliquary/homework sheets (current: refreshed every hour)/Muse/HW-muse-story-check-20261202-1.jsonl` (the same file: https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-story-check-20261202-1.jsonl)
 ## Projects (after the homework)
 
 ### Read new coin photos (with Gemini, blind)  [ALWAYS]  (fix list #55)
