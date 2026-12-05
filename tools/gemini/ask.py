@@ -58,8 +58,11 @@ def ask(text, model, max_tokens, temperature, system=None, thinking=None, images
     if system: body["systemInstruction"] = {"parts": [{"text": system}]}
     data = json.dumps(body).encode()
     ks = keys(model); ki = 0
+    pp = os.path.expanduser(PAID_KEY_FILE); paid_key = open(pp).read().strip() if os.path.exists(pp) else None
     for attempt in range(5 + len(ks)):
         out, finish, usage = [], None, {}
+        if ks[ki] == paid_key and spent_usd() >= PAID_CAP_USD:
+            sys.exit("paid cap reached: %.2f of %.2f USD spent (tools/gemini/ask.py PAID_CAP_USD; the owner raises it)" % (spent_usd(), PAID_CAP_USD))
         try:
             req = urllib.request.Request(API % model, data=data, headers={"Content-Type": "application/json", "x-goog-api-key": ks[ki]})
             with urllib.request.urlopen(req, timeout=240, context=context()) as r:   # a stream silent for 4 minutes has stalled
@@ -72,6 +75,7 @@ def ask(text, model, max_tokens, temperature, system=None, thinking=None, images
                             if part.get("text") and not part.get("thought"): out.append(part["text"])
                         finish = c.get("finishReason") or finish
                     usage = o.get("usageMetadata") or usage
+            if ks[ki] == paid_key: log_spend(model, usage, 0, cost_usd(model, usage), text[:120])
             return "".join(out), finish, usage
         except urllib.error.HTTPError as e:
             msg = e.read().decode("utf-8", "replace")[:4000]
@@ -83,6 +87,71 @@ def ask(text, model, max_tokens, temperature, system=None, thinking=None, images
         except Exception as e:  # dropped connection, timeout (a stalled model is tried twice, not five times)
             if attempt >= 4 + ki or ("timed out" in str(e) and attempt >= 1 + ki): sys.exit("failed: %s" % e)
         time.sleep(2 ** (attempt + 1))
+
+
+# Paid prices, USD per 1M tokens (aistudio.google.com/docs/pricing, read 2026-12-05); output includes thinking tokens, and with grounding the
+# tool's own prompt tokens are billed as input. Google Search: 5,000 free search queries a month on the paid tier, then $14 per 1,000.
+PRICE = {"gemini-4-carbon": (4.00, 20.00)}
+SEARCH_FREE_PER_MONTH, SEARCH_USD = 5000, 0.014
+# The paid credit is not topped up (owner, 2026-12-05: "Im not reaping the api credits. So you can only use what exists"), so every paid
+# search call is logged with its cost and refused once the cap is reached. Raise PAID_CAP_USD only when the owner says so.
+SPEND_LOG = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "docs", "agents", "homework", "gemini_paid_spend.jsonl")
+PAID_CAP_USD = 5.00            # from 2026-12-05, all paid calls together (the log's first lines hold that day's tests)
+
+
+def spent_usd():
+    try: return round(sum(json.loads(l).get("usd", 0) for l in open(SPEND_LOG, encoding="utf-8") if l.strip()), 4)
+    except FileNotFoundError: return 0.0
+
+
+def log_spend(model, usage, searches, usd, what):
+    with open(SPEND_LOG, "a", encoding="utf-8", newline="\n") as fh:
+        fh.write(json.dumps({"ts": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "model": model, "what": what[:120], "usd": usd, "searches": searches,
+                             "in": (usage.get("promptTokenCount") or 0) + (usage.get("toolUsePromptTokenCount") or 0),
+                             "out": (usage.get("candidatesTokenCount") or 0) + (usage.get("thoughtsTokenCount") or 0)}) + "\n")
+
+
+def ask_search(text, model, max_tokens=8192, system=None, thinking=None, what=""):
+    """One answer with Google Search grounding (paid tier only: the free keys have no search quota, 2026-12-05).
+    -> (text, finish, usage, grounding) where grounding = {"queries": [...], "sources": [{"title", "uri"}], "supports": [...]}.
+    Tested 2026-12-05: with a system instruction or thinking "low" Carbon often answers from memory without searching (no grounding
+    sources): such an answer is never a source. Leave system and thinking unset; "high" ran over 10 minutes. Refused past PAID_CAP_USD."""
+    if spent_usd() >= PAID_CAP_USD: sys.exit("paid cap reached: %.2f of %.2f USD spent (tools/gemini/ask.py PAID_CAP_USD; the owner raises it)" % (spent_usd(), PAID_CAP_USD))
+    body = {"contents": [{"role": "user", "parts": [{"text": text}]}], "tools": [{"google_search": {}}],
+            "generationConfig": {"maxOutputTokens": max_tokens, "temperature": 0.1}}
+    if thinking: body["generationConfig"]["thinkingConfig"] = {"thinkingLevel": thinking}
+    if system: body["systemInstruction"] = {"parts": [{"text": system}]}
+    data = json.dumps(body).encode()
+    k = open(os.path.expanduser(PAID_KEY_FILE)).read().strip() if paid_ok(model) and os.path.exists(os.path.expanduser(PAID_KEY_FILE)) else None
+    if not k: sys.exit("search needs the paid key and a BEST model (owner, 2026-11-11)")
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(API.replace(":streamGenerateContent?alt=sse", ":generateContent") % model, data=data,
+                                         headers={"Content-Type": "application/json", "x-goog-api-key": k})
+            with urllib.request.urlopen(req, timeout=420, context=context()) as r: d = json.load(r)
+            c = (d.get("candidates") or [{}])[0]
+            out = "".join(p.get("text", "") for p in (c.get("content") or {}).get("parts", []) if not p.get("thought"))
+            gm = c.get("groundingMetadata") or {}
+            g = {"queries": gm.get("webSearchQueries") or [], "sources": [{"title": (x.get("web") or {}).get("title"), "uri": (x.get("web") or {}).get("uri")} for x in gm.get("groundingChunks") or []],
+                 "supports": [{"text": (s.get("segment") or {}).get("text"), "chunks": s.get("groundingChunkIndices") or []} for s in gm.get("groundingSupports") or []]}
+            usage = d.get("usageMetadata") or {}
+            log_spend(model, usage, len(g["queries"]), cost_usd(model, usage, len(g["queries"])), what or text[:120])
+            return out, c.get("finishReason"), usage, g
+        except urllib.error.HTTPError as e:
+            msg = e.read().decode("utf-8", "replace")[:600]
+            if e.code not in (429, 500, 502, 503, 504) or attempt == 3: sys.exit("HTTP %d: %s" % (e.code, msg[:300]))
+        except Exception as e:
+            if attempt == 3: sys.exit("failed: %s" % e)
+        time.sleep(2 ** (attempt + 2))
+
+
+def cost_usd(model, usage, searches=0, searches_this_month=0):
+    """What one call cost, from its usage: input (prompt + tool prompt) and output (answer + thinking) at PRICE, plus searches past the free 5,000."""
+    pin, pout = PRICE.get(model, (4.00, 120.00))   # a paid model not in PRICE (e.g. Nano Banana Pro images) is counted high, never as free
+    tin = (usage.get("promptTokenCount") or 0) + (usage.get("toolUsePromptTokenCount") or 0)
+    tout = (usage.get("candidatesTokenCount") or 0) + (usage.get("thoughtsTokenCount") or 0)
+    paid_searches = max(0, searches_this_month + searches - SEARCH_FREE_PER_MONTH) - max(0, searches_this_month - SEARCH_FREE_PER_MONTH)
+    return round(tin / 1e6 * pin + tout / 1e6 * pout + paid_searches * SEARCH_USD, 5)
 
 
 def longest_block(s):

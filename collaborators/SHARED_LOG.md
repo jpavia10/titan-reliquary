@@ -5,6 +5,10 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-05] Claude: Gemini paid credit: a spend log and a $5 cap; Carbon search kept in reserve
+- Owner: the API credit is not topped up. `tools/gemini/ask.py` logs every paid call (`docs/agents/homework/gemini_paid_spend.jsonl`, about $1.45 so far, mostly Carbon's stopped photo test) and refuses past $5. `ask_search()` adds Google Search (paid only; the free keys have none): with a system instruction or low thinking Carbon answers from memory without searching, so only answers with search sources may ever be filed.
+- Pilot on the 61 parked web items (two subscription AIs failed each): 4-9 cents an item and mostly no published answer (Numista has no 1990 Cayman 1 cent mintage), so nothing was filed and Carbon is not run in bulk.
+
 ### [2026-12-05] Claude: tr286: model version and effort on every fact; the Gemini API uses every model that passes
 - Owner: "Muse and grok and opus have versions and effort levels" and "Gemini has a lot of models on my api why are you only using 3.6 flash". Schema v3 `Provenance` gains `effort`; `readers` carry `e`; labels read "Grok (4.2 · Expert)", "Muse (Spark 1.3 · Thinking)", "Gemini API (4 Hydrogen · thinking: model default)"; Muse/Grok reads without a version show "(version not recorded)". Gemini, Muse and Grok sheets pre-fill model and effort with FILL. Claude's own lines name no model in the repo (session rules).
 - Blind photo test on the free keys (MODEL_ACCURACY.md): **Gemini 4 Hydrogen 83.5 % core, 4.5 % invented** (best API model; now first reader and the rotation model); 3 Flash preview 72.8 % / 27.8 % (no photo work); 3.7 and 3.8 Flash (88 % / 87 % of what they answered) and 3.5 Flash stopped at the free daily quota, finish tomorrow. `run_homework.py` reads with a pool (PHOTO_MODELS, TEXT_MODELS), moving on when a model is spent; rotation 150 a month, Gemini API capacity 6. Rotation sheet: 8 answers, 7 merged, D0246 C301 1989 vs 1988 (Claude cannot settle it from the 512 px photo).

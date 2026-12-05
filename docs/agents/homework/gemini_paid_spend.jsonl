@@ -1,0 +1,7 @@
+{"ts": "2026-12-05T05:20:00Z", "model": "gemini-4-carbon", "what": "estimate: blind photo test, 21 of 30 photos (stopped: free Hydrogen reads as well)", "usd": 1.0, "searches": 0, "estimate": true}
+{"ts": "2026-12-05T05:25:00Z", "model": "gemini-4-neon", "what": "one 76-token test message (not a BEST model; not repeated)", "usd": 0.001, "searches": 0, "estimate": true}
+{"ts": "2026-12-05T05:40:00Z", "model": "gemini-4-carbon", "what": "estimate: two Google Search tests (France 20 centimes KM number) and one probe", "usd": 0.06, "searches": 3, "estimate": true}
+{"ts": "2026-12-05T08:30:00Z", "model": "gemini-4-carbon", "what": "search pilot: 5 parked items (answered from memory, no searches: nothing filed)", "usd": 0.0574, "searches": 0}
+{"ts": "2026-12-05T08:40:00Z", "model": "gemini-4-carbon", "what": "search settings test: default thinking (searched, 4 queries)", "usd": 0.0442, "searches": 4}
+{"ts": "2026-12-05T08:50:00Z", "model": "gemini-4-carbon", "what": "estimate: search settings test, thinking high (ran over 10 minutes, stopped)", "usd": 0.2, "searches": 0, "estimate": true}
+{"ts": "2026-12-05T09:00:00Z", "model": "gemini-4-carbon", "what": "search test: Cayman 1990 1 cent (sources resolve to en.numista.com/7364; mintage not published)", "usd": 0.0858, "searches": 2}
