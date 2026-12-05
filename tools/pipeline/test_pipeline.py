@@ -709,7 +709,7 @@ class Provenance(unittest.TestCase):
         ref = lambda by, ts, new="x", src="Numista N#6319 row": self.E(by=by, ts=ts, new=new, source=src)
         self.assertEqual(self.cert([ref("model:grok-bot", "2026-10-03T10:00:00Z"), ref("model:grok", "2026-10-04T10:00:00Z")])["level"], "reference")   # one AI, two ids
         c = self.cert([ref("model:grok-bot", "2026-10-03T10:00:00Z"), ref("model:muse-spark", "2026-10-04T10:00:00Z", src="https://www.ngccoin.com/x")])
-        self.assertEqual((c["level"], c["by"], c["n"]), ("checked", "Grok + Muse", 2))
+        self.assertEqual((c["level"], c["by"], c["n"]), ("checked", "Grok (version not recorded) + Muse (version not recorded)", 2))
         self.assertIn("https://www.ngccoin.com/x", c["links"])
         self.assertEqual(self.cert([ref("model:grok-bot", "2026-10-03T10:00:00Z"), ref("model:muse-spark", "2026-10-04T10:00:00Z", new="y")])["level"], "reference")  # they disagree: the last value, one source
         self.assertEqual(self.cert([ref("model:grok-bot", "2026-10-03T10:00:00Z"), self.E(by="model:sonnet-5.5", ts="2026-09-30T00:00:00Z", source="KM#1 note")])["level"], "reference")  # the import is no reader

@@ -30,15 +30,35 @@ INCOMING = os.path.join(ROOT, "collection", "_incoming")
 URL = re.compile(r"https?://", re.I)
 LEGEND = re.compile(r"\b[A-ZÀ-ÖØ-Þ]{3,}\b")
 PAUSE = 4.0                # seconds between calls (free-tier requests per minute)
-DEFAULT = "gemini-3.6-flash"   # photo work: the photo test, 2026-10-31 (collaborators/MODEL_ACCURACY.md): no real misread of country, year or face value
-TEXT_MODEL = "gemini-3.5-flash-lite"   # text-only work (owner, 2026-11-01: "Flash lite should probably be used for text only stuff"): fast, its own quota
+# Every free model that passed the blind photo test (collaborators/MODEL_ACCURACY.md; the bar: core 80 % or more and invented 15 % or less),
+# best first. Each model has its own free quota on each of the two free keys (about 20 photo requests a day per model per key, 2026-12-05), so a
+# run moves on to the next model when one is spent, and the readings come from several models (owner, 2026-12-05: "Gemini has a lot of models
+# on my api why are you only using 3.6 flash"). A rotation re-read goes first to a model that has not read that fact before.
+PHOTO_MODELS = ["gemini-4-hydrogen", "gemini-3.6-flash"]   # 4 Hydrogen 2026-12-05: core 83.5 %, invented 4.5 %; 3.6 Flash 2026-11-04: 80 %, 14.3 %
+TEXT_MODELS = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite", "gemma-4-31b-it", "gemma-4-26b-a4b-it"]   # rewording only
+DEFAULT, TEXT_MODEL = PHOTO_MODELS[0], TEXT_MODELS[0]   # owner, 2026-11-01: "Flash lite should probably be used for text only stuff"
 TEXT_KINDS = {"plain-story"}           # sheets with no photo: rewording only, every number and inscription checked by same_facts()
 
 
-def model_for(kind, override=None):
-    """--model wins; else Flash Lite for text-only sheets and 3.6 Flash for photo sheets."""
-    return override or (TEXT_MODEL if kind in TEXT_KINDS else DEFAULT)
+class Pool:
+    """The models a run may use, in order. A model whose day's quota is spent on both free keys (or that stalls) is dropped for the run."""
+    def __init__(self, models): self.models, self.out = list(dict.fromkeys(models)), {}
+    def pick(self, avoid=()):
+        live = [m for m in self.models if m not in self.out]
+        return next((m for m in live if m not in avoid), live[0] if live else None)
+    def spent(self, model, why): self.out[model] = why; print(f"  {model} is spent for today ({why[:90]}); next: {self.pick() or 'none left'}")
+
+
+def pool_for(kind, override=None):
+    """--model alone, else every passed photo model (photo sheets) or every lite model (text-only sheets)."""
+    return Pool([override] if override else TEXT_MODELS if kind in TEXT_KINDS else PHOTO_MODELS)
+
+
+def model_for(kind, override=None): return pool_for(kind, override).pick()
+PREV = re.compile(r"model rotation: read before by ([^)]*)\)")
 NO_PHOTO = {"gemini-3.5-flash-lite": "misread 2 years, 7 face values and 3 mint marks of 30 in the photo test",
+            "gemini-3-flash-preview": "core 72.8 %, invented 27.8 % in the photo test (2026-12-05)",
+            "gemini-2.5-flash": "core 77 %, two wrong countries in the photo test (2026-11-01)",
             "gemma-4-31b-it": "misread real years, face values and mint marks in the photo test (47 % core)"}   # they take no photo work
 
 
@@ -75,8 +95,16 @@ def json_of(text):
     return None
 
 
+def thinking(model): return "low" if "lite" in model or model.startswith("gemini-3") else None
+
+
+def effort(model):
+    """The effort a line records (provenance.effort, owner 2026-12-05): the thinking level this runner asks of the model."""
+    return f"thinking {thinking(model)}" if thinking(model) else "thinking: model default"
+
+
 def call(model, text, images=(), system=SYSTEM, log=None):
-    try: ans, finish, usage = A.ask(text, model, 8192, 0.1, system, "low" if "lite" in model or model.startswith("gemini-3") else None, images)
+    try: ans, finish, usage = A.ask(text, model, 8192, 0.1, system, thinking(model), images)
     except SystemExit as e: raise Quota(str(e)[:200])      # the day's free quota (3.6 Flash: 20 requests) or a stalled model: keep what is answered
     if log is not None: log.append({"model": model, "in": usage.get("promptTokenCount"), "out": usage.get("candidatesTokenCount"), "finish": finish})
     time.sleep(PAUSE)
@@ -134,33 +162,42 @@ def rewrite(model, lines, log):
     return res, tok
 
 
-def answer_sheet(model, asg, log, out):
+def answer_sheet(pool, asg, log, out):
     p = os.path.join(SHEETS, asg["id"] + ".jsonl")
     if not os.path.exists(p): print(f"{asg['id']}: no sheet file"); return []
     lines = [json.loads(l) for l in open(p, encoding="utf-8") if l.strip()]
     stamp = now_utc(); n0 = len(out)
-    def emit(ln, new, source, tok):
+    def run(job, avoid=()):
+        """job(model) on the first live model of the pool (one not in `avoid` when there is one); a spent model hands over to the next."""
+        while True:
+            m = pool.pick(avoid)
+            if not m: raise Quota("every model of the pool is spent for today")
+            try: return m, job(m)
+            except Quota as e: pool.spent(m, str(e))
+    def emit(ln, new, source, tok, model):
         e = dict(ln, ts=stamp, by=f"model:{SOURCE}:{model}", new=new, source=source[:300])
-        pv = dict(e.get("provenance") or {}); pv.update(model=model, prompt_version=PROMPT_VERSION, run_id=f"{asg['id']}@{model}", tokens=tok); e["provenance"] = pv
+        pv = dict(e.get("provenance") or {}); pv.update(model=model, effort=effort(model), prompt_version=PROMPT_VERSION, run_id=f"{asg['id']}@{model}", tokens=tok); e["provenance"] = pv
         if URL.search(e["source"]): return          # it opened no page: a web address cannot be its source
         out.append(e)
     if asg["kind"] == "plain-story":
         for i in range(0, len(lines), 8):
-            res, tok = rewrite(model, lines[i:i + 8], log)
+            model, (res, tok) = run(lambda m: rewrite(m, lines[i:i + 8], log))
             for ln in lines[i:i + 8]:
-                if ln["id"] in res: emit(ln, res[ln["id"]], f"plain-English rewrite of the existing story; no facts changed (Gemini API, {model})", tok // max(1, len(res)))
+                if ln["id"] in res: emit(ln, res[ln["id"]], f"plain-English rewrite of the existing story; no facts changed (Gemini API, {model})", tok // max(1, len(res)), model)
         return len(out) - n0
-    if model in NO_PHOTO: print(f"{asg['id']}: {model} takes no photo work ({NO_PHOTO[model]}); use --model {DEFAULT}"); return 0
+    bad = [m for m in pool.models if m in NO_PHOTO]
+    if bad: print(f"{asg['id']}: {', '.join(bad)} take no photo work ({'; '.join(NO_PHOTO[m] for m in bad)}); use --model {DEFAULT}"); return 0
     by_coin = {}
     for ln in lines:
         if ln.get("field") in HOW and (ln.get("provenance") or {}).get("inputs"): by_coin.setdefault(ln["id"], []).append(ln)
         # a line needing a catalogue page (non-blind verify) is left out: it goes back to the pool for an AI with web access
     for coin, ls in by_coin.items():
-        res, tok = read_photos(model, coin, ls, log)
+        prev = {x.strip() for ln in ls for x in (PREV.search(ln.get("source") or "") or [None, ""])[1].split(",") if x.strip()}
+        model, (res, tok) = run(lambda m: read_photos(m, coin, ls, log), avoid=prev)
         for ln in ls:
             if ln["field"] in res:
                 v, seen, f = res[ln["field"]]
-                emit(ln, v, f"{f}: {seen} (read by the Gemini API, {model})", tok // max(1, len(res)))
+                emit(ln, v, f"{f}: {seen} (read by the Gemini API, {model})", tok // max(1, len(res)), model)
     return len(out) - n0
 
 
@@ -201,9 +238,9 @@ def main():
     state = json.load(open(STATE, encoding="utf-8"))
     mine = [x for x in state["assignments"] if x["agent"] == SOURCE and x["status"] == "open" and (not o.assignment or x["id"] == o.assignment)]
     if not mine: print("the Gemini API has no open homework (python3 tools/agents/homework.py hands it some when its pools have work)"); return 0
-    log, lines = [], []
+    log, lines, pools = [], [], {}
     for asg in mine:
-        try: got = answer_sheet(model_for(asg["kind"], o.model), asg, log, lines)
+        try: got = answer_sheet(pools.setdefault(asg["kind"] in TEXT_KINDS, pool_for(asg["kind"], o.model)), asg, log, lines)
         except Quota as e: print(f"stopped: {e} (the answers so far are kept; run again tomorrow for the rest)"); break
         print(f"{asg['id']} ({asg['kind']}): {got} lines answered of {len(asg['items'])} items")
     tok = sum((x.get("in") or 0) + (x.get("out") or 0) for x in log)

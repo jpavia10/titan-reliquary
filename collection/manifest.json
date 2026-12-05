@@ -19,7 +19,7 @@
   "photos": 326,
   "valuations": 746,
   "spot_days": 86,
-  "changes": 11174,
+  "changes": 11181,
   "lots_by_kind": {
    "bullion": 21,
    "housing": 4,
@@ -45,7 +45,7 @@
    "total": 0.1322
   }
  },
- "content_hash": "7187c2bae8ff760fa5d76a4b8c6f3c0cc297e7e3b0e7ead53c36444aeacfa593",
+ "content_hash": "d2c9c0964e2774ea5d4b5f02356dfeb6e68d5bd07a6ccae9bb9793ea3f0e2b31",
  "files": [
   {
    "path": "CURATION_OPEN.md",
@@ -79,18 +79,18 @@
   },
   {
    "path": "changes.chain",
-   "sha256": "01fb4ed9838969bd6b9d2b2fd836d12d0bd151f164fedbfe12e69ba741d1513e",
-   "bytes": 441182
+   "sha256": "7c00cd60baee086595f14ebd9927a1e12a13404ea4587adaa9a70c4b45e8407a",
+   "bytes": 441462
   },
   {
    "path": "changes.jsonl",
-   "sha256": "fc748c3c50352e5251b33f8b233b54d62855215088edc1ea31387e565148e46a",
-   "bytes": 8311708
+   "sha256": "417d23df5b05ea179dfa15bd765936570a15dbbd9e44d6d41905bd7df6b96880",
+   "bytes": 8316167
   },
   {
    "path": "disagreements.jsonl",
-   "sha256": "cc12a7e4ce4c360b11506f400e29909694a96dbabb3d16717ccdbf4fcf7adbe6",
-   "bytes": 368006
+   "sha256": "2155fd4ee7c7bde0b46d197eb453b822ace08d800d4d008ad31f151bb3c83230",
+   "bytes": 369053
   },
   {
    "path": "lots.json",
@@ -224,8 +224,8 @@
   },
   {
    "path": "specimens/CH.json",
-   "sha256": "d5deb7722b058a9c4a9ec13e957a66523641fcb10ccc7f154779bece5c8b5ca8",
-   "bytes": 57266
+   "sha256": "8a5aa76d9258ecd848086f704ecd21fc72360334a1b2b502467ea0ac569cf47d",
+   "bytes": 57278
   },
   {
    "path": "specimens/CL.json",
@@ -259,8 +259,8 @@
   },
   {
    "path": "specimens/DE.json",
-   "sha256": "3d2bc0480cca8b2eed2506170ba109eb21a108a398d9bf8c656d4d58f920b6fa",
-   "bytes": 126264
+   "sha256": "10b90c26f10f3288712725cb79e3e26d4e2b351347a2af9798982bf0f801a3f4",
+   "bytes": 126285
   },
   {
    "path": "specimens/EC.json",
@@ -279,13 +279,13 @@
   },
   {
    "path": "specimens/FR.json",
-   "sha256": "dc4b8a63d6d71204e6ac574e827418b0086f76270b56759d8af2a33863ad9b3b",
-   "bytes": 81340
+   "sha256": "f890b4762096fd8561582271b1b1e9bb625441e2318779ec48129702a5422d4c",
+   "bytes": 81352
   },
   {
    "path": "specimens/GB.json",
-   "sha256": "0e02ab86d6e9f175b7da5bed06709cd178e38c90027204257f13bb3a3b167f53",
-   "bytes": 128499
+   "sha256": "682776cc3d166154bf042678d3f7c50805934cf7dd00b1f0bcef18bfbce148ce",
+   "bytes": 128555
   },
   {
    "path": "specimens/GG.json",
@@ -414,8 +414,8 @@
   },
   {
    "path": "specimens/SU.json",
-   "sha256": "5251aeb18704483708bad39bc4f1df69e392606d55a24b822537c327958e6984",
-   "bytes": 8171
+   "sha256": "d4b5132eb9c9ba31bf1c793f10d7efab9d062c2084696cbbbedd989ca7065c00",
+   "bytes": 8193
   },
   {
    "path": "specimens/TH.json",
@@ -464,8 +464,8 @@
   },
   {
    "path": "templates/INSTRUCTIONS.md",
-   "sha256": "4bd7d92b59b1c1b4e02330140507651224be923b0452fb6bfd338c2143d48d4a",
-   "bytes": 18426
+   "sha256": "451be24b8468c59e6d84f9a444bd498229e482c07721f7e4ff22a448fe5df07f",
+   "bytes": 18614
   },
   {
    "path": "templates/phase1_template.jsonl",

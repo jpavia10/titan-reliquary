@@ -3,11 +3,11 @@ Run by Claude from the session, no Drive doc: python3 tools/gemini/run_homework.
 The newest version of this page, always current (every assignment with its answer sheet): https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/QUEUE_gemini-api.md. Open it first; it wins over this copy.
 Your answer sheets are in Drive: `Titan Reliquary/homework sheets (current: refreshed every hour)/Gemini API/` (one file per assignment, replaced when it changes; a closed one is removed). Work only from this page and those sheets. Never from a saved or downloaded copy of the repository, an old sheet or another AI's sheet: lines from them are rejected.
 
-# WORK QUEUE for Gemini API (updated 2026-12-05 04:01 UTC)
+# WORK QUEUE for Gemini API (updated 2026-12-05 05:31 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
-**Status:** active (probation: every fact you write is checked by another AI until 3 submissions in a row score 8+). New source (owner, 2026-10-31: "Gemini api will be a new source and sub sources based on model used"): the Gemini API on the owner's free-tier key, run by Claude from the session (tools/gemini/run_homework.py). Each model it runs on is a sub-source (by model:gemini-api:<model>, e.g. model:gemini-api:gemini-3.8-flash), measured on its own. It reads coin photos and checks photo readings with 3.6 Flash, and rewords stories with 3.5 Flash Lite (owner, 2026-11-01: "Flash lite should probably be used for text only stuff"; Lite misread real years and face values in the photo test, so it takes no photo work); it has no web search (the free tier has no search quota) and opens only pages it names that let Google's fetcher in (Wikipedia, Foronum, CoinArchives; Numista, NGC, uCoin and Colnect refuse it), so it takes no cite, catno, fill, value or research work. On probation like any new AI: every fact it writes is checked first. Not independent of the Gemini app (one vendor, one model family): it never checks the app's facts, the app never checks its facts, and the two together never make a fact Checked.
+**Status:** active (probation: every fact you write is checked by another AI until 3 submissions in a row score 8+). New source (owner, 2026-10-31: "Gemini api will be a new source and sub sources based on model used"): the Gemini API on the owner's free-tier key, run by Claude from the session (tools/gemini/run_homework.py). Each model it runs on is a sub-source (by model:gemini-api:<model>, e.g. model:gemini-api:gemini-3.8-flash), measured on its own. It reads coin photos and checks photo readings with 3.6 Flash, and rewords stories with 3.5 Flash Lite (owner, 2026-11-01: "Flash lite should probably be used for text only stuff"; Lite misread real years and face values in the photo test, so it takes no photo work); it has no web search (the free tier has no search quota) and opens only pages it names that let Google's fetcher in (Wikipedia, Foronum, CoinArchives; Numista, NGC, uCoin and Colnect refuse it), so it takes no cite, catno, fill, value or research work. On probation like any new AI: every fact it writes is checked first. Not independent of the Gemini app (one vendor, one model family): it never checks the app's facts, the app never checks its facts, and the two together never make a fact Checked. 2026-12-05 (owner: "Gemini has a lot of models on my api why are you only using 3.6 flash"): it reads photos with every model that passed the blind photo test, best first (Gemini 4 Hydrogen, then 3.6 Flash; 3.7 and 3.8 Flash finish the test when their free quota resets), and rewords with every lite model, moving on when one model's daily quota is spent (tools/gemini/run_homework.py PHOTO_MODELS, TEXT_MODELS).
 **How you get this:** No Drive, no chat: Claude runs it (python3 tools/gemini/run_homework.py), which answers its open sheets in docs/agents/homework/sheets/ and writes collection/_incoming/changes_gemini-api_YYYYMMDD-HHMM.jsonl; publish.py merges it like any contributor's file. A line citing a web page it did not actually open is dropped before the file is written.
 
 ## Finish first
@@ -28,8 +28,8 @@ Open https://github.com/jpavia10/titan-reliquary/tree/main/docs/bakeoff/pack-202
 
 Each assignment below has a pre-filled answer sheet; the full instructions and every item are on the page linked above. Some check items show a value that is wrong on purpose: copy nothing, check every value against your own source. Keep each sheet line's provenance.assignment, old and verified as they are; a line on issues.N is the year the sheet names, and a type id is a name, not always the KM number.
 
-- 1. HW-gemini-api-verify-20261205-1 · Second reader · Check 30 facts another AI wrote · due 2026-12-12  (fix list #18)
-  **Answer sheet:** Drive `Titan Reliquary/homework sheets (current: refreshed every hour)/Gemini API/HW-gemini-api-verify-20261205-1.jsonl` (the same file: https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-gemini-api-verify-20261205-1.jsonl)
+- 1. HW-gemini-api-verify-20261205-2 · Second reader · Check 40 facts another AI wrote · due 2026-12-12  (fix list #18)
+  **Answer sheet:** Drive `Titan Reliquary/homework sheets (current: refreshed every hour)/Gemini API/HW-gemini-api-verify-20261205-2.jsonl` (the same file: https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-gemini-api-verify-20261205-2.jsonl)
 ## Projects (after the homework)
 
 ### Read new coin photos, blind  [ALWAYS]  (fix list #55)
@@ -40,6 +40,6 @@ Whenever NOID photos appear in Drive STAGING, Claude runs each new photo through
 
 ## Your numbers (measured, not self-reported)
 
-- Assignments answered: 5; expired: 3.
-- Your facts checked by another contributor: 12 (4 confirmed, 8 wrong; error rate 66.7 %, 95 % range 39-86 %). Checks you did for others: 7. Open disagreements you are part of: 1.
+- Assignments answered: 6; expired: 3.
+- Your facts checked by another contributor: 19 (11 confirmed, 8 wrong; error rate 42.1 %, 95 % range 23-64 %). Checks you did for others: 14. Open disagreements you are part of: 2.
 - Share of your new facts that get checked first: 100 %.

@@ -167,11 +167,18 @@ Every new AI comes in the same way; `python3 tools/agents/new_agent.py ID "Name"
 Owner: "Moving forward for gemini at the least include which model the facts etc are checked ... as time goes on also the models within
 gemini will improve and it can change the answer so as this occurs the recursive learning and fact checking should be on a rotation that
 resubmit them into the pipeline as appropriate."
-- **Named:** every fact's certainty entry lists its readers with their models (`readers: [{a, m, ts}]`), and its label shows them:
-  "Gemini API (3.6 Flash) + Grok + Muse (Spark)". The model comes from the sub-source (`model:gemini-api:<model>`) or the file's
-  `provenance.model`; a Gemini read without one shows "Gemini (model not recorded)" (`tools/pipeline/provenance.py` `reader_label`).
-  Gemini's, Muse's and Grok's pages ask for the exact model on every line; Gemini's sheets pre-fill `provenance.model` with FILL, and a
-  line left at FILL is recorded as "not recorded".
+- **Named, with version and effort** (owner, same day: "Muse and grok and opus have versions and effort levels if relevant"): every fact's
+  certainty entry lists its readers with model and effort (`readers: [{a, m, e, ts}]`), and its label shows them:
+  "Gemini API (3.6 Flash · thinking low) + Grok (4.2 · Expert) + Muse (Spark 1.3 · Thinking)". The model comes from the sub-source
+  (`model:gemini-api:<model>`) or the file's `provenance.model`, the effort from `provenance.effort` (schema v3 `Provenance`). A read that
+  names no model shows "Gemini (model not recorded)", or "Muse / Grok / Claude (version not recorded)" when only the AI's name was given
+  (`tools/pipeline/provenance.py` `reader_label`). Gemini's, Muse's and Grok's sheets pre-fill `provenance.model` and `provenance.effort` with
+  FILL and their pages ask for both on every line; a line left at FILL is recorded as "not recorded". Claude's own lines name no model in
+  the repository (its session rules keep model names out of anything committed); Claude reads count as "Claude".
+- **Many API models** (owner, same day: "Gemini has a lot of models on my api why are you only using 3.6 flash"): each free model has its own
+  daily quota on each free key, so `tools/gemini/run_homework.py` reads photos with every model that passed the blind photo test (9.6;
+  `PHOTO_MODELS`, best first) and rewords with every lite model (`TEXT_MODELS`), moving to the next model when one is spent. A rotation
+  re-read goes first to a model that has not read that fact before.
 - **Rotated:** each month up to `rotation.per_month` checked photo facts (year, mint, face value) whose Gemini reading came from another
   model than `rotation.model` (or from an unrecorded one) go to `rotation.agent` (the Gemini API) for a blind re-read by that model
   (`tools/agents/homework.py` `pool_verify`, items `rotate:*`; `docs/agents/roles.json` `rotation`). The answer goes through the

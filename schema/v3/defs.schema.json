@@ -2017,6 +2017,10 @@
           "type": "string",
           "description": "exact model id/version as the contributor knows it"
         },
+        "effort": {
+          "type": "string",
+          "description": "the effort or mode the model ran at, as the app names it (e.g. Thinking, Deep Research, Expert, Heavy, Fast, high); owner 2026-12-05"
+        },
         "prompt_version": {
           "type": "string",
           "description": "e.g. AI_START_HERE@2026-10-05 or a template name + date"

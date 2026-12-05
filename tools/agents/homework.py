@@ -136,7 +136,8 @@ def sheet_line(by, aid, kind, ent, rid, field, old, new, source, issued, inputs=
     ln = {"ts": issued, "by": by, "entity": ent, "id": rid, "op": "set", "field": field}
     if not blind: ln["old"] = old
     ln.update({"new": new, "source": source, "verified": False, "phase": 2, "confidence": "high",
-               "provenance": {"model": model or agent, "prompt_version": f"HOMEWORK@{issued[:10]}", "workflow": f"homework-{kind}", "assignment": aid,
+               "provenance": {"model": model or agent, **({"effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)"} if str(model or "").startswith("FILL") else {}),
+                              "prompt_version": f"HOMEWORK@{issued[:10]}", "workflow": f"homework-{kind}", "assignment": aid,
                               "run_id": aid, "inputs": [{"file": f} for f in inputs]}})
     return ln
 
@@ -240,7 +241,7 @@ RECHECK_PER_MONTH = 12      # a small sample each month, picked by a hash of the
 # Gemini reading came from another model than the current one (or from a model not recorded) is read again, blind, by the current Gemini API
 # model (roles.json "rotation"), a sample each month. Its answer goes through the pipeline like any file: the same answer refreshes that reader's
 # model on the fact (the Gemini app and API stay one reader), a different one opens a disagreement for a third reader.
-ROTATE_PER_MONTH = 30
+ROTATE_PER_MONTH = 150     # roles.json rotation.per_month wins; 150 since the runner uses every passed model (2026-12-05)
 
 
 def pool_verify(ctx, audit_rate):
@@ -983,9 +984,10 @@ def agent_page(agent, roles, queues, state, pool, metrics, now):
         L += ["## Finish first", ""]
         for t in first: L += [f"### {t['title']}  (fix list {t['fix']})", "", t["what"], "", f"**Done when:** {t['done_when']}", ""]
     if agent in ("gemini", "muse", "grok"):
-        L += ["**Name your model on every line** (owner, 2026-12-05): put the exact model your app used in `provenance.model` (Gemini: the name at the top of "
-              "the chat, e.g. Gemini 3 Pro). Answers are re-checked when models change, so a fact must show which model gave it; a line still saying "
-              "FILL there is recorded as \"model not recorded\".", ""]
+        L += ["**Name your model, its version and the effort on every line** (owner, 2026-12-05): `provenance.model` = the exact model and version your app "
+              "used (e.g. Gemini 3 Pro, Muse Spark 1.3, Grok 4.2), `provenance.effort` = the effort or mode you ran it at (e.g. Thinking, Deep Research, "
+              "Expert, Heavy, Fast). Answers are re-checked when models change, so a fact must show which model and effort gave it; a line still saying "
+              "FILL there is recorded as \"not recorded\".", ""]
     mc = (state.get("models") or {}).get(agent) or {}
     if mc.get("changed") and (datetime.date.fromisoformat(now[:10]) - datetime.date.fromisoformat(mc["changed"])).days <= MODEL_RECHECK_DAYS:
         L += [f"**Your model changed** ({mc.get('from')} → {mc.get('current')}, {mc['changed']}): for {MODEL_RECHECK_DAYS} days every new fact you write is "

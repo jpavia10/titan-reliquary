@@ -120,8 +120,19 @@ def model_of(ev):
     if ":" in sub: return sub.split(":", 1)[1]
     pv = ev.get("provenance") if isinstance(ev.get("provenance"), dict) else {}
     m = _s(pv.get("model")).strip()
-    if m.upper().startswith("FILL") or m.lower() in ("gemini", "muse", "grok", "chatgpt"): return None   # the sheet's placeholder or just the AI's name
+    if m.upper().startswith("FILL") or m.lower() in GENERIC_MODELS: return None   # the sheet's placeholder, or the AI's pre-filled name (no version)
     return m or None
+
+# what the answer sheets pre-filled before 2026-12-05: an AI's name, not its model or version (owner: "Muse and grok and opus have versions
+# and effort levels")
+PARTIAL = {"muse-spark": "Spark"}      # names the model but not its version
+GENERIC_MODELS = {"gemini", "gemini-api", "muse", "muse-spark", "grok", "grok-bot", "claude", "chatgpt", "gpt"}
+
+def effort_of(ev):
+    """The effort or mode the model ran at (provenance.effort): 'Thinking', 'Expert', 'Heavy', 'high' ... None when not given."""
+    pv = ev.get("provenance") if isinstance(ev.get("provenance"), dict) else {}
+    e = _s(pv.get("effort")).strip()
+    return None if not e or e.upper().startswith("FILL") else e
 
 def show_model(m):
     """A model id reads like the API's ('gemini-3.6-flash' -> '3.6 Flash'); a name an app wrote ('Gemini 3 Pro') stays as written."""
@@ -132,12 +143,17 @@ def reader_label(ev):
     A Gemini read with no model on file says so: models change the answers, so a fact must show which one read it."""
     base = friendly(ev.get("by")); by = _s(ev.get("by")); a = agent_of(by)
     if base.endswith(")") or by.startswith(("owner", "person:", "script:")): return base
-    m = model_of(ev)
+    m, eff = model_of(ev), effort_of(ev); parts = []
     if m:
         d = show_model(m); low = d.lower(); name = base.lower()
-        if low.startswith(name): d = d[len(base):].strip(" -:")          # 'Muse Spark' under Muse -> 'Spark', 'Gemini 3 Pro' under Gemini -> '3 Pro'
-        if d: return f"{base} ({d})"
-    return f"{base} (model not recorded)" if family(a) == "gemini" else base
+        if low.startswith(name): d = d[len(base):].strip(" -:")          # 'Muse Spark 1.3' under Muse -> 'Spark 1.3', 'Gemini 3 Pro' under Gemini -> '3 Pro'
+        if d: parts.append(d)
+    if eff: parts.append(eff)
+    if not m and PARTIAL.get(_s((ev.get("provenance") or {}).get("model") if isinstance(ev.get("provenance"), dict) else "").strip().lower()):
+        parts.insert(0, PARTIAL[ev["provenance"]["model"].strip().lower()] + ", version not recorded")      # 'Muse (Spark, version not recorded)'
+    if parts: return f"{base} ({' · '.join(parts)})"
+    if family(a) == "gemini": return f"{base} (model not recorded)"
+    return f"{base} (version not recorded)" if a in ("muse", "grok") else base    # Claude names no model in the repository (its session rules)
 
 def classify(ev):
     """One event -> its certainty level. Owner first, then the evidence its source cites."""
@@ -161,7 +177,7 @@ def _entry(ev, fact=None):
     level = level_for(ev, fact) if fact else classify(ev)
     if level == "imported": return None
     return {"level": level, "by": reader_label(ev), "ts": _s(ev.get("ts"))[:10], "source": TAIL_RE.sub("", _s(ev.get("source")))[:SRC_MAX],
-            "readers": [{"a": agent_of(ev.get("by")), "m": model_of(ev), "ts": _s(ev.get("ts"))[:10]}]}
+            "readers": [{"a": agent_of(ev.get("by")), "m": model_of(ev), "e": effort_of(ev), "ts": _s(ev.get("ts"))[:10]}]}
 
 # ---------------------------------------------------------------------------------------------- what an event claims about a fact
 _MISSING = object()
@@ -319,7 +335,7 @@ def certainty(sid, type_id, ix, facts, questions=(), tokens=None, legacy=False, 
                     last = max(srcd, key=lambda c: (c[0], c[1]))[2]
                     newest = {a: max((c for c in srcd if agent_of(c[2].get("by")) == a), key=lambda c: (c[0], c[1]))[2] for a in who}   # each reader's latest read
                     ent.update({"level": "checked", "by": " + ".join(reader_label(newest[a]) for a in who), "n": len(fams), "ts": _s(last.get("ts"))[:10],
-                                "readers": [{"a": a, "m": model_of(newest[a]), "ts": _s(newest[a].get("ts"))[:10]} for a in who],
+                                "readers": [{"a": a, "m": model_of(newest[a]), "e": effort_of(newest[a]), "ts": _s(newest[a].get("ts"))[:10]} for a in who],
                                 "source": TAIL_RE.sub("", _s(last.get("source")))[:SRC_MAX], "links": links(*[c[2].get("source") for c in sorted(srcd, key=lambda c: (c[0], c[1]), reverse=True)])})
                 if not ent["links"]: del ent["links"]
         else:
