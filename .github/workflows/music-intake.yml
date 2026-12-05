@@ -27,15 +27,17 @@ jobs:
           fetch-depth: 1
       - name: ffmpeg
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && ffmpeg -version | head -1
+      - name: Titan media (the music lives in jpavia10/titan-media since 2026-12-05)
+        run: git clone --depth 1 https://github.com/jpavia10/titan-media titan-media
       - name: Fetch and encode
-        run: python3 tools/music/fetch_classical.py docs/music/wanted.json --out audio/music --report docs/music/intake_report.json
-      - name: Push to the music-intake branch
-        run: |
-          set -euo pipefail
-          git config user.name "titan-music-intake"
-          git config user.email "actions@users.noreply.github.com"
-          git checkout -B music-intake
-          git add audio/music docs/music/intake_report.json
-          git commit -m "Music intake $(date -u +%FT%TZ) from ${GITHUB_SHA::7}" || { echo "nothing new"; exit 0; }
-          git push -f origin music-intake
-          du -sh audio/music
+        run: python3 tools/music/fetch_classical.py docs/music/wanted.json --out titan-media/audio/music --report docs/music/intake_report.json
+      # This workflow cannot push to another repository: the new tracks go up as an artifact; Claude listens, then commits them
+      # to jpavia10/titan-media (owner rule: listen before anything enters the app's music).
+      - name: New and changed tracks for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: music-intake
+          path: |
+            titan-media/audio/music
+            docs/music/intake_report.json
+          retention-days: 14

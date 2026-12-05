@@ -4,7 +4,7 @@ import os, sys, json, numpy as np
 sys.path.insert(0, os.path.dirname(__file__))
 from dsp import *
 
-OUT = os.path.join(os.path.dirname(__file__), "../../../audio/score/arcade"); os.makedirs(OUT, exist_ok=True)
+OUT = os.path.join(os.path.dirname(__file__), "../../../titan-media/audio/score/arcade"); os.makedirs(OUT, exist_ok=True)
 BPM = 84; B = 60 / BPM; BAR = 4 * B; BARS = 16; LEN = BARS * BAR
 IR_HALL = reverb_ir(3.8, 5200, 0.03); IR_PLATE = reverb_ir(2.2, 8000, 0.01, 5)
 

@@ -33,7 +33,7 @@
   const L = (title, composer, file, performer, license) => ({
     title,
     artist: composer,
-    url: "audio/music/" + file,
+    url: "/titan-media/" + "audio/music/" + file,   // titan-media repo on the live site (moved 2026-12-05)
     license,
     credit: `“${title}” by ${composer}, performed by ${performer} (${license}, Wikimedia Commons)`,
   });

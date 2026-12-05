@@ -37,7 +37,7 @@ def build():
     src = read("wings", "plate.js")
     plates = {m.group(1): (m.group(2), m.group(3)) for m in re.finditer(r'^    ([a-z0-9]+): C\("([^"]+)", [-.0-9]+, \[[^\]]*\](.*?)\),?$', src, re.M)}
     scape = dict(re.findall(r'\b([a-z0-9]+): "([a-z]+)"', re.search(r"var THEME_SCAPE = \{(.*?)\};", read("audio", "scape", "bridge.js"), re.S).group(1)))
-    tracks = json.loads(read("audio", "music", "manifest.json"))["tracks"]
+    tracks = json.loads(read("titan-media", "audio", "music", "manifest.json"))["tracks"]   # the titan-media repo, cloned into the checkout (2026-12-05)
     own = set(re.findall(r'"([a-z0-9]+)"', re.search(r"const KNOWN = \[(.*?)\]", read("wings", "score.js")).group(1)))
     rows, n = [], {"full": 0, "picture": 0, "sound": 0, "music": 0}
     for tid, name, fx in themes():

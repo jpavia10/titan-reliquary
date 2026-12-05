@@ -1,1 +1,1 @@
-tr283 2026-11-29 Carbon AAA overhaul: 54 worlds, 16 Drive photos, zero truth diffs & real-photo 40x loupe
+tr285 2026-12-05 Media moved to titan-media; Prometheus button (tr284-285)

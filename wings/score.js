@@ -12,7 +12,7 @@
 (() => {
   "use strict";
   if (window.TitanScore) return;
-  const BASE = "audio/score/", man = {}, loading = {}, bufs = new Map(), stung = {};
+  const BASE = "/titan-media/" + "audio/score/",   /* titan-media repo on the live site (moved 2026-12-05) */ man = {}, loading = {}, bufs = new Map(), stung = {};
   const KNOWN = ["neon", "y2k", "freefall", "arcade", "ferro", "mint", "nocturne", "lumen", "rift", "horizon"];
   const UI_MAP = { flip: "tap", "coin-open": "coin", "coin-close": "back", wing: "open", search: "search", "simple-open": "open", "simple-close": "back" };
   let live = null, stateName = "browse", searchT = 0, idleT = 0, coinOpen = false, paused = false;

@@ -25,6 +25,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install playwright pillow numpy && python -m playwright install --with-deps chromium
+      - name: Titan media (films, music, score) from jpavia10/titan-media, served at /titan-media/ like the live site
+        run: git clone --depth 1 https://github.com/jpavia10/titan-media titan-media
       - run: python tools/smoke/smoke.py --shots smoke-shots
       - name: opening-film rule (GRK-P-02 / tr126 regression)
         run: python tools/smoke/test_regress_grk_p02.py
