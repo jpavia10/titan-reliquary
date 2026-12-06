@@ -12,3 +12,6 @@
 {"agent": "gemini", "pack": "locked", "made": "2026-10-08", "date": "2026-11-23", "core_accuracy": 0.784, "invented_rate": 0.03, "false_confidence": 0.0, "answered": 15, "photos": 15}
 {"agent": "gemini-api", "pack": "main", "made": "2026-10-08", "date": "2026-12-05", "core_accuracy": 0.728, "invented_rate": 0.278, "false_confidence": 0.567, "answered": 30, "photos": 30}
 {"agent": "gemini-api", "pack": "main", "made": "2026-10-08", "date": "2026-12-05", "core_accuracy": 0.835, "invented_rate": 0.045, "false_confidence": 0.053, "answered": 30, "photos": 30}
+{"agent": "gemini-api", "pack": "main", "made": "2026-10-08", "date": "2026-12-06", "core_accuracy": 0.728, "invented_rate": 0.18, "false_confidence": 0.4, "answered": 30, "photos": 30}
+{"agent": "gemini-api", "pack": "main", "made": "2026-10-08", "date": "2026-12-06", "core_accuracy": 0.709, "invented_rate": 0.18, "false_confidence": 0.393, "answered": 30, "photos": 30}
+{"agent": "gemini-api", "pack": "main", "made": "2026-10-08", "date": "2026-12-06", "core_accuracy": 0.796, "invented_rate": 0.188, "false_confidence": 0.267, "answered": 30, "photos": 30}

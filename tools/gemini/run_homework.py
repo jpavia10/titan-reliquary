@@ -58,6 +58,9 @@ def model_for(kind, override=None): return pool_for(kind, override).pick()
 PREV = re.compile(r"model rotation: read before by ([^)]*)\)")
 NO_PHOTO = {"gemini-3.5-flash-lite": "misread 2 years, 7 face values and 3 mint marks of 30 in the photo test",
             "gemini-3-flash-preview": "core 72.8 %, invented 27.8 % in the photo test (2026-12-05)",
+            "gemini-3.7-flash": "core 72.8 %, invented 18.1 % in the photo test (2026-12-06)",
+            "gemini-3.8-flash": "core 70.9 %, invented 18.1 % in the photo test (2026-12-06)",
+            "gemini-3.5-flash": "core 79.6 %, invented 18.8 % in the photo test (2026-12-06)",
             "gemini-2.5-flash": "core 77 %, two wrong countries in the photo test (2026-11-01)",
             "gemma-4-31b-it": "misread real years, face values and mint marks in the photo test (47 % core)"}   # they take no photo work
 

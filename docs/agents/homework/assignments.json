@@ -1,7 +1,7 @@
 {
  "schema": "titan-homework/1",
  "about": "Assignment state of the research loop (tools/agents/homework.py; docs/agents/RESEARCH_LOOP.md). Generated: do not edit by hand. Assignments keep their items until answered or past the lease; `tried` remembers who could not do an item.",
- "updated": "2026-12-06T03:15:26Z",
+ "updated": "2026-12-06T09:15:58Z",
  "seq": {
   "grok-cite-20261009": 1,
   "grok-catno-20261009": 1,
@@ -229,7 +229,8 @@
   "grok-value-20261205": 1,
   "grok-story-check-20261205": 1,
   "grok-verify-20261205": 2,
-  "gemini-api-verify-20261205": 2
+  "gemini-api-verify-20261205": 2,
+  "gemini-api-verify-20261206": 1
  },
  "assignments": [
   {
@@ -38763,9 +38764,13 @@
    "kind": "verify",
    "issued": "2026-12-05T05:28:06Z",
    "lease_until": "2026-12-12T05:28:06Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-06T09:15:04Z",
+   "result": {
+    "items": 40,
+    "closed": 28,
+    "left": 12
+   },
    "items": [
     {
      "item": "rotate:specimen:C007:issue.year",
@@ -39006,6 +39011,258 @@
      "entity": "specimen",
      "id": "C219",
      "field": "issue.year"
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-api-verify-20261206-1",
+   "agent": "gemini-api",
+   "kind": "verify",
+   "issued": "2026-12-06T09:15:04Z",
+   "lease_until": "2026-12-13T09:15:04Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "rotate:specimen:C046:issue.year",
+     "entity": "specimen",
+     "id": "C046",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C177:issue.year",
+     "entity": "specimen",
+     "id": "C177",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C180:issue.year",
+     "entity": "specimen",
+     "id": "C180",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C193:issue.year",
+     "entity": "specimen",
+     "id": "C193",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C196:issue.year",
+     "entity": "specimen",
+     "id": "C196",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C197:issue.year",
+     "entity": "specimen",
+     "id": "C197",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C198:issue.year",
+     "entity": "specimen",
+     "id": "C198",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C204:issue.year",
+     "entity": "specimen",
+     "id": "C204",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C207:issue.year",
+     "entity": "specimen",
+     "id": "C207",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C210:issue.year",
+     "entity": "specimen",
+     "id": "C210",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C212:issue.year",
+     "entity": "specimen",
+     "id": "C212",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C219:issue.year",
+     "entity": "specimen",
+     "id": "C219",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C220:issue.year",
+     "entity": "specimen",
+     "id": "C220",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C227:issue.year",
+     "entity": "specimen",
+     "id": "C227",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C229:issue.year",
+     "entity": "specimen",
+     "id": "C229",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C234:issue.year",
+     "entity": "specimen",
+     "id": "C234",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C244:issue.year",
+     "entity": "specimen",
+     "id": "C244",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C250:issue.year",
+     "entity": "specimen",
+     "id": "C250",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C275:issue.year",
+     "entity": "specimen",
+     "id": "C275",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C281:issue.year",
+     "entity": "specimen",
+     "id": "C281",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C338:issue.year",
+     "entity": "specimen",
+     "id": "C338",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C339:issue.year",
+     "entity": "specimen",
+     "id": "C339",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C340:issue.year",
+     "entity": "specimen",
+     "id": "C340",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C341:issue.year",
+     "entity": "specimen",
+     "id": "C341",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C342:issue.year",
+     "entity": "specimen",
+     "id": "C342",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C343:issue.year",
+     "entity": "specimen",
+     "id": "C343",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C344:issue.year",
+     "entity": "specimen",
+     "id": "C344",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C345:issue.year",
+     "entity": "specimen",
+     "id": "C345",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C346:issue.year",
+     "entity": "specimen",
+     "id": "C346",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C347:issue.year",
+     "entity": "specimen",
+     "id": "C347",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C348:issue.year",
+     "entity": "specimen",
+     "id": "C348",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C349:issue.year",
+     "entity": "specimen",
+     "id": "C349",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C350:issue.year",
+     "entity": "specimen",
+     "id": "C350",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C352:issue.year",
+     "entity": "specimen",
+     "id": "C352",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C353:issue.year",
+     "entity": "specimen",
+     "id": "C353",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C354:issue.year",
+     "entity": "specimen",
+     "id": "C354",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C001:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C001",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C008:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C008",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C027:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C027",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C031:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C031",
+     "field": "issue.mint_marks"
     }
    ]
   }
@@ -46551,6 +46808,12 @@
     "assignment": "HW-gemini-api-verify-20261205-1",
     "outcome": "attempted",
     "ts": "2026-12-05T05:28:06Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261205-2",
+    "outcome": "attempted",
+    "ts": "2026-12-06T09:15:04Z"
    }
   ],
   "rotate:specimen:C338:issue.year": [
@@ -46727,6 +46990,94 @@
     "assignment": "HW-gemini-api-verify-20261205-1",
     "outcome": "left out",
     "ts": "2026-12-05T05:28:06Z"
+   }
+  ],
+  "rotate:specimen:C046:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261205-2",
+    "outcome": "left out",
+    "ts": "2026-12-06T09:15:04Z"
+   }
+  ],
+  "rotate:specimen:C177:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261205-2",
+    "outcome": "left out",
+    "ts": "2026-12-06T09:15:04Z"
+   }
+  ],
+  "rotate:specimen:C180:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261205-2",
+    "outcome": "attempted",
+    "ts": "2026-12-06T09:15:04Z"
+   }
+  ],
+  "rotate:specimen:C193:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261205-2",
+    "outcome": "attempted",
+    "ts": "2026-12-06T09:15:04Z"
+   }
+  ],
+  "rotate:specimen:C197:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261205-2",
+    "outcome": "attempted",
+    "ts": "2026-12-06T09:15:04Z"
+   }
+  ],
+  "rotate:specimen:C198:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261205-2",
+    "outcome": "attempted",
+    "ts": "2026-12-06T09:15:04Z"
+   }
+  ],
+  "rotate:specimen:C204:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261205-2",
+    "outcome": "attempted",
+    "ts": "2026-12-06T09:15:04Z"
+   }
+  ],
+  "rotate:specimen:C207:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261205-2",
+    "outcome": "attempted",
+    "ts": "2026-12-06T09:15:04Z"
+   }
+  ],
+  "rotate:specimen:C210:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261205-2",
+    "outcome": "attempted",
+    "ts": "2026-12-06T09:15:04Z"
+   }
+  ],
+  "rotate:specimen:C212:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261205-2",
+    "outcome": "attempted",
+    "ts": "2026-12-06T09:15:04Z"
+   }
+  ],
+  "rotate:specimen:C219:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261205-2",
+    "outcome": "attempted",
+    "ts": "2026-12-06T09:15:04Z"
    }
   ]
  },

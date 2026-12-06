@@ -133,11 +133,11 @@
    "name": "Gemini API",
    "sheets": [
     {
-     "id": "HW-gemini-api-verify-20261205-2",
+     "id": "HW-gemini-api-verify-20261206-1",
      "kind": "verify",
-     "due": "2026-12-12",
-     "path": "docs/agents/homework/sheets/HW-gemini-api-verify-20261205-2.jsonl",
-     "sha256": "b911bbb50b2db5a40146bd088f4d3573057ab48df3063647b4e5f534f67afc8a",
+     "due": "2026-12-13",
+     "path": "docs/agents/homework/sheets/HW-gemini-api-verify-20261206-1.jsonl",
+     "sha256": "df509ac368f145803bcdcba1b1abae7be8a34ef5f9c770989f06d3c1398d5de6",
      "lines": 40
     }
    ]

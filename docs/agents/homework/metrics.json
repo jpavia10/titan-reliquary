@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:15:26Z",
+ "updated": "2026-12-06T09:15:58Z",
  "pools": {
   "cite": 26,
   "story-check": 13,
@@ -8,17 +8,17 @@
   "read-mint": 4,
   "arbitrate": 47,
   "fill": 41,
-  "verify": 471
+  "verify": 444
  },
  "agents": {
   "claude": {
-   "confirmed": 407,
+   "confirmed": 408,
    "wrong": 3,
    "checks_done": 220,
    "disagreements_open": 0,
    "canaries_caught": 0,
    "canaries_missed": 0,
-   "checked_n": 410,
+   "checked_n": 411,
    "error_rate": 0.007,
    "error_ci95": [
     0.002,
@@ -40,13 +40,13 @@
    ]
   },
   "gemini": {
-   "confirmed": 1380,
+   "confirmed": 1381,
    "wrong": 27,
    "checks_done": 678,
    "disagreements_open": 46,
    "canaries_caught": 22,
    "canaries_missed": 0,
-   "checked_n": 1407,
+   "checked_n": 1408,
    "error_rate": 0.019,
    "error_ci95": [
     0.013,
@@ -69,9 +69,9 @@
    ]
   },
   "gemini-api": {
-   "confirmed": 11,
-   "wrong": 8,
-   "checks_done": 14,
+   "confirmed": 46,
+   "wrong": 9,
+   "checks_done": 49,
    "disagreements_open": 2,
    "canaries_caught": 0,
    "canaries_missed": 0,
@@ -79,7 +79,7 @@
     "gemini-3.6-flash": {
      "confirmed": 0,
      "wrong": 8,
-     "checks_done": 5,
+     "checks_done": 13,
      "checked_n": 8,
      "error_rate": 1.0,
      "error_ci95": [
@@ -89,18 +89,21 @@
     },
     "gemini-4-hydrogen": {
      "confirmed": 0,
-     "wrong": 0,
-     "checks_done": 6,
-     "checked_n": 0,
-     "error_rate": null,
-     "error_ci95": null
+     "wrong": 1,
+     "checks_done": 32,
+     "checked_n": 1,
+     "error_rate": 1.0,
+     "error_ci95": [
+      0.207,
+      1.0
+     ]
     }
    },
-   "checked_n": 19,
-   "error_rate": 0.421,
+   "checked_n": 55,
+   "error_rate": 0.164,
    "error_ci95": [
-    0.231,
-    0.637
+    0.089,
+    0.283
    ]
   },
   "ledger": {

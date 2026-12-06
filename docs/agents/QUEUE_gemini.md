@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Gemini) -->
-# WORK QUEUE for Gemini (updated 2026-12-06 03:15 UTC)
+# WORK QUEUE for Gemini (updated 2026-12-06 09:15 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -148,5 +148,5 @@ Parked (2026-10-29): Claude now builds the depth and 3D work in the app itself (
 ## Your numbers (measured, not self-reported)
 
 - Assignments answered: 81; expired: 13.
-- Your facts checked by another contributor: 1407 (1380 confirmed, 27 wrong; error rate 1.9 %, 95 % range 1-3 %). Checks you did for others: 678. Open disagreements you are part of: 46. Values planted wrong on purpose in your checks: you caught 22 of 22.
+- Your facts checked by another contributor: 1408 (1381 confirmed, 27 wrong; error rate 1.9 %, 95 % range 1-3 %). Checks you did for others: 678. Open disagreements you are part of: 46. Values planted wrong on purpose in your checks: you caught 22 of 22.
 - Share of your new facts that get checked first: 100 %.

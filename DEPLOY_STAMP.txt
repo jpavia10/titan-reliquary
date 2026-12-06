@@ -1,1 +1,1 @@
-tr285 2026-12-05 Media moved to titan-media; Prometheus button (tr284-285)
+tr287 2026-12-06 Gemini photo test finished (3.7/3.8/3.5 Flash fail), 37 re-reads, C162 settled (tr286-287)

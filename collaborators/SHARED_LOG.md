@@ -5,6 +5,10 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-06] Claude: tr287: the photo test finished; 37 free re-reads; C162 settled
+- Blind photo test (main pack) finished on the free keys: 3.7 Flash 72.8 % core / 18.1 % invented, 3.8 Flash 70.9 / 18.1, 3.5 Flash 79.6 / 18.8: all below the bar (80 / 15), so they take no photo work (NO_PHOTO); the photo readers stay Gemini 4 Hydrogen (83.5 / 4.5) and 3.6 Flash. Carbon's paid run was stopped at 21 of 30 on 5 Dec and is not recorded.
+- Rotation sheet HW-gemini-api-verify-20261205-2: 38 answers (Hydrogen, then 3.6 Flash), 37 merged; D0247 C162 (Hydrogen 2001 vs record 2006) settled by Claude from the photo: BE 2549, the last digit is nine, not four.
+
 ### [2026-12-05] Claude: Gemini paid credit: a spend log and a $5 cap; Carbon search kept in reserve
 - Owner: the API credit is not topped up. `tools/gemini/ask.py` logs every paid call (`docs/agents/homework/gemini_paid_spend.jsonl`, about $1.45 so far, mostly Carbon's stopped photo test) and refuses past $5. `ask_search()` adds Google Search (paid only; the free keys have none): with a system instruction or low thinking Carbon answers from memory without searching, so only answers with search sources may ever be filed.
 - Pilot on the 61 parked web items (two subscription AIs failed each): 4-9 cents an item and mostly no published answer (Numista has no 1990 Cayman 1 cent mintage), so nothing was filed and Carbon is not run in bulk.
