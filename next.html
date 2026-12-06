@@ -12,6 +12,7 @@
 <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/Fraunces-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="data/index.json" as="fetch" crossorigin>
+<script>/* explicit errors (Titan audit step 6): see index.html */ window.titanQuiet = function (where, e) { try { var q = window.__titanErrors || (window.__titanErrors = []); q.push({ where: where, msg: String((e && e.message) || e).slice(0, 200), at: Date.now() }); if (q.length > 60) q.shift(); if (window.console && console.debug) console.debug("[titan] " + where, e); } catch (_) { /* never let the logger throw */ } }; window.titanErrors = function () { return (window.__titanErrors || []).slice(); };</script>
 <script>try { var a = localStorage.getItem("tr_atmo_v1"); if (a && /^[a-z0-9_-]+$/.test(a)) document.documentElement.setAttribute("data-atmo", a); } catch (e) {}</script>
 <link rel="stylesheet" href="next/next.css">
 </head>

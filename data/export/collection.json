@@ -1,17 +1,17 @@
 {
  "about": "Titan Reliquary full export (fix list #104): the master record of collection/ in one file, plus certainty per piece.",
- "generated_at": "2026-12-06T09:15:58Z",
- "content_hash": "f686664a7aad8fd7",
+ "generated_at": "2026-12-06T18:22:05Z",
+ "content_hash": "dcadb4fbbb4776bb",
  "schema": 2,
  "board": {
-  "ledger_version": "v3:f686664a7aad8fd7",
+  "ledger_version": "v3:dcadb4fbbb4776bb",
   "vault": 1636,
   "next_soft_beat": 1700,
-  "grand": 5411.22,
-  "grand_raw": "$5,411.22",
+  "grand": 5404.72,
+  "grand_raw": "$5,404.72",
   "flips": {
-   "raw": "$214.42 · 350 cards · white 2×2",
-   "usd": 214.42,
+   "raw": "$207.92 · 350 cards · white 2×2",
+   "usd": 207.92,
    "cards": 350
   },
   "bullion": {
@@ -13022,7 +13022,7 @@
     {
      "mint_marks": [],
      "mint_text": "Japan Mint (no mint mark on this type)",
-     "mintage": 455425000,
+     "mintage": 388702200,
      "mintage_text": null,
      "qualifier": null,
      "year": 2007
@@ -14304,7 +14304,7 @@
     "legend": null,
     "obverse": "Cap and rays surrounded by legend. · REPUBLICA MEXICANA · LIBERTAD · E. DE CHIHA",
     "reverse": "Value in the center, date below. Legend surrounding value. · EJERCITO CONSTITUCIONALISTA · 5 ₵ · ✿ 1914 ✿",
-    "text": "reverse large 5 pierced by vertical sword/spear · centavo monogram · EJERCITO CONSTITUCIONALISTA · 1914 · obverse Liberty cap · REPUBLICA MEXICANA · E. DE CHIHA · often SALAZAR"
+    "text": "reverse value in the center, date below, legend EJERCITO CONSTITUCIONALISTA · 5 ₵ · 1914 · obverse cap and rays surrounded by legend · REPUBLICA MEXICANA · LIBERTAD · E. DE CHIHA"
    },
    "die_variety": null,
    "error_type": null,
@@ -20154,8 +20154,8 @@
     "phase": 2,
     "phase1_at": "2026-10-28T17:00:00Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-12-06T08:54:31Z",
-    "phase2_by": "model:gemini-api:gemini-4-hydrogen"
+    "phase2_at": "2026-12-05T18:33:23Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -20169,7 +20169,7 @@
    "type": "AT.KM.2826",
    "value": {
     "confidence": "med",
-    "est_usd": 7.5,
+    "est_usd": 0.78,
     "face": {
      "amount": 0.2,
      "currency": null
@@ -22989,8 +22989,8 @@
     "phase": 2,
     "phase1_at": "2026-10-10T17:11:58Z",
     "phase1_by": "model:muse",
-    "phase2_at": "2026-11-19T17:36:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-05T18:33:46Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -23994,7 +23994,7 @@
     "phase": 2,
     "phase1_at": "2026-10-04T05:44:53Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-11-18T17:10:00Z",
+    "phase2_at": "2026-12-05T18:27:00Z",
     "phase2_by": "model:gemini"
    },
    "seller_type": null,
@@ -24084,7 +24084,7 @@
     "phase": 2,
     "phase1_at": "2026-10-04T05:44:53Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-11-18T17:10:00Z",
+    "phase2_at": "2026-12-05T18:27:00Z",
     "phase2_by": "model:gemini"
    },
    "seller_type": null,
@@ -24267,8 +24267,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T06:20:29Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-23T18:56:29Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-05T18:27:00Z",
+    "phase2_by": "model:gemini"
    },
    "seller_type": null,
    "sentimental": null,
@@ -24353,8 +24353,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T06:10:00Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-11-23T19:25:00Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-05T18:33:23Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -24368,7 +24368,7 @@
    "type": "CH.KM.29a",
    "value": {
     "confidence": "high",
-    "est_usd": 0.27,
+    "est_usd": 0.26,
     "face": {
      "amount": 0.2,
      "currency": "CHF"
@@ -25062,8 +25062,8 @@
     "phase": 2,
     "phase1_at": "2026-11-18T17:10:00Z",
     "phase1_by": "model:gemini",
-    "phase2_at": "2026-10-30T02:49:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-05T18:33:23Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -25077,7 +25077,7 @@
    "type": "CU.KM.32",
    "value": {
     "confidence": "med",
-    "est_usd": 0.98,
+    "est_usd": 0.9,
     "face": {
      "amount": 0.2,
      "currency": "CUP"
@@ -26862,8 +26862,8 @@
     "phase": 2,
     "phase1_at": "2026-10-10T17:11:58Z",
     "phase1_by": "model:muse",
-    "phase2_at": "2026-11-23T18:56:29Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-05T18:37:04Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -31589,8 +31589,8 @@
     "phase": 2,
     "phase1_at": "2026-11-04T17:31:13Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-06T23:27:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-05T18:34:38Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -31598,7 +31598,7 @@
    "serial_number": null,
    "sort_weight": null,
    "storage_env": null,
-   "story": "A 1989 Spanish 5 pesetas with King Juan Carlos I on this side. The other side carries the king's personal coat of arms.",
+   "story": "A 1989 Spanish 5 pesetas with the king's JCI monogram on this side. The other side shows the value above stylized sailboats.",
    "tags": [],
    "tax_lot": null,
    "type": "ES.X.5-pesetas",
@@ -33577,7 +33577,7 @@
     "phase": 2,
     "phase1_at": "2026-10-03T16:14:37Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-21T19:49:59Z",
+    "phase2_at": "2026-12-05T18:27:00Z",
     "phase2_by": "model:gemini"
    },
    "seller_type": null,
@@ -34473,8 +34473,8 @@
     "phase": 2,
     "phase1_at": "2026-10-03T16:14:37Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-05T14:21:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-05T18:33:46Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -35535,7 +35535,7 @@
     "phase": 2,
     "phase1_at": "2026-10-03T16:14:37Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-18T17:10:00Z",
+    "phase2_at": "2026-12-05T18:27:00Z",
     "phase2_by": "model:gemini"
    },
    "seller_type": null,
@@ -36073,7 +36073,7 @@
     "phase": 2,
     "phase1_at": "2026-10-03T16:14:37Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-18T17:10:00Z",
+    "phase2_at": "2026-12-05T18:27:00Z",
     "phase2_by": "model:gemini"
    },
    "seller_type": null,
@@ -39454,8 +39454,8 @@
     "phase": 2,
     "phase1_at": "2026-10-03T16:14:37Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-23T18:56:29Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-05T18:27:00Z",
+    "phase2_by": "model:gemini"
    },
    "seller_type": null,
    "sentimental": null,
@@ -41564,8 +41564,8 @@
     "phase": 2,
     "phase1_at": "2026-11-09T20:42:02Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-23T19:25:00Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-05T18:33:23Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -41657,8 +41657,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T06:20:29Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-12-06T08:54:31Z",
-    "phase2_by": "model:gemini-api:gemini-4-hydrogen"
+    "phase2_at": "2026-12-05T18:33:46Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -43538,8 +43538,8 @@
     "phase": 2,
     "phase1_at": "2026-11-18T17:10:00Z",
     "phase1_by": "model:gemini",
-    "phase2_at": "2026-11-21T19:48:43Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-05T18:43:01Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -43774,7 +43774,7 @@
    "issue": {
     "mint_marks": [],
     "mint_text": "Japan Mint (no mint mark on this type)",
-    "mintage": 455425000,
+    "mintage": 388702200,
     "mintage_text": null,
     "qualifier": null,
     "year": 2007
@@ -45487,7 +45487,7 @@
     "phase": 2,
     "phase1_at": "2026-10-03T16:14:37Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-25T04:24:00Z",
+    "phase2_at": "2026-12-05T18:27:00Z",
     "phase2_by": "model:gemini"
    },
    "seller_type": null,
@@ -48367,8 +48367,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T06:20:29Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-25T05:25:46Z",
-    "phase2_by": "model:muse-spark"
+    "phase2_at": "2026-12-05T18:27:00Z",
+    "phase2_by": "model:gemini"
    },
    "seller_type": null,
    "sentimental": null,
@@ -49230,7 +49230,7 @@
     "calendar": "AH",
     "calendar_year": 1378,
     "mint_marks": [],
-    "mint_text": "not clear on shown value side",
+    "mint_text": "no mint mark (struck at Lahore, Pakistan; neither side carries a mint mark)",
     "mintage": 50000000,
     "mintage_text": null,
     "qualifier": null,
@@ -49265,8 +49265,8 @@
     "phase": 2,
     "phase1_at": "2026-10-03T16:14:37Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-23T18:56:29Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-05T18:33:23Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -49280,7 +49280,7 @@
    "type": "SA.KM.20",
    "value": {
     "confidence": "low",
-    "est_usd": 0.62,
+    "est_usd": 0.93,
     "face": {
      "amount": 1.0,
      "currency": "SAR"
@@ -51251,8 +51251,8 @@
     "phase": 2,
     "phase1_at": "2026-10-03T16:14:37Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-23T18:56:29Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-05T18:27:00Z",
+    "phase2_by": "model:gemini"
    },
    "seller_type": null,
    "sentimental": null,
@@ -85482,21 +85482,28 @@
     "n": 2
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces147.html (\"Issuer: Netherlands · Queen: Beatrix (1980-2013) · Currency: Euro (1999-date)\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces147.html (N#147 Netherlands 5 Euro Cents Beatrix 1999-2013, KM#236: Currency Euro (2002-date); the pa",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces147.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C005": {
@@ -86103,21 +86110,29 @@
     "n": 2
    },
    "mintage": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-18",
-    "source": "Standard Catalog of World Coins (Krause-Mishler Schön# 229) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — 1963  ",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces3.html (N#3 France 10 Centimes 1962-2001, KM#929, Marianne/Lagriffoul, owl mark of Raymond Joly 1958-",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-18"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/pieces3.html",
      "https://www.ngccoin.com/price-guide/world/"
-    ]
+    ],
+    "n": 2
    },
    "value": {
     "level": "checked",
@@ -86669,21 +86684,28 @@
     ]
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#843 https://en.numista.com/catalogue/pieces843.html, Obverse and Reverse description (item 1: C009)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces843.html (N#843 KM#140.1: Obverse \"The German eagle with the mintmark below the date, all below the e",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces843.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -86970,21 +86992,29 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces731.html (\"Issuer: Netherlands · Queen: Beatrix (1980-2013) · Currency: Gulden (1817-2001)\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=netherlands&r=KM%23204&st=147&cat=y&ca=3 (Numista listing: N#731 Netherlands 25 Cents Beatrix 1",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=netherlands&r=KM%23204&st=147&cat=y&ca=3",
      "https://en.numista.com/catalogue/pieces731.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C011": {
@@ -87037,18 +87067,25 @@
     "n": 2
    },
    "mint": {
-    "level": "photo",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-05",
-    "source": "C011_rev.webp — read 'R' (Rome mint mark) at lower right below 'L.50'",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "C011_rev.webp: reverse shows 1970 and L.50 with a small letter R beside the foot of the L.50 (Rome mint); only one letter visible | note: Jo",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
-    ]
+    ],
+    "n": 2
    },
    "catalog": {
     "level": "checked",
@@ -87740,21 +87777,30 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces664.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%23916&st=147&cat=y&ca=3 (Numista catalogue listing, N#664 UK 2 New Pence 2nd p",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%23916&st=147&cat=y&ca=3",
+     "https://en.numista.com/664",
      "https://en.numista.com/catalogue/pieces664.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C014": {
@@ -89380,21 +89426,30 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces856.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%23914&st=147&cat=y&ca=3 (Numista catalogue listing, N#856 UK ½ New Penny 2nd p",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%23914&st=147&cat=y&ca=3",
+     "https://en.numista.com/856",
      "https://en.numista.com/catalogue/pieces856.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C021": {
@@ -89965,19 +90020,20 @@
    },
    "value": {
     "level": "reference",
-    "by": "Muse (Spark, version not recorded)",
-    "ts": "2026-10-15",
-    "source": "Numista value table, 20 Pfennigs - Neuenburg 1918 (N#40312), https://en.numista.com/40312 -- VF $7.50, XF $8.90. Assumed VF (typical circula",
+    "by": "Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/6133 (N#6133 Austrian Empire 20 Heller 1916-1918, KM#2826, iron; 1918 row mintage 48 985 000, F $0.78, VF $0.78, XF $",
     "readers": [
      {
-      "a": "muse",
-      "m": null,
-      "e": null,
-      "ts": "2026-10-15"
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
-     "https://en.numista.com/40312",
+     "https://en.numista.com/6133",
+     "https://en.numista.com/catalogue/pieces6133.html",
      "https://en.numista.com/catalogue/pieces40312.html"
     ]
    },
@@ -90347,21 +90403,30 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces664.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%23916&st=147&cat=y&ca=3 (Numista catalogue listing, N#664 UK 2 New Pence 2nd p",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%23916&st=147&cat=y&ca=3",
+     "https://en.numista.com/664",
      "https://en.numista.com/catalogue/pieces664.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C025": {
@@ -91376,21 +91441,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#854 https://en.numista.com/catalogue/pieces854.html, Obverse and Reverse description (items 3, 28-33: C029, C187-C192)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces854.html (N#854 Germany 1 Pfennig, KM#105, Period Federal Republic (1949-date)): Obverse \"An oak seed",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces854.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -92693,21 +92765,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#847 https://en.numista.com/catalogue/pieces847.html, Obverse and Reverse description (item 5: C035)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces847.html (N#847 KM#109.1/109.2: Obverse \"Face value surrounded with the country name (German Federal ",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces847.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -93925,21 +94004,29 @@
     "n": 2
    },
    "mintage": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-18",
-    "source": "Standard Catalog of World Coins (Krause-Mishler Schön# 230) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — 1974  ",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces4.html (N#4 France 20 Centimes 1962-2001, KM#930): row 1974 mintage 54 348 811 | note: Joseph explici",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-18"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/pieces4.html",
      "https://www.ngccoin.com/price-guide/world/"
-    ]
+    ],
+    "n": 2
    },
    "value": {
     "level": "checked",
@@ -94921,21 +95008,29 @@
     "n": 2
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces54953.html (\"Issuer: Netherlands · King: Willem-Alexander (2013-date) · Currency: Euro (1999-date)\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/54953 (N#54953 Netherlands 5 Euro Cents Willem-Alexander 2014-2026, KM#346: Currency Euro (2002-date); the page has n",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/54953",
      "https://en.numista.com/catalogue/pieces54953.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C046": {
@@ -95344,21 +95439,28 @@
     ]
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-21",
-    "source": "Numista N#1049 https://en.numista.com/catalogue/pieces1049.html, Obverse and Reverse description (item 8: C047)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1049.html (N#1049 KM#648: Obverse \"Portrait of Joaquím José da Silva Xavier (Tiradentes)\" Reverse \"De",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-21"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1049.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -97547,18 +97649,28 @@
   },
   "C058": {
    "year": {
-    "level": "photo",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-10-30",
-    "source": "C058_rev.webp (raw photo C058_Germany_1985_50Pfennig_rev.jpeg): date '1985' clearly read along the bottom-right rim on the oak-planting woma",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://drive.google.com/file/d/1k0Xkr2HdmExUjMDFmvw1NQWRyr_90Jrb/view (original full-resolution reverse photo C058_Germany_1985_50Pfennig_r",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-10-30"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
-    ]
+    ],
+    "links": [
+     "https://drive.google.com/file/d/1k0Xkr2HdmExUjMDFmvw1NQWRyr_90Jrb/view"
+    ],
+    "n": 2
    },
    "mint": {
     "level": "reference",
@@ -99860,18 +99972,25 @@
   },
   "C068": {
    "year": {
-    "level": "photo",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-05",
-    "source": "C068_obv.webp — read '* 1963 *' at bottom below Libertas portrait",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "C068_obv.webp: date under the Libertas bust reads 1963 (the 6 is a little worn and could be read 8, but 1963 B exists with 9 020 000 struck ",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
-    ]
+    ],
+    "n": 2
    },
    "denomination": {
     "level": "checked",
@@ -102033,21 +102152,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#189 https://en.numista.com/catalogue/pieces189.html, Obverse and Reverse description (item 12: C077)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces189.html (N#189 KM#21a: Obverse and Reverse descriptions (22 stars, 23rd star added 1983; wreath of o",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces189.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -106176,21 +106302,28 @@
     "n": 2
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces83.html (\"Issuer: Spain · King: Juan Carlos I (1975-2014) · Currency: Euro (2002-date)\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces83.html (N#83 Spain 5 Euro Cents 1st type 1999-2009, KM#1042: Currency Euro (2002-date); type has 200",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces83.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C099": {
@@ -107497,21 +107630,29 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces731.html (\"Issuer: Netherlands · Queen: Beatrix (1980-2013) · Currency: Gulden (1817-2001)\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=netherlands&r=KM%23204&st=147&cat=y&ca=3 (Numista listing: N#731 Netherlands 25 Cents Beatrix 1",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=netherlands&r=KM%23204&st=147&cat=y&ca=3",
      "https://en.numista.com/catalogue/pieces731.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C105": {
@@ -107694,21 +107835,30 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces665.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%23915&st=147&cat=y&ca=3 (Numista catalogue listing, N#665 UK 1 New Penny 2nd p",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%23915&st=147&cat=y&ca=3",
+     "https://en.numista.com/665",
      "https://en.numista.com/catalogue/pieces665.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C106": {
@@ -107884,24 +108034,47 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces665.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%23915&st=147&cat=y&ca=3 (Numista catalogue listing, N#665 UK 1 New Penny 2nd p",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%23915&st=147&cat=y&ca=3",
+     "https://en.numista.com/665",
      "https://en.numista.com/catalogue/pieces665.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C107": {
+   "year": {
+    "level": "photo",
+    "by": "Gemini (3 Pro · Thinking)",
+    "ts": "2026-12-05",
+    "source": "C107_obv.webp: read '1987' along lower-right rim after 'ELIZABETH II D · G · REG · F · D'",
+    "readers": [
+     {
+      "a": "gemini",
+      "m": "Gemini 3 Pro",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     }
+    ]
+   },
    "catalog": {
     "level": "checked",
     "by": "Gemini (model not recorded) + Grok (version not recorded) + Muse (Spark, version not recorded)",
@@ -108081,21 +108254,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces861.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces861.html (N#861, UK 1 Penny 3rd portrait non-magnetic 1985-1992, KM#935: Currency Pound sterling (dec",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces861.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C108": {
@@ -108278,21 +108458,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces861.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces861.html (N#861, UK 1 Penny 3rd portrait non-magnetic 1985-1992, KM#935: Currency Pound sterling (dec",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces861.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C109": {
@@ -108468,21 +108655,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces860.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces860.html (N#860, UK 1 Penny 3rd portrait magnetic 1992-1997, KM#935a: Currency Pound sterling (decima",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces860.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C110": {
@@ -108658,21 +108852,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces860.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces860.html (N#860, UK 1 Penny 3rd portrait magnetic 1992-1997, KM#935a: Currency Pound sterling (decima",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces860.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C111": {
@@ -108847,21 +109048,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces860.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces860.html (N#860, UK 1 Penny 3rd portrait magnetic 1992-1997, KM#935a: Currency Pound sterling (decima",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces860.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C112": {
@@ -109037,24 +109245,45 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces862.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces862.html (N#862, UK 1 Penny 4th portrait magnetic 1998-2008, KM#986: Currency Pound sterling (decimal",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces862.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C113": {
+   "year": {
+    "level": "photo",
+    "by": "Gemini (3 Pro · Thinking)",
+    "ts": "2026-12-05",
+    "source": "C113_obv.webp: read '2007' along lower-right rim after 'ELIZABETH · II · D · G · REG · F · D'",
+    "readers": [
+     {
+      "a": "gemini",
+      "m": "Gemini 3 Pro",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     }
+    ]
+   },
    "catalog": {
     "level": "checked",
     "by": "Gemini (model not recorded) + Grok (version not recorded)",
@@ -109227,24 +109456,45 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces862.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces862.html (N#862, UK 1 Penny 4th portrait magnetic 1998-2008, KM#986: Currency Pound sterling (decimal",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces862.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C114": {
+   "year": {
+    "level": "photo",
+    "by": "Gemini (3 Pro · Thinking)",
+    "ts": "2026-12-05",
+    "source": "C114_rev.webp: read '1914' at bottom rim below 5¢ monogram ('EJERCITO CONSTITUCIONALISTA · 1914 ·')",
+    "readers": [
+     {
+      "a": "gemini",
+      "m": "Gemini 3 Pro",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     }
+    ]
+   },
    "denomination": {
     "level": "checked",
     "by": "Gemini (model not recorded) + Grok (version not recorded) + Muse (Spark, version not recorded)",
@@ -109341,19 +109591,19 @@
    },
    "design": {
     "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-18",
-    "source": "Standard Catalog of World Coins (Krause-Mishler KM# 612, Obverse/Reverse description) & NGC World Coin Price Guide https://www.ngccoin.com/p",
+    "by": "Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces32634.html (N#32634 State of Chihuahua 5 Centavos 1914, KM#612: Obverse \"Cap and rays surrounded by l",
     "readers": [
      {
-      "a": "gemini",
-      "m": null,
-      "e": null,
-      "ts": "2026-11-18"
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
-     "https://www.ngccoin.com/price-guide/world/"
+     "https://en.numista.com/catalogue/pieces32634.html"
     ]
    },
    "period": {
@@ -109375,6 +109625,20 @@
    }
   },
   "C115": {
+   "year": {
+    "level": "photo",
+    "by": "Gemini (3 Pro · Thinking)",
+    "ts": "2026-12-05",
+    "source": "C115_rev.webp: read '1968' centered below '2 Fr.' inside wreath",
+    "readers": [
+     {
+      "a": "gemini",
+      "m": "Gemini 3 Pro",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     }
+    ]
+   },
    "denomination": {
     "level": "checked",
     "by": "Claude (Opus) + Gemini (model not recorded) + Muse (Spark, version not recorded)",
@@ -109404,6 +109668,20 @@
      "https://en.numista.com/catalogue/pieces189.html"
     ],
     "n": 3
+   },
+   "mint": {
+    "level": "photo",
+    "by": "Gemini (3 Pro · Thinking)",
+    "ts": "2026-12-05",
+    "source": "C115_rev.webp: read mint mark 'B' (Bern) centered at 6 o'clock directly below the wreath bow",
+    "readers": [
+     {
+      "a": "gemini",
+      "m": "Gemini 3 Pro",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     }
+    ]
    },
    "catalog": {
     "level": "checked",
@@ -109586,6 +109864,20 @@
    }
   },
   "C116": {
+   "year": {
+    "level": "photo",
+    "by": "Gemini (3 Pro · Thinking)",
+    "ts": "2026-12-05",
+    "source": "C116_rev.webp: read '1981' centered below '2 Fr.' inside wreath",
+    "readers": [
+     {
+      "a": "gemini",
+      "m": "Gemini 3 Pro",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     }
+    ]
+   },
    "denomination": {
     "level": "checked",
     "by": "Claude (Opus) + Gemini (model not recorded) + Muse (Spark, version not recorded)",
@@ -110241,6 +110533,20 @@
    }
   },
   "C119": {
+   "year": {
+    "level": "photo",
+    "by": "Gemini (3 Pro · Thinking)",
+    "ts": "2026-12-05",
+    "source": "C119_rev.webp: read '1977' at bottom rim below olive branch ('LIBERTE · EGALITE · FRATERNITE / 1 FRANC')",
+    "readers": [
+     {
+      "a": "gemini",
+      "m": "Gemini 3 Pro",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     }
+    ]
+   },
    "denomination": {
     "level": "checked",
     "by": "Claude (Opus) + Muse (Spark, version not recorded)",
@@ -111656,21 +111962,29 @@
     "n": 2
    },
    "mintage": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-18",
-    "source": "Standard Catalog of World Coins (Krause-Mishler Schön# 229) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — 1984  ",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces3.html (N#3 France 10 Centimes 1962-2001, KM#929): row 1984 mintage 200 002 447 (single row for that ",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-18"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/pieces3.html",
      "https://www.ngccoin.com/price-guide/world/"
-    ]
+    ],
+    "n": 2
    },
    "value": {
     "level": "reference",
@@ -115378,21 +115692,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces1442.html (\"Issuer: Norway · King: Harald V (1991-date) · KONGERIKET NORGE\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1442.html (N#1442 Norway 50 Øre 1996-2011, KM#460: Issuer Norway, King Harald V (1991-2026), KONGERIK",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1442.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C145": {
@@ -115933,21 +116254,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#879 https://en.numista.com/catalogue/pieces879.html, Obverse and Reverse description (items 17-21: C147-C151)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces879.html (N#879 KM#938b: Obverse 3rd portrait (George IV State Diadem), Reverse \"Part of the crest of",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces879.html"
-    ]
+    ],
+    "n": 2
    },
    "ruler": {
     "level": "checked",
@@ -115982,21 +116310,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces879.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces879.html (N#879 UK 10 Pence 1992-1997, KM#938b: Currency Pound sterling (decimalized, 1971-date), Que",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces879.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C148": {
@@ -116138,21 +116473,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#879 https://en.numista.com/catalogue/pieces879.html, Obverse and Reverse description (items 17-21: C147-C151)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces879.html (N#879 KM#938b: Obverse 3rd portrait (George IV State Diadem), Reverse \"Part of the crest of",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces879.html"
-    ]
+    ],
+    "n": 2
    },
    "ruler": {
     "level": "checked",
@@ -116187,21 +116529,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces879.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces879.html (N#879 UK 10 Pence 1992-1997, KM#938b: Currency Pound sterling (decimalized, 1971-date), Que",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces879.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C149": {
@@ -116343,21 +116692,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#879 https://en.numista.com/catalogue/pieces879.html, Obverse and Reverse description (items 17-21: C147-C151)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces879.html (N#879 KM#938b: Obverse 3rd portrait (George IV State Diadem), Reverse \"Part of the crest of",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces879.html"
-    ]
+    ],
+    "n": 2
    },
    "ruler": {
     "level": "checked",
@@ -116392,21 +116748,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces879.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces879.html (N#879 UK 10 Pence 1992-1997, KM#938b: Currency Pound sterling (decimalized, 1971-date), Que",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces879.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C150": {
@@ -116549,21 +116912,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#879 https://en.numista.com/catalogue/pieces879.html, Obverse and Reverse description (items 17-21: C147-C151)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces879.html (N#879 KM#938b: Obverse 3rd portrait (George IV State Diadem), Reverse \"Part of the crest of",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces879.html"
-    ]
+    ],
+    "n": 2
    },
    "ruler": {
     "level": "checked",
@@ -116598,21 +116968,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces879.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces879.html (N#879 UK 10 Pence 1992-1997, KM#938b: Currency Pound sterling (decimalized, 1971-date), Que",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces879.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C151": {
@@ -116746,21 +117123,28 @@
     ]
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#879 https://en.numista.com/catalogue/pieces879.html, Obverse and Reverse description (items 17-21: C147-C151)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces879.html (N#879 KM#938b: Obverse 3rd portrait (George IV State Diadem), Reverse \"Part of the crest of",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces879.html"
-    ]
+    ],
+    "n": 2
    },
    "ruler": {
     "level": "checked",
@@ -116795,21 +117179,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces879.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces879.html (N#879 UK 10 Pence 1992-1997, KM#938b: Currency Pound sterling (decimalized, 1971-date), Que",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces879.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C152": {
@@ -117498,21 +117889,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces7350.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (deci",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces7350.html (N#7350 UK 10 Pence 4th portrait Royal Shield 2008-2010, KM#1110: Currency Pound sterling (",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces7350.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C155": {
@@ -117733,21 +118131,30 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces25746.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (dec",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231110d&st=147&cat=y&ca=3 (Numista catalogue listing, N#25746 UK 10 Pence 4th ",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231110d&st=147&cat=y&ca=3",
+     "https://en.numista.com/25746",
      "https://en.numista.com/catalogue/pieces25746.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C156": {
@@ -117968,21 +118375,30 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces25746.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (dec",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231110d&st=147&cat=y&ca=3 (Numista catalogue listing, N#25746 UK 10 Pence 4th ",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231110d&st=147&cat=y&ca=3",
+     "https://en.numista.com/25746",
      "https://en.numista.com/catalogue/pieces25746.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C157": {
@@ -118199,21 +118615,30 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces25746.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (dec",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231110d&st=147&cat=y&ca=3 (Numista catalogue listing, N#25746 UK 10 Pence 4th ",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231110d&st=147&cat=y&ca=3",
+     "https://en.numista.com/25746",
      "https://en.numista.com/catalogue/pieces25746.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C158": {
@@ -118423,21 +118848,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces70549.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (dec",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces70549.html (N#70549 UK 10 Pence 5th portrait Royal Shield 2015-2022, KM#1335: Currency Pound sterling",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces70549.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C159": {
@@ -119338,21 +119770,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces1106.html (\"Issuer: Thailand · King: Rama IX (Bhumibol Adulyadej, 1946-2016) · ประเทศไทย\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1106.html (N#1106 Thailand 1 Baht Rama IX, Y#183: King Bhumibol Adulyadej (Rama IX) (1946-2016), issu",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1106.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C163": {
@@ -120110,21 +120549,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces1516.html (\"Issuer: Sweden · King: Gustaf VI Adolf (1950-1973) · SVERIGE\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1516.html (N#1516 Sweden 1 Krona KM#826a: Issuer Sweden, King Gustaf VI Adolf (1950-1973); the page h",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1516.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C166": {
@@ -120331,21 +120777,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#3136 https://en.numista.com/catalogue/pieces3136.html, Obverse and Reverse description (item 23: C166)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces3136.html (N#3136 KM#424: Obverse \"Coat of arms, with a legend at top and laurel and oak wreath at th",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces3136.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -120554,21 +121007,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces875.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces875.html (N#875, UK 5 Pence 3rd portrait small type 1990-1997, KM#937b: Currency Pound sterling (deci",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces875.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C168": {
@@ -120745,21 +121205,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces875.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces875.html (N#875, UK 5 Pence 3rd portrait small type 1990-1997, KM#937b: Currency Pound sterling (deci",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces875.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C169": {
@@ -120935,21 +121402,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces875.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces875.html (N#875, UK 5 Pence 3rd portrait small type 1990-1997, KM#937b: Currency Pound sterling (deci",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces875.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C170": {
@@ -121126,21 +121600,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces875.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces875.html (N#875, UK 5 Pence 3rd portrait small type 1990-1997, KM#937b: Currency Pound sterling (deci",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces875.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C171": {
@@ -121317,21 +121798,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces875.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces875.html (N#875, UK 5 Pence 3rd portrait small type 1990-1997, KM#937b: Currency Pound sterling (deci",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces875.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C172": {
@@ -121508,21 +121996,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces875.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces875.html (N#875, UK 5 Pence 3rd portrait small type 1990-1997, KM#937b: Currency Pound sterling (deci",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces875.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C173": {
@@ -121696,21 +122191,28 @@
     ]
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#876 https://en.numista.com/catalogue/pieces876.html, Obverse and Reverse description (items 24-27: C173-C176)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces876.html (N#876 KM#988: Obverse 4th portrait of Elizabeth II (Girls of Great Britain and Ireland tiar",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces876.html"
-    ]
+    ],
+    "n": 2
    },
    "ruler": {
     "level": "checked",
@@ -121745,21 +122247,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces876.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces876.html (N#876 UK 5 Pence 1998-2008, KM#988: Currency Pound sterling (decimalized, 1971-date), Queen",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces876.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C174": {
@@ -121942,21 +122451,28 @@
     ]
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#876 https://en.numista.com/catalogue/pieces876.html, Obverse and Reverse description (items 24-27: C173-C176)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces876.html (N#876 KM#988: Obverse 4th portrait of Elizabeth II (Girls of Great Britain and Ireland tiar",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces876.html"
-    ]
+    ],
+    "n": 2
    },
    "ruler": {
     "level": "checked",
@@ -121991,21 +122507,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces876.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces876.html (N#876 UK 5 Pence 1998-2008, KM#988: Currency Pound sterling (decimalized, 1971-date), Queen",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces876.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C175": {
@@ -122138,21 +122661,28 @@
     ]
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#876 https://en.numista.com/catalogue/pieces876.html, Obverse and Reverse description (items 24-27: C173-C176)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces876.html (N#876 KM#988: Obverse 4th portrait of Elizabeth II (Girls of Great Britain and Ireland tiar",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces876.html"
-    ]
+    ],
+    "n": 2
    },
    "ruler": {
     "level": "checked",
@@ -122187,21 +122717,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces876.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces876.html (N#876 UK 5 Pence 1998-2008, KM#988: Currency Pound sterling (decimalized, 1971-date), Queen",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces876.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C176": {
@@ -122334,21 +122871,28 @@
     ]
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#876 https://en.numista.com/catalogue/pieces876.html, Obverse and Reverse description (items 24-27: C173-C176)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces876.html (N#876 KM#988: Obverse 4th portrait of Elizabeth II (Girls of Great Britain and Ireland tiar",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces876.html"
-    ]
+    ],
+    "n": 2
    },
    "ruler": {
     "level": "checked",
@@ -122383,21 +122927,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces876.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces876.html (N#876 UK 5 Pence 1998-2008, KM#988: Currency Pound sterling (decimalized, 1971-date), Queen",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces876.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C177": {
@@ -122675,21 +123226,30 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces6612.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (deci",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231109&st=147&cat=y&ca=3 (Numista catalogue listing, N#6612 UK 5 Pence 4th por",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231109&st=147&cat=y&ca=3",
+     "https://en.numista.com/6612",
      "https://en.numista.com/catalogue/pieces6612.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C178": {
@@ -122934,21 +123494,30 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces6612.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (deci",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231109&st=147&cat=y&ca=3 (Numista catalogue listing, N#6612 UK 5 Pence 4th por",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231109&st=147&cat=y&ca=3",
+     "https://en.numista.com/6612",
      "https://en.numista.com/catalogue/pieces6612.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C179": {
@@ -123193,21 +123762,30 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces6612.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (deci",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231109&st=147&cat=y&ca=3 (Numista catalogue listing, N#6612 UK 5 Pence 4th por",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231109&st=147&cat=y&ca=3",
+     "https://en.numista.com/6612",
      "https://en.numista.com/catalogue/pieces6612.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C180": {
@@ -123487,21 +124065,30 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces25766.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (dec",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231109d&st=147&cat=y&ca=3 (Numista catalogue listing, N#25766 UK 5 Pence 4th p",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231109d&st=147&cat=y&ca=3",
+     "https://en.numista.com/25766",
      "https://en.numista.com/catalogue/pieces25766.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C181": {
@@ -123734,21 +124321,30 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces25766.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (dec",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231109d&st=147&cat=y&ca=3 (Numista catalogue listing, N#25766 UK 5 Pence 4th p",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231109d&st=147&cat=y&ca=3",
+     "https://en.numista.com/25766",
      "https://en.numista.com/catalogue/pieces25766.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C182": {
@@ -123981,21 +124577,30 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces25766.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (dec",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231109d&st=147&cat=y&ca=3 (Numista catalogue listing, N#25766 UK 5 Pence 4th p",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231109d&st=147&cat=y&ca=3",
+     "https://en.numista.com/25766",
      "https://en.numista.com/catalogue/pieces25766.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C183": {
@@ -124283,21 +124888,30 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces70547.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (dec",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231334&st=147&cat=y&ca=3 (Numista catalogue listing, N#70547 UK 5 Pence 5th po",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231334&st=147&cat=y&ca=3",
+     "https://en.numista.com/70547",
      "https://en.numista.com/catalogue/pieces70547.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C184": {
@@ -124577,21 +125191,30 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces70547.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (dec",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231334&st=147&cat=y&ca=3 (Numista catalogue listing, N#70547 UK 5 Pence 5th po",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231334&st=147&cat=y&ca=3",
+     "https://en.numista.com/70547",
      "https://en.numista.com/catalogue/pieces70547.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C185": {
@@ -125134,21 +125757,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#854 https://en.numista.com/catalogue/pieces854.html, Obverse and Reverse description (items 3, 28-33: C029, C187-C192)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces854.html (N#854 Germany 1 Pfennig, KM#105, Period Federal Republic (1949-date)): Obverse \"An oak seed",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces854.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -125315,21 +125945,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#854 https://en.numista.com/catalogue/pieces854.html, Obverse and Reverse description (items 3, 28-33: C029, C187-C192)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces854.html (N#854 Germany 1 Pfennig, KM#105, Period Federal Republic (1949-date)): Obverse \"An oak seed",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces854.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -125496,21 +126133,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#854 https://en.numista.com/catalogue/pieces854.html, Obverse and Reverse description (items 3, 28-33: C029, C187-C192)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces854.html (N#854 Germany 1 Pfennig, KM#105, Period Federal Republic (1949-date)): Obverse \"An oak seed",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces854.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -125677,21 +126321,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#854 https://en.numista.com/catalogue/pieces854.html, Obverse and Reverse description (items 3, 28-33: C029, C187-C192)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces854.html (N#854 Germany 1 Pfennig, KM#105, Period Federal Republic (1949-date)): Obverse \"An oak seed",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces854.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -125850,21 +126501,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#854 https://en.numista.com/catalogue/pieces854.html, Obverse and Reverse description (items 3, 28-33: C029, C187-C192)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces854.html (N#854 Germany 1 Pfennig, KM#105, Period Federal Republic (1949-date)): Obverse \"An oak seed",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces854.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -126031,21 +126689,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#854 https://en.numista.com/catalogue/pieces854.html, Obverse and Reverse description (items 3, 28-33: C029, C187-C192)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces854.html (N#854 Germany 1 Pfennig, KM#105, Period Federal Republic (1949-date)): Obverse \"An oak seed",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces854.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -127940,21 +128605,28 @@
     "n": 3
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-21",
-    "source": "Numista N#966 https://en.numista.com/catalogue/pieces966.html, Obverse and Reverse description (item 34: C200)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces966.html (N#966 Taiwan 1 New Dollar, Y#551 Period Republic (1949-date)): Obverse \"Chiang Kai-shek bus",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-21"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces966.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -128560,21 +129232,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-21",
-    "source": "Numista N#1609 https://en.numista.com/catalogue/pieces1609.html, Obverse and Reverse description (item 36: C203)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1609.html (N#1609 KM#92 (92.1 reeded, 92.2 smooth edge): Obverse \"Ashoka lion capitol with the countr",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-21"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1609.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -129276,21 +129955,28 @@
     ]
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#1590 https://en.numista.com/catalogue/pieces1590.html, Obverse and Reverse description (items 37, 43: C206, C222)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1590.html (N#1590 Y#74: Obverse \"Sprouting bamboo branch in center, authority on top, value and denom",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1590.html"
-    ]
+    ],
+    "n": 2
    },
    "ruler": {
     "level": "checked",
@@ -129318,21 +130004,28 @@
     "n": 2
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces1590.html (\"Issuer: Japan · Emperor: Shōwa (Hirohito, 1926-1989) · 昭和四十六年 (Year 46 = 1971)\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1590.html (N#1590 Japan 1 Yen Shōwa Y#74: Emperor Shōwa (1926-1989), Dating Japan - Shōwa era; row 46",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1590.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C207": {
@@ -129500,21 +130193,28 @@
     "n": 3
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#3463 https://en.numista.com/catalogue/pieces3463.html, Obverse and Reverse description (item 38: C207)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces3463.html (N#3463 KM#31: Obverse \"Coat of Arms, date below.\" Reverse \"Flaming Hibiscus, denomination ",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces3463.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -129992,21 +130692,28 @@
     ]
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#3445 https://en.numista.com/catalogue/pieces3445.html, Obverse and Reverse description (item 40: C209)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces3445.html (N#3445 KM#502: Obverse \"Issuer's name above its coat of arms.\" Reverse \"Monogram-called de",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces3445.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -131006,21 +131713,30 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces867.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%23936&st=147&cat=y&ca=3 (Numista catalogue listing, N#867 UK 2 Pence 3rd portr",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%23936&st=147&cat=y&ca=3",
+     "https://en.numista.com/867",
      "https://en.numista.com/catalogue/pieces867.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C214": {
@@ -131648,21 +132364,30 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces665.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%23915&st=147&cat=y&ca=3 (Numista catalogue listing, N#665 UK 1 New Penny 2nd p",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%23915&st=147&cat=y&ca=3",
+     "https://en.numista.com/665",
      "https://en.numista.com/catalogue/pieces665.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C217": {
@@ -131889,21 +132614,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces862.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces862.html (N#862, UK 1 Penny 4th portrait magnetic 1998-2008, KM#986: Currency Pound sterling (decimal",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces862.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C218": {
@@ -132138,21 +132870,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces4038.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (deci",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces4038.html (N#4038, UK 1 Penny 4th portrait Royal Shield 2008-2015, KM#1107: Currency Pound sterling (",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces4038.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C219": {
@@ -132321,21 +133060,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#14369 https://en.numista.com/catalogue/pieces14369.html, Obverse and Reverse description (item 41: C219)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces14369.html (N#14369 KM#189: Obverse \"Coat of arms of Jamaica.\" Reverse \"Bust of Sir Alexander Bustama",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces14369.html"
-    ]
+    ],
+    "n": 2
    },
    "ruler": {
     "level": "checked",
@@ -132549,21 +133295,28 @@
     ]
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#922 https://en.numista.com/catalogue/pieces922.html, Obverse and Reverse sections (Y# 73a)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces922.html (N#922 Y#73a: Obverse \"Phoenix Hall (Hōōdō Temple, Byōdō-in) in center with country name on ",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces922.html"
-    ]
+    ],
+    "n": 2
    },
    "ruler": {
     "level": "checked",
@@ -132591,37 +133344,51 @@
     "n": 2
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces922.html (\"Issuer: Japan · Emperor: Shōwa (Hirohito, 1926-1989) · 昭和五十七年 (Year 57 = 1982)\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces922.html (N#922: Emperor Shōwa (1926-1989), Dating Japan - Shōwa era; 57 (1982) row 890 000 000) | no",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces922.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C221": {
    "year": {
-    "level": "photo",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-05",
-    "source": "C221_rev.webp — read '1986' at bottom below olive branch and '1/2 FRANC'",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "C221_rev.webp (512 px) and a crop of the original 4000 px Drive photo C221_France_1986_1-2Franc_rev.jpeg: date under the branch reads 1986 (",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
-    ]
+    ],
+    "n": 2
    },
    "denomination": {
     "level": "checked",
@@ -132816,18 +133583,29 @@
   },
   "C222": {
    "year": {
-    "level": "photo",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-05",
-    "source": "C222_rev.webp — read '昭和四十年' (Showa 40 = 1965) at bottom below numeral '1'",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://jpavia10.github.io/titan-reliquary/photos/p1/C222_rev.webp (reverse photo: large \"1\" with the era line below reading left to right 昭",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
-    ]
+    ],
+    "links": [
+     "https://jpavia10.github.io/titan-reliquary/photos/p1/C222_rev.webp",
+     "https://en.numista.com/catalogue/pieces1590.html"
+    ],
+    "n": 2
    },
    "denomination": {
     "level": "checked",
@@ -132996,21 +133774,28 @@
     ]
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#1590 https://en.numista.com/catalogue/pieces1590.html, Obverse and Reverse description (items 37, 43: C206, C222)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1590.html (N#1590 Y#74: Obverse \"Sprouting bamboo branch in center, authority on top, value and denom",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1590.html"
-    ]
+    ],
+    "n": 2
    },
    "ruler": {
     "level": "checked",
@@ -133038,21 +133823,28 @@
     "n": 2
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces1590.html (\"Issuer: Japan · Emperor: Shōwa (Hirohito, 1926-1989) · 昭和四十六年 (Year 46 = 1971)\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1590.html (N#1590 Japan 1 Yen Shōwa Y#74: Emperor Shōwa (1926-1989), Dating Japan - Shōwa era; row 46",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1590.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C223": {
@@ -134804,6 +135596,52 @@
    }
   },
   "C231": {
+   "year": {
+    "level": "photo",
+    "by": "Gemini (3 Pro · Thinking)",
+    "ts": "2026-12-05",
+    "source": "C231_rev.webp: read Eastern Arabic Hijri date '١٣٧٨' (AH 1378, spanning Jul 1958–Jul 1959; converted to 1958 per Titan convention)",
+    "readers": [
+     {
+      "a": "gemini",
+      "m": "Gemini 3 Pro",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     }
+    ]
+   },
+   "denomination": {
+    "level": "photo",
+    "by": "Gemini (3 Pro · Thinking)",
+    "ts": "2026-12-05",
+    "source": "C231_rev.webp: read Eastern Arabic numeral '١' (1) centered below 'قرش واحد' (one qirsh)",
+    "readers": [
+     {
+      "a": "gemini",
+      "m": "Gemini 3 Pro",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     }
+    ]
+   },
+   "mint": {
+    "level": "reference",
+    "by": "Gemini (3 Pro · Thinking)",
+    "ts": "2026-12-05",
+    "source": "C231_rev.webp + https://en.numista.com/2940: inspected C231_rev.webp at full resolution and confirmed via Numista #2940 that Saudi 1 Qirsh A",
+    "readers": [
+     {
+      "a": "gemini",
+      "m": "Gemini 3 Pro",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     }
+    ],
+    "links": [
+     "https://en.numista.com/2940",
+     "https://en.numista.com/catalogue/pieces2940.html"
+    ]
+   },
    "catalog": {
     "level": "checked",
     "by": "Grok (version not recorded) + Muse (Spark, version not recorded)",
@@ -134886,20 +135724,19 @@
    },
    "value": {
     "level": "reference",
-    "by": "Muse (Spark, version not recorded)",
-    "ts": "2026-10-15",
-    "source": "Correction: live $0.35 (low, unsourced) has no documented basis. Krause-derived worldcoinscatalog KM#40 1958 row G $0.62 (https://www.worldc",
+    "by": "Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces2940.html (N#2940 Saudi Arabia 1 Qirsh KM#40, row 1378 (1959): 50 000 000 struck, XF $0.93, AU $0.96,",
     "readers": [
      {
-      "a": "muse",
-      "m": null,
-      "e": null,
-      "ts": "2026-10-15"
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
-     "https://www.worldcoinscatalog.com/saudi-arabia/4639-1-ghirsh-saud-bin-abdulaziz",
-     "https://en.foronum.com/coins-catalog/saudi-arabia/n-4639-1-ghirsh-saud-bin-abdulaziz/1958"
+     "https://en.numista.com/catalogue/pieces2940.html"
     ]
    },
    "story": {
@@ -135649,21 +136486,30 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces878.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%23912&st=147&cat=y&ca=3 (Numista catalogue listing, N#878 UK 10 New Pence 2nd ",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%23912&st=147&cat=y&ca=3",
+     "https://en.numista.com/878",
      "https://en.numista.com/catalogue/pieces878.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C235": {
@@ -136060,21 +136906,28 @@
     ]
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#587 https://en.numista.com/catalogue/pieces587.html, Obverse and Reverse sections (KM# 604)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces587.html (N#587 KM#604: Obverse and Reverse descriptions (Ring of Days on the Aztec calendar stone) m",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces587.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -137036,6 +137889,20 @@
    }
   },
   "C241": {
+   "year": {
+    "level": "photo",
+    "by": "Gemini (3 Pro · Thinking)",
+    "ts": "2026-12-05",
+    "source": "C241_obv.webp: read '1997' along lower-right rim after 'ELIZABETH II D · G · REG · F · D'",
+    "readers": [
+     {
+      "a": "gemini",
+      "m": "Gemini 3 Pro",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     }
+    ]
+   },
    "catalog": {
     "level": "checked",
     "by": "Gemini (model not recorded) + Grok (version not recorded)",
@@ -137217,21 +138084,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces860.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces860.html (N#860, UK 1 Penny 3rd portrait magnetic 1992-1997, KM#935a: Currency Pound sterling (decima",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces860.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C242": {
@@ -137896,6 +138770,20 @@
    }
   },
   "C245": {
+   "denomination": {
+    "level": "photo",
+    "by": "Gemini (3 Pro · Thinking)",
+    "ts": "2026-12-05",
+    "source": "C245_rev.webp: read '2 ΔΡΑΧΜΑΙ' centered at bottom below royal coat of arms",
+    "readers": [
+     {
+      "a": "gemini",
+      "m": "Gemini 3 Pro",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     }
+    ]
+   },
    "catalog": {
     "level": "checked",
     "by": "Gemini (model not recorded) + Grok (version not recorded) + Muse (Spark, version not recorded)",
@@ -138093,21 +138981,29 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces545.html (\"Issuer: Greece · Period: Military Junta (1967-1974) / Reign of Constantine II (1964-1973)\"",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces545.html (N#545 Greece 2 Drachmai Constantine II 1966-1970, KM#90: King Constantine II (1964-1973), T",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
-     "https://en.numista.com/catalogue/pieces545.html"
-    ]
+     "https://en.numista.com/catalogue/pieces545.html",
+     "https://en.wikipedia.org/wiki/Greek_junta"
+    ],
+    "n": 2
    }
   },
   "C246": {
@@ -138262,21 +139158,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#3752 https://en.numista.com/catalogue/pieces3752.html, Obverse and Reverse description (item 48: C246)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces3752.html (N#3752 KM#198: Obverse \"Coat of arms of the Philippines.\" Reverse \"Left-facing bust of Fra",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces3752.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -139583,19 +140486,18 @@
    },
    "value": {
     "level": "reference",
-    "by": "Muse (Spark, version not recorded)",
-    "ts": "2026-10-15",
-    "source": "Correction: Numista N#1055 (https://en.numista.com/1055) 1962 row XF $0.98 (NGC 1962 XF $0.80); live $0.97 has no exact row match. Filed typ",
+    "by": "Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1055.html (N#1055 Cuba 20 Centavos Martí KM#31, row 1962: 83 860 000 struck, VF $0.90, XF $0.94). Onl",
     "readers": [
      {
-      "a": "muse",
-      "m": null,
-      "e": null,
-      "ts": "2026-10-15"
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
-     "https://en.numista.com/1055",
      "https://en.numista.com/catalogue/pieces1055.html"
     ]
    },
@@ -139903,6 +140805,34 @@
    }
   },
   "C254": {
+   "year": {
+    "level": "photo",
+    "by": "Gemini (3 Pro · Thinking)",
+    "ts": "2026-12-05",
+    "source": "C254_rev.webp: read '1951' to the left of standing figure ('CITTA DEL VATICANO', 'PRVDENTIA')",
+    "readers": [
+     {
+      "a": "gemini",
+      "m": "Gemini 3 Pro",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     }
+    ]
+   },
+   "denomination": {
+    "level": "photo",
+    "by": "Gemini (3 Pro · Thinking)",
+    "ts": "2026-12-05",
+    "source": "C254_rev.webp: read 'L·10' to the right of standing figure",
+    "readers": [
+     {
+      "a": "gemini",
+      "m": "Gemini 3 Pro",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     }
+    ]
+   },
    "catalog": {
     "level": "checked",
     "by": "Gemini (model not recorded) + Grok (version not recorded)",
@@ -140108,6 +141038,20 @@
    }
   },
   "C255": {
+   "year": {
+    "level": "photo",
+    "by": "Gemini (3 Pro · Thinking)",
+    "ts": "2026-12-05",
+    "source": "C255_obv.webp: read '1892' at bottom rim below crowned lion ('KONINGRIJK DER NEDERLANDEN 1892')",
+    "readers": [
+     {
+      "a": "gemini",
+      "m": "Gemini 3 Pro",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     }
+    ]
+   },
    "catalog": {
     "level": "checked",
     "by": "Gemini (model not recorded) + Grok (version not recorded) + Muse (Spark 1.3)",
@@ -140310,6 +141254,20 @@
    }
   },
   "C256": {
+   "year": {
+    "level": "photo",
+    "by": "Gemini (3 Pro · Thinking)",
+    "ts": "2026-12-05",
+    "source": "C256_obv.webp: read '1959' at bottom rim below Libertas head ('CONFOEDERATIO HELVETICA 1959')",
+    "readers": [
+     {
+      "a": "gemini",
+      "m": "Gemini 3 Pro",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     }
+    ]
+   },
    "denomination": {
     "level": "checked",
     "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
@@ -141678,21 +142636,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#5269 https://en.numista.com/catalogue/pieces5269.html, Obverse and Reverse sections (Y# 96)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces5269.html (N#5269 15 Kopecks 1931-1934, Y# 96, Schön# 45: Obverse \"The coat of arms of the Soviet Uni",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces5269.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -143483,21 +144448,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces1442.html (\"Issuer: Norway · King: Harald V (1991-date) · KONGERIKET NORGE\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1442.html (N#1442 Norway 50 Øre 1996-2011, KM#460: Issuer Norway, King Harald V (1991-2026), KONGERIK",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1442.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C269": {
@@ -143901,21 +144873,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#922 https://en.numista.com/catalogue/pieces922.html, Obverse and Reverse sections (Y# 73a)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces922.html (N#922 Y#73a: Obverse \"Phoenix Hall (Hōōdō Temple, Byōdō-in) in center with country name on ",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces922.html"
-    ]
+    ],
+    "n": 2
    },
    "ruler": {
     "level": "checked",
@@ -143943,21 +144922,28 @@
     "n": 2
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces922.html (\"Issuer: Japan · Emperor: Shōwa (Hirohito, 1926-1989) · 昭和五十七年 (Year 57 = 1982)\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces922.html (N#922: Emperor Shōwa (1926-1989), Dating Japan - Shōwa era; 57 (1982) row 890 000 000) | no",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces922.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C271": {
@@ -144165,21 +145151,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#18097 https://en.numista.com/catalogue/pieces18097.html, Obverse and Reverse sections (KM# 936)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces18097.html (N#18097 KM#936: Obverse and Reverse descriptions match; only difference is a typographic ",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces18097.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -144874,21 +145867,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#581 https://en.numista.com/catalogue/pieces581.html, Obverse and Reverse sections (KM# 547)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces581.html (N#581 KM#547: Obverse and Reverse descriptions (Ring on the Sacrifice) match word for word)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces581.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -145163,21 +146163,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces875.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces875.html (N#875, UK 5 Pence 3rd portrait small type 1990-1997, KM#937b: Currency Pound sterling (deci",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces875.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C276": {
@@ -145232,11 +146239,17 @@
     "n": 2
    },
    "catalog": {
-    "level": "reference",
-    "by": "Muse (Spark, version not recorded)",
-    "ts": "2026-10-15",
-    "source": "https://en.numista.com/catalogue/pieces92216.html — 1 Cent (Small type - Magnetic), Bahamas 2014-2015; References: Schön#190a (no KM), N#922",
+    "level": "checked",
+    "by": "Grok (Bot · Thinking) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces92216.html (N#92216 1 Cent Small type - Magnetic, Bahamas 2014-2015: References list only Schön# 190a",
     "readers": [
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     },
      {
       "a": "muse",
       "m": null,
@@ -145246,7 +146259,8 @@
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces92216.html"
-    ]
+    ],
+    "n": 2
    },
    "composition": {
     "level": "checked",
@@ -145797,19 +146811,18 @@
    },
    "value": {
     "level": "reference",
-    "by": "Muse (Spark, version not recorded)",
-    "ts": "2026-10-15",
-    "source": "https://en.numista.com/178 - 1980 Switzerland 20 rappen (KM#29a, N#178) has an explicit 1980 row in the Numista value table; VF=$0.27 verifi",
+    "by": "Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces178.html (N#178 Switzerland 20 Rappen KM#29a, row 1980: 24 560 000 struck, F $0.25, VF/XF/AU $0.26, U",
     "readers": [
      {
-      "a": "muse",
-      "m": null,
-      "e": null,
-      "ts": "2026-10-15"
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
-     "https://en.numista.com/178",
      "https://en.numista.com/catalogue/pieces178.html"
     ]
    },
@@ -146314,21 +147327,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#2238 https://en.numista.com/catalogue/pieces2238.html, Obverse and Reverse sections (KM# 36)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces2238.html (N#2238 KM#36: Obverse \"Crowned bust of Queen Elizabeth II facing right. Beaded circle arou",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces2238.html"
-    ]
+    ],
+    "n": 2
    },
    "ruler": {
     "level": "checked",
@@ -148900,21 +149920,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces4038.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (deci",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces4038.html (N#4038, UK 1 Penny 4th portrait Royal Shield 2008-2015, KM#1107: Currency Pound sterling (",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces4038.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C291": {
@@ -149378,21 +150405,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces862.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces862.html (N#862, UK 1 Penny 4th portrait magnetic 1998-2008, KM#986: Currency Pound sterling (decimal",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces862.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C293": {
@@ -149591,21 +150625,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#819 https://en.numista.com/catalogue/pieces819.html, Obverse and Reverse sections (KM# 529)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces819.html (N#819 KM#529: Obverse and Reverse descriptions match word for word) | note: Joseph explicit",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces819.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -150338,21 +151379,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces875.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces875.html (N#875, UK 5 Pence 3rd portrait small type 1990-1997, KM#937b: Currency Pound sterling (deci",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces875.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C297": {
@@ -150598,21 +151646,28 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces861.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces861.html (N#861, UK 1 Penny 3rd portrait non-magnetic 1985-1992, KM#935: Currency Pound sterling (dec",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces861.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C298": {
@@ -151516,21 +152571,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#819 https://en.numista.com/catalogue/pieces819.html, Obverse and Reverse sections (KM# 529)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces819.html (N#819 KM#529: Obverse and Reverse descriptions match word for word) | note: Joseph explicit",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces819.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -152516,11 +153578,17 @@
     "n": 2
    },
    "catalog": {
-    "level": "reference",
-    "by": "Muse (Spark, version not recorded)",
-    "ts": "2026-10-15",
-    "source": "https://en.numista.com/catalogue/pieces92216.html — 1 Cent (Small type - Magnetic), Bahamas 2014-2015; References: Schön#190a (no KM), N#922",
+    "level": "checked",
+    "by": "Grok (Bot · Thinking) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces92216.html (N#92216 1 Cent Small type - Magnetic, Bahamas 2014-2015: References list only Schön# 190a",
     "readers": [
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     },
      {
       "a": "muse",
       "m": null,
@@ -152530,7 +153598,8 @@
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces92216.html"
-    ]
+    ],
+    "n": 2
    },
    "composition": {
     "level": "checked",
@@ -153830,55 +154899,78 @@
     "like": "country"
    },
    "catalog": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces2149.html (\"Number: N# 2149 · References: KM# 8, Schön# 177\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces2149.html (N#2149 Czech Republic 5 Korun 1993-2026: References KM# 8, Schön# 177) | note: Joseph expl",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces2149.html"
-    ]
+    ],
+    "n": 2
    },
    "composition": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces2149.html (\"Features: Composition Nickel plated steel\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces2149.html (N#2149 Czech Republic 5 Korun, KM#8: Composition \"Nickel plated steel\", 4.80 g) | note: Jo",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces2149.html"
-    ]
+    ],
+    "n": 2
    },
    "mintage": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces2149.html (\"2008 b: Mintage 11 617 000 (circulation)\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://www.coinsbook.net/index.php/coins/nickel-plated-steel-coin-5-korun-km-8 (KM# 8 table row \"2008 b 11,617,000\", Jablonec nad Nisou cro",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://www.coinsbook.net/index.php/coins/nickel-plated-steel-coin-5-korun-km-8",
+     "https://www.allnumis.com/coins-catalog/czech/republic-1993-2010/5-korun-2008-5898",
      "https://en.numista.com/catalogue/pieces2149.html"
-    ]
+    ],
+    "n": 2
    },
    "value": {
     "level": "reference",
@@ -154555,21 +155647,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#587 https://en.numista.com/catalogue/pieces587.html, Obverse and Reverse sections (KM# 604)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces587.html (N#587 KM#604: Obverse and Reverse descriptions (Ring of Days on the Aztec calendar stone) m",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces587.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -154690,38 +155789,52 @@
     ]
    },
    "composition": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces5628.html (\"Composition: Copper-nickel\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces5628.html (N#5628: Composition Copper-nickel) | note: Joseph explicitly told Grok Bot to complete all",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces5628.html"
-    ]
+    ],
+    "n": 2
    },
    "mintage": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces5628.html (\"2014 | 173 775 000 | $ 0.26 | $ 0.26 | $ 0.26 | $ 0.27 | $ 0.30 | $ 0.34 | $ 0.89 (separa",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces5628.html (N#5628: row 2014 circulation mintage 173 775 000; BU 32 233 and Proof 10 361 are listed se",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces5628.html"
-    ]
+    ],
+    "n": 2
    },
    "value": {
     "level": "reference",
@@ -154972,21 +156085,28 @@
     "n": 2
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#2238 https://en.numista.com/catalogue/pieces2238.html, Obverse and Reverse sections (KM# 36)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces2238.html (N#2238 KM#36: Obverse \"Crowned bust of Queen Elizabeth II facing right. Beaded circle arou",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces2238.html"
-    ]
+    ],
+    "n": 2
    },
    "ruler": {
     "level": "checked",
@@ -155279,21 +156399,30 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces25746.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (dec",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231110d&st=147&cat=y&ca=3 (Numista catalogue listing, N#25746 UK 10 Pence 4th ",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/index.php?e=royaume-uni&r=KM%231110d&st=147&cat=y&ca=3",
+     "https://en.numista.com/25746",
      "https://en.numista.com/catalogue/pieces25746.html"
-    ]
+    ],
+    "n": 2
    }
   },
   "C319": {
@@ -155533,38 +156662,55 @@
     "like": "country"
    },
    "catalog": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces6862.html (\"Number: N# 6862; References: KM# 852a, Schön# 74a\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/6862 (N#6862 Sweden 1 Krona Carl XVI Gustaf Copper-nickel 1982-2000: References KM# 852a, Schön# 74a, Sveriges Myntbo",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
-     "https://en.numista.com/catalogue/pieces6862.html"
-    ]
+     "https://en.numista.com/6862",
+     "https://en.numista.com/catalogue/pieces6862.html",
+     "https://en.numista.com/catalogue/pieces1513.html"
+    ],
+    "n": 2
    },
    "composition": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces6862.html (\"Composition: Copper-nickel (75% Copper, 25% Nickel)\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/6862 (N#6862 Sweden 1 Krona, KM#852a): Composition \"Copper-nickel (75% Copper, 25% Nickel)\" matches exactly | note: J",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/6862",
      "https://en.numista.com/catalogue/pieces6862.html"
-    ]
+    ],
+    "n": 2
    },
    "mintage": {
     "level": "reference",
@@ -155983,38 +157129,52 @@
     ]
    },
    "composition": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces3282.html (\"Composition: Bronze (Cu 950 + Sn 30 + Zn 20)\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces3282.html (N#3282: Composition Bronze (Cu 950 + Sn 30 + Zn 20)) | note: Joseph explicitly told Grok B",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces3282.html"
-    ]
+    ],
+    "n": 2
    },
    "mintage": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces3282.html (\"1970 | 16 120 000 | $ 0.22 | $ 0.22 | $ 0.32 | $ 0.67 | $ 0.67 | $ 1.70\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces3282.html (N#3282 Portugal 20 Centavos 1969-1974, KM#595: row 1970 mintage 16 120 000) | note: Joseph",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces3282.html"
-    ]
+    ],
+    "n": 2
    },
    "value": {
     "level": "reference",
@@ -156203,21 +157363,28 @@
     "n": 3
    },
    "mintage": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces581.html (\"1994 Mo | 557 000 000 | $ 0.09 | $ 0.22 | $ 0.22 | $ 0.22 | $ 0.30 | $ 0.31 | $ 0.33\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces581.html (N#581 Mexico 10 Centavos large type 1992-2009, KM#547: row 1994 Mo mintage 557 000 000) | n",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces581.html"
-    ]
+    ],
+    "n": 2
    },
    "value": {
     "level": "reference",
@@ -156254,21 +157421,28 @@
     ]
    },
    "design": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#581 https://en.numista.com/catalogue/pieces581.html, Obverse and Reverse sections (KM# 547)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces581.html (N#581 KM#547: Obverse and Reverse descriptions (Ring on the Sacrifice) match word for word)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces581.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "checked",
@@ -156967,11 +158141,17 @@
     "n": 2
    },
    "catalog": {
-    "level": "reference",
-    "by": "Muse (Spark, version not recorded)",
-    "ts": "2026-10-15",
-    "source": "https://en.numista.com/catalogue/pieces92216.html — 1 Cent (Small type - Magnetic), Bahamas 2014-2015; References: Schön#190a (no KM), N#922",
+    "level": "checked",
+    "by": "Grok (Bot · Thinking) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces92216.html (N#92216 1 Cent Small type - Magnetic, Bahamas 2014-2015: References list only Schön# 190a",
     "readers": [
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     },
      {
       "a": "muse",
       "m": null,
@@ -156981,7 +158161,8 @@
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces92216.html"
-    ]
+    ],
+    "n": 2
    },
    "composition": {
     "level": "checked",
@@ -157829,21 +159010,28 @@
     ]
    },
    "composition": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces1282.html (\"Features: Composition Copper-nickel (75% Copper, 25% Nickel)\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1282.html (N#1282 Australia 10 Cents, KM#65: Composition Copper-nickel (75% Copper, 25% Nickel)) | no",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1282.html"
-    ]
+    ],
+    "n": 2
    },
    "mintage": {
     "level": "reference",
@@ -157999,11 +159187,17 @@
     "n": 2
    },
    "catalog": {
-    "level": "reference",
-    "by": "Muse (Spark, version not recorded)",
-    "ts": "2026-10-15",
-    "source": "https://en.numista.com/catalogue/pieces92216.html — 1 Cent (Small type - Magnetic), Bahamas 2014-2015; References: Schön#190a (no KM), N#922",
+    "level": "checked",
+    "by": "Grok (Bot · Thinking) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces92216.html (N#92216 1 Cent Small type - Magnetic, Bahamas 2014-2015: References list only Schön# 190a",
     "readers": [
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     },
      {
       "a": "muse",
       "m": null,
@@ -158013,7 +159207,8 @@
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces92216.html"
-    ]
+    ],
+    "n": 2
    },
    "composition": {
     "level": "checked",
@@ -158201,55 +159396,76 @@
     "like": "country"
    },
    "catalog": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces1439.html (\"Number: N# 1439; References: KM# 418, Schön# 69\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1439.html (N#1439 Norway 50 Øre 1974-1996: References KM# 418, Schön# 69, Brekke# 52, 53) | note: Jos",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1439.html"
-    ]
+    ],
+    "n": 2
    },
    "composition": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces1439.html (\"Composition: Copper-nickel (75% Cu, 25% Ni)\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1439.html (N#1439 Norway 50 Øre, KM#418): Composition \"Copper-nickel (75% Cu, 25% Ni)\" matches exactl",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1439.html"
-    ]
+    ],
+    "n": 2
    },
    "mintage": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces1439.html (\"1977 AB | 19 411 750 | $ 0.10 | $ 0.12 | $ 0.22 | $ 0.22 | $ 0.22 | $ 0.24 | $ 0.51\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1439.html (N#1439 Norway 50 Øre, KM#418): row 1977 AB mintage 19 411 750 | note: Joseph explicitly to",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1439.html"
-    ]
+    ],
+    "n": 2
    },
    "value": {
     "level": "reference",
@@ -158366,55 +159582,76 @@
     "like": "country"
    },
    "catalog": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces1262.html (\"Number: N# 1262 · References: KM# 833, Schön# 63\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1262.html (N#1262 Spain 5 Pesetas Juan Carlos I 1989-2001: References KM# 833, Schön# 63, Aureo# 48-5",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1262.html"
-    ]
+    ],
+    "n": 2
    },
    "composition": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces1262.html (\"Composition: Aluminium bronze (88.4% copper, 5% nickel, 5% aluminium, 1% iron, 0.6% manga",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1262.html (N#1262 Spain 5 Pesetas, KM#833): Composition \"Aluminium bronze (88.4% copper, 5% nickel, 5",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1262.html"
-    ]
+    ],
+    "n": 2
    },
    "mintage": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces1262.html (\"1989 M: Mintage 109 270 000\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1262.html (N#1262 Spain 5 Pesetas, KM#833): row \"1989 M\" mintage 109 270 000 (Aureo# 48) | note: Jose",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1262.html"
-    ]
+    ],
+    "n": 2
    },
    "value": {
     "level": "reference",
@@ -158434,8 +159671,21 @@
     ]
    },
    "story": {
-    "level": "photo",
-    "like": "country"
+    "level": "reference",
+    "by": "Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "checked against https://en.numista.com/catalogue/pieces1262.html (N#1262 Spain 5 Pesetas Juan Carlos I 1989-2001, KM#833): year 1989 M, mint",
+    "readers": [
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
+     }
+    ],
+    "links": [
+     "https://en.numista.com/catalogue/pieces1262.html"
+    ]
    },
    "ruler": {
     "level": "checked",
@@ -159221,38 +160471,52 @@
     ]
    },
    "composition": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces934.html (\"Composition: Copper-nickel (75% Copper, 25% Nickel) | Weight: 5.66 g\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces934.html (N#934 Jamaica 10 Cents, KM#47): Composition \"Copper-nickel (75% Copper, 25% Nickel)\" matche",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces934.html"
-    ]
+    ],
+    "n": 2
    },
    "mintage": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces934.html (\"1977 | 8 000 000 | $ 0.14 | $ 0.19 | $ 0.22 | $ 0.22 | 16%\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces934.html (N#934 Jamaica 10 Cents, KM#47): row 1977 mintage 8 000 000 (also coinsbook.net KM#47: 1977 ",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces934.html"
-    ]
+    ],
+    "n": 2
    },
    "value": {
     "level": "reference",
@@ -159461,21 +160725,28 @@
     "n": 2
    },
    "mintage": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#4 https://en.numista.com/catalogue/pieces4.html, Mintage table row 1983 Dolphin (KM# 930, Franc 2014# 156/23)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces4.html (N#4 France 20 Centimes 1962-2001, KM#930): row 1983 mintage 110 000 972 | note: Joseph explic",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces4.html"
-    ]
+    ],
+    "n": 2
    },
    "value": {
     "level": "reference",
@@ -159876,55 +161147,76 @@
     "n": 2
    },
    "catalog": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces1925.html (\"Number: N# 1925 | References: KM# 10, Schön# 10, J# 1510, AKS# 10\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1925.html (N#1925 German Democratic Republic 10 Pfennigs 1963-1990: References KM# 10, Schön# 10, J# ",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1925.html"
-    ]
+    ],
+    "n": 2
    },
    "composition": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces1925.html (\"Composition: Aluminium | Weight: 1.5 g | Diameter: 21 mm\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1925.html (N#1925 GDR 10 Pfennigs, KM#10): Composition \"Aluminium\", 1.5 g | note: Joseph explicitly t",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1925.html"
-    ]
+    ],
+    "n": 2
    },
    "mintage": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces1925.html (\"1968 A | Photo | 207 460 678 | $ 0.09 | $ 0.11 | $ 0.19 | $ 0.22 | $ 0.45 | $ 0.45 | $ 1.",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1925.html (N#1925 GDR 10 Pfennigs, KM#10): row \"1968 A\" mintage 207 460 678 (Berlin mint A, only mint",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1925.html"
-    ]
+    ],
+    "n": 2
    },
    "value": {
     "level": "reference",
@@ -160092,38 +161384,52 @@
     ]
    },
    "composition": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces978.html (\"Composition: Brass (65% Copper, 35% Zinc) | Weight: 4.06 g\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces978.html (N#978: Composition Brass (65% Copper, 35% Zinc), weight 4.06 g) | note: Joseph explicitly t",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces978.html"
-    ]
+    ],
+    "n": 2
    },
    "mintage": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces978.html (\"2001 | 344 995 000 | $ 0.07 | $ 0.12 | $ 0.27 | $ 0.27 | $ 0.27 | $ 0.27 | $ 0.56 | KM# 33",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces978.html (N#978: row 2001 mintage 344 995 000, KM# 33.2; a separate 2001 semi-proof row of 5 000 is f",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces978.html"
-    ]
+    ],
+    "n": 2
    },
    "value": {
     "level": "reference",
@@ -160276,39 +161582,54 @@
     "n": 2
    },
    "catalog": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "https://en.numista.com/3756 (\"Number N# 3756 References KM# 228b , Schön# 89b\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces3756.html (N#3756 Costa Rica 10 Colones Aluminium 2005-2018: References KM# 228b, Schön# 89b) | note:",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
-     "https://en.numista.com/3756",
-     "https://en.numista.com/catalogue/pieces3756.html"
-    ]
+     "https://en.numista.com/catalogue/pieces3756.html",
+     "https://en.numista.com/3756"
+    ],
+    "n": 2
    },
    "composition": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "https://en.numista.com/3756 (\"Composition Aluminium Weight 1.1 g\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces3756.html (N#3756: Composition Aluminium, weight 1.1 g) | note: Joseph explicitly told Grok Bot to co",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/pieces3756.html",
      "https://en.numista.com/3756"
-    ]
+    ],
+    "n": 2
    },
    "mintage": {
     "level": "checked",
@@ -160512,34 +161833,45 @@
     ]
    },
    "composition": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "https://en.numista.com/3047 (\"Composition Bronze (95% Copper, 3-4% Zinc, 1-2% Tin)\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces3047.html (N#3047 Japan 10 Yen Heisei, Dating Japan - Heisei era): Composition \"Bronze (95% Copper, 3",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/pieces3047.html",
      "https://en.numista.com/3047"
-    ]
+    ],
+    "n": 2
    },
    "mintage": {
-    "level": "ai",
-    "by": "Claude",
-    "ts": "2026-11-23",
-    "source": "Cleared: 455,425,000 is the 2002 mintage and the coin is dated 2007 (photos/cut/C344_rev.webp, 平成十九年); the 2007 figure is homework for the n",
+    "level": "reference",
+    "by": "Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces3047.html (N#3047 Japan 10 Yen Heisei, Y#97.2: row 19 (2007) mintage 388 702 200, circulation row; a ",
     "readers": [
      {
-      "a": "claude",
-      "m": null,
-      "e": null,
-      "ts": "2026-11-23"
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
+    ],
+    "links": [
+     "https://en.numista.com/catalogue/pieces3047.html"
     ]
    },
    "value": {
@@ -160948,39 +162280,54 @@
     "n": 2
    },
    "catalog": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "https://en.numista.com/1105 (\"Number N# 1105 References KM# 460 , Schön# 70\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1105.html (N#1105 Mexico 1 Peso 1970-1983: References KM# 460, Schön# 70) | note: Joseph explicitly t",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
-     "https://en.numista.com/1105",
-     "https://en.numista.com/catalogue/pieces1105.html"
-    ]
+     "https://en.numista.com/catalogue/pieces1105.html",
+     "https://en.numista.com/1105"
+    ],
+    "n": 2
    },
    "composition": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "https://en.numista.com/1105 (\"Composition Copper-nickel (75% Copper, 25% Nickel)\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces1105.html (N#1105: Composition Copper-nickel (75% Copper, 25% Nickel)) | note: Joseph explicitly told",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/pieces1105.html",
      "https://en.numista.com/1105"
-    ]
+    ],
+    "n": 2
    },
    "mintage": {
     "level": "checked",
@@ -161789,22 +163136,30 @@
     "n": 2
    },
    "catalog": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "https://en.numista.com/catalogue/pieces932.html (Years 1981-2000, KM# 13, N# 932, Elizabeth II 2nd portrait by Arnold Machin, row 1991) vs h",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces932.html (N#932 East Caribbean States 10 Cents 1981-2000: References KM# 13; no Schön number listed) ",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces932.html",
-     "https://en.numista.com/catalogue/pieces5712.html"
-    ]
+     "https://en.numista.com/catalogue/pieces5712.html",
+     "https://en.numista.com/932"
+    ],
+    "n": 2
    },
    "composition": {
     "level": "reference",
@@ -161972,21 +163327,29 @@
     ]
    },
    "composition": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "https://en.numista.com/480 (\"Composition Bronze Weight 10 g\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces480.html (N#480 France 10 Centimes Napoleon III 1861-1868: Composition Bronze, 10 g; this is the type",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/pieces480.html",
      "https://en.numista.com/480"
-    ]
+    ],
+    "n": 2
    },
    "mintage": {
     "level": "ai",
@@ -162378,21 +163741,29 @@
     ]
    },
    "composition": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "https://en.numista.com/3047 (\"Composition Bronze (95% Copper, 3-4% Zinc, 1-2% Tin)\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces3047.html (N#3047 Japan 10 Yen Heisei, Dating Japan - Heisei era): Composition \"Bronze (95% Copper, 3",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/pieces3047.html",
      "https://en.numista.com/3047"
-    ]
+    ],
+    "n": 2
    },
    "mintage": {
     "level": "checked",
@@ -162596,39 +163967,54 @@
     "n": 2
    },
    "catalog": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "https://en.numista.com/24942 (\"Number N# 24942 References KM# 395\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces24942.html (N#24942 India 2 Rupees 2011-2019: References KM# 395; no Schön number listed) | note: Jos",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
-     "https://en.numista.com/24942",
-     "https://en.numista.com/catalogue/pieces24942.html"
-    ]
+     "https://en.numista.com/catalogue/pieces24942.html",
+     "https://en.numista.com/24942"
+    ],
+    "n": 2
    },
    "composition": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "https://en.numista.com/24942 (\"Composition Stainless steel Weight 4.9 g\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
+    "ts": "2026-12-05",
+    "source": "https://en.numista.com/catalogue/pieces24942.html (N#24942: Composition Stainless steel, weight 4.9 g) | note: Joseph explicitly told Grok B",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot",
+      "e": "Thinking",
+      "ts": "2026-12-05"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/pieces24942.html",
      "https://en.numista.com/24942"
-    ]
+    ],
+    "n": 2
    },
    "mintage": {
     "level": "ai",

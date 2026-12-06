@@ -315,7 +315,7 @@
     gestured = true;
     if (!S.on || muted) return false;
     var r = route(); if (!r) return false;
-    var ctx = r.ctx; if (ctx.state === "suspended") { try { ctx.resume(); } catch (e) {} }
+    var ctx = r.ctx; if (ctx.state === "suspended") { try { ctx.resume(); } catch (e) { /* resume needs a user gesture; the next tap retries */ } }
     var metal = String((spec && (spec.metal || spec.comp)) || "").toLowerCase();
     var isGold = !!(spec && (spec.is_gold || spec.agw_oz)) || /gold/.test(metal);
     var isSilver = !!(spec && (spec.is_silver || spec.asw_oz)) || /silver|ag\b|\.999|\.925|\.900|\.835|\.800/.test(metal);

@@ -1,7 +1,7 @@
 {
  "schema": "titan-homework/1",
  "about": "Assignment state of the research loop (tools/agents/homework.py; docs/agents/RESEARCH_LOOP.md). Generated: do not edit by hand. Assignments keep their items until answered or past the lease; `tried` remembers who could not do an item.",
- "updated": "2026-12-06T09:15:58Z",
+ "updated": "2026-12-06T18:22:05Z",
  "seq": {
   "grok-cite-20261009": 1,
   "grok-catno-20261009": 1,
@@ -230,7 +230,10 @@
   "grok-story-check-20261205": 1,
   "grok-verify-20261205": 2,
   "gemini-api-verify-20261205": 2,
-  "gemini-api-verify-20261206": 1
+  "gemini-api-verify-20261206": 1,
+  "gemini-verify-20261206": 1,
+  "grok-arbitrate-20261206": 1,
+  "grok-verify-20261206": 1
  },
  "assignments": [
   {
@@ -36900,9 +36903,13 @@
    "kind": "read-mint",
    "issued": "2026-11-29T17:07:33Z",
    "lease_until": "2026-12-06T17:07:33Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-06T18:14:34Z",
+   "result": {
+    "items": 1,
+    "closed": 1,
+    "left": 0
+   },
    "items": [
     {
      "item": "mint:C231",
@@ -36918,9 +36925,13 @@
    "kind": "verify",
    "issued": "2026-11-29T17:07:33Z",
    "lease_until": "2026-12-06T17:07:33Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-06T18:14:34Z",
+   "result": {
+    "items": 20,
+    "closed": 1,
+    "left": 19
+   },
    "items": [
     {
      "item": "verify:specimen:C114:issue.year",
@@ -37692,9 +37703,13 @@
    "kind": "arbitrate",
    "issued": "2026-12-05T03:56:15Z",
    "lease_until": "2026-12-12T03:56:15Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-06T18:14:34Z",
+   "result": {
+    "items": 15,
+    "closed": 14,
+    "left": 1
+   },
    "items": [
     {
      "item": "arb:D0151",
@@ -37794,9 +37809,13 @@
    "kind": "cite",
    "issued": "2026-12-05T03:56:15Z",
    "lease_until": "2026-12-12T03:56:15Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-06T18:14:34Z",
+   "result": {
+    "items": 5,
+    "closed": 1,
+    "left": 4
+   },
    "items": [
     {
      "item": "cite:EC.X.10-cents",
@@ -37854,9 +37873,13 @@
    "kind": "story-check",
    "issued": "2026-12-05T03:56:15Z",
    "lease_until": "2026-12-12T03:56:15Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-06T18:14:34Z",
+   "result": {
+    "items": 1,
+    "closed": 0,
+    "left": 1
+   },
    "items": [
     {
      "item": "story:C334",
@@ -37872,9 +37895,13 @@
    "kind": "verify",
    "issued": "2026-12-05T03:56:15Z",
    "lease_until": "2026-12-12T03:56:15Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-06T18:14:34Z",
+   "result": {
+    "items": 80,
+    "closed": 61,
+    "left": 19
+   },
    "items": [
     {
      "item": "verify:type:PT.X.20-centavos:issues.0.mintage",
@@ -38364,9 +38391,13 @@
    "kind": "arbitrate",
    "issued": "2026-12-05T03:56:15Z",
    "lease_until": "2026-12-12T03:56:15Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-06T18:14:34Z",
+   "result": {
+    "items": 15,
+    "closed": 13,
+    "left": 2
+   },
    "items": [
     {
      "item": "arb:D0182",
@@ -38466,9 +38497,13 @@
    "kind": "verify",
    "issued": "2026-12-05T03:56:15Z",
    "lease_until": "2026-12-12T03:56:15Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-06T18:14:34Z",
+   "result": {
+    "items": 15,
+    "closed": 14,
+    "left": 1
+   },
    "items": [
     {
      "item": "verify:type:GB.KM.1110:period",
@@ -39263,6 +39298,204 @@
      "entity": "specimen",
      "id": "C031",
      "field": "issue.mint_marks"
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-verify-20261206-1",
+   "agent": "gemini",
+   "kind": "verify",
+   "issued": "2026-12-06T18:14:34Z",
+   "lease_until": "2026-12-13T18:14:34Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "verify:type:JP.X.10-yen:issues.2.mintage",
+     "entity": "type",
+     "id": "JP.X.10-yen",
+     "field": "issues.2.mintage"
+    }
+   ]
+  },
+  {
+   "id": "HW-grok-arbitrate-20261206-1",
+   "agent": "grok",
+   "kind": "arbitrate",
+   "issued": "2026-12-06T18:14:34Z",
+   "lease_until": "2026-12-13T18:14:34Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "arb:D0237",
+     "entity": "specimen",
+     "id": "T006",
+     "field": "value.est_usd"
+    },
+    {
+     "item": "arb:D0241",
+     "entity": "specimen",
+     "id": "C312",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "arb:D0242",
+     "entity": "specimen",
+     "id": "C313",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "arb:D0243",
+     "entity": "specimen",
+     "id": "C333",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "arb:D0245",
+     "entity": "specimen",
+     "id": "C347",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "arb:D0246",
+     "entity": "specimen",
+     "id": "C301",
+     "field": "issue.year"
+    },
+    {
+     "item": "arb:D0248",
+     "entity": "specimen",
+     "id": "C112",
+     "field": "issue.year"
+    }
+   ]
+  },
+  {
+   "id": "HW-grok-verify-20261206-1",
+   "agent": "grok",
+   "kind": "verify",
+   "issued": "2026-12-06T18:14:34Z",
+   "lease_until": "2026-12-13T18:14:34Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "verify:specimen:C114:issue.year",
+     "entity": "specimen",
+     "id": "C114",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:specimen:C115:issue.year",
+     "entity": "specimen",
+     "id": "C115",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:specimen:C116:issue.year",
+     "entity": "specimen",
+     "id": "C116",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:specimen:C115:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C115",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "verify:specimen:C255:issue.year",
+     "entity": "specimen",
+     "id": "C255",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:type:NL.KM.107.2:denomination.value",
+     "entity": "type",
+     "id": "NL.KM.107.2",
+     "field": "denomination.value"
+    },
+    {
+     "item": "verify:specimen:C254:issue.year",
+     "entity": "specimen",
+     "id": "C254",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:type:VA.KM.52.1:denomination.value",
+     "entity": "type",
+     "id": "VA.KM.52.1",
+     "field": "denomination.value"
+    },
+    {
+     "item": "verify:specimen:C231:issue.year",
+     "entity": "specimen",
+     "id": "C231",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:type:SA.KM.20:denomination.value",
+     "entity": "type",
+     "id": "SA.KM.20",
+     "field": "denomination.value"
+    },
+    {
+     "item": "verify:specimen:C256:issue.year",
+     "entity": "specimen",
+     "id": "C256",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:specimen:C256:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C256",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "verify:specimen:C119:issue.year",
+     "entity": "specimen",
+     "id": "C119",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:specimen:C245:issue.year",
+     "entity": "specimen",
+     "id": "C245",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:type:GR.KM.90:denomination.value",
+     "entity": "type",
+     "id": "GR.KM.90",
+     "field": "denomination.value"
+    },
+    {
+     "item": "verify:specimen:C113:issue.year",
+     "entity": "specimen",
+     "id": "C113",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:specimen:C107:issue.year",
+     "entity": "specimen",
+     "id": "C107",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:specimen:C241:issue.year",
+     "entity": "specimen",
+     "id": "C241",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:type:GB.KM.935a:denomination.value",
+     "entity": "type",
+     "id": "GB.KM.935a",
+     "field": "denomination.value"
     }
    ]
   }
@@ -45202,6 +45435,12 @@
     "assignment": "HW-gemini-verify-20261020-1",
     "outcome": "attempted",
     "ts": "2026-11-08T01:27:20Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261205-1",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
    }
   ],
   "verify:specimen:C068:issue.year": [
@@ -45218,6 +45457,12 @@
     "assignment": "HW-gemini-verify-20261020-1",
     "outcome": "attempted",
     "ts": "2026-11-08T01:27:20Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261205-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
    }
   ],
   "verify:specimen:C011:issue.mint_marks": [
@@ -45234,6 +45479,12 @@
     "assignment": "HW-gemini-verify-20261020-1",
     "outcome": "left out",
     "ts": "2026-11-08T01:27:20Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261205-1",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
    }
   ],
   "verify:specimen:C221:issue.year": [
@@ -45264,6 +45515,12 @@
     "assignment": "HW-gemini-verify-20261020-1",
     "outcome": "attempted",
     "ts": "2026-11-08T01:27:20Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261205-1",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
    }
   ],
   "verify:type:SE.KM.826a:denomination.value": [
@@ -45328,6 +45585,12 @@
     "assignment": "HW-gemini-verify-20261020-1",
     "outcome": "attempted",
     "ts": "2026-11-08T01:27:20Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261205-1",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
    }
   ],
   "verify:specimen:C056:issue.year": [
@@ -45336,6 +45599,12 @@
     "assignment": "HW-gemini-verify-20261020-1",
     "outcome": "attempted",
     "ts": "2026-11-08T01:27:20Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261205-1",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
    }
   ],
   "verify:specimen:C220:issue.year": [
@@ -45352,6 +45621,12 @@
     "assignment": "HW-gemini-verify-20261020-1",
     "outcome": "attempted",
     "ts": "2026-11-08T01:27:20Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261205-1",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
    }
   ],
   "verify:type:DE.KM.211:denomination.value": [
@@ -45466,6 +45741,12 @@
     "assignment": "HW-gemini-verify-20261020-1",
     "outcome": "attempted",
     "ts": "2026-11-08T01:27:20Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261205-1",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
    }
   ],
   "verify:specimen:C240:issue.year": [
@@ -45474,6 +45755,12 @@
     "assignment": "HW-gemini-verify-20261020-1",
     "outcome": "attempted",
     "ts": "2026-11-08T01:27:20Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261205-1",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
    }
   ],
   "verify:type:US.KM.204:series": [
@@ -45628,6 +45915,12 @@
     "assignment": "HW-gemini-cite-20261104-1",
     "outcome": "attempted",
     "ts": "2026-11-16T02:10:27Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-cite-20261205-1",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
    }
   ],
   "cite:FR.KM.930": [
@@ -45684,6 +45977,12 @@
     "assignment": "HW-gemini-story-check-20261104-1",
     "outcome": "left out",
     "ts": "2026-11-16T02:10:27Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-story-check-20261205-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
    }
   ],
   "verify:type:MX-CHI.KM.612:period": [
@@ -45916,6 +46215,12 @@
     "assignment": "HW-gemini-verify-20261105-1",
     "outcome": "attempted",
     "ts": "2026-11-16T02:10:27Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261205-1",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
    }
   ],
   "verify:type:NO.KM.460:period": [
@@ -46004,6 +46309,12 @@
     "assignment": "HW-gemini-verify-20261105-2",
     "outcome": "attempted",
     "ts": "2026-11-16T02:10:27Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261205-1",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
    }
   ],
   "verify:type:PT.KM.744:period": [
@@ -46656,6 +46967,12 @@
     "assignment": "HW-gemini-cite-20261111-1",
     "outcome": "attempted",
     "ts": "2026-11-18T20:53:03Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-cite-20261205-1",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
    }
   ],
   "cite:FR.X.10-centimes": [
@@ -46664,6 +46981,12 @@
     "assignment": "HW-gemini-cite-20261111-1",
     "outcome": "attempted",
     "ts": "2026-11-18T20:53:03Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-cite-20261205-1",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
    }
   ],
   "cite:GG.X.8-doubles": [
@@ -46680,6 +47003,12 @@
     "assignment": "HW-gemini-cite-20261111-1",
     "outcome": "attempted",
     "ts": "2026-11-18T20:53:03Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-cite-20261205-1",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
    }
   ],
   "cite:MX.X.1-peso": [
@@ -46784,6 +47113,12 @@
     "assignment": "HW-muse-verify-20261118-1",
     "outcome": "left out",
     "ts": "2026-11-25T17:15:47Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261205-1",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
    }
   ],
   "verify:specimen:C287:issue.mint_marks": [
@@ -46792,6 +47127,12 @@
     "assignment": "HW-muse-verify-20261118-1",
     "outcome": "left out",
     "ts": "2026-11-25T17:15:47Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261205-1",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
    }
   ],
   "story:C344": [
@@ -47079,6 +47420,238 @@
     "outcome": "attempted",
     "ts": "2026-12-06T09:15:04Z"
    }
+  ],
+  "verify:specimen:C114:issue.year": [
+   {
+    "agent": "gemini",
+    "assignment": "HW-gemini-verify-20261129-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:specimen:C115:issue.year": [
+   {
+    "agent": "gemini",
+    "assignment": "HW-gemini-verify-20261129-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:specimen:C116:issue.year": [
+   {
+    "agent": "gemini",
+    "assignment": "HW-gemini-verify-20261129-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:specimen:C115:issue.mint_marks": [
+   {
+    "agent": "gemini",
+    "assignment": "HW-gemini-verify-20261129-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:specimen:C255:issue.year": [
+   {
+    "agent": "gemini",
+    "assignment": "HW-gemini-verify-20261129-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:type:NL.KM.107.2:denomination.value": [
+   {
+    "agent": "gemini",
+    "assignment": "HW-gemini-verify-20261129-1",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:specimen:C254:issue.year": [
+   {
+    "agent": "gemini",
+    "assignment": "HW-gemini-verify-20261129-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:type:VA.KM.52.1:denomination.value": [
+   {
+    "agent": "gemini",
+    "assignment": "HW-gemini-verify-20261129-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:specimen:C231:issue.year": [
+   {
+    "agent": "gemini",
+    "assignment": "HW-gemini-verify-20261129-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:type:SA.KM.20:denomination.value": [
+   {
+    "agent": "gemini",
+    "assignment": "HW-gemini-verify-20261129-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:specimen:C256:issue.year": [
+   {
+    "agent": "gemini",
+    "assignment": "HW-gemini-verify-20261129-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:specimen:C256:issue.mint_marks": [
+   {
+    "agent": "gemini",
+    "assignment": "HW-gemini-verify-20261129-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:specimen:C119:issue.year": [
+   {
+    "agent": "gemini",
+    "assignment": "HW-gemini-verify-20261129-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:specimen:C245:issue.year": [
+   {
+    "agent": "gemini",
+    "assignment": "HW-gemini-verify-20261129-1",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:type:GR.KM.90:denomination.value": [
+   {
+    "agent": "gemini",
+    "assignment": "HW-gemini-verify-20261129-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:specimen:C113:issue.year": [
+   {
+    "agent": "gemini",
+    "assignment": "HW-gemini-verify-20261129-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:specimen:C107:issue.year": [
+   {
+    "agent": "gemini",
+    "assignment": "HW-gemini-verify-20261129-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:specimen:C241:issue.year": [
+   {
+    "agent": "gemini",
+    "assignment": "HW-gemini-verify-20261129-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:type:GB.KM.935a:denomination.value": [
+   {
+    "agent": "gemini",
+    "assignment": "HW-gemini-verify-20261129-1",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "arb:D0151": [
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-arbitrate-20261205-1",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:type:GB.X.20-pence:catalogs": [
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261205-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:type:EC.X.10-cents:composition.text": [
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261205-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:type:FR.X.10-centimes:catalogs": [
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261205-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:type:JP.Y.73a:composition.text": [
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261205-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:type:JM.X.10-cents:catalogs": [
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261205-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:type:JP.X.10-yen:catalogs": [
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261205-1",
+    "outcome": "attempted",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "arb:D0201": [
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-arbitrate-20261205-2",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "arb:D0236": [
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-arbitrate-20261205-2",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "verify:type:DE.KM.210:issues.3.mintage": [
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261205-2",
+    "outcome": "left out",
+    "ts": "2026-12-06T18:14:34Z"
+   }
   ]
  },
  "models": {
@@ -47093,11 +47666,12 @@
   },
   "grok": {
    "seen": [
+    "grok bot",
     "grok-bot"
    ],
-   "current": "grok-bot",
-   "changed": null,
-   "from": null
+   "current": "grok bot",
+   "changed": "2026-12-06",
+   "from": "grok-bot"
   },
   "muse": {
    "seen": [
@@ -47111,11 +47685,12 @@
   "gemini": {
    "seen": [
     "gemini",
+    "gemini 3 pro",
     "gemini-task-mode"
    ],
-   "current": "gemini-task-mode",
-   "changed": "2026-11-23",
-   "from": "gemini"
+   "current": "gemini 3 pro",
+   "changed": "2026-12-06",
+   "from": "gemini-task-mode"
   }
  }
 }

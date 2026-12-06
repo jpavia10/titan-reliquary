@@ -1141,7 +1141,7 @@
       if (E.log) E.log.push({ t, bed: id, seg: si, storm });
       if (id === "thunder") {             // TitanFX: flash the lightning just before the roll is heard (light travels faster than sound)
         const ms = Math.max(0, (t - ctx.currentTime) * 1000 - 400), str = storm == null ? Math.min(1, 0.5 + L) : Math.min(1, 0.4 + 0.6 * storm * Math.min(1, 0.5 + L));
-        setTimeout(() => { try { window.dispatchEvent(new CustomEvent("titan:thunder", { detail: { delay: 0, strength: str } })); } catch (e) {} }, ms);
+        setTimeout(() => { try { window.dispatchEvent(new CustomEvent("titan:thunder", { detail: { delay: 0, strength: str } })); } catch (e) { (window.titanQuiet || Function.prototype)("scene.thunder", e); } }, ms);
       }
     });
   }

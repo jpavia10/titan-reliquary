@@ -1,0 +1,1 @@
+Superseded: Gemini redid this file on 2026-12-05 (changes_gemini_20261205-1825..1827). The 2 Dec version set verified: true, which only the owner may set.

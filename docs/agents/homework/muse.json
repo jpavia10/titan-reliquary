@@ -1,6 +1,6 @@
 {
  "agent": "muse",
- "updated": "2026-12-06T09:15:58Z",
+ "updated": "2026-12-06T18:22:05Z",
  "assignments": [
   {
    "id": "HW-muse-arbitrate-20261202-1",
@@ -3750,7 +3750,7 @@
        "refs": "Y#97 · Numista#3047",
        "metal": "Bronze (95% Copper, 3-4% Zinc, 1-2% Tin) · 4.50 g · 23.5 mm · Plain",
        "specs": "thickness 1.5 mm · medal alignment",
-       "mintage": "455,425,000",
+       "mintage": "388,702,200",
        "ruler": "Heisei",
        "period": "Heisei era"
       }

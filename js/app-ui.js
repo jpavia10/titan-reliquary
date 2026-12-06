@@ -4,7 +4,7 @@
 (() => {
   "use strict";
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
-  const toast = (m) => { try { window.__galleryBridge && window.__galleryBridge.showToast(m); } catch (_) {} };
+  const toast = (m) => { try { window.__galleryBridge && window.__galleryBridge.showToast(m); } catch (e) { (window.titanQuiet || Function.prototype)("ui.toast", e); } };
 
   // Pre-render static noise texture once to eliminate Edge SVG feTurbulence re-rasterization lockups
   try {
@@ -20,7 +20,7 @@
     }
     g.putImageData(id, 0, 0);
     document.documentElement.style.setProperty("--grain-url", `url("${c.toDataURL("image/png")}")`);
-  } catch (_) {}
+  } catch (e) { (window.titanQuiet || Function.prototype)("ui.grain", e); }
 
   /* --- Gold dust motes: slow ambient particles drifting up the page.
          Pure atmosphere — gold in every theme, embers in the Cursed Wing. --- */

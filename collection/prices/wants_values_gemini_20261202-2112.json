@@ -1,0 +1,89 @@
+{
+ "generated_at": "2026-12-02T21:12:00Z",
+ "by": "gemini",
+ "project": "wants values: the 11 holes nobody had priced (merged by Claude 2026-12-06)",
+ "basis": "PCGS CoinFacts / Numista rows as cited; 5 holes priced, 5 are not coins (Carter 2016 P and D, three Canada portrait display holes), the 1936 Dot cent left out (unobtainable)",
+ "totals": {
+  "priced": 5,
+  "usd": 105.6
+ },
+ "items": [
+  {
+   "album": "A002",
+   "label": "2019-W",
+   "grade": "MS65RD",
+   "value_usd": 55,
+   "source": "https://www.pcgs.com/coinfacts/coin/2019-w-1c-shield-rd/752260 - row: 2019-W 1C Shield, RD (Regular Strike) | Mintage: 346,117 | PCGS Price Guide (USD): 64: 50, 65: 55, 66: 58, 67: 62, 68: 67, 69: 75, 70: 1,100",
+   "confidence": "med",
+   "note": "2019-W Lincoln Shield Cent (Regular Strike Uncirculated, copper-plated zinc, mintage 346,117). Issued only as a bonus coin in the 2019 U.S. Mint Uncirculated Coin Set."
+  },
+  {
+   "album": "A004",
+   "label": "1996-W",
+   "grade": "MS65",
+   "value_usd": 16,
+   "source": "https://www.pcgs.com/coinfacts/coin/1996-w-10c/5189 - row: 1996-W 10C (Regular Strike) | Mintage: 1,457,000 | PCGS Price Guide (USD): 60: 6, 63: 10, 64: 14, 65: 16, 66: 25, 67: 30",
+   "confidence": "med",
+   "note": "1996-W Roosevelt Dime (Regular Strike clad, mintage 1,457,000), struck exclusively for the 1996 U.S. Mint Uncirculated Coin Set. Whitman #9034 holds 78 dimes including a real hole labeled '1996 - W ( Issued Only in Mint Sets )'."
+  },
+  {
+   "album": "A007",
+   "label": "1970-D",
+   "grade": "MS63",
+   "value_usd": 22,
+   "source": "https://www.pcgs.com/coinfacts/coin/1970-d-50c/6713 - row: 1970-D 50C (Regular Strike) | Mintage: 2,150,000 | PCGS Price Guide (USD): 50: 12, 58: 12, 60: 12, 62: 14, 63: 22, 64: 35, 65: 46",
+   "confidence": "med",
+   "note": "1970-D Kennedy Half Dollar (Regular Strike, 40% silver clad, mintage 2,150,000), issued only in 1970 U.S. Mint Uncirculated Coin Sets."
+  },
+  {
+   "album": "A013",
+   "label": "2020-W",
+   "grade": "PR65 / OGP",
+   "value_usd": 10,
+   "source": "https://en.numista.com/catalogue/entry.php?id=478718 - row: 2020 W Proof | Mintage: 465 000 | Prices from Greysheet: PR65 $ 10, PR66 $ 11, PR67 $ 12, PR68 $ 14, PR69 $ 16, PR70 $ 30, OGP $ 10",
+   "confidence": "med",
+   "note": "2020-W Jefferson Nickel (Proof, mintage 465,000, issued exclusively as a bonus coin with the 2020 U.S. Mint Clad Proof Set; planned 2020-W Uncirculated Mint Set nickel was canceled due to COVID-19)."
+  },
+  {
+   "album": "A032",
+   "label": "2010 RCM Steel",
+   "grade": "UNC (BU)",
+   "value_usd": 2.6,
+   "source": "https://en.numista.com/19977 - row: 2010 $ 0.40 $ 0.40 $ 0.40 $ 0.94 $ 2.60 Brilliant Uncirculated 9% | 2010 $ 14 Specimen 0.8%",
+   "confidence": "med",
+   "note": "2010 Canada 1 Cent (Elizabeth II 4th portrait, magnetic copper-plated steel with RCM logo, KM# 490a / N# 19977). Collector-set-only issue (BU/PL and Specimen sets)."
+  }
+ ],
+ "held": [
+  {
+   "album": "A030",
+   "label": "P 2016 Carter",
+   "why": "not_a_coin"
+  },
+  {
+   "album": "A030",
+   "label": "D 2016 Carter",
+   "why": "not_a_coin"
+  },
+  {
+   "album": "A032",
+   "label": "Tiara Obverse",
+   "why": "not_a_coin"
+  },
+  {
+   "album": "A032",
+   "label": "Diadem Obverse",
+   "why": "not_a_coin"
+  },
+  {
+   "album": "A032",
+   "label": "Uncrowned Obverse",
+   "why": "not_a_coin"
+  },
+  {
+   "album": "A033",
+   "label": "1936 Dot",
+   "why": "unobtainable: 3 known; record auction $402,500 (PCGS SP65RB), left out of the cost to complete"
+  }
+ ]
+}

@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-06T09:15:58Z",
+ "updated": "2026-12-06T18:22:05Z",
  "pools": {
-  "cite": 26,
+  "cite": 25,
   "story-check": 13,
   "research": 1,
   "value": 1,
-  "read-mint": 4,
-  "arbitrate": 47,
+  "read-mint": 3,
+  "arbitrate": 25,
   "fill": 41,
-  "verify": 444
+  "verify": 375
  },
  "agents": {
   "claude": {
@@ -26,46 +26,47 @@
    ]
   },
   "grok": {
-   "confirmed": 1383,
+   "confirmed": 1476,
    "wrong": 17,
-   "checks_done": 364,
-   "disagreements_open": 0,
+   "checks_done": 434,
+   "disagreements_open": 4,
    "canaries_caught": 6,
-   "canaries_missed": 0,
-   "checked_n": 1400,
-   "error_rate": 0.012,
+   "canaries_missed": 1,
+   "checked_n": 1493,
+   "error_rate": 0.011,
    "error_ci95": [
-    0.008,
-    0.019
-   ]
+    0.007,
+    0.018
+   ],
+   "model_changed": "2026-12-06"
   },
   "gemini": {
-   "confirmed": 1381,
-   "wrong": 27,
-   "checks_done": 678,
-   "disagreements_open": 46,
+   "confirmed": 1474,
+   "wrong": 28,
+   "checks_done": 693,
+   "disagreements_open": 24,
    "canaries_caught": 22,
    "canaries_missed": 0,
-   "checked_n": 1408,
+   "checked_n": 1502,
    "error_rate": 0.019,
    "error_ci95": [
     0.013,
-    0.028
+    0.027
    ],
-   "model_changed": "2026-11-23"
+   "model_changed": "2026-12-06"
   },
   "muse": {
-   "confirmed": 1031,
-   "wrong": 23,
+   "confirmed": 1033,
+   "wrong": 24,
    "checks_done": 442,
-   "disagreements_open": 35,
+   "disagreements_open": 8,
    "canaries_caught": 11,
    "canaries_missed": 0,
-   "checked_n": 1054,
-   "error_rate": 0.022,
+   "checked_n": 1057,
+   "error_rate": 0.023,
    "error_ci95": [
     0.015,
-    0.033
+    0.034
    ]
   },
   "gemini-api": {
@@ -124,7 +125,7 @@
    "confirmed": 0,
    "wrong": 0,
    "checks_done": 0,
-   "disagreements_open": 11,
+   "disagreements_open": 12,
    "canaries_caught": 0,
    "canaries_missed": 0,
    "checked_n": 0,
@@ -140,12 +141,15 @@
   "cite:DE-EMP.X.20-pfennig",
   "cite:EC.KM.37",
   "cite:EC.KM.38",
+  "cite:EC.X.10-cents",
   "cite:ER.KM.46",
   "cite:FR.KM.888b.1",
+  "cite:FR.X.10-centimes",
   "cite:GT.KM.277.1",
   "cite:GT.KM.277.6a",
   "cite:HK.KM.69a",
   "cite:IN.KM.92.2",
+  "cite:IN.X.2-rupees",
   "cite:JM.KM.146",
   "cite:JM.KM.189",
   "cite:JM.KM.190",
@@ -155,6 +159,7 @@
   "cite:MX-CHI.KM.612",
   "cite:NL.KM.184",
   "cite:PH.X.1-piso",
+  "cite:RU.X.20-roubles",
   "cite:TT.KM.31",
   "cite:TT.KM.32",
   "cite:TT.KM.33",
@@ -216,6 +221,7 @@
   "story:C145",
   "story:C231",
   "story:C301",
+  "story:C334",
   "story:T001",
   "verify:specimen:C001:issue.mint_marks",
   "verify:specimen:C018:issue.mint_marks",
@@ -227,11 +233,15 @@
   "verify:specimen:C035:issue.year",
   "verify:specimen:C036:issue.mint_marks",
   "verify:specimen:C037:issue.mint_marks",
+  "verify:specimen:C040:issue.year",
   "verify:specimen:C045:issue.year",
   "verify:specimen:C048:issue.mint_marks",
+  "verify:specimen:C056:issue.year",
   "verify:specimen:C060:issue.year",
+  "verify:specimen:C068:issue.mint_marks",
   "verify:specimen:C070:issue.year",
   "verify:specimen:C071:issue.mint_marks",
+  "verify:specimen:C076:issue.mint_marks",
   "verify:specimen:C078:issue.mint_marks",
   "verify:specimen:C079:issue.mint_marks",
   "verify:specimen:C080:issue.mint_marks",
@@ -243,6 +253,7 @@
   "verify:specimen:C145:issue.year",
   "verify:specimen:C163:issue.mint_marks",
   "verify:specimen:C163:issue.year",
+  "verify:specimen:C165:issue.year",
   "verify:specimen:C166:issue.mint_marks",
   "verify:specimen:C166:issue.year",
   "verify:specimen:C177:issue.year",
@@ -257,14 +268,18 @@
   "verify:specimen:C211:issue.mint_marks",
   "verify:specimen:C212:issue.year",
   "verify:specimen:C224:issue.mint_marks",
+  "verify:specimen:C224:issue.year",
   "verify:specimen:C225:issue.mint_marks",
   "verify:specimen:C225:issue.year",
   "verify:specimen:C226:issue.mint_marks",
+  "verify:specimen:C227:issue.mint_marks",
   "verify:specimen:C228:issue.mint_marks",
   "verify:specimen:C229:issue.mint_marks",
   "verify:specimen:C237:issue.mint_marks",
   "verify:specimen:C240:issue.mint_marks",
+  "verify:specimen:C240:issue.year",
   "verify:specimen:C242:issue.mint_marks",
+  "verify:specimen:C244:issue.mint_marks",
   "verify:specimen:C246:issue.year",
   "verify:specimen:C249:issue.year",
   "verify:specimen:C252:issue.year",
@@ -272,9 +287,11 @@
   "verify:specimen:C259:issue.mint_marks",
   "verify:specimen:C263:issue.mint_marks",
   "verify:specimen:C273:issue.mint_marks",
+  "verify:specimen:C287:issue.mint_marks",
   "verify:specimen:C293:issue.year",
   "verify:specimen:C301:issue.year",
   "verify:specimen:C303:issue.year",
+  "verify:specimen:C351:issue.mint_marks",
   "verify:specimen:C351:issue.year",
   "verify:specimen:T006:issue.year",
   "verify:type:AU.KM.37:design.text",
@@ -351,6 +368,7 @@
   "verify:type:IT.KM.214:denomination.value",
   "verify:type:IT.KM.215:denomination.value",
   "verify:type:IT.KM.216:denomination.value",
+  "verify:type:JM.KM.189:period",
   "verify:type:JM.X.10-cents:denomination.value",
   "verify:type:KY.KM.132:denomination.value",
   "verify:type:KY.KM.87:denomination.value",
@@ -366,6 +384,7 @@
   "verify:type:NG.KM.10.1:design.text",
   "verify:type:NL.KM.236:denomination.value",
   "verify:type:NL.KM.239:denomination.value",
+  "verify:type:NL.KM.239:period",
   "verify:type:NL.KM.241:denomination.value",
   "verify:type:NL.KM.346:denomination.value",
   "verify:type:PH.X.1-piso:design.text",
@@ -387,9 +406,9 @@
   "verify:type:YU.X.50-para:design.text"
  ],
  "open_assignments": {
-  "grok": 8,
+  "grok": 4,
   "muse": 3,
-  "gemini": 3,
+  "gemini": 2,
   "chatgpt": 0,
   "gemini-api": 1
  }

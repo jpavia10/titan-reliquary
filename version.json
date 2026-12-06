@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T09:15:58Z",
-  "generated_at_pt": "2026-12-06 01:15 PT",
-  "generated_at_iso": "2026-12-06T01:15:58-08:00",
-  "content_hash": "f686664a7aad8fd7",
-  "ledger_version": "v3:f686664a7aad8fd7",
+  "generated_at": "2026-12-06T18:22:05Z",
+  "generated_at_pt": "2026-12-06 10:22 PT",
+  "generated_at_iso": "2026-12-06T10:22:05-08:00",
+  "content_hash": "dcadb4fbbb4776bb",
+  "ledger_version": "v3:dcadb4fbbb4776bb",
   "flips": 356,
   "newest_flip": "C354",
   "newest_ser": "AS-IN-002",
@@ -15,5 +15,5 @@
   },
   "drip_active": false,
   "drip_until": null,
-  "build": "tr287"
+  "build": "tr288"
 }

@@ -20,7 +20,7 @@
     }
   }
   function setGuestMode(on) {
-    try { if (on) localStorage.setItem(GUEST_KEY, "1"); else localStorage.removeItem(GUEST_KEY); } catch (e) {}
+    try { if (on) localStorage.setItem(GUEST_KEY, "1"); else localStorage.removeItem(GUEST_KEY); } catch (e) { /* storage blocked (private mode): the default stands */ }
     syncGuestAttr();
     if (root && !root.hidden && cachedIntel) renderView(cachedIntel);
   }
@@ -266,13 +266,13 @@
         try {
           const st = window.TitanFX.state();
           if (st && st.level && st.level !== "off") { fxPrevLevel = st.level; window.TitanFX.setLevel("off"); }
-        } catch (e) {}
+        } catch (e) { (window.titanQuiet || Function.prototype)("exhibit.fx-pause", e); }
       }
     } else {
       document.documentElement.removeAttribute("data-modal-paused");
       if (fxPrevLevel && window.TitanFX && window.TitanFX.setLevel) {
         const restore = fxPrevLevel; fxPrevLevel = null;
-        try { window.TitanFX.setLevel(restore); } catch (e) {}
+        try { window.TitanFX.setLevel(restore); } catch (e) { (window.titanQuiet || Function.prototype)("exhibit.fx-restore", e); }
       }
     }
   }

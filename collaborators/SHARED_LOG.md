@@ -5,6 +5,10 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-06] Claude: tr288: Grok and Gemini intake; wants prices; explicit errors
+- Merged Gemini's 5 Dec redo (3 files) and Grok's 14 files of 5 Dec: 117 events, D0248-D0252 filed, 27 disagreements settled (47 to 25 open). Gemini's 2 Dec files rejected as superseded (they set `verified: true`). Scores: Grok row 44 (9), Gemini row 81 (9), Gemini API row 4. Homework out: HW-gemini-verify-20261206-1, HW-grok-arbitrate-20261206-1 (7), HW-grok-verify-20261206-1 (19).
+- Wants prices: `collection/prices/wants_values_gemini_20261202-2112.json` (5 holes, $105.60, PCGS/Numista rows quoted; the 1936 Dot cent and 5 non-coin holes held). Audit step 6 done: the 23 silent catches in app.js and the wings now report to `window.titanQuiet` (read with `titanErrors()`) or say why nothing is lost; no first-screen control under 32 px on either front.
+
 ### [2026-12-06] Claude: tr287: the photo test finished; 37 free re-reads; C162 settled
 - Blind photo test (main pack) finished on the free keys: 3.7 Flash 72.8 % core / 18.1 % invented, 3.8 Flash 70.9 / 18.1, 3.5 Flash 79.6 / 18.8: all below the bar (80 / 15), so they take no photo work (NO_PHOTO); the photo readers stay Gemini 4 Hydrogen (83.5 / 4.5) and 3.6 Flash. Carbon's paid run was stopped at 21 of 30 on 5 Dec and is not recorded.
 - Rotation sheet HW-gemini-api-verify-20261205-2: 38 answers (Hydrogen, then 3.6 Flash), 37 merged; D0247 C162 (Hydrogen 2001 vs record 2006) settled by Claude from the photo: BE 2549, the last digit is nine, not four.

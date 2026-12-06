@@ -101,7 +101,7 @@ A002,Whitman 4304 · Lincoln Starting 2014 #4,Lincoln cents,s010,2018,2018,,fill
 A002,Whitman 4304 · Lincoln Starting 2014 #4,Lincoln cents,s011,2018-D,2018,D,filled,,,,
 A002,Whitman 4304 · Lincoln Starting 2014 #4,Lincoln cents,s012,2019,2019,,filled,,,,
 A002,Whitman 4304 · Lincoln Starting 2014 #4,Lincoln cents,s013,2019-D,2019,D,filled,,,,
-A002,Whitman 4304 · Lincoln Starting 2014 #4,Lincoln cents,s014,2019-W,2019,W,empty,,,,
+A002,Whitman 4304 · Lincoln Starting 2014 #4,Lincoln cents,s014,2019-W,2019,W,empty,,55.0,MS65RD,"https://www.pcgs.com/coinfacts/coin/2019-w-1c-shield-rd/752260 - row: 2019-W 1C Shield, RD (Regular Strike) | Mintage: 346,117 | PCGS Price Guide (USD): 64: 50, 65: 55, 66: 58, 67: 62, 68: 67, 69: 75, 70: 1,100"
 A002,Whitman 4304 · Lincoln Starting 2014 #4,Lincoln cents,s015,2020,2020,,filled,,,,
 A002,Whitman 4304 · Lincoln Starting 2014 #4,Lincoln cents,s016,2020-D,2020,D,filled,,,,
 A002,Whitman 4304 · Lincoln Starting 2014 #4,Lincoln cents,s017,2021,2021,,empty,,0.48,UNC,"Numista N#10969 value table, row '2021', UNC = $0.48 (USD): https://en.numista.com/catalogue/pieces10969.html"
@@ -365,7 +365,7 @@ A007,Whitman · Kennedy Halves 1964-1985 #1,Kennedy halves,s004,1966,1966,,fille
 A007,Whitman · Kennedy Halves 1964-1985 #1,Kennedy halves,s005,1967,1967,,filled,,,,
 A007,Whitman · Kennedy Halves 1964-1985 #1,Kennedy halves,s006,1968-D,1968,D,empty,,9.01,UNC,"Numista N#10865 value table, row '1968 D', UNC = $6.5 (USD): https://en.numista.com/catalogue/pieces10865.html; melt floor applied: 0.1479 oz ASW x $60.949 (data/prices.json latest xag_usd, 2026-10-10 22:28 UTC) = $9.01"
 A007,Whitman · Kennedy Halves 1964-1985 #1,Kennedy halves,s007,1969-D,1969,D,empty,,9.01,UNC,"Numista N#10865 value table, row '1969 D', UNC = $6.7 (USD): https://en.numista.com/catalogue/pieces10865.html; melt floor applied: 0.1479 oz ASW x $60.949 (data/prices.json latest xag_usd, 2026-10-10 22:28 UTC) = $9.01"
-A007,Whitman · Kennedy Halves 1964-1985 #1,Kennedy halves,s008,1970-D,1970,D,empty,,,,
+A007,Whitman · Kennedy Halves 1964-1985 #1,Kennedy halves,s008,1970-D,1970,D,empty,,22.0,MS63,"https://www.pcgs.com/coinfacts/coin/1970-d-50c/6713 - row: 1970-D 50C (Regular Strike) | Mintage: 2,150,000 | PCGS Price Guide (USD): 50: 12, 58: 12, 60: 12, 62: 14, 63: 22, 64: 35, 65: 46"
 A007,Whitman · Kennedy Halves 1964-1985 #1,Kennedy halves,s009,1971,1971,P,filled,,,,
 A007,Whitman · Kennedy Halves 1964-1985 #1,Kennedy halves,s010,1971-D,1971,D,filled,,,,
 A007,Whitman · Kennedy Halves 1964-1985 #1,Kennedy halves,s011,1972,1972,P,filled,,,,
@@ -629,7 +629,7 @@ A013,Whitman 9035 · Jefferson Nickels Starting 1996 #3,Jefferson nickels,s052,2
 A013,Whitman 9035 · Jefferson Nickels Starting 1996 #3,Jefferson nickels,s053,2019-D,2019,D,filled,,,,
 A013,Whitman 9035 · Jefferson Nickels Starting 1996 #3,Jefferson nickels,s054,2020-P,2020,P,filled,,,,
 A013,Whitman 9035 · Jefferson Nickels Starting 1996 #3,Jefferson nickels,s055,2020-D,2020,D,filled,,,,
-A013,Whitman 9035 · Jefferson Nickels Starting 1996 #3,Jefferson nickels,s056,2020-W,2020,W,empty,,,,
+A013,Whitman 9035 · Jefferson Nickels Starting 1996 #3,Jefferson nickels,s056,2020-W,2020,W,empty,,10.0,PR65 / OGP,"https://en.numista.com/catalogue/entry.php?id=478718 - row: 2020 W Proof | Mintage: 465 000 | Prices from Greysheet: PR65 $ 10, PR66 $ 11, PR67 $ 12, PR68 $ 14, PR69 $ 16, PR70 $ 30, OGP $ 10"
 A013,Whitman 9035 · Jefferson Nickels Starting 1996 #3,Jefferson nickels,s057,2021-P,2021,P,empty,,0.96,UNC,"Numista N#50 value table, row '2021 P', UNC = $0.96 (USD): https://en.numista.com/catalogue/pieces50.html"
 A013,Whitman 9035 · Jefferson Nickels Starting 1996 #3,Jefferson nickels,s058,2021-D,2021,D,filled,,,,
 A013,Whitman 9035 · Jefferson Nickels Starting 1996 #3,Jefferson nickels,s059,2022-P,2022,P,filled,,,,
@@ -1693,7 +1693,7 @@ A032,Whitman 4049 · Canada Small Cents #2 1989-2012,Canada small cents,s032,200
 A032,Whitman 4049 · Canada Small Cents #2 1989-2012,Canada small cents,s033,2008 RCM Steel,2008,,empty,RCM Steel,0.19,UNC,https://www.coinsandcanada.com/coins-prices.php?canadian_coins=1-cent-1990-2012&currency=GBP
 A032,Whitman 4049 · Canada Small Cents #2 1989-2012,Canada small cents,s034,2009 RCM Steel,2009,,empty,RCM Steel,0.19,UNC,https://www.coinsandcanada.com/coins-prices.php?canadian_coins=1-cent-1990-2012&currency=GBP
 A032,Whitman 4049 · Canada Small Cents #2 1989-2012,Canada small cents,s035,2009 RCM Zinc,2009,,empty,RCM Zinc,2.03,UNC,https://www.coinsandcanada.com/coins-prices.php?canadian_coins=1-cent-1990-2012&currency=GBP
-A032,Whitman 4049 · Canada Small Cents #2 1989-2012,Canada small cents,s036,2010 RCM Steel,2010,,empty,RCM Steel,,,
+A032,Whitman 4049 · Canada Small Cents #2 1989-2012,Canada small cents,s036,2010 RCM Steel,2010,,empty,RCM Steel,2.6,UNC (BU),https://en.numista.com/19977 - row: 2010 $ 0.40 $ 0.40 $ 0.40 $ 0.94 $ 2.60 Brilliant Uncirculated 9% | 2010 $ 14 Specimen 0.8%
 A032,Whitman 4049 · Canada Small Cents #2 1989-2012,Canada small cents,s037,2010 RCM Zinc,2010,,empty,RCM Zinc,0.19,UNC,https://www.coinsandcanada.com/coins-prices.php?canadian_coins=1-cent-1990-2012&currency=GBP
 A032,Whitman 4049 · Canada Small Cents #2 1989-2012,Canada small cents,s038,2011 RCM Steel,2011,,empty,RCM Steel,0.19,UNC,https://www.coinsandcanada.com/coins-prices.php?canadian_coins=1-cent-1990-2012&currency=GBP
 A032,Whitman 4049 · Canada Small Cents #2 1989-2012,Canada small cents,s039,2011 RCM Zinc,2011,,empty,RCM Zinc,0.19,UNC,https://www.coinsandcanada.com/coins-prices.php?canadian_coins=1-cent-1990-2012&currency=GBP

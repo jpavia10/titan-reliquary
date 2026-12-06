@@ -1,1 +1,1 @@
-tr287 2026-12-06 Gemini photo test finished (3.7/3.8/3.5 Flash fail), 37 re-reads, C162 settled (tr286-287)
+tr288 2026-12-06 Grok and Gemini intake (117 events, 47 to 25 disagreements), wants prices, explicit errors

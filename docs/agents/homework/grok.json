@@ -1,6 +1,6 @@
 {
  "agent": "grok",
- "updated": "2026-12-06T09:15:58Z",
+ "updated": "2026-12-06T18:22:05Z",
  "assignments": [
   {
    "id": "HW-grok-research-20261205-1",
@@ -54,918 +54,6 @@
    ]
   },
   {
-   "id": "HW-grok-arbitrate-20261205-1",
-   "agent": "grok",
-   "kind": "arbitrate",
-   "issued": "2026-12-05T03:56:15Z",
-   "lease_until": "2026-12-12T03:56:15Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
-   "items": [
-    {
-     "item": "arb:D0151",
-     "entity": "specimen",
-     "id": "C036",
-     "field": "issue.year"
-    },
-    {
-     "item": "arb:D0157",
-     "entity": "type",
-     "id": "DE.KM.140.1",
-     "field": "design.text"
-    },
-    {
-     "item": "arb:D0158",
-     "entity": "type",
-     "id": "BZ.X.25-cents",
-     "field": "design.text"
-    },
-    {
-     "item": "arb:D0159",
-     "entity": "type",
-     "id": "MX.X.500-pesos",
-     "field": "design.text"
-    },
-    {
-     "item": "arb:D0160",
-     "entity": "type",
-     "id": "DE.KM.109.1",
-     "field": "design.text"
-    },
-    {
-     "item": "arb:D0161",
-     "entity": "type",
-     "id": "GB.KM.988",
-     "field": "design.text"
-    },
-    {
-     "item": "arb:D0162",
-     "entity": "type",
-     "id": "GB.KM.938b",
-     "field": "design.text"
-    },
-    {
-     "item": "arb:D0163",
-     "entity": "specimen",
-     "id": "C058",
-     "field": "issue.year"
-    },
-    {
-     "item": "arb:D0175",
-     "entity": "type",
-     "id": "CH.KM.21a.3",
-     "field": "design.text"
-    },
-    {
-     "item": "arb:D0176",
-     "entity": "type",
-     "id": "SU.Y.97",
-     "field": "design.text"
-    },
-    {
-     "item": "arb:D0177",
-     "entity": "type",
-     "id": "MX.KM.424",
-     "field": "design.text"
-    },
-    {
-     "item": "arb:D0178",
-     "entity": "type",
-     "id": "MX.KM.502",
-     "field": "design.text"
-    },
-    {
-     "item": "arb:D0179",
-     "entity": "type",
-     "id": "MX.KM.604",
-     "field": "design.text"
-    },
-    {
-     "item": "arb:D0180",
-     "entity": "type",
-     "id": "JM.KM.189",
-     "field": "design.text"
-    },
-    {
-     "item": "arb:D0181",
-     "entity": "type",
-     "id": "PH.KM.198",
-     "field": "design.text"
-    }
-   ],
-   "items_full": [
-    {
-     "item": "arb:D0151",
-     "kind": "arbitrate",
-     "entity": "specimen",
-     "id": "C036",
-     "field": "issue.year",
-     "coins": [
-      "C036"
-     ],
-     "label": "D0151 C036 issue.year",
-     "authors": [
-      "gemini-api",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:muse-spark",
-       "source": "https://en.numista.com/catalogue/pieces132.html — mintage table row '2007 R' (circulation) = 104 955 490, matching this specimen's filed issue mintage; the '2002 R' circulation row is 1 142 083 000, a different issue [phase 2; confidence high]",
-       "ts": "2026-10-30T02:43:06Z",
-       "value": 2007
-      },
-      "claim": {
-       "value": 2002,
-       "by": "model:gemini-api:gemini-3.6-flash",
-       "source": "C036_obv.webp: year 2002 visible on the left side above RI monogram in photo C036_obv.webp (read by the Gemini API, gemini-3.6-flash)",
-       "ts": "2026-11-04T15:33:30Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0157",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "DE.KM.140.1",
-     "field": "design.text",
-     "coins": [
-      "C009"
-     ],
-     "label": "D0157 DE.KM.140.1 design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:muse-spark",
-       "source": "https://en.numista.com/catalogue/pieces843.html (Numista N#843, Germany 5 Deutsche Mark KM#140.1): Obverse — German eagle with mintmark below the date, Engraver Wolfgang Theodor Doehm; Reverse — face value in square with rounded corners, 5 / DEUTSCHE MARK / BUNDESREPUBLIK DEUTSCHLAND; composition copper-nickel clad nickel (circulation issue). The record had obverse/reverse swapped. Read 2026-10-17. [phase 2; confidence high]",
-       "ts": "2026-10-17T04:41:10Z",
-       "value": "Bundesadler with date and mintmark below (obv; engraver Wolfgang Theodor Doehm) · 5 DEUTSCHE MARK in rounded square, BUNDESREPUBLIK DEUTSCHLAND (rev) · circulation CuNi-clad nickel, not silver"
-      },
-      "claim": {
-       "value": "obverse Bundesadler with date and mintmark below (Wolfgang Theodor Doehm) · reverse face value 5 DEUTSCHE MARK in rounded square · BUNDESREPUBLIK DEUTSCHLAND",
-       "by": "model:gemini",
-       "source": "https://en.numista.com/catalogue/pieces843.html (\"Obverse: The German eagle with the mintmark below the date; Reverse: 5 DEUTSCHE MARK BUNDESREPUBLIK DEUTSCHLAND (Engraver: Wolfgang Theodor Doehm)\")",
-       "ts": "2026-11-06T23:20:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0158",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "BZ.X.25-cents",
-     "field": "design.text",
-     "coins": [
-      "C280",
-      "C317"
-     ],
-     "label": "D0158 BZ.X.25-cents design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:muse-spark",
-       "source": "Numista N#2238 https://en.numista.com/catalogue/pieces2238.html read 2026-10-24: Obverse crowned bust of Elizabeth II right within beaded circle, lettering QUEEN ELIZABETH THE SECOND, engraver Cecil Thomas; Reverse denomination within circle, BELIZE above, date below, beaded border. Record design text confirmed. [phase 2; confidence high]",
-       "ts": "2026-10-24T05:40:56Z",
-       "value": "obverse crowned bust of Elizabeth II right within beaded circle · QUEEN ELIZABETH THE SECOND · reverse 25 CENTS within central beaded circle and ornamental border with BELIZE above and date below · Cecil Thomas (obverse)"
-      },
-      "claim": {
-       "value": "obverse crowned bust of Elizabeth II right · QUEEN ELIZABETH THE SECOND (Cecil Thomas) · reverse denomination 25 CENTS within ornamental circle · BELIZE · date",
-       "by": "model:gemini",
-       "source": "https://en.numista.com/catalogue/pieces2238.html (\"Obverse: Crowned bust of Queen Elizabeth II facing right, QUEEN ELIZABETH THE SECOND (Cecil Thomas); Reverse: Denomination within circle, BELIZE 25 CENTS\")",
-       "ts": "2026-11-06T23:20:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0159",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "MX.X.500-pesos",
-     "field": "design.text",
-     "coins": [
-      "C293",
-      "C301"
-     ],
-     "label": "D0159 MX.X.500-pesos design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:muse-spark",
-       "source": "Numista N#819 https://en.numista.com/catalogue/pieces819.html read 2026-10-24: Obverse national arms, lettering ESTADOS UNIDOS MEXICANOS; Reverse portrait of Francisco I. Madero facing right, lettering Madero / $500 / Mo. Record design text confirmed. [phase 2; confidence high]",
-       "ts": "2026-10-24T05:40:56Z",
-       "value": "obverse national arms · eagle on nopal devouring snake · ESTADOS UNIDOS MEXICANOS · reverse portrait of Francisco I. Madero facing right · Madero · $500 · Mo"
-      },
-      "claim": {
-       "value": "obverse national emblem of Mexico (eagle on cactus devouring snake) · ESTADOS UNIDOS MEXICANOS · reverse portrait of Francisco Ignacio Madero facing right · $500 · Madero · Mo · date",
-       "by": "model:gemini",
-       "source": "https://en.numista.com/catalogue/pieces819.html (\"Obverse: The national emblem of Mexico, ESTADOS UNIDOS MEXICANOS; Reverse: Portrait of Francisco Ignacio Madero facing right, Madero Mo $500\")",
-       "ts": "2026-11-06T23:21:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0160",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "DE.KM.109.1",
-     "field": "design.text",
-     "coins": [
-      "C035"
-     ],
-     "label": "D0160 DE.KM.109.1 design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:muse-spark",
-       "source": "Numista N#847 https://en.numista.com/catalogue/pieces847.html Obverse/Reverse read 2026-10-24: obverse face value surrounded by the country name BUNDESREPUBLIK DEUTSCHLAND, 50 PFENNIG, designer Richard Martin Werner; reverse a woman (Trummerfrau) planting an oak. Record design text confirmed. [phase 2; confidence high]",
-       "ts": "2026-10-24T05:26:15Z",
-       "value": "obverse BUNDESREPUBLIK DEUTSCHLAND · 50 PFENNIG value side (Richard Martin Werner) · reverse Trümmerfrau planting oak sapling"
-      },
-      "claim": {
-       "value": "Trümmerfrau planting an oak sapling (Richard M. Werner) · value side 50 PFENNIG · BUNDESREPUBLIK DEUTSCHLAND · mint mark",
-       "by": "model:gemini",
-       "source": "https://en.numista.com/catalogue/pieces847.html (\"Obverse: BUNDESREPUBLIK DEUTSCHLAND 50 PFENNIG (Designer: Richard Martin Werner); Reverse: A woman (Trümmerfrau) planting an oak\")",
-       "ts": "2026-11-06T23:21:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0161",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "GB.KM.988",
-     "field": "design.text",
-     "coins": [
-      "C173",
-      "C174",
-      "C175",
-      "C176"
-     ],
-     "label": "D0161 GB.KM.988 design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:muse-spark",
-       "source": "Numista N#876 https://en.numista.com/catalogue/pieces876.html read 2026-10-24: Obverse 4th portrait of Elizabeth II (Ian Rank-Broadley); Reverse Badge of Scotland, a thistle royally crowned, lettering FIVE PENCE, engraver Christopher Ironside. Record design text confirmed. [phase 2; confidence high]",
-       "ts": "2026-10-24T05:44:39Z",
-       "value": "obverse Ian Rank-Broadley Elizabeth II · reverse crowned thistle · FIVE PENCE (Ironside)"
-      },
-      "claim": {
-       "value": "obverse Ian Rank-Broadley Elizabeth II · reverse crowned thistle · FIVE PENCE (Christopher Ironside)",
-       "by": "model:gemini",
-       "source": "https://en.numista.com/catalogue/pieces876.html (\"Obverse: Fourth crowned portrait of Queen Elizabeth II right, IRB; Reverse: The Badge of Scotland, a thistle royally crowned, FIVE PENCE 5 (Christopher Ironside)\")",
-       "ts": "2026-11-06T23:21:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0162",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "GB.KM.938b",
-     "field": "design.text",
-     "coins": [
-      "C147",
-      "C148",
-      "C149",
-      "C150",
-      "C151"
-     ],
-     "label": "D0162 GB.KM.938b design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:muse-spark",
-       "source": "Numista N#879 https://en.numista.com/catalogue/pieces879.html Obverse/Reverse read 2026-10-24: 3rd portrait of Elizabeth II by Raphael Maklouf; reverse lion passant guardant royally crowned, TEN PENCE, engraver Christopher Ironside. Record design text confirmed. [phase 2; confidence high]",
-       "ts": "2026-10-24T05:13:44Z",
-       "value": "obverse Raphael Maklouf Elizabeth II · reverse crowned lion passant · TEN PENCE (Ironside)"
-      },
-      "claim": {
-       "value": "obverse Raphael Maklouf Elizabeth II · reverse crowned lion passant guardant · TEN PENCE (Christopher Ironside)",
-       "by": "model:gemini",
-       "source": "https://en.numista.com/catalogue/pieces879.html (\"Obverse: Third crowned portrait of Queen Elizabeth II right, RDM (Raphael David Maklouf); Reverse: A lion passant guardant royally crowned, TEN PENCE 10 (Christopher Ironside)\")",
-       "ts": "2026-11-06T23:22:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0163",
-     "kind": "arbitrate",
-     "entity": "specimen",
-     "id": "C058",
-     "field": "issue.year",
-     "coins": [
-      "C058"
-     ],
-     "label": "D0163 C058 issue.year",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:gemini",
-       "source": "C058_rev.webp (raw photo C058_Germany_1985_50Pfennig_rev.jpeg): date '1985' clearly read along the bottom-right rim on the oak-planting woman side [phase 2; confidence high]",
-       "ts": "2026-10-30T02:40:00Z",
-       "value": 1985
-      },
-      "claim": {
-       "value": 1995,
-       "by": "model:muse-spark",
-       "source": "C058_rev.webp - date at the bottom of the reverse reads 1995 (first and last digits worn, the two 9s clear)",
-       "ts": "2026-11-09T04:30:16Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0175",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "CH.KM.21a.3",
-     "field": "design.text",
-     "coins": [
-      "C077"
-     ],
-     "label": "D0175 CH.KM.21a.3 design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:gemini",
-       "source": "Standard Catalog of World Coins (Krause-Mishler Schön# 29a, Obverse/Reverse description) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — confirms obverse and reverse motifs, legends, and engraver attribution [phase 2; confidence high]",
-       "ts": "2026-11-18T17:10:00Z",
-       "value": "standing Helvetia (obv) · 2 Fr. in oak + alpine wreath (rev) · engravers Antoine Bovy / Albert Walch · 23 stars (canton of Jura, from 1983), medal alignment"
-      },
-      "claim": {
-       "value": "standing Helvetia (obv) · 2 Fr. in oak + alpine wreath (rev) · engraver Antoine Bovy / designer Albert Walch · 23 stars (canton of Jura, from 1983), medal alignment",
-       "by": "model:muse-spark",
-       "source": "https://en.numista.com/catalogue/pieces189.html — Obverse Helvetia full-length, lettering \"HELVETIA\", \"A. BOVY INCᵀ\"; entry credits \"Engraver: Antoine Bovy\" and \"Designer: Albert Walch\" (old text called both men engravers); Reverse wreath of oak and alpine rose, \"2 Fr.\"; 1991 B row KM#21a.3 \"23 stars; medal alignment\" (read 2026-11-17)",
-       "ts": "2026-11-17T11:10:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0176",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "SU.Y.97",
-     "field": "design.text",
-     "coins": [
-      "C261"
-     ],
-     "label": "D0176 SU.Y.97 design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:gemini",
-       "source": "Standard Catalog of World Coins (Krause-Mishler Schön# 45, Obverse/Reverse description) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — confirms obverse and reverse motifs, legends, and engraver attribution [phase 2; confidence high]",
-       "ts": "2026-11-18T17:10:00Z",
-       "value": "obverse USSR arms · reverse worker with hammer left · shield 15 · КОП. · date · rim СОЮЗ СОВЕТСКИХ СОЦИАЛИСТИЧЕСКИХ РЕСПУБЛИК"
-      },
-      "claim": {
-       "value": "obverse coat of arms of the Soviet Union · ПРОЛЕТАРИИ ВСЕХ СТРАН,СОЕДИНЯЙТЕСЬ! · reverse value on shield held by figure at left looking right · СОЮЗ СОВЕТСКИХ СОЦИАЛИСТИЧЕСКИХ РЕСПУБЛИК · 15 КОП · date",
-       "by": "model:muse-spark",
-       "source": "https://en.numista.com/catalogue/pieces5269.html — the type id SU.Y.97 is a legacy mislabel: specimen C261 is the USSR 1932 15 kopecks, catalogued Y#96 (Numista N#5269). Obverse \"The coat of arms of the Soviet Union.\", lettering \"ПРОЛЕТАРИИ ВСЕХ СТРАН,СОЕДИНЯЙТЕСЬ!\"; Reverse \"Value on shield held by figure at left looking right.\", lettering \"СОЮЗ СОВЕТСКИХ СОЦИАЛИСТИЧЕСКИХ РЕСПУБЛИК\" / \"1932 г.\" / \"15\" / \"КОП\". The old text described a South Vietnam 20 su 1953 (three women, Bazor) — a different coin entirely (read 2026-11-17)",
-       "ts": "2026-11-17T11:10:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0177",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "MX.KM.424",
-     "field": "design.text",
-     "coins": [
-      "C166"
-     ],
-     "label": "D0177 MX.KM.424 design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:gemini",
-       "source": "Standard Catalog of World Coins (Krause-Mishler Schön# 37, Obverse/Reverse description) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — confirms obverse and reverse motifs, legends, and engraver attribution [phase 2; confidence high]",
-       "ts": "2026-11-18T17:10:00Z",
-       "value": "obverse Josefa Ortiz de Domínguez left · CINCO CENTAVOS · 1944 · Mo · reverse national arms"
-      },
-      "claim": {
-       "value": "obverse national arms · ESTADOS UNIDOS MEXICANOS · reverse Josefa Ortiz de Domínguez portrait · CINCO CENTAVOS · 1944 · Mo",
-       "by": "model:muse-spark",
-       "source": "https://en.numista.com/catalogue/pieces3136.html — Obverse \"Coat of arms, with a legend at top and laurel and oak wreath at the bottom.\", lettering \"ESTADOS UNIDOS MEXICANOS\"; Reverse \"Josefa Ortiz de Dominguez portrait, with mint at right. With value at top and date at the bottom and the mintmark to the right of the portrait.\", lettering \"CINCO CENTAVOS\" / \"Mo\" / date; 1944 Mo row present. Old text had the two sides swapped (portrait is the reverse, arms the obverse) (read 2026-11-17)",
-       "ts": "2026-11-17T11:10:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0178",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "MX.KM.502",
-     "field": "design.text",
-     "coins": [
-      "C209"
-     ],
-     "label": "D0178 MX.KM.502 design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:gemini",
-       "source": "Standard Catalog of World Coins (Krause-Mishler Schön# 82, Obverse/Reverse description) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — confirms obverse and reverse motifs, legends, and engraver attribution [phase 2; confidence high]",
-       "ts": "2026-11-18T17:10:00Z",
-       "value": "value side $ · big 5 · 1987 · Mo · scroll ornament · beaded rim · national arms reverse"
-      },
-      "claim": {
-       "value": "obverse national arms · ESTADOS UNIDOS MEXICANOS · reverse monogram design · $ · big 5 · 1987 · Mo",
-       "by": "model:muse-spark",
-       "source": "https://en.numista.com/catalogue/pieces3445.html — Obverse \"Issuer's name above its coat of arms.\", lettering \"ESTADOS UNIDOS MEXICANOS\"; Reverse \"Monogram-called design, with a big face value and other details at left, date and the mintmark.\", lettering \"1985 $5\"; 1987 Mo row present; edge reeded. Old text put the national arms on the reverse and added \"scroll ornament · beaded rim\", which the entry does not support (read 2026-11-17)",
-       "ts": "2026-11-17T11:10:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0179",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "MX.KM.604",
-     "field": "design.text",
-     "coins": [
-      "C236",
-      "C315"
-     ],
-     "label": "D0179 MX.KM.604 design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:gemini",
-       "source": "Standard Catalog of World Coins (Krause-Mishler Schön# 178, Obverse/Reverse description) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — confirms obverse and reverse motifs, legends, and engraver attribution [phase 2; confidence high]",
-       "ts": "2026-11-18T17:10:00Z",
-       "value": "value side $ · big 2 · 2010 · Mo · Aztec Sun Stone / Ring of Days glyphs on outer ring · national arms reverse"
-      },
-      "claim": {
-       "value": "obverse national arms · ESTADOS UNIDOS MEXICANOS · reverse $ · big 2 · 2010 · Mo · Aztec Sun Stone / Ring of Days glyphs on outer ring",
-       "by": "model:muse-spark",
-       "source": "https://en.numista.com/catalogue/pieces587.html — Obverse \"The national emblem of Mexico (a Mexican golden eagle perched on a prickly pear cactus devouring a snake above a half-wreath of oak and laurel below and the legend ESTADOS UNIDOS MEXICANOS forming the upper semicircle)\", lettering \"ESTADOS UNIDOS MEXICANOS\"; Reverse \"At the center, the denomination $2 with the date above the $ and the mint mark Ṁ to the right. On the outer ring, the stylized designs from the Ring of Days (Anillo de Los Días) on the Aztec calendar stone (Piedra del Sol).\"; 2010 Mo row present. Old text put the national arms on the reverse (read 2026-11-17)",
-       "ts": "2026-11-17T11:10:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0180",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "JM.KM.189",
-     "field": "design.text",
-     "coins": [
-      "C219"
-     ],
-     "label": "D0180 JM.KM.189 design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:gemini",
-       "source": "Standard Catalog of World Coins (Krause-Mishler KM# 189, Obverse/Reverse description) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — confirms obverse and reverse motifs, legends, and engraver attribution [phase 2; confidence high]",
-       "ts": "2026-11-18T17:10:00Z",
-       "value": "reverse arms · crocodile crest · Taino supporters · JAMAICA · ONE DOLLAR · 2015 · heptagon"
-      },
-      "claim": {
-       "value": "obverse arms · crocodile crest · Taino supporters · JAMAICA · OUT OF MANY, ONE PEOPLE · ONE DOLLAR · 2015 · round · reverse bust of Sir Alexander Bustamante",
-       "by": "model:muse-spark",
-       "source": "https://en.numista.com/catalogue/pieces14369.html — \"1 Dollar Round\", KM#189, years 2008-2025, Shape \"Round\"; Obverse \"Coat of arms of Jamaica.\", lettering \"JAMAICA\" / \"OUT OF MANY, ONE PEOPLE\" / \"ONE DOLLAR 2008\"; Reverse \"Bust of Sir Alexander Bustamante facing forward.\", lettering \"THE RT. EXCELLENT SIR ALEXANDER BUSTAMANTE\" / \"NATIONAL HERO\"; 2015 row present. Old text put the arms on the reverse and called the coin a heptagon — the heptagonal $1 is KM#164 (1994-2008, N#1078) (read 2026-11-17)",
-       "ts": "2026-11-17T11:10:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0181",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "PH.KM.198",
-     "field": "design.text",
-     "coins": [
-      "C246"
-     ],
-     "label": "D0181 PH.KM.198 design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:gemini",
-       "source": "Standard Catalog of World Coins (Krause-Mishler Schön# 36, Obverse/Reverse description) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — confirms obverse and reverse motifs, legends, and engraver attribution [phase 2; confidence high]",
-       "ts": "2026-11-18T17:10:00Z",
-       "value": "portrait Francisco Baltazar (Balagtas) left · SAMPUNG SENTIMOS · big 10 · arms / date reverse"
-      },
-      "claim": {
-       "value": "obverse coat of arms · REPUBLIKA NG PILIPINAS · date · reverse left-facing bust of Francisco Baltasar · SAMPUNG SENTIMOS · FRANCISCO · BALTASAR · 10",
-       "by": "model:muse-spark",
-       "source": "https://en.numista.com/catalogue/pieces3752.html — Obverse: 'Coat of arms of the Philippines.' Lettering: 'REPUBLIKA NG PILIPINAS / 1974'. Reverse: 'Left-facing bust of Francisco Baltasar.' Lettering: 'SAMPUNG SENTIMOS / FRANCISCO / BALTASAR / 10'. Corrected: old misspelled 'Baltazar', omitted the obverse lettering, and put the arms/date on the wrong side. (read 2026-11-17)",
-       "ts": "2026-11-17T11:11:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    }
-   ]
-  },
-  {
-   "id": "HW-grok-cite-20261205-1",
-   "agent": "grok",
-   "kind": "cite",
-   "issued": "2026-12-05T03:56:15Z",
-   "lease_until": "2026-12-12T03:56:15Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
-   "items": [
-    {
-     "item": "cite:EC.X.10-cents",
-     "entity": "type",
-     "id": "EC.X.10-cents",
-     "field": null
-    },
-    {
-     "item": "cite:FR.X.10-centimes",
-     "entity": "type",
-     "id": "FR.X.10-centimes",
-     "field": null
-    },
-    {
-     "item": "cite:IN.X.2-rupees",
-     "entity": "type",
-     "id": "IN.X.2-rupees",
-     "field": null
-    },
-    {
-     "item": "cite:JP.X.10-yen",
-     "entity": "type",
-     "id": "JP.X.10-yen",
-     "field": null
-    },
-    {
-     "item": "cite:RU.X.20-roubles",
-     "entity": "type",
-     "id": "RU.X.20-roubles",
-     "field": null
-    }
-   ],
-   "items_full": [
-    {
-     "item": "cite:EC.X.10-cents",
-     "kind": "cite",
-     "entity": "type",
-     "id": "EC.X.10-cents",
-     "field": null,
-     "coins": [
-      "C350"
-     ],
-     "label": "EC 10 cents (EC.X.10-cents)",
-     "authors": [],
-     "payload": {
-      "issues": [
-       {
-        "N": 0,
-        "year": 1991,
-        "mint_marks": [],
-        "coins": [
-         "C350"
-        ],
-        "mintage": null,
-        "mintage_label": null,
-        "mint_read": true
-       }
-      ],
-      "catalogs": [
-       {
-        "system": "KM",
-        "number": "13"
-       },
-       {
-        "system": "Numista",
-        "number": "932"
-       }
-      ],
-      "weight_g": 1.78,
-      "diameter_mm": 18.06,
-      "composition": "Copper-nickel (1981-2000); Nickel-plated steel (2002-date)",
-      "ask": [
-       "issues.0.mintage: 1991"
-      ],
-      "note": null
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.0.mintage": {
-       "year": 1991,
-       "mint": [],
-       "qualifier": null
-      }
-     }
-    },
-    {
-     "item": "cite:FR.X.10-centimes",
-     "kind": "cite",
-     "entity": "type",
-     "id": "FR.X.10-centimes",
-     "field": null,
-     "coins": [
-      "C351"
-     ],
-     "label": "FR 10 centimes (FR.X.10-centimes)",
-     "authors": [],
-     "payload": {
-      "issues": [
-       {
-        "N": 1,
-        "year": 1867,
-        "mint_marks": [
-         "K"
-        ],
-        "coins": [
-         "C351"
-        ],
-        "mintage": null,
-        "mintage_label": null,
-        "mint_read": true
-       }
-      ],
-      "catalogs": [
-       {
-        "system": "KM",
-        "number": "798"
-       },
-       {
-        "system": "Numista",
-        "number": "480"
-       }
-      ],
-      "weight_g": 10.0,
-      "diameter_mm": 30.0,
-      "composition": "Bronze",
-      "ask": [
-       "issues.1.mintage: 1867 K"
-      ],
-      "note": null
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.1.mintage": {
-       "year": 1867,
-       "mint": [
-        "K"
-       ],
-       "qualifier": null
-      }
-     }
-    },
-    {
-     "item": "cite:IN.X.2-rupees",
-     "kind": "cite",
-     "entity": "type",
-     "id": "IN.X.2-rupees",
-     "field": null,
-     "coins": [
-      "C354"
-     ],
-     "label": "IN 2 rupees (IN.X.2-rupees)",
-     "authors": [],
-     "payload": {
-      "issues": [
-       {
-        "N": 0,
-        "year": 2014,
-        "mint_marks": [
-         "●"
-        ],
-        "coins": [
-         "C354"
-        ],
-        "mintage": null,
-        "mintage_label": null,
-        "mint_read": true
-       }
-      ],
-      "catalogs": [
-       {
-        "system": "KM",
-        "number": "395"
-       },
-       {
-        "system": "Numista",
-        "number": "24942"
-       }
-      ],
-      "weight_g": 4.9,
-      "diameter_mm": 25.0,
-      "composition": "Stainless steel",
-      "ask": [
-       "issues.0.mintage: 2014 ●"
-      ],
-      "note": null
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.0.mintage": {
-       "year": 2014,
-       "mint": [
-        "●"
-       ],
-       "qualifier": null
-      }
-     }
-    },
-    {
-     "item": "cite:JP.X.10-yen",
-     "kind": "cite",
-     "entity": "type",
-     "id": "JP.X.10-yen",
-     "field": null,
-     "coins": [
-      "C344",
-      "C353"
-     ],
-     "label": "JP 10 yen (JP.X.10-yen)",
-     "authors": [],
-     "payload": {
-      "issues": [
-       {
-        "N": 1,
-        "year": 1996,
-        "mint_marks": [],
-        "coins": [
-         "C353"
-        ],
-        "mintage": 546024000,
-        "mintage_label": "checked",
-        "mint_read": true
-       },
-       {
-        "N": 2,
-        "year": 2007,
-        "mint_marks": [],
-        "coins": [
-         "C344"
-        ],
-        "mintage": 455425000,
-        "mintage_label": "ai",
-        "mint_read": true
-       }
-      ],
-      "catalogs": [
-       {
-        "system": "Y",
-        "number": "97"
-       },
-       {
-        "system": "Numista",
-        "number": "3047"
-       }
-      ],
-      "weight_g": 4.5,
-      "diameter_mm": 23.5,
-      "composition": "Bronze (95% Copper, 3-4% Zinc, 1-2% Tin)",
-      "ask": [
-       "issues.2.mintage: 2007"
-      ],
-      "note": null
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.2.mintage": {
-       "year": 2007,
-       "mint": [],
-       "qualifier": null
-      }
-     }
-    },
-    {
-     "item": "cite:RU.X.20-roubles",
-     "kind": "cite",
-     "entity": "type",
-     "id": "RU.X.20-roubles",
-     "field": null,
-     "coins": [
-      "C313"
-     ],
-     "label": "RU 20 roubles (RU.X.20-roubles)",
-     "authors": [],
-     "payload": {
-      "issues": [
-       {
-        "N": 0,
-        "year": 1992,
-        "mint_marks": [],
-        "coins": [
-         "C313"
-        ],
-        "mintage": null,
-        "mintage_label": null,
-        "mint_read": true
-       }
-      ],
-      "catalogs": [
-       {
-        "system": "Y",
-        "number": "314"
-       },
-       {
-        "system": "Schön",
-        "number": "256"
-       },
-       {
-        "system": "Numista",
-        "number": "4077"
-       }
-      ],
-      "weight_g": 5.25,
-      "diameter_mm": 24,
-      "composition": "Copper-nickel",
-      "ask": [
-       "issues.0.mintage: 1992"
-      ],
-      "note": null
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.0.mintage": {
-       "year": 1992,
-       "mint": [],
-       "qualifier": null
-      }
-     }
-    }
-   ]
-  },
-  {
    "id": "HW-grok-value-20261205-1",
    "agent": "grok",
    "kind": "value",
@@ -1012,3642 +100,69 @@
    ]
   },
   {
-   "id": "HW-grok-story-check-20261205-1",
-   "agent": "grok",
-   "kind": "story-check",
-   "issued": "2026-12-05T03:56:15Z",
-   "lease_until": "2026-12-12T03:56:15Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
-   "items": [
-    {
-     "item": "story:C334",
-     "entity": "specimen",
-     "id": "C334",
-     "field": "story"
-    }
-   ],
-   "items_full": [
-    {
-     "item": "story:C334",
-     "kind": "story-check",
-     "entity": "specimen",
-     "id": "C334",
-     "field": "story",
-     "coins": [
-      "C334"
-     ],
-     "label": "C334 · Spain · 1989 · 5 pesetas · ESP",
-     "authors": [
-      "muse"
-     ],
-     "payload": {
-      "story": "A 1989 Spanish 5 pesetas with King Juan Carlos I on this side. The other side carries the king's personal coat of arms.",
-      "record": {
-       "country": "Spain",
-       "year": "1989",
-       "denom": "5 pesetas · ESP",
-       "mint": "Madrid mint (no mint mark on type)",
-       "refs": "KM#833 · Schön#63 · Numista#1262",
-       "metal": "aluminium bronze (88.4% copper, 5% nickel, 5% aluminium, 1% iron, 0.6% manganese) · 3.00 g · 17.5 mm · Plain",
-       "specs": "thickness 1.5 mm · coin alignment",
-       "mintage": "109,270,000",
-       "ruler": "Juan Carlos I"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    }
-   ]
-  },
-  {
-   "id": "HW-grok-verify-20261205-1",
-   "agent": "grok",
-   "kind": "verify",
-   "issued": "2026-12-05T03:56:15Z",
-   "lease_until": "2026-12-12T03:56:15Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
-   "items": [
-    {
-     "item": "verify:type:PT.X.20-centavos:issues.0.mintage",
-     "entity": "type",
-     "id": "PT.X.20-centavos",
-     "field": "issues.0.mintage"
-    },
-    {
-     "item": "verify:type:AU.X.10-cents.2:composition.text",
-     "entity": "type",
-     "id": "AU.X.10-cents.2",
-     "field": "composition.text"
-    },
-    {
-     "item": "verify:type:PT.X.20-centavos:composition.text",
-     "entity": "type",
-     "id": "PT.X.20-centavos",
-     "field": "composition.text"
-    },
-    {
-     "item": "verify:specimen:C244:issue.mint_marks",
-     "entity": "specimen",
-     "id": "C244",
-     "field": "issue.mint_marks"
-    },
-    {
-     "item": "verify:specimen:C068:issue.year",
-     "entity": "specimen",
-     "id": "C068",
-     "field": "issue.year"
-    },
-    {
-     "item": "verify:specimen:C068:issue.mint_marks",
-     "entity": "specimen",
-     "id": "C068",
-     "field": "issue.mint_marks"
-    },
-    {
-     "item": "verify:type:JM.KM.189:period",
-     "entity": "type",
-     "id": "JM.KM.189",
-     "field": "period"
-    },
-    {
-     "item": "verify:specimen:C011:issue.mint_marks",
-     "entity": "specimen",
-     "id": "C011",
-     "field": "issue.mint_marks"
-    },
-    {
-     "item": "verify:type:NO.KM.460:period",
-     "entity": "type",
-     "id": "NO.KM.460",
-     "field": "period"
-    },
-    {
-     "item": "verify:type:SE.KM.826a:period",
-     "entity": "type",
-     "id": "SE.KM.826a",
-     "field": "period"
-    },
-    {
-     "item": "verify:specimen:C165:issue.year",
-     "entity": "specimen",
-     "id": "C165",
-     "field": "issue.year"
-    },
-    {
-     "item": "verify:specimen:C221:issue.year",
-     "entity": "specimen",
-     "id": "C221",
-     "field": "issue.year"
-    },
-    {
-     "item": "verify:specimen:C076:issue.mint_marks",
-     "entity": "specimen",
-     "id": "C076",
-     "field": "issue.mint_marks"
-    },
-    {
-     "item": "verify:type:GB.X.20-pence:catalogs",
-     "entity": "type",
-     "id": "GB.X.20-pence",
-     "field": "catalogs"
-    },
-    {
-     "item": "verify:type:KR.X.10-won:catalogs",
-     "entity": "type",
-     "id": "KR.X.10-won",
-     "field": "catalogs"
-    },
-    {
-     "item": "verify:type:GB.X.20-pence:issues.0.mintage",
-     "entity": "type",
-     "id": "GB.X.20-pence",
-     "field": "issues.0.mintage"
-    },
-    {
-     "item": "verify:type:KR.X.10-won:issues.0.mintage",
-     "entity": "type",
-     "id": "KR.X.10-won",
-     "field": "issues.0.mintage"
-    },
-    {
-     "item": "verify:type:GB.X.20-pence:composition.text",
-     "entity": "type",
-     "id": "GB.X.20-pence",
-     "field": "composition.text"
-    },
-    {
-     "item": "verify:type:KR.X.10-won:composition.text",
-     "entity": "type",
-     "id": "KR.X.10-won",
-     "field": "composition.text"
-    },
-    {
-     "item": "verify:type:EC.X.10-cents:catalogs",
-     "entity": "type",
-     "id": "EC.X.10-cents",
-     "field": "catalogs"
-    },
-    {
-     "item": "verify:type:MX.X.1-peso:catalogs",
-     "entity": "type",
-     "id": "MX.X.1-peso",
-     "field": "catalogs"
-    },
-    {
-     "item": "verify:type:EC.X.10-cents:composition.text",
-     "entity": "type",
-     "id": "EC.X.10-cents",
-     "field": "composition.text"
-    },
-    {
-     "item": "verify:type:MX.X.1-peso:composition.text",
-     "entity": "type",
-     "id": "MX.X.1-peso",
-     "field": "composition.text"
-    },
-    {
-     "item": "verify:type:CR.X.10-colones:catalogs",
-     "entity": "type",
-     "id": "CR.X.10-colones",
-     "field": "catalogs"
-    },
-    {
-     "item": "verify:type:FR.X.10-centimes:catalogs",
-     "entity": "type",
-     "id": "FR.X.10-centimes",
-     "field": "catalogs"
-    },
-    {
-     "item": "verify:type:FR.KM.929:issues.5.mintage",
-     "entity": "type",
-     "id": "FR.KM.929",
-     "field": "issues.5.mintage"
-    },
-    {
-     "item": "verify:type:FR.KM.929:issues.6.mintage",
-     "entity": "type",
-     "id": "FR.KM.929",
-     "field": "issues.6.mintage"
-    },
-    {
-     "item": "verify:type:CR.X.10-colones:composition.text",
-     "entity": "type",
-     "id": "CR.X.10-colones",
-     "field": "composition.text"
-    },
-    {
-     "item": "verify:type:FR.X.10-centimes:composition.text",
-     "entity": "type",
-     "id": "FR.X.10-centimes",
-     "field": "composition.text"
-    },
-    {
-     "item": "verify:type:GB.KM.988:period",
-     "entity": "type",
-     "id": "GB.KM.988",
-     "field": "period"
-    },
-    {
-     "item": "verify:specimen:C351:issue.mint_marks",
-     "entity": "specimen",
-     "id": "C351",
-     "field": "issue.mint_marks"
-    },
-    {
-     "item": "verify:type:JP.Y.73a:composition.text",
-     "entity": "type",
-     "id": "JP.Y.73a",
-     "field": "composition.text"
-    },
-    {
-     "item": "verify:type:GB.KM.1110d:period",
-     "entity": "type",
-     "id": "GB.KM.1110d",
-     "field": "period"
-    },
-    {
-     "item": "verify:type:JP.Y.73a:period",
-     "entity": "type",
-     "id": "JP.Y.73a",
-     "field": "period"
-    },
-    {
-     "item": "verify:type:NL.KM.170:period",
-     "entity": "type",
-     "id": "NL.KM.170",
-     "field": "period"
-    },
-    {
-     "item": "verify:type:NL.KM.239:period",
-     "entity": "type",
-     "id": "NL.KM.239",
-     "field": "period"
-    },
-    {
-     "item": "verify:specimen:C040:issue.year",
-     "entity": "specimen",
-     "id": "C040",
-     "field": "issue.year"
-    },
-    {
-     "item": "verify:specimen:C056:issue.year",
-     "entity": "specimen",
-     "id": "C056",
-     "field": "issue.year"
-    },
-    {
-     "item": "verify:specimen:C227:issue.mint_marks",
-     "entity": "specimen",
-     "id": "C227",
-     "field": "issue.mint_marks"
-    },
-    {
-     "item": "verify:type:CZ.X.5-korun:catalogs",
-     "entity": "type",
-     "id": "CZ.X.5-korun",
-     "field": "catalogs"
-    },
-    {
-     "item": "verify:type:DD.X.10-pfennig:catalogs",
-     "entity": "type",
-     "id": "DD.X.10-pfennig",
-     "field": "catalogs"
-    },
-    {
-     "item": "verify:type:ES.X.5-pesetas:catalogs",
-     "entity": "type",
-     "id": "ES.X.5-pesetas",
-     "field": "catalogs"
-    },
-    {
-     "item": "verify:type:NO.X.50-ore:catalogs",
-     "entity": "type",
-     "id": "NO.X.50-ore",
-     "field": "catalogs"
-    },
-    {
-     "item": "verify:type:CZ.X.5-korun:issues.0.mintage",
-     "entity": "type",
-     "id": "CZ.X.5-korun",
-     "field": "issues.0.mintage"
-    },
-    {
-     "item": "verify:type:DD.X.10-pfennig:issues.0.mintage",
-     "entity": "type",
-     "id": "DD.X.10-pfennig",
-     "field": "issues.0.mintage"
-    },
-    {
-     "item": "verify:type:ES.X.5-pesetas:issues.0.mintage",
-     "entity": "type",
-     "id": "ES.X.5-pesetas",
-     "field": "issues.0.mintage"
-    },
-    {
-     "item": "verify:type:FR.KM.930:issues.2.mintage",
-     "entity": "type",
-     "id": "FR.KM.930",
-     "field": "issues.2.mintage"
-    },
-    {
-     "item": "verify:type:FR.KM.930:issues.3.mintage",
-     "entity": "type",
-     "id": "FR.KM.930",
-     "field": "issues.3.mintage"
-    },
-    {
-     "item": "verify:type:FR.KM.930:issues.4.mintage",
-     "entity": "type",
-     "id": "FR.KM.930",
-     "field": "issues.4.mintage"
-    },
-    {
-     "item": "verify:type:MX.X.10-centavos:issues.2.mintage",
-     "entity": "type",
-     "id": "MX.X.10-centavos",
-     "field": "issues.2.mintage"
-    },
-    {
-     "item": "verify:type:NO.X.50-ore:issues.0.mintage",
-     "entity": "type",
-     "id": "NO.X.50-ore",
-     "field": "issues.0.mintage"
-    },
-    {
-     "item": "verify:type:CZ.X.5-korun:composition.text",
-     "entity": "type",
-     "id": "CZ.X.5-korun",
-     "field": "composition.text"
-    },
-    {
-     "item": "verify:type:DD.X.10-pfennig:composition.text",
-     "entity": "type",
-     "id": "DD.X.10-pfennig",
-     "field": "composition.text"
-    },
-    {
-     "item": "verify:type:ES.X.5-pesetas:composition.text",
-     "entity": "type",
-     "id": "ES.X.5-pesetas",
-     "field": "composition.text"
-    },
-    {
-     "item": "verify:type:NO.X.50-ore:composition.text",
-     "entity": "type",
-     "id": "NO.X.50-ore",
-     "field": "composition.text"
-    },
-    {
-     "item": "verify:type:GB.KM.912:period",
-     "entity": "type",
-     "id": "GB.KM.912",
-     "field": "period"
-    },
-    {
-     "item": "verify:type:JP.Y.74:period",
-     "entity": "type",
-     "id": "JP.Y.74",
-     "field": "period"
-    },
-    {
-     "item": "verify:specimen:C222:issue.year",
-     "entity": "specimen",
-     "id": "C222",
-     "field": "issue.year"
-    },
-    {
-     "item": "verify:specimen:C224:issue.year",
-     "entity": "specimen",
-     "id": "C224",
-     "field": "issue.year"
-    },
-    {
-     "item": "verify:specimen:C240:issue.year",
-     "entity": "specimen",
-     "id": "C240",
-     "field": "issue.year"
-    },
-    {
-     "item": "verify:type:GB.KM.916:period",
-     "entity": "type",
-     "id": "GB.KM.916",
-     "field": "period"
-    },
-    {
-     "item": "verify:type:GB.KM.938b:period",
-     "entity": "type",
-     "id": "GB.KM.938b",
-     "field": "period"
-    },
-    {
-     "item": "verify:type:GR.KM.90:period",
-     "entity": "type",
-     "id": "GR.KM.90",
-     "field": "period"
-    },
-    {
-     "item": "verify:specimen:C287:issue.mint_marks",
-     "entity": "specimen",
-     "id": "C287",
-     "field": "issue.mint_marks"
-    },
-    {
-     "item": "verify:type:JM.X.10-cents:catalogs",
-     "entity": "type",
-     "id": "JM.X.10-cents",
-     "field": "catalogs"
-    },
-    {
-     "item": "verify:type:SE.X.1-krona:catalogs",
-     "entity": "type",
-     "id": "SE.X.1-krona",
-     "field": "catalogs"
-    },
-    {
-     "item": "verify:type:JM.X.10-cents:issues.0.mintage",
-     "entity": "type",
-     "id": "JM.X.10-cents",
-     "field": "issues.0.mintage"
-    },
-    {
-     "item": "verify:type:SE.X.1-krona:issues.0.mintage",
-     "entity": "type",
-     "id": "SE.X.1-krona",
-     "field": "issues.0.mintage"
-    },
-    {
-     "item": "verify:type:JM.X.10-cents:composition.text",
-     "entity": "type",
-     "id": "JM.X.10-cents",
-     "field": "composition.text"
-    },
-    {
-     "item": "verify:type:SE.X.1-krona:composition.text",
-     "entity": "type",
-     "id": "SE.X.1-krona",
-     "field": "composition.text"
-    },
-    {
-     "item": "verify:type:GB.KM.1109:period",
-     "entity": "type",
-     "id": "GB.KM.1109",
-     "field": "period"
-    },
-    {
-     "item": "verify:type:JP.X.10-yen:catalogs",
-     "entity": "type",
-     "id": "JP.X.10-yen",
-     "field": "catalogs"
-    },
-    {
-     "item": "verify:type:JP.X.10-yen:composition.text",
-     "entity": "type",
-     "id": "JP.X.10-yen",
-     "field": "composition.text"
-    },
-    {
-     "item": "verify:type:TW.KM.551:design.text",
-     "entity": "type",
-     "id": "TW.KM.551",
-     "field": "design.text"
-    },
-    {
-     "item": "verify:type:GB.KM.1109d:period",
-     "entity": "type",
-     "id": "GB.KM.1109d",
-     "field": "period"
-    },
-    {
-     "item": "verify:type:GB.KM.936:period",
-     "entity": "type",
-     "id": "GB.KM.936",
-     "field": "period"
-    },
-    {
-     "item": "verify:type:GB.KM.915:period",
-     "entity": "type",
-     "id": "GB.KM.915",
-     "field": "period"
-    },
-    {
-     "item": "verify:type:NL.KM.204:period",
-     "entity": "type",
-     "id": "NL.KM.204",
-     "field": "period"
-    },
-    {
-     "item": "verify:type:GB.KM.1334:period",
-     "entity": "type",
-     "id": "GB.KM.1334",
-     "field": "period"
-    },
-    {
-     "item": "verify:type:GB.KM.914:period",
-     "entity": "type",
-     "id": "GB.KM.914",
-     "field": "period"
-    }
-   ],
-   "items_full": [
-    {
-     "item": "verify:type:PT.X.20-centavos:issues.0.mintage",
-     "kind": "verify",
-     "entity": "type",
-     "id": "PT.X.20-centavos",
-     "field": "issues.0.mintage",
-     "coins": [
-      "C322"
-     ],
-     "label": "mintage of C322 · Portugal · 1970 · 20 centavos · PTE",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mintage",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.0.mintage": {
-       "year": 1970,
-       "mint": [],
-       "qualifier": null
-      }
-     }
-    },
-    {
-     "item": "verify:type:AU.X.10-cents.2:composition.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "AU.X.10-cents.2",
-     "field": "composition.text",
-     "coins": [
-      "C331"
-     ],
-     "label": "composition of C331 · Australia · 1966 · 10 cents · AUD",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "composition",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "copper-nickel (75% copper, 25% nickel)",
-      "their_source": "https://en.numista.com/catalogue/pieces1282.html (\"Features: Composition Copper-nickel (75% Copper, 25% Nickel)\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces1282.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:PT.X.20-centavos:composition.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "PT.X.20-centavos",
-     "field": "composition.text",
-     "coins": [
-      "C322"
-     ],
-     "label": "composition of C322 · Portugal · 1970 · 20 centavos · PTE",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "composition",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Bronze (Cu 950 + Sn 30 + Zn 20)",
-      "their_source": "https://en.numista.com/catalogue/pieces3282.html (\"Composition: Bronze (Cu 950 + Sn 30 + Zn 20)\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces3282.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:specimen:C244:issue.mint_marks",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C244",
-     "field": "issue.mint_marks",
-     "coins": [
-      "C244"
-     ],
-     "label": "mint of C244 · Mexico · 1964 · 20 centavos · MXP",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mint",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C244_rev.webp",
-        "file": "C244_rev.webp",
-        "original": "C244_Mexico_1964_20Centavos_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1uW_45e9r21AxxRKTcGTosKV6UcsWeR5t/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": true,
-     "inputs": [
-      "C244_rev.webp"
-     ]
-    },
-    {
-     "item": "verify:specimen:C068:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C068",
-     "field": "issue.year",
-     "coins": [
-      "C068"
-     ],
-     "label": "year of C068 · Switzerland · 20 rappen · CHF",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C068_obv.webp",
-        "file": "C068_obv.webp",
-        "original": "C068_Switzerland_1963_20Rappen_obv.jpeg",
-        "drive": "https://drive.google.com/file/d/1Z9W3YbOSzCC5qdeQOHdDRzFdcGOlBfMD/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": true,
-     "inputs": [
-      "C068_obv.webp"
-     ]
-    },
-    {
-     "item": "verify:specimen:C068:issue.mint_marks",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C068",
-     "field": "issue.mint_marks",
-     "coins": [
-      "C068"
-     ],
-     "label": "mint of C068 · Switzerland · 1963 · 20 rappen · CHF",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mint",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C068_obv.webp",
-        "file": "C068_obv.webp",
-        "original": "C068_Switzerland_1963_20Rappen_obv.jpeg",
-        "drive": "https://drive.google.com/file/d/1Z9W3YbOSzCC5qdeQOHdDRzFdcGOlBfMD/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": true,
-     "inputs": [
-      "C068_obv.webp"
-     ]
-    },
-    {
-     "item": "verify:type:JM.KM.189:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "JM.KM.189",
-     "field": "period",
-     "coins": [
-      "C219"
-     ],
-     "label": "period of C219 · Jamaica · 2015 · 1 dollar · JMD",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Independent Jamaica",
-      "their_source": "https://en.numista.com/catalogue/pieces14369.html (\"Issuer: Jamaica · Period: Commonwealth realm (1962-date)\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces14369.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:specimen:C011:issue.mint_marks",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C011",
-     "field": "issue.mint_marks",
-     "coins": [
-      "C011"
-     ],
-     "label": "mint of C011 · Italy · 1970 · 50 lire · ITL",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mint",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C011_rev.webp",
-        "file": "C011_rev.webp",
-        "original": "C011_Italy_1970_50Lire_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1QlzMuGznkB5QiwZZNo47yahgAXy_HBMN/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": true,
-     "inputs": [
-      "C011_rev.webp"
-     ]
-    },
-    {
-     "item": "verify:type:NO.KM.460:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "NO.KM.460",
-     "field": "period",
-     "coins": [
-      "C144",
-      "C268"
-     ],
-     "label": "period of C144 · Norway · 1998 · 50 øre · NOK",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Kingdom of Norway",
-      "their_source": "https://en.numista.com/catalogue/pieces1442.html (\"Issuer: Norway · King: Harald V (1991-date) · KONGERIKET NORGE\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces1442.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:SE.KM.826a:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "SE.KM.826a",
-     "field": "period",
-     "coins": [
-      "C165"
-     ],
-     "label": "period of C165 · Sweden · 1973 · 1 krona · SEK",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Kingdom of Sweden",
-      "their_source": "https://en.numista.com/catalogue/pieces1516.html (\"Issuer: Sweden · King: Gustaf VI Adolf (1950-1973) · SVERIGE\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces1516.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:specimen:C165:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C165",
-     "field": "issue.year",
-     "coins": [
-      "C165"
-     ],
-     "label": "year of C165 · Sweden · 1 krona · SEK",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C165_obv.webp",
-        "file": "C165_obv.webp",
-        "original": "C165_Sweden_ND_1Krona_obv.jpeg",
-        "drive": "https://drive.google.com/file/d/1prFkfrDasGCbxUSN08zkqVe6JzJHoGEa/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": true,
-     "inputs": [
-      "C165_obv.webp"
-     ]
-    },
-    {
-     "item": "verify:specimen:C221:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C221",
-     "field": "issue.year",
-     "coins": [
-      "C221"
-     ],
-     "label": "year of C221 · France · 1/2 franc · FRF",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C221_rev.webp",
-        "file": "C221_rev.webp",
-        "original": "C221_France_1986_1-2Franc_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1WPbtSoJxu4yWCRuBjuaHAZqQvWAE8xQu/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": true,
-     "inputs": [
-      "C221_rev.webp"
-     ]
-    },
-    {
-     "item": "verify:specimen:C076:issue.mint_marks",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C076",
-     "field": "issue.mint_marks",
-     "coins": [
-      "C076"
-     ],
-     "label": "mint of C076 · Switzerland · 1989 · 20 rappen · CHF",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mint",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C076_obv.webp",
-        "file": "C076_obv.webp",
-        "original": "C076_Switzerland_1989_20Rappen_obv.jpeg",
-        "drive": "https://drive.google.com/file/d/1__5E3wSeMlaByKFjm131nDWBf8lBL2ps/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": true,
-     "inputs": [
-      "C076_obv.webp"
-     ]
-    },
-    {
-     "item": "verify:type:GB.X.20-pence:catalogs",
-     "kind": "verify",
-     "entity": "type",
-     "id": "GB.X.20-pence",
-     "field": "catalogs",
-     "coins": [
-      "C316"
-     ],
-     "label": "catalog of C316 · United Kingdom · 2014 · 20 pence · GBP",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "catalog",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:KR.X.10-won:catalogs",
-     "kind": "verify",
-     "entity": "type",
-     "id": "KR.X.10-won",
-     "field": "catalogs",
-     "coins": [
-      "C342"
-     ],
-     "label": "catalog of C342 · South Korea · 2001 · 10 won · KRW",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "catalog",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:GB.X.20-pence:issues.0.mintage",
-     "kind": "verify",
-     "entity": "type",
-     "id": "GB.X.20-pence",
-     "field": "issues.0.mintage",
-     "coins": [
-      "C316"
-     ],
-     "label": "mintage of C316 · United Kingdom · 2014 · 20 pence · GBP",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mintage",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.0.mintage": {
-       "year": 2014,
-       "mint": [],
-       "qualifier": null
-      }
-     }
-    },
-    {
-     "item": "verify:type:KR.X.10-won:issues.0.mintage",
-     "kind": "verify",
-     "entity": "type",
-     "id": "KR.X.10-won",
-     "field": "issues.0.mintage",
-     "coins": [
-      "C342"
-     ],
-     "label": "mintage of C342 · South Korea · 2001 · 10 won · KRW",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mintage",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.0.mintage": {
-       "year": 2001,
-       "mint": [],
-       "qualifier": null
-      }
-     }
-    },
-    {
-     "item": "verify:type:GB.X.20-pence:composition.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "GB.X.20-pence",
-     "field": "composition.text",
-     "coins": [
-      "C316"
-     ],
-     "label": "composition of C316 · United Kingdom · 2014 · 20 pence · GBP",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "composition",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Copper-nickel",
-      "their_source": "https://en.numista.com/catalogue/pieces5628.html (\"Composition: Copper-nickel\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces5628.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:KR.X.10-won:composition.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "KR.X.10-won",
-     "field": "composition.text",
-     "coins": [
-      "C342"
-     ],
-     "label": "composition of C342 · South Korea · 2001 · 10 won · KRW",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "composition",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "brass (65% copper, 35% zinc)",
-      "their_source": "https://en.numista.com/catalogue/pieces978.html (\"Composition: Brass (65% Copper, 35% Zinc) | Weight: 4.06 g\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces978.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:EC.X.10-cents:catalogs",
-     "kind": "verify",
-     "entity": "type",
-     "id": "EC.X.10-cents",
-     "field": "catalogs",
-     "coins": [
-      "C350"
-     ],
-     "label": "catalog of C350 · East Caribbean States · 1991 · 10 cents · XCD",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "catalog",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:MX.X.1-peso:catalogs",
-     "kind": "verify",
-     "entity": "type",
-     "id": "MX.X.1-peso",
-     "field": "catalogs",
-     "coins": [
-      "C346"
-     ],
-     "label": "catalog of C346 · Mexico · 1975 · 1 peso · MXP",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "catalog",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:EC.X.10-cents:composition.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "EC.X.10-cents",
-     "field": "composition.text",
-     "coins": [
-      "C350"
-     ],
-     "label": "composition of C350 · East Caribbean States · 1991 · 10 cents · XCD",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "composition",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Copper-nickel (1981-2000); Nickel-plated steel (2002-date)",
-      "their_source": "https://en.numista.com/932 (\"N# 932: Composition Copper-nickel; N# 5712: Composition Nickel-plated steel\")",
-      "links": [
-       "https://en.numista.com/932",
-       "https://en.numista.com/catalogue/pieces932.html",
-       "https://en.numista.com/catalogue/pieces5712.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:MX.X.1-peso:composition.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "MX.X.1-peso",
-     "field": "composition.text",
-     "coins": [
-      "C346"
-     ],
-     "label": "composition of C346 · Mexico · 1975 · 1 peso · MXP",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "composition",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Copper-nickel (75% Copper, 25% Nickel)",
-      "their_source": "https://en.numista.com/1105 (\"Composition Copper-nickel (75% Copper, 25% Nickel)\")",
-      "links": [
-       "https://en.numista.com/1105"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:CR.X.10-colones:catalogs",
-     "kind": "verify",
-     "entity": "type",
-     "id": "CR.X.10-colones",
-     "field": "catalogs",
-     "coins": [
-      "C343"
-     ],
-     "label": "catalog of C343 · Costa Rica · 2008 · 10 colones · CRC",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "catalog",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:FR.X.10-centimes:catalogs",
-     "kind": "verify",
-     "entity": "type",
-     "id": "FR.X.10-centimes",
-     "field": "catalogs",
-     "coins": [
-      "C351"
-     ],
-     "label": "catalog of C351 · France · 1867 · 10 centimes · FRF",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "catalog",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:FR.KM.929:issues.5.mintage",
-     "kind": "verify",
-     "entity": "type",
-     "id": "FR.KM.929",
-     "field": "issues.5.mintage",
-     "coins": [
-      "C007"
-     ],
-     "label": "mintage of C007 · France · 1963 · 10 centimes · FRF",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mintage",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.5.mintage": {
-       "year": 1963,
-       "mint": [
-        "cornucopia",
-        "owl"
-       ],
-       "qualifier": null
-      }
-     }
-    },
-    {
-     "item": "verify:type:FR.KM.929:issues.6.mintage",
-     "kind": "verify",
-     "entity": "type",
-     "id": "FR.KM.929",
-     "field": "issues.6.mintage",
-     "coins": [
-      "C125"
-     ],
-     "label": "mintage of C125 · France · 1984 · 10 centimes · FRF",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mintage",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.6.mintage": {
-       "year": 1984,
-       "mint": [
-        "cornucopia",
-        "dolphin"
-       ],
-       "qualifier": null
-      }
-     }
-    },
-    {
-     "item": "verify:type:CR.X.10-colones:composition.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "CR.X.10-colones",
-     "field": "composition.text",
-     "coins": [
-      "C343"
-     ],
-     "label": "composition of C343 · Costa Rica · 2008 · 10 colones · CRC",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "composition",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Aluminium",
-      "their_source": "https://en.numista.com/3756 (\"Composition Aluminium Weight 1.1 g\")",
-      "links": [
-       "https://en.numista.com/3756"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:FR.X.10-centimes:composition.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "FR.X.10-centimes",
-     "field": "composition.text",
-     "coins": [
-      "C351"
-     ],
-     "label": "composition of C351 · France · 1867 · 10 centimes · FRF",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "composition",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Bronze",
-      "their_source": "https://en.numista.com/480 (\"Composition Bronze Weight 10 g\")",
-      "links": [
-       "https://en.numista.com/480"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:GB.KM.988:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "GB.KM.988",
-     "field": "period",
-     "coins": [
-      "C173",
-      "C174",
-      "C175",
-      "C176"
-     ],
-     "label": "period of C173 · United Kingdom · 1998 · 5 pence · GBP",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "British decimal",
-      "their_source": "https://en.numista.com/catalogue/pieces876.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
-      "links": [
-       "https://en.numista.com/catalogue/pieces876.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:specimen:C351:issue.mint_marks",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C351",
-     "field": "issue.mint_marks",
-     "coins": [
-      "C351"
-     ],
-     "label": "mint of C351 · France · 1867 · 10 centimes · FRF",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mint",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C351_obv.webp",
-        "file": "C351_obv.webp",
-        "original": "NOID_France_1867_10Centimes_obv.jpeg",
-        "drive": "https://drive.google.com/file/d/1kQH2ehDb_zFhY8CcHWn8aSuk3ih6tlr5/view"
-       },
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C351_rev.webp",
-        "file": "C351_rev.webp",
-        "original": "NOID_France_1867_10Centimes_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1Cno86aZ6OXDTW2UU8AuGcHCnY68GJEKG/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": true,
-     "inputs": [
-      "C351_obv.webp",
-      "C351_rev.webp"
-     ]
-    },
-    {
-     "item": "verify:type:JP.Y.73a:composition.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "JP.Y.73a",
-     "field": "composition.text",
-     "coins": [
-      "C220",
-      "C270"
-     ],
-     "label": "composition of C220 · Japan · 1982 · 10 yen · JPY",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "composition",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "bronze (Cu 95% · Zn 3–4% · Sn 1–2%)",
-      "their_source": "uCoin Y# 73a (https://en.ucoin.net/coin/japan-10-yen-1959-1989/?tid=2361, read 2026-11-21): Japan 10 yen 1959-1989 composition confirmed as ",
-      "links": [
-       "https://en.ucoin.net/coin/japan-10-yen-1959-1989/?tid=2361"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:GB.KM.1110d:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "GB.KM.1110d",
-     "field": "period",
-     "coins": [
-      "C155",
-      "C156",
-      "C157",
-      "C318"
-     ],
-     "label": "period of C155 · United Kingdom · 2013 · 10 pence · GBP",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "British decimal",
-      "their_source": "https://en.numista.com/catalogue/pieces25746.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (dec",
-      "links": [
-       "https://en.numista.com/catalogue/pieces25746.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:JP.Y.73a:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "JP.Y.73a",
-     "field": "period",
-     "coins": [
-      "C220",
-      "C270"
-     ],
-     "label": "period of C220 · Japan · 1982 · 10 yen · JPY",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Showa era",
-      "their_source": "https://en.numista.com/catalogue/pieces922.html (\"Issuer: Japan · Emperor: Shōwa (Hirohito, 1926-1989) · 昭和五十七年 (Year 57 = 1982)\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces922.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:NL.KM.170:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "NL.KM.170",
-     "field": "period",
-     "coins": [
-      "C198"
-     ],
-     "label": "period of C198 · Netherlands · 1948 · 1 cent · NLG",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Kingdom of the Netherlands",
-      "their_source": "https://en.numista.com/catalogue/pieces2562.html (\"Issuer: Netherlands · Queen: Wilhelmina (1890-1948) · KONINGRIJK DER NEDERLANDEN\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces2562.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:NL.KM.239:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "NL.KM.239",
-     "field": "period",
-     "coins": [
-      "C040"
-     ],
-     "label": "period of C040 · Netherlands · 2001 · 20 euro cent · EUR",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Eurozone",
-      "their_source": "https://en.numista.com/catalogue/pieces149.html (\"Issuer: Netherlands · Queen: Beatrix (1980-2013) · Currency: Euro (1999-date)\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces149.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:specimen:C040:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C040",
-     "field": "issue.year",
-     "coins": [
-      "C040"
-     ],
-     "label": "year of C040 · Netherlands · 20 euro cent · EUR",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C040_obv.webp",
-        "file": "C040_obv.webp",
-        "original": "C040_Netherlands_2001_20EuroCent_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1r6Th7Zhgg1zXk1PEng1o7or6olp0dgl8/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": true,
-     "inputs": [
-      "C040_obv.webp"
-     ]
-    },
-    {
-     "item": "verify:specimen:C056:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C056",
-     "field": "issue.year",
-     "coins": [
-      "C056"
-     ],
-     "label": "year of C056 · Portugal · 20 euro cent · EUR",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C056_obv.webp",
-        "file": "C056_obv.webp",
-        "original": "C056_Portugal_2002_20EuroCent_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1lEfFNu8FlfKw3MvuzvEnD0RjyaOcBXGW/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": true,
-     "inputs": [
-      "C056_obv.webp"
-     ]
-    },
-    {
-     "item": "verify:specimen:C227:issue.mint_marks",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C227",
-     "field": "issue.mint_marks",
-     "coins": [
-      "C227"
-     ],
-     "label": "mint of C227 · Germany · 1984 · 10 Pfennig · DEM",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mint",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C227_obv.webp",
-        "file": "C227_obv.webp",
-        "original": "C224_C225_C226_C227_C228_C229_Germany_10Pfennig_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1TS4U6teQ0f3ZdAVdp5mR4nGBO3lAgMmQ/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": true,
-     "inputs": [
-      "C227_obv.webp"
-     ]
-    },
-    {
-     "item": "verify:type:CZ.X.5-korun:catalogs",
-     "kind": "verify",
-     "entity": "type",
-     "id": "CZ.X.5-korun",
-     "field": "catalogs",
-     "coins": [
-      "C312"
-     ],
-     "label": "catalog of C312 · Czech Republic · 2008 · 5 korun · CZK",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "catalog",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:DD.X.10-pfennig:catalogs",
-     "kind": "verify",
-     "entity": "type",
-     "id": "DD.X.10-pfennig",
-     "field": "catalogs",
-     "coins": [
-      "C341"
-     ],
-     "label": "catalog of C341 · German Democratic Republic · 1968 · 10 Pfennig · DDM",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "catalog",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:ES.X.5-pesetas:catalogs",
-     "kind": "verify",
-     "entity": "type",
-     "id": "ES.X.5-pesetas",
-     "field": "catalogs",
-     "coins": [
-      "C334"
-     ],
-     "label": "catalog of C334 · Spain · 1989 · 5 pesetas · ESP",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "catalog",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:NO.X.50-ore:catalogs",
-     "kind": "verify",
-     "entity": "type",
-     "id": "NO.X.50-ore",
-     "field": "catalogs",
-     "coins": [
-      "C333"
-     ],
-     "label": "catalog of C333 · Norway · 1977 · 50 øre · NOK",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "catalog",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:CZ.X.5-korun:issues.0.mintage",
-     "kind": "verify",
-     "entity": "type",
-     "id": "CZ.X.5-korun",
-     "field": "issues.0.mintage",
-     "coins": [
-      "C312"
-     ],
-     "label": "mintage of C312 · Czech Republic · 2008 · 5 korun · CZK",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mintage",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.0.mintage": {
-       "year": 2008,
-       "mint": [],
-       "qualifier": null
-      }
-     }
-    },
-    {
-     "item": "verify:type:DD.X.10-pfennig:issues.0.mintage",
-     "kind": "verify",
-     "entity": "type",
-     "id": "DD.X.10-pfennig",
-     "field": "issues.0.mintage",
-     "coins": [
-      "C341"
-     ],
-     "label": "mintage of C341 · German Democratic Republic · 1968 · 10 Pfennig · DDM",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mintage",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.0.mintage": {
-       "year": 1968,
-       "mint": [
-        "A"
-       ],
-       "qualifier": null
-      }
-     }
-    },
-    {
-     "item": "verify:type:ES.X.5-pesetas:issues.0.mintage",
-     "kind": "verify",
-     "entity": "type",
-     "id": "ES.X.5-pesetas",
-     "field": "issues.0.mintage",
-     "coins": [
-      "C334"
-     ],
-     "label": "mintage of C334 · Spain · 1989 · 5 pesetas · ESP",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mintage",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.0.mintage": {
-       "year": 1989,
-       "mint": [],
-       "qualifier": null
-      }
-     }
-    },
-    {
-     "item": "verify:type:FR.KM.930:issues.2.mintage",
-     "kind": "verify",
-     "entity": "type",
-     "id": "FR.KM.930",
-     "field": "issues.2.mintage",
-     "coins": [
-      "C321"
-     ],
-     "label": "mintage of C321 · France · 1988 · 20 centimes · FRF",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mintage",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.2.mintage": {
-       "year": 1988,
-       "mint": [],
-       "qualifier": null
-      }
-     }
-    },
-    {
-     "item": "verify:type:FR.KM.930:issues.3.mintage",
-     "kind": "verify",
-     "entity": "type",
-     "id": "FR.KM.930",
-     "field": "issues.3.mintage",
-     "coins": [
-      "C339"
-     ],
-     "label": "mintage of C339 · France · 1983 · 20 centimes · FRF",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mintage",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.3.mintage": {
-       "year": 1983,
-       "mint": [],
-       "qualifier": null
-      }
-     }
-    },
-    {
-     "item": "verify:type:FR.KM.930:issues.4.mintage",
-     "kind": "verify",
-     "entity": "type",
-     "id": "FR.KM.930",
-     "field": "issues.4.mintage",
-     "coins": [
-      "C041"
-     ],
-     "label": "mintage of C041 · France · 1974 · 20 centimes · FRF",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mintage",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.4.mintage": {
-       "year": 1974,
-       "mint": [
-        "cornucopia",
-        "owl"
-       ],
-       "qualifier": null
-      }
-     }
-    },
-    {
-     "item": "verify:type:MX.X.10-centavos:issues.2.mintage",
-     "kind": "verify",
-     "entity": "type",
-     "id": "MX.X.10-centavos",
-     "field": "issues.2.mintage",
-     "coins": [
-      "C323"
-     ],
-     "label": "mintage of C323 · Mexico · 1994 · 10 centavos · MXN",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mintage",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.2.mintage": {
-       "year": 1994,
-       "mint": [
-        "Mo"
-       ],
-       "qualifier": null
-      }
-     }
-    },
-    {
-     "item": "verify:type:NO.X.50-ore:issues.0.mintage",
-     "kind": "verify",
-     "entity": "type",
-     "id": "NO.X.50-ore",
-     "field": "issues.0.mintage",
-     "coins": [
-      "C333"
-     ],
-     "label": "mintage of C333 · Norway · 1977 · 50 øre · NOK",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mintage",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.0.mintage": {
-       "year": 1977,
-       "mint": [],
-       "qualifier": null
-      }
-     }
-    },
-    {
-     "item": "verify:type:CZ.X.5-korun:composition.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "CZ.X.5-korun",
-     "field": "composition.text",
-     "coins": [
-      "C312"
-     ],
-     "label": "composition of C312 · Czech Republic · 2008 · 5 korun · CZK",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "composition",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "nickel plated steel",
-      "their_source": "https://en.numista.com/catalogue/pieces2149.html (\"Features: Composition Nickel plated steel\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces2149.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:DD.X.10-pfennig:composition.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "DD.X.10-pfennig",
-     "field": "composition.text",
-     "coins": [
-      "C341"
-     ],
-     "label": "composition of C341 · German Democratic Republic · 1968 · 10 Pfennig · DDM",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "composition",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "aluminium",
-      "their_source": "https://en.numista.com/catalogue/pieces1925.html (\"Composition: Aluminium | Weight: 1.5 g | Diameter: 21 mm\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces1925.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:ES.X.5-pesetas:composition.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "ES.X.5-pesetas",
-     "field": "composition.text",
-     "coins": [
-      "C334"
-     ],
-     "label": "composition of C334 · Spain · 1989 · 5 pesetas · ESP",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "composition",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "aluminium bronze (88.4% copper, 5% nickel, 5% aluminium, 1% iron, 0.6% manganese)",
-      "their_source": "https://en.numista.com/catalogue/pieces1262.html (\"Composition: Aluminium bronze (88.4% copper, 5% nickel, 5% aluminium, 1% iron, 0.6% manga",
-      "links": [
-       "https://en.numista.com/catalogue/pieces1262.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:NO.X.50-ore:composition.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "NO.X.50-ore",
-     "field": "composition.text",
-     "coins": [
-      "C333"
-     ],
-     "label": "composition of C333 · Norway · 1977 · 50 øre · NOK",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "composition",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Copper-nickel (75% Cu, 25% Ni)",
-      "their_source": "https://en.numista.com/catalogue/pieces1439.html (\"Composition: Copper-nickel (75% Cu, 25% Ni)\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces1439.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:GB.KM.912:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "GB.KM.912",
-     "field": "period",
-     "coins": [
-      "C234"
-     ],
-     "label": "period of C234 · United Kingdom · 1968 · 10 new pence · GBP (large module)",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "British decimal",
-      "their_source": "https://en.numista.com/catalogue/pieces878.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
-      "links": [
-       "https://en.numista.com/catalogue/pieces878.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:JP.Y.74:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "JP.Y.74",
-     "field": "period",
-     "coins": [
-      "C206",
-      "C222"
-     ],
-     "label": "period of C206 · Japan · 1971 · 1 yen · JPY",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Showa era",
-      "their_source": "https://en.numista.com/catalogue/pieces1590.html (\"Issuer: Japan · Emperor: Shōwa (Hirohito, 1926-1989) · 昭和四十六年 (Year 46 = 1971)\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces1590.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:specimen:C222:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C222",
-     "field": "issue.year",
-     "coins": [
-      "C222"
-     ],
-     "label": "year of C222 · Japan · 1 yen · JPY",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C222_rev.webp",
-        "file": "C222_rev.webp",
-        "original": "C222_Japan_1965_1Yen_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/15-zLaCNLyJ6epdlZH7iPAFUJaNFbEuKc/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": true,
-     "inputs": [
-      "C222_rev.webp"
-     ]
-    },
-    {
-     "item": "verify:specimen:C224:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C224",
-     "field": "issue.year",
-     "coins": [
-      "C224"
-     ],
-     "label": "year of C224 · Germany · 10 Pfennig · DEM",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C224_obv.webp",
-        "file": "C224_obv.webp",
-        "original": "C224_C225_C226_C227_C228_C229_Germany_10Pfennig_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1TS4U6teQ0f3ZdAVdp5mR4nGBO3lAgMmQ/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": true,
-     "inputs": [
-      "C224_obv.webp"
-     ]
-    },
-    {
-     "item": "verify:specimen:C240:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C240",
-     "field": "issue.year",
-     "coins": [
-      "C240"
-     ],
-     "label": "year of C240 · Italy · 100 lire · ITL",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C240_rev.webp",
-        "file": "C240_rev.webp",
-        "original": "C240_Italy_1965_100Lire_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1EYCNaNZjAuuVbxcSucl3igc3w6KiU3yR/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": true,
-     "inputs": [
-      "C240_rev.webp"
-     ]
-    },
-    {
-     "item": "verify:type:GB.KM.916:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "GB.KM.916",
-     "field": "period",
-     "coins": [
-      "C013",
-      "C024"
-     ],
-     "label": "period of C013 · United Kingdom · 1971 · 2 new pence · GBP",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "British decimal",
-      "their_source": "https://en.numista.com/catalogue/pieces664.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
-      "links": [
-       "https://en.numista.com/catalogue/pieces664.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:GB.KM.938b:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "GB.KM.938b",
-     "field": "period",
-     "coins": [
-      "C147",
-      "C148",
-      "C149",
-      "C150",
-      "C151"
-     ],
-     "label": "period of C147 · United Kingdom · 1992 · 10 pence · GBP",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "British decimal",
-      "their_source": "https://en.numista.com/catalogue/pieces879.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
-      "links": [
-       "https://en.numista.com/catalogue/pieces879.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:GR.KM.90:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "GR.KM.90",
-     "field": "period",
-     "coins": [
-      "C245"
-     ],
-     "label": "period of C245 · Greece · 1970 · 2 drachmai · GRD",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Greek junta era",
-      "their_source": "https://en.numista.com/catalogue/pieces545.html (\"Issuer: Greece · Period: Military Junta (1967-1974) / Reign of Constantine II (1964-1973)\"",
-      "links": [
-       "https://en.numista.com/catalogue/pieces545.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:specimen:C287:issue.mint_marks",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C287",
-     "field": "issue.mint_marks",
-     "coins": [
-      "C287"
-     ],
-     "label": "mint of C287 · Italy · 1979 · 50 lire · ITL",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mint",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C287_rev.webp",
-        "file": "C287_rev.webp",
-        "original": "C287_Italy_1979_50Lire_rev.jpg",
-        "drive": "https://drive.google.com/file/d/1vaYvyOGkgvnFf9KltOw6-IkKGqZG-3hr/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": true,
-     "inputs": [
-      "C287_rev.webp"
-     ]
-    },
-    {
-     "item": "verify:type:JM.X.10-cents:catalogs",
-     "kind": "verify",
-     "entity": "type",
-     "id": "JM.X.10-cents",
-     "field": "catalogs",
-     "coins": [
-      "C338"
-     ],
-     "label": "catalog of C338 · Jamaica · 1977 · 10 cents · JMD",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "catalog",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:SE.X.1-krona:catalogs",
-     "kind": "verify",
-     "entity": "type",
-     "id": "SE.X.1-krona",
-     "field": "catalogs",
-     "coins": [
-      "C320"
-     ],
-     "label": "catalog of C320 · Sweden · 1991 · 1 krona · SEK",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "catalog",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:JM.X.10-cents:issues.0.mintage",
-     "kind": "verify",
-     "entity": "type",
-     "id": "JM.X.10-cents",
-     "field": "issues.0.mintage",
-     "coins": [
-      "C338"
-     ],
-     "label": "mintage of C338 · Jamaica · 1977 · 10 cents · JMD",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mintage",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.0.mintage": {
-       "year": 1977,
-       "mint": [],
-       "qualifier": null
-      }
-     }
-    },
-    {
-     "item": "verify:type:SE.X.1-krona:issues.0.mintage",
-     "kind": "verify",
-     "entity": "type",
-     "id": "SE.X.1-krona",
-     "field": "issues.0.mintage",
-     "coins": [
-      "C320"
-     ],
-     "label": "mintage of C320 · Sweden · 1991 · 1 krona · SEK",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mintage",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.0.mintage": {
-       "year": 1991,
-       "mint": [],
-       "qualifier": null
-      }
-     }
-    },
-    {
-     "item": "verify:type:JM.X.10-cents:composition.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "JM.X.10-cents",
-     "field": "composition.text",
-     "coins": [
-      "C338"
-     ],
-     "label": "composition of C338 · Jamaica · 1977 · 10 cents · JMD",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "composition",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "copper-nickel (75% copper, 25% nickel)",
-      "their_source": "https://en.numista.com/catalogue/pieces934.html (\"Composition: Copper-nickel (75% Copper, 25% Nickel) | Weight: 5.66 g\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces934.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:SE.X.1-krona:composition.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "SE.X.1-krona",
-     "field": "composition.text",
-     "coins": [
-      "C320"
-     ],
-     "label": "composition of C320 · Sweden · 1991 · 1 krona · SEK",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "composition",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Copper-nickel (75% Copper, 25% Nickel)",
-      "their_source": "https://en.numista.com/catalogue/pieces6862.html (\"Composition: Copper-nickel (75% Copper, 25% Nickel)\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces6862.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:GB.KM.1109:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "GB.KM.1109",
-     "field": "period",
-     "coins": [
-      "C177",
-      "C178",
-      "C179"
-     ],
-     "label": "period of C177 · United Kingdom · 2009 · 5 pence · GBP",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "British decimal",
-      "their_source": "https://en.numista.com/catalogue/pieces6612.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (deci",
-      "links": [
-       "https://en.numista.com/catalogue/pieces6612.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:JP.X.10-yen:catalogs",
-     "kind": "verify",
-     "entity": "type",
-     "id": "JP.X.10-yen",
-     "field": "catalogs",
-     "coins": [
-      "C344",
-      "C353"
-     ],
-     "label": "catalog of C344 · Japan · Heisei 14 (2002) · 10 yen · JPY",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "catalog",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:JP.X.10-yen:composition.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "JP.X.10-yen",
-     "field": "composition.text",
-     "coins": [
-      "C344",
-      "C353"
-     ],
-     "label": "composition of C344 · Japan · Heisei 14 (2002) · 10 yen · JPY",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "composition",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Bronze (95% Copper, 3-4% Zinc, 1-2% Tin)",
-      "their_source": "https://en.numista.com/3047 (\"Composition Bronze (95% Copper, 3-4% Zinc, 1-2% Tin)\")",
-      "links": [
-       "https://en.numista.com/3047"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:TW.KM.551:design.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "TW.KM.551",
-     "field": "design.text",
-     "coins": [
-      "C200"
-     ],
-     "label": "design of C200 · Taiwan (ROC) · 2008 · 1 yuan · TWD",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "design",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Obverse: Chiang Kai-shek bust left, date above. Reverse: Denomination",
-      "their_source": "Numista N#966 https://en.numista.com/catalogue/pieces966.html, Obverse and Reverse description (item 34: C200)",
-      "links": [
-       "https://en.numista.com/catalogue/pieces966.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:GB.KM.1109d:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "GB.KM.1109d",
-     "field": "period",
-     "coins": [
-      "C180",
-      "C181",
-      "C182"
-     ],
-     "label": "period of C180 · United Kingdom · 2012 · 5 pence · GBP",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "British decimal",
-      "their_source": "https://en.numista.com/catalogue/pieces25766.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (dec",
-      "links": [
-       "https://en.numista.com/catalogue/pieces25766.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:GB.KM.936:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "GB.KM.936",
-     "field": "period",
-     "coins": [
-      "C213"
-     ],
-     "label": "period of C213 · United Kingdom · 1991 · 2 pence · GBP",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "British decimal",
-      "their_source": "https://en.numista.com/catalogue/pieces867.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
-      "links": [
-       "https://en.numista.com/catalogue/pieces867.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:GB.KM.915:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "GB.KM.915",
-     "field": "period",
-     "coins": [
-      "C105",
-      "C106",
-      "C216"
-     ],
-     "label": "period of C105 · United Kingdom · 1971 · 1 penny · GBP (decimal)",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "British decimal",
-      "their_source": "https://en.numista.com/catalogue/pieces665.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
-      "links": [
-       "https://en.numista.com/catalogue/pieces665.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:NL.KM.204:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "NL.KM.204",
-     "field": "period",
-     "coins": [
-      "C010",
-      "C104"
-     ],
-     "label": "period of C010 · Netherlands · 1996 · 25 cents · NLG",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Kingdom of the Netherlands",
-      "their_source": "https://en.numista.com/catalogue/pieces731.html (\"Issuer: Netherlands · Queen: Beatrix (1980-2013) · Currency: Gulden (1817-2001)\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces731.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:GB.KM.1334:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "GB.KM.1334",
-     "field": "period",
-     "coins": [
-      "C183",
-      "C184"
-     ],
-     "label": "period of C183 · United Kingdom · 2015 · 5 pence · GBP",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "British decimal",
-      "their_source": "https://en.numista.com/catalogue/pieces70547.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (dec",
-      "links": [
-       "https://en.numista.com/catalogue/pieces70547.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:GB.KM.914:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "GB.KM.914",
-     "field": "period",
-     "coins": [
-      "C020"
-     ],
-     "label": "period of C020 · United Kingdom · 1973 · ½ new penny · GBP",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "British decimal",
-      "their_source": "https://en.numista.com/catalogue/pieces856.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
-      "links": [
-       "https://en.numista.com/catalogue/pieces856.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    }
-   ]
-  },
-  {
-   "id": "HW-grok-arbitrate-20261205-2",
+   "id": "HW-grok-arbitrate-20261206-1",
    "agent": "grok",
    "kind": "arbitrate",
-   "issued": "2026-12-05T03:56:15Z",
-   "lease_until": "2026-12-12T03:56:15Z",
+   "issued": "2026-12-06T18:14:34Z",
+   "lease_until": "2026-12-13T18:14:34Z",
    "status": "open",
    "closed": null,
    "result": null,
    "items": [
     {
-     "item": "arb:D0182",
-     "entity": "type",
-     "id": "TT.KM.31",
-     "field": "design.text"
-    },
-    {
-     "item": "arb:D0183",
-     "entity": "type",
-     "id": "JP.Y.73a",
-     "field": "design.text"
-    },
-    {
-     "item": "arb:D0184",
-     "entity": "type",
-     "id": "JP.Y.74",
-     "field": "design.text"
-    },
-    {
-     "item": "arb:D0185",
-     "entity": "type",
-     "id": "MX.KM.936",
-     "field": "design.text"
-    },
-    {
-     "item": "arb:D0186",
-     "entity": "type",
-     "id": "MX.X.10-centavos",
-     "field": "design.text"
-    },
-    {
-     "item": "arb:D0187",
-     "entity": "type",
-     "id": "BR.KM.648.1",
-     "field": "design.text"
-    },
-    {
-     "item": "arb:D0188",
-     "entity": "type",
-     "id": "IN.KM.92.2",
-     "field": "design.text"
-    },
-    {
-     "item": "arb:D0189",
-     "entity": "type",
-     "id": "MX-CHI.KM.612",
-     "field": "design.text"
-    },
-    {
-     "item": "arb:D0201",
+     "item": "arb:D0237",
      "entity": "specimen",
-     "id": "C354",
+     "id": "T006",
+     "field": "value.est_usd"
+    },
+    {
+     "item": "arb:D0241",
+     "entity": "specimen",
+     "id": "C312",
      "field": "issue.mint_marks"
     },
     {
-     "item": "arb:D0207",
+     "item": "arb:D0242",
      "entity": "specimen",
-     "id": "C023",
-     "field": "value.est_usd"
+     "id": "C313",
+     "field": "issue.mint_marks"
     },
     {
-     "item": "arb:D0219",
+     "item": "arb:D0243",
      "entity": "specimen",
-     "id": "C231",
-     "field": "value.est_usd"
+     "id": "C333",
+     "field": "issue.mint_marks"
     },
     {
-     "item": "arb:D0224",
+     "item": "arb:D0245",
      "entity": "specimen",
-     "id": "C252",
-     "field": "value.est_usd"
+     "id": "C347",
+     "field": "issue.mint_marks"
     },
     {
-     "item": "arb:D0230",
-     "entity": "type",
-     "id": "BS.X.1-cent",
-     "field": "catalogs"
+     "item": "arb:D0246",
+     "entity": "specimen",
+     "id": "C301",
+     "field": "issue.year"
     },
     {
-     "item": "arb:D0231",
+     "item": "arb:D0248",
      "entity": "specimen",
-     "id": "C278",
-     "field": "value.est_usd"
-    },
-    {
-     "item": "arb:D0236",
-     "entity": "specimen",
-     "id": "T005",
-     "field": "value.est_usd"
+     "id": "C112",
+     "field": "issue.year"
     }
    ],
    "items_full": [
     {
-     "item": "arb:D0182",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "TT.KM.31",
-     "field": "design.text",
-     "coins": [
-      "C207"
-     ],
-     "label": "D0182 TT.KM.31 design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:gemini",
-       "source": "Standard Catalog of World Coins (Krause-Mishler Schön# 30, Obverse/Reverse description) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — confirms obverse and reverse motifs, legends, and engraver attribution [phase 2; confidence high]",
-       "ts": "2026-11-18T17:10:00Z",
-       "value": "obverse arms · Scarlet Ibis + Cocrico · REPUBLIC OF TRINIDAD AND TOBAGO · 2016 · motto ribbon · denom 10 on reverse"
-      },
-      "claim": {
-       "value": "obverse coat of arms (Scarlet Ibis + Cocrico supporters), date below · REPUBLIC OF TRINIDAD AND TOBAGO · TOGETHER WE ASPIRE TOGETHER WE ACHIEVE · reverse flaming hibiscus, denomination below · 10 · CENTS (James John Ponter)",
-       "by": "model:muse-spark",
-       "source": "https://en.numista.com/catalogue/pieces3463.html — Obverse: 'Coat of Arms, date below.' Lettering: 'REPUBLIC OF TRINIDAD AND TOBAGO / TOGETHER WE ASPIRE TOGETHER WE ACHIEVE / FM / 1976'. Reverse: 'Flaming Hibiscus, denomination below.' Lettering: '10 / CENTS'. Designer: James John Ponter. Corrected: old omitted the reverse design (flaming hibiscus), the CENTS lettering and the designer. (read 2026-11-17)",
-       "ts": "2026-11-17T11:11:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0183",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "JP.Y.73a",
-     "field": "design.text",
-     "coins": [
-      "C220",
-      "C270"
-     ],
-     "label": "D0183 JP.Y.73a design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:gemini",
-       "source": "Standard Catalog of World Coins (Krause-Mishler Schön# A53, Obverse/Reverse description) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — confirms obverse and reverse motifs, legends, and engraver attribution [phase 2; confidence high]",
-       "ts": "2026-11-18T17:10:00Z",
-       "value": "Phoenix Hall / Byodoin temple · 日本国 · 十円 // big 10 · bay laurel (evergreen, tokiwa) wreath · Showa regnal-year date (昭和 57 = 1982, 63 = 1988)"
-      },
-      "claim": {
-       "value": "Phoenix Hall (Hōōdō Temple, Byōdō-in) · 日本国 · 十円 // value and date within wreath · 10 · Showa regnal-year date (昭和 57 = 1982, 63 = 1988)",
-       "by": "model:muse-spark",
-       "source": "https://en.numista.com/catalogue/pieces922.html — Obverse: 'Phoenix Hall (Hōōdō Temple, Byōdō-in) in center with country name on top and value below.' Lettering: '日本国 / 十円'. Reverse: 'Value and date within wreath.' Lettering: '10' + Shōwa date. Corrected: the entry says only 'wreath' — the 'bay laurel (evergreen, tokiwa)' identification is not in the entry and was dropped. (read 2026-11-17)",
-       "ts": "2026-11-17T11:11:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0184",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "JP.Y.74",
-     "field": "design.text",
-     "coins": [
-      "C206",
-      "C222"
-     ],
-     "label": "D0184 JP.Y.74 design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:gemini",
-       "source": "Standard Catalog of World Coins (Krause-Mishler Schön# 48, Obverse/Reverse description) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — confirms obverse and reverse motifs, legends, and engraver attribution [phase 2; confidence high]",
-       "ts": "2026-11-18T17:10:00Z",
-       "value": "young tree / 日本国 · 一円 // big 1 · Showa regnal-year date (昭和 40 = 1965, 51 = 1976)"
-      },
-      "claim": {
-       "value": "sprouting bamboo branch · 日本国 · 一円 // big 1 within two inner circles · Showa regnal-year date (昭和 40 = 1965, 51 = 1976)",
-       "by": "model:muse-spark",
-       "source": "https://en.numista.com/catalogue/pieces1590.html — Obverse: 'Sprouting bamboo branch in center, authority on top, value and denomination on bottom.' Lettering: '日本国 / 一円'. Reverse: 'Big value within two inner circles, date below.' Lettering: '1' + Shōwa date. Corrected: old called the obverse design 'young tree'; the entry says sprouting bamboo branch. (read 2026-11-17)",
-       "ts": "2026-11-17T11:11:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0185",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "MX.KM.936",
-     "field": "design.text",
-     "coins": [
-      "C271"
-     ],
-     "label": "D0185 MX.KM.936 design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:gemini",
-       "source": "Standard Catalog of World Coins (Krause-Mishler Schön# 462, Obverse/Reverse description) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — confirms obverse and reverse motifs, legends, and engraver attribution [phase 2; confidence high]",
-       "ts": "2026-11-18T17:10:00Z",
-       "value": "value side (shown) 2013 at top · large 50¢ center · Mo mint mark below · stylized Aztec Calendar Stone Anillo del Sacrificio (Ring of Sacrifice) geometric border of feathers/blade-handles · national arms / ESTADOS UNIDOS MEXICANOS reverse not shown"
-      },
-      "claim": {
-       "value": "obverse national emblem of Mexico (golden eagle perched on a prickly pear cactus devouring a snake, half-wreath of oak and laurel below, country name in a semicircle above) · ESTADOS UNIDOS MEXICANOS · reverse denomination in center, date above, mintmark below, partial border of stylized designs from the Ring of Acceptance (Anillo de la Aceptación) on the Aztec calendar stone · 50¢ · Mo",
-       "by": "model:muse-spark",
-       "source": "https://en.numista.com/catalogue/pieces18097.html — Obverse: 'The national emblem of Mexico (a Mexican golden eagle perched on a prickly pear cactus devouring a snake above a half-wreath of oak and laurel below and the country name in a semicircle above)'. Lettering: 'ESTADOS UNIDOS MEXICANOS'. Reverse: 'The denomination in the center with the date above and the mintmark below and a partial border of the stylized designs from the Ring of Acceptance (Anillo de la Aceptación) on the Aztec calendar stone (Piedra del Sol)'. Lettering: '50¢ / Mo'. Corrected: old text described a Netherlands Juliana 1 gulden — a different coin entirely. (read 2026-11-17)",
-       "ts": "2026-11-17T11:11:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0186",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "MX.X.10-centavos",
-     "field": "design.text",
-     "coins": [
-      "C274",
-      "C323"
-     ],
-     "label": "D0186 MX.X.10-centavos design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:gemini",
-       "source": "Standard Catalog of World Coins (Krause-Mishler Schön# 143, Obverse/Reverse description) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — confirms obverse and reverse motifs, legends, and engraver attribution [phase 2; confidence high]",
-       "ts": "2026-11-18T17:10:00Z",
-       "value": "The obverse shows the Mexican coat of arms, a golden eagle perched on a prickly pear cactus and holding a snake in its beak, with the words Estados Unidos Mexicanos. The reverse shows stylized rays from the Aztec sun stone around the denomination and mint mark."
-      },
-      "claim": {
-       "value": "The obverse shows the national emblem of Mexico, a Mexican golden eagle perched on a prickly pear cactus devouring a snake above a half-wreath of oak and laurel, with the legend ESTADOS UNIDOS MEXICANOS forming the upper semicircle. The reverse shows, on a six-sided field, the denomination 10¢ at center with the date above and the mint mark Mo below, and a partial border of stylized solar rays of the Ring on the Sacrifice (Anillo del Sacrificio) on the Aztec calendar stone to the right and below.",
-       "by": "model:muse-spark",
-       "source": "https://en.numista.com/catalogue/pieces581.html (KM# 547, 10 centavos large type) — Obverse: 'The national emblem of Mexico depicting a Mexican golden eagle perched on a prickly pear cactus devouring a snake above a half-wreath of oak and laurel below and the legend ESTADOS UNIDOS MEXICANOS forming the upper semicircle.' Reverse: 'On a six-sided field, at center, the denomination 10¢ with the date above and the mint mark below. To the right and below, a partial border of stylized solar rays of the Ring on the Sacrifice (Anillo del Sacrificio) on the Aztec calendar stone (Piedra del Sol).' Corrected: old reverse omitted the six-sided field and the date, and placed the rays 'around' the denomination instead of to the right and below. (read 2026-11-17)",
-       "ts": "2026-11-17T11:11:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0187",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "BR.KM.648.1",
-     "field": "design.text",
-     "coins": [
-      "C047"
-     ],
-     "label": "D0187 BR.KM.648.1 design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:gemini",
-       "source": "Standard Catalog of World Coins (Krause-Mishler Schön# 156, Obverse/Reverse description) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — confirms obverse and reverse motifs, legends, and engraver attribution [phase 2; confidence high]",
-       "ts": "2026-11-18T17:10:00Z",
-       "value": "obverse Tiradentes portrait · BRASIL · dove & Inconfidência triangle · reverse Southern Cross globe · 5 CENTAVOS · 2006"
-      },
-      "claim": {
-       "value": "obverse portrait of Joaquím José da Silva Xavier (Tiradentes) · BRASIL · TIRADENTES · reverse denomination above the date in front of diagonal stripes and the Southern Cross · 5 · CENTAVOS · 2006",
-       "by": "model:muse-spark",
-       "source": "https://en.numista.com/catalogue/pieces1049.html — Obverse: 'Portrait of Joaquím José da Silva Xavier (Tiradentes)'. Lettering: 'BRASIL / TIRADENTES'. Reverse: 'Denomination above the date in front of diagonal stripes and the southern cross'. Lettering: '5 / CENTAVOS' + date. Corrected: old called the reverse a 'Southern Cross globe' and carried a 'dove & Inconfidência triangle' obverse detail the entry does not state; new follows the entry. (read 2026-11-17)",
-       "ts": "2026-11-17T11:11:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0188",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "IN.KM.92.2",
-     "field": "design.text",
-     "coins": [
-      "C203"
-     ],
-     "label": "D0188 IN.KM.92.2 design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:gemini",
-       "source": "Standard Catalog of World Coins (Krause-Mishler Schön# 216, Obverse/Reverse description) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — confirms obverse and reverse motifs, legends, and engraver attribution [phase 2; confidence high]",
-       "ts": "2026-11-18T17:10:00Z",
-       "value": "value side रुपया · big 1 · RUPEE · 2001 · Noida dot · wheat ears flanking · Ashoka Lion Capital reverse"
-      },
-      "claim": {
-       "value": "value side रुपया · big 1 · RUPEE · 2001 · Noida dot · corn stalks flanking · Ashoka Lion Capital reverse",
-       "by": "model:muse-spark",
-       "source": "https://en.numista.com/catalogue/pieces1609.html — Reverse: 'Value flanked by corn stalks and the denomination in Devanagari above'. Lettering: 'रुपया / 1 / RUPEE' + year. Obverse: 'Ashoka lion capitol with the country name on both sides'. Date line '2001 °' is listed as 'KM# 92.2, Smooth edge, Noida mint'. Corrected: old said 'wheat ears'; the entry says corn stalks. (read 2026-11-17)",
-       "ts": "2026-11-17T11:11:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0189",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "MX-CHI.KM.612",
-     "field": "design.text",
-     "coins": [
-      "C114"
-     ],
-     "label": "D0189 MX-CHI.KM.612 design.text",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:gemini",
-       "source": "Standard Catalog of World Coins (Krause-Mishler KM# 612, Obverse/Reverse description) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — confirms obverse and reverse motifs, legends, and engraver attribution [phase 2; confidence high]",
-       "ts": "2026-11-18T17:10:00Z",
-       "value": "reverse large 5 pierced by vertical sword/spear · centavo monogram · EJERCITO CONSTITUCIONALISTA · 1914 · obverse Liberty cap · REPUBLICA MEXICANA · E. DE CHIHA · often SALAZAR"
-      },
-      "claim": {
-       "value": "obverse cap and rays surrounded by legend · REPUBLICA MEXICANA · LIBERTAD · E. DE CHIHA · reverse value in center, date below, legend surrounding value · EJERCITO CONSTITUCIONALISTA · 5 ₵ · 1914",
-       "by": "model:muse-spark",
-       "source": "https://en.numista.com/catalogue/pieces32634.html — Obverse: 'Cap and rays surrounded by legend.' Lettering: 'REPUBLICA MEXICANA / LIBERTAD / E. DE CHIHA'. Reverse: 'Value in the center, date below. Legend surrounding value.' Lettering: 'EJERCITO CONSTITUCIONALISTA / 5 ₵ / ✿ 1914 ✿'. Corrected: the entry has no sword/spear piercing the 5, no centavo monogram, and no SALAZAR — all three removed. (read 2026-11-17)",
-       "ts": "2026-11-17T11:11:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0201",
+     "item": "arb:D0237",
      "kind": "arbitrate",
      "entity": "specimen",
-     "id": "C354",
-     "field": "issue.mint_marks",
-     "coins": [
-      "C354"
-     ],
-     "label": "D0201 C354 issue.mint_marks",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:muse-spark",
-       "source": "photo NOID_India_2014_2Rupees_obv.jpeg (pen label: INDIA 2014 2 RUPEES); date and dot mint mark verified from enhanced crops, 2026-11-09 [phase 1; confidence high]",
-       "ts": "2026-11-09T20:42:02Z",
-       "value": [
-        "●"
-       ]
-      },
-      "claim": {
-       "value": [],
-       "by": "model:gemini",
-       "source": "C338_rev.webp (\"Reverse shows a round dot privy mark (Noida mint) below date 2014; no letter mint marks on coin\")",
-       "ts": "2026-11-19T01:07:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0207",
-     "kind": "arbitrate",
-     "entity": "specimen",
-     "id": "C023",
+     "id": "T006",
      "field": "value.est_usd",
      "coins": [
-      "C023"
+      "T006"
      ],
-     "label": "D0207 C023 value.est_usd",
+     "label": "D0237 T006 value.est_usd",
      "authors": [
       "gemini",
       "muse"
@@ -4655,188 +170,208 @@
      "payload": {
       "record": {
        "by": "model:muse-spark",
-       "source": "Numista value table, 20 Pfennigs - Neuenburg 1918 (N#40312), https://en.numista.com/40312 -- VF $7.50, XF $8.90. Assumed VF (typical circulated iron notgeld; no grade on file). NOTE: C023 issuer city unverified (no photo at research time); value is for the closest comparable catalogued 1918 iron 20-Pfennig municipal notgeld; generic market range for common 1918 iron municipal 20pf pieces is $5-$12 (eBay/dealer BINs). [phase 2; confidence high]",
+       "source": "Dealer retail: MJM Magic, '$50.00 Single Prop Bill - Realistic Fake Money', $3.16, https://www.mjmmagic.com/store/5000-single-prop-bill-realistic-fake-money-p-35622.html . Single-bill replacement cost; grade N/A (not legal tender). [phase 2; confidence high]",
        "ts": "2026-10-15T03:30:00Z",
-       "value": 7.5
-      },
-      "claim": {
-       "value": 0.68,
-       "by": "model:gemini",
-       "source": "CORRECTION: on-record value ($7.50 VF / $8.90 XF) erroneously cited Neuenburg 20 Pfennig; actual coin is Austria 1918 20 heller KM#2826 iron — Foronum https://en.foronum.com/coins-catalog/austria/n-3652-20-heller row 1918 grade XF = $0.68 (uCoin https://en.ucoin.net/coin/austria-20-hellers-1916-1918/?tid=44724 catalog value $0.54), read 2026-11-21",
-       "ts": "2026-11-21T19:50:43Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0219",
-     "kind": "arbitrate",
-     "entity": "specimen",
-     "id": "C231",
-     "field": "value.est_usd",
-     "coins": [
-      "C231"
-     ],
-     "label": "D0219 C231 value.est_usd",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:muse-spark",
-       "source": "Correction: live $0.35 (low, unsourced) has no documented basis. Krause-derived worldcoinscatalog KM#40 1958 row G $0.62 (https://www.worldcoinscatalog.com/saudi-arabia/4639-1-ghirsh-saud-bin-abdulaziz); Foronum 1958 G $0.71 (https://en.foronum.com/coins-catalog/saudi-arabia/n-4639-1-ghirsh-saud-bin-abdulaziz/1958). All sources list KM#40; filed type SA.KM.20 is a separate type-ID question. [phase 2; confidence med]",
-       "ts": "2026-10-15T04:35:00Z",
-       "value": 0.62
-      },
-      "claim": {
-       "value": 0.16,
-       "by": "model:gemini",
-       "source": "Numista N#2940 Saudi Arabia 1 Qirsh KM#40 (https://en.numista.com/2940, read 2026-11-21): row '1378 (1959)' (50,000,000 mintage) grade G = $0.16 USD (VG $0.20, F $0.34, VF $0.88, XF $0.94, AU $0.98, UNC $2.00; grade assumed G to match source_on_record).",
-       "ts": "2026-11-21T19:59:54Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0224",
-     "kind": "arbitrate",
-     "entity": "specimen",
-     "id": "C252",
-     "field": "value.est_usd",
-     "coins": [
-      "C252"
-     ],
-     "label": "D0224 C252 value.est_usd",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:muse-spark",
-       "source": "Correction: Numista N#1055 (https://en.numista.com/1055) 1962 row XF $0.98 (NGC 1962 XF $0.80); live $0.97 has no exact row match. Filed type CU.KM.32 vs Numista KM#31 is a separate type-ID question. [phase 2; confidence med]",
-       "ts": "2026-10-15T04:35:00Z",
-       "value": 0.98
-      },
-      "claim": {
-       "value": 0.37,
-       "by": "model:gemini",
-       "source": "uCoin Cuba 20 Centavos 1962-1968 KM#31 (https://en.ucoin.net/coin/cuba-20-centavos-1962-1968/?tid=26928, read 2026-11-21): 1962 (83,860,000 mintage, CuNi) live collector offers $0.27, $0.36, $0.37, $0.40 USD (median $0.37, grade assumed XF/circulated).",
-       "ts": "2026-11-21T19:59:54Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0230",
-     "kind": "arbitrate",
-     "entity": "type",
-     "id": "BS.X.1-cent",
-     "field": "catalogs",
-     "coins": [
-      "C276",
-      "C306",
-      "C327",
-      "C332"
-     ],
-     "label": "D0230 BS.X.1-cent catalogs",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:muse-spark",
-       "source": "https://en.numista.com/catalogue/pieces92216.html — 1 Cent (Small type - Magnetic), Bahamas 2014-2015; References: Schön#190a (no KM), N#92216 [phase 2; confidence high]",
-       "ts": "2026-10-15T03:11:51Z",
-       "value": [
-        {
-         "number": "190a",
-         "system": "Schön"
-        },
-        {
-         "number": "92216",
-         "system": "Numista",
-         "url": "https://en.numista.com/catalogue/pieces92216.html"
-        }
-       ]
-      },
-      "claim": {
-       "value": [
-        {
-         "number": "218.3",
-         "system": "KM"
-        }
-       ],
-       "by": "model:gemini",
-       "source": "uCoin Bahamas 1 Cent 2014-2015 (https://en.ucoin.net/coin/bahamas-1-cent-2014-2015/?tid=75078, read 2026-11-21): Small magnetic copper-plated steel 1 cent (1.75 g, 17 mm, 2014-2015) assigned Krause catalog number KM# 218.3.",
-       "ts": "2026-11-21T19:59:54Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0231",
-     "kind": "arbitrate",
-     "entity": "specimen",
-     "id": "C278",
-     "field": "value.est_usd",
-     "coins": [
-      "C278"
-     ],
-     "label": "D0231 C278 value.est_usd",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:muse-spark",
-       "source": "https://en.numista.com/178 - Numista value table, 1980 row (KM#29a, mintage 24,560,000): G/VG=$0.20, F/VF/XF/AU=$0.27, UNC=$0.63. Grade assumed VF (specimen grade unknown). Old $0.22 matched no grade column. Coin still legal tender; face value 0.20 CHF = USD 0.24. [phase 2; confidence high]",
-       "ts": "2026-10-15T03:30:00Z",
-       "value": 0.27
-      },
-      "claim": {
-       "value": 0.72,
-       "by": "model:gemini",
-       "source": "Foronum Switzerland 20 Rappen KM#29a FO#4068 (https://en.foronum.com/coins-catalog/switzerland/n-4068-20-rappen, read 2026-11-21): row '1980' (Bern, 24,570,000 mintage) grade VF = $0.72 USD (UNC $0.81, XF $0.72, F $0.56, VG $0.50; face 0.20 CHF = $0.24 USD).",
-       "ts": "2026-11-21T19:59:54Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0236",
-     "kind": "arbitrate",
-     "entity": "specimen",
-     "id": "T005",
-     "field": "value.est_usd",
-     "coins": [
-      "T005"
-     ],
-     "label": "D0236 T005 value.est_usd",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:muse-spark",
-       "source": "No named catalog covers prop money; value is a novelty/resale estimate. Reference: MJM Magic sells single realistic prop bills retail (single $50 prop bill $3.16, https://www.mjmmagic.com/store/5000-single-prop-bill-realistic-fake-money-p-35622.html); eBay bulk prop money ~$0.09-$0.25/note. A loose single $1 prop note trades at ~$1 as a novelty item. Grade N/A (not legal tender). [phase 2; confidence high]",
-       "ts": "2026-10-15T03:30:00Z",
-       "value": 1.0
+       "value": 3.16
       },
       "claim": {
        "value": 0.2,
        "by": "model:gemini",
-       "source": "Dependable Expendables (https://www.dependableexpendables.com/products/1-%E2%9C%94%EF%B8%8Frealaged%E2%84%A2-full-print-stack, read 2026-11-21): New Series $1 RealAged full-print prop money 100-bill stack = $19.99 USD ($0.20/bill retail equivalent; condition new/prop).",
+       "source": "Dependable Expendables (https://www.dependableexpendables.com/products/1-%E2%9C%94%EF%B8%8Frealaged%E2%84%A2-full-print-stack, read 2026-11-21): New Series $50 RealAged prop money 100-bill band = $19.99 USD ($0.20/bill retail equivalent; condition new/prop).",
        "ts": "2026-11-21T19:59:54Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0241",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C312",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C312"
+     ],
+     "label": "D0241 C312 issue.mint_marks",
+     "authors": [
+      "gemini",
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:muse-spark",
+       "source": "photo NOID_CzechRepublic_2008_5Korun_obv.jpeg (pen label: CZECH REPUBLIC 2008 5 KORUN); identified from the owner's chat photo, 2026-11-02; denomination confirmed by the owner in chat; default value: catalog value for the type in circulated grade [phase 1; confidence med]",
+       "ts": "2026-11-04T17:30:19Z",
+       "value": []
+      },
+      "claim": {
+       "value": [
+        "b"
+       ],
+       "by": "model:gemini-task-mode",
+       "source": "Blind photo NOID_CzechRepublic_2008_5Korun_obv.jpeg clearly shows the crowned 'b' (Bizuterie Jablonec / Ceska mincovna) mintmark directly below '2008'; matches Numista N#2149 (https://en.numista.com/2149, 2008 b row).",
+       "ts": "2026-11-23T19:25:00Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0242",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C313",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C313"
+     ],
+     "label": "D0242 C313 issue.mint_marks",
+     "authors": [
+      "gemini",
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:muse-spark",
+       "source": "photo NOID_Russia_1992_20Roubles_rev.jpeg (pen label: RUSSIA 1992 20 ROUBLES); identified from the owner's chat photo, 2026-11-02; default value: catalog value for the type in circulated grade [phase 1; confidence low]",
+       "ts": "2026-11-04T17:30:22Z",
+       "value": []
+      },
+      "claim": {
+       "value": [
+        "ЛМД"
+       ],
+       "by": "model:gemini-task-mode",
+       "source": "Blind photo NOID_Russia_1992_20Roubles_rev.jpeg ultra-zoom clearly shows 'ЛМД' (Leningrad Mint) between 'РУБЛЕЙ' and '1992'; matches Numista N#4077 (https://en.numista.com/4077) and uCoin (https://en.ucoin.net/coin/russia-20-rubles-1992/?tid=3513, 1992 ЛМД row).",
+       "ts": "2026-11-23T19:25:00Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0243",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C333",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C333"
+     ],
+     "label": "D0243 C333 issue.mint_marks",
+     "authors": [
+      "gemini",
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:muse-spark",
+       "source": "photo NOID_Norway_1977_50Ore_obv.jpeg (pen label: NORWAY 1977 50 ORE); identified from the owner's chat photo, 2026-11-02; default value: catalog value for the type in circulated grade [phase 1; confidence med]",
+       "ts": "2026-11-04T17:31:10Z",
+       "value": []
+      },
+      "claim": {
+       "value": [
+        "⚒"
+       ],
+       "by": "model:gemini-task-mode",
+       "source": "Blind photos NOID_Norway_1977_50Ore_obv.jpeg and NOID_Norway_1977_50Ore_rev.jpeg clearly show the Kongsberg Mint crossed-hammers mark (⚒) below 'NORGE' flanked by mint director 'AB' and engraver 'ØH'; matches Numista N#1439 (https://en.numista.com/1439, 1977 AB row).",
+       "ts": "2026-11-23T19:25:00Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0245",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C347",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C347"
+     ],
+     "label": "D0245 C347 issue.mint_marks",
+     "authors": [
+      "gemini",
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:muse-spark",
+       "source": "photo NOID_Guernsey_1893_8Doubles_obv.jpeg (pen label: GUERNSEY 1893 8 DOUBLES); identified from the owner's chat photos, 2026-11-09 [phase 1; confidence high]",
+       "ts": "2026-11-09T17:31:03Z",
+       "value": []
+      },
+      "claim": {
+       "value": [
+        "H"
+       ],
+       "by": "model:gemini-task-mode",
+       "source": "Blind photo NOID_Guernsey_1893_8Doubles_rev.jpeg ultra-zoom clearly shows 'H' (Heaton and Sons, Birmingham) below '1893' above the wreath bow; matches Numista N#5044 (https://en.numista.com/5044, 1893 H row).",
+       "ts": "2026-11-23T19:25:00Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0246",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C301",
+     "field": "issue.year",
+     "coins": [
+      "C301"
+     ],
+     "label": "D0246 C301 issue.year",
+     "authors": [
+      "gemini",
+      "gemini-api"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:gemini-task-mode",
+       "source": "Blind photo C301_Mexico_1989_500Pesos_obv.jpeg clearly reads '1989' to the left of Madero ('Mo' right, '$500' below); matches Numista N#819 (https://en.numista.com/819, 1989 Mo row). [phase 2; confidence high]",
+       "ts": "2026-11-23T19:25:00Z",
+       "value": 1989
+      },
+      "claim": {
+       "value": 1988,
+       "by": "model:gemini-api:gemini-3.6-flash",
+       "source": "C301_obv.webp: 1988 on the left side of the portrait in C301_obv.webp (read by the Gemini API, gemini-3.6-flash)",
+       "ts": "2026-12-05T05:20:06Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0248",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C112",
+     "field": "issue.year",
+     "coins": [
+      "C112"
+     ],
+     "label": "D0248 C112 issue.year",
+     "authors": [
+      "gemini"
+     ],
+     "payload": {
+      "record": {
+       "by": null,
+       "source": null,
+       "ts": null,
+       "value": 2003
+      },
+      "claim": {
+       "value": 2008,
+       "by": "model:gemini",
+       "source": "C112_obv.webp: read '2008' along lower-right rim after 'ELIZABETH · II · D · G · REG · F · D'",
+       "ts": "2026-12-05T18:27:00Z"
       }
      },
      "blind": false,
@@ -4845,598 +380,871 @@
    ]
   },
   {
-   "id": "HW-grok-verify-20261205-2",
+   "id": "HW-grok-verify-20261206-1",
    "agent": "grok",
    "kind": "verify",
-   "issued": "2026-12-05T03:56:15Z",
-   "lease_until": "2026-12-12T03:56:15Z",
+   "issued": "2026-12-06T18:14:34Z",
+   "lease_until": "2026-12-13T18:14:34Z",
    "status": "open",
    "closed": null,
    "result": null,
    "items": [
     {
-     "item": "verify:type:GB.KM.1110:period",
-     "entity": "type",
-     "id": "GB.KM.1110",
-     "field": "period"
+     "item": "verify:specimen:C114:issue.year",
+     "entity": "specimen",
+     "id": "C114",
+     "field": "issue.year"
     },
     {
-     "item": "verify:type:GB.KM.937b:period",
-     "entity": "type",
-     "id": "GB.KM.937b",
-     "field": "period"
+     "item": "verify:specimen:C115:issue.year",
+     "entity": "specimen",
+     "id": "C115",
+     "field": "issue.year"
     },
     {
-     "item": "verify:type:TH.KM.183:period",
-     "entity": "type",
-     "id": "TH.KM.183",
-     "field": "period"
+     "item": "verify:specimen:C116:issue.year",
+     "entity": "specimen",
+     "id": "C116",
+     "field": "issue.year"
     },
     {
-     "item": "verify:type:GB.KM.1107:period",
-     "entity": "type",
-     "id": "GB.KM.1107",
-     "field": "period"
+     "item": "verify:specimen:C115:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C115",
+     "field": "issue.mint_marks"
     },
     {
-     "item": "verify:type:IN.X.2-rupees:catalogs",
-     "entity": "type",
-     "id": "IN.X.2-rupees",
-     "field": "catalogs"
+     "item": "verify:specimen:C255:issue.year",
+     "entity": "specimen",
+     "id": "C255",
+     "field": "issue.year"
     },
     {
-     "item": "verify:type:IN.X.2-rupees:composition.text",
+     "item": "verify:type:NL.KM.107.2:denomination.value",
      "entity": "type",
-     "id": "IN.X.2-rupees",
-     "field": "composition.text"
+     "id": "NL.KM.107.2",
+     "field": "denomination.value"
     },
     {
-     "item": "verify:type:GB.KM.1335:period",
-     "entity": "type",
-     "id": "GB.KM.1335",
-     "field": "period"
+     "item": "verify:specimen:C254:issue.year",
+     "entity": "specimen",
+     "id": "C254",
+     "field": "issue.year"
     },
     {
-     "item": "verify:type:DE.KM.210:issues.3.mintage",
+     "item": "verify:type:VA.KM.52.1:denomination.value",
      "entity": "type",
-     "id": "DE.KM.210",
-     "field": "issues.3.mintage"
+     "id": "VA.KM.52.1",
+     "field": "denomination.value"
     },
     {
-     "item": "verify:type:GB.KM.986:period",
-     "entity": "type",
-     "id": "GB.KM.986",
-     "field": "period"
+     "item": "verify:specimen:C231:issue.year",
+     "entity": "specimen",
+     "id": "C231",
+     "field": "issue.year"
     },
     {
-     "item": "verify:type:DE.KM.105:design.text",
+     "item": "verify:type:SA.KM.20:denomination.value",
      "entity": "type",
-     "id": "DE.KM.105",
-     "field": "design.text"
+     "id": "SA.KM.20",
+     "field": "denomination.value"
     },
     {
-     "item": "verify:type:GB.KM.935:period",
-     "entity": "type",
-     "id": "GB.KM.935",
-     "field": "period"
+     "item": "verify:specimen:C256:issue.year",
+     "entity": "specimen",
+     "id": "C256",
+     "field": "issue.year"
     },
     {
-     "item": "verify:type:GB.KM.935a:period",
+     "item": "verify:specimen:C256:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C256",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "verify:specimen:C119:issue.year",
+     "entity": "specimen",
+     "id": "C119",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:specimen:C245:issue.year",
+     "entity": "specimen",
+     "id": "C245",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:type:GR.KM.90:denomination.value",
+     "entity": "type",
+     "id": "GR.KM.90",
+     "field": "denomination.value"
+    },
+    {
+     "item": "verify:specimen:C113:issue.year",
+     "entity": "specimen",
+     "id": "C113",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:specimen:C107:issue.year",
+     "entity": "specimen",
+     "id": "C107",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:specimen:C241:issue.year",
+     "entity": "specimen",
+     "id": "C241",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:type:GB.KM.935a:denomination.value",
      "entity": "type",
      "id": "GB.KM.935a",
-     "field": "period"
-    },
-    {
-     "item": "verify:type:ES.KM.1042:period",
-     "entity": "type",
-     "id": "ES.KM.1042",
-     "field": "period"
-    },
-    {
-     "item": "verify:type:NL.KM.236:period",
-     "entity": "type",
-     "id": "NL.KM.236",
-     "field": "period"
-    },
-    {
-     "item": "verify:type:NL.KM.346:period",
-     "entity": "type",
-     "id": "NL.KM.346",
-     "field": "period"
+     "field": "denomination.value"
     }
    ],
    "items_full": [
     {
-     "item": "verify:type:GB.KM.1110:period",
+     "item": "verify:specimen:C114:issue.year",
      "kind": "verify",
-     "entity": "type",
-     "id": "GB.KM.1110",
-     "field": "period",
+     "entity": "specimen",
+     "id": "C114",
+     "field": "issue.year",
      "coins": [
-      "C154"
+      "C114"
      ],
-     "label": "period of C154 · United Kingdom · 2010 · 10 pence · GBP",
+     "label": "year of C114 · Mexico (Chihuahua) · 5 centavos · MXN revolutionary peso (Chihuahua · 1913–1915)",
      "authors": [
       "gemini"
      ],
      "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "British decimal",
-      "their_source": "https://en.numista.com/catalogue/pieces7350.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (deci",
-      "links": [
-       "https://en.numista.com/catalogue/pieces7350.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:GB.KM.937b:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "GB.KM.937b",
-     "field": "period",
-     "coins": [
-      "C167",
-      "C168",
-      "C169",
-      "C170",
-      "C171",
-      "C172",
-      "C275",
-      "C296"
-     ],
-     "label": "period of C167 · United Kingdom · 1990 · 5 pence · GBP",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "British decimal",
-      "their_source": "https://en.numista.com/catalogue/pieces875.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
-      "links": [
-       "https://en.numista.com/catalogue/pieces875.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:TH.KM.183:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "TH.KM.183",
-     "field": "period",
-     "coins": [
-      "C162"
-     ],
-     "label": "period of C162 · Thailand · 2006 · 1 baht · THB",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Kingdom of Thailand",
-      "their_source": "https://en.numista.com/catalogue/pieces1106.html (\"Issuer: Thailand · King: Rama IX (Bhumibol Adulyadej, 1946-2016) · ประเทศไทย\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces1106.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:GB.KM.1107:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "GB.KM.1107",
-     "field": "period",
-     "coins": [
-      "C218",
-      "C290"
-     ],
-     "label": "period of C218 · United Kingdom · 2010 · 1 penny · GBP (decimal)",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "British decimal",
-      "their_source": "https://en.numista.com/catalogue/pieces4038.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (deci",
-      "links": [
-       "https://en.numista.com/catalogue/pieces4038.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:IN.X.2-rupees:catalogs",
-     "kind": "verify",
-     "entity": "type",
-     "id": "IN.X.2-rupees",
-     "field": "catalogs",
-     "coins": [
-      "C354"
-     ],
-     "label": "catalog of C354 · India · 2014 · 2 rupees · INR",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "catalog",
-      "author": "Gemini (model not recorded)",
+      "fact": "year",
+      "author": "Gemini (3 Pro · Thinking)",
       "ledger": false,
       "value": null,
       "their_source": null,
       "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:IN.X.2-rupees:composition.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "IN.X.2-rupees",
-     "field": "composition.text",
-     "coins": [
-      "C354"
-     ],
-     "label": "composition of C354 · India · 2014 · 2 rupees · INR",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "composition",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Stainless steel",
-      "their_source": "https://en.numista.com/24942 (\"Composition Stainless steel Weight 4.9 g\")",
-      "links": [
-       "https://en.numista.com/24942"
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C114_rev.webp",
+        "file": "C114_rev.webp",
+        "original": "C114_Mexico_Chihuahua_1914_5Centavos_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1VxB0PV73NDLSp43OnQnMNYwvFu5MPTor/view"
+       }
       ],
-      "photos": [],
       "audit": true,
       "lookup_blind": false,
       "recheck": false,
       "ai_guess": false
      },
-     "blind": false,
-     "inputs": []
+     "blind": true,
+     "inputs": [
+      "C114_rev.webp"
+     ]
     },
     {
-     "item": "verify:type:GB.KM.1335:period",
+     "item": "verify:specimen:C115:issue.year",
      "kind": "verify",
-     "entity": "type",
-     "id": "GB.KM.1335",
-     "field": "period",
+     "entity": "specimen",
+     "id": "C115",
+     "field": "issue.year",
      "coins": [
-      "C158"
+      "C115"
      ],
-     "label": "period of C158 · United Kingdom · 2016 · 10 pence · GBP",
+     "label": "year of C115 · Switzerland · 2 francs · CHF",
      "authors": [
       "gemini"
      ],
      "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "British decimal",
-      "their_source": "https://en.numista.com/catalogue/pieces70549.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (dec",
-      "links": [
-       "https://en.numista.com/catalogue/pieces70549.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:DE.KM.210:issues.3.mintage",
-     "kind": "verify",
-     "entity": "type",
-     "id": "DE.KM.210",
-     "field": "issues.3.mintage",
-     "coins": [
-      "C336"
-     ],
-     "label": "mintage of C336 · Germany · 2002 · 10 euro cent · EUR",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mintage",
-      "author": "Gemini (model not recorded)",
+      "fact": "year",
+      "author": "Gemini (3 Pro · Thinking)",
       "ledger": false,
       "value": null,
       "their_source": null,
       "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.3.mintage": {
-       "year": 2002,
-       "mint": [
-        "A"
-       ],
-       "qualifier": null
-      }
-     }
-    },
-    {
-     "item": "verify:type:GB.KM.986:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "GB.KM.986",
-     "field": "period",
-     "coins": [
-      "C112",
-      "C113",
-      "C217",
-      "C292"
-     ],
-     "label": "period of C112 · United Kingdom · 2003 · 1 penny · GBP (decimal)",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "British decimal",
-      "their_source": "https://en.numista.com/catalogue/pieces862.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
-      "links": [
-       "https://en.numista.com/catalogue/pieces862.html"
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C115_rev.webp",
+        "file": "C115_rev.webp",
+        "original": "C115_C116_Switzerland_2Franc_rev.jpg",
+        "drive": "https://drive.google.com/file/d/1cpm_e_nz2VsnjtUI6O8RobyFfLduZ6u2/view"
+       }
       ],
-      "photos": [],
       "audit": true,
       "lookup_blind": false,
       "recheck": false,
       "ai_guess": false
      },
-     "blind": false,
-     "inputs": []
+     "blind": true,
+     "inputs": [
+      "C115_rev.webp"
+     ]
     },
     {
-     "item": "verify:type:DE.KM.105:design.text",
+     "item": "verify:specimen:C116:issue.year",
      "kind": "verify",
-     "entity": "type",
-     "id": "DE.KM.105",
-     "field": "design.text",
+     "entity": "specimen",
+     "id": "C116",
+     "field": "issue.year",
      "coins": [
-      "C029",
-      "C187",
-      "C188",
-      "C189",
-      "C190",
-      "C191",
-      "C192"
+      "C116"
      ],
-     "label": "design of C029 · Germany · 1972 · 1 Pfennig · DEM",
+     "label": "year of C116 · Switzerland · 2 francs · CHF",
      "authors": [
       "gemini"
      ],
      "payload": {
-      "fact": "design",
-      "author": "Gemini (model not recorded)",
+      "fact": "year",
+      "author": "Gemini (3 Pro · Thinking)",
       "ledger": false,
-      "value": "Obverse: An oak seedling above the date, circular legend around. Reverse: The mintmark in between two rye ears above the denomination in two lines.",
-      "their_source": "Numista N#854 https://en.numista.com/catalogue/pieces854.html, Obverse and Reverse description (items 3, 28-33: C029, C187-C192)",
-      "links": [
-       "https://en.numista.com/catalogue/pieces854.html"
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C116_rev.webp",
+        "file": "C116_rev.webp",
+        "original": "C115_C116_Switzerland_2Franc_rev.jpg",
+        "drive": "https://drive.google.com/file/d/1cpm_e_nz2VsnjtUI6O8RobyFfLduZ6u2/view"
+       }
       ],
-      "photos": [],
       "audit": true,
       "lookup_blind": false,
       "recheck": false,
       "ai_guess": false
      },
-     "blind": false,
-     "inputs": []
+     "blind": true,
+     "inputs": [
+      "C116_rev.webp"
+     ]
     },
     {
-     "item": "verify:type:GB.KM.935:period",
+     "item": "verify:specimen:C115:issue.mint_marks",
      "kind": "verify",
-     "entity": "type",
-     "id": "GB.KM.935",
-     "field": "period",
+     "entity": "specimen",
+     "id": "C115",
+     "field": "issue.mint_marks",
      "coins": [
-      "C107",
-      "C108",
-      "C297"
+      "C115"
      ],
-     "label": "period of C107 · United Kingdom · 1987 · 1 penny · GBP (decimal)",
+     "label": "mint of C115 · Switzerland · 1968 · 2 francs · CHF",
      "authors": [
       "gemini"
      ],
      "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
+      "fact": "mint",
+      "author": "Gemini (3 Pro · Thinking)",
       "ledger": false,
-      "value": "British decimal",
-      "their_source": "https://en.numista.com/catalogue/pieces861.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
-      "links": [
-       "https://en.numista.com/catalogue/pieces861.html"
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C115_rev.webp",
+        "file": "C115_rev.webp",
+        "original": "C115_C116_Switzerland_2Franc_rev.jpg",
+        "drive": "https://drive.google.com/file/d/1cpm_e_nz2VsnjtUI6O8RobyFfLduZ6u2/view"
+       }
       ],
-      "photos": [],
       "audit": true,
       "lookup_blind": false,
       "recheck": false,
       "ai_guess": false
      },
-     "blind": false,
-     "inputs": []
+     "blind": true,
+     "inputs": [
+      "C115_rev.webp"
+     ]
     },
     {
-     "item": "verify:type:GB.KM.935a:period",
+     "item": "verify:specimen:C255:issue.year",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C255",
+     "field": "issue.year",
+     "coins": [
+      "C255"
+     ],
+     "label": "year of C255 · Netherlands · 1 cent · NLG",
+     "authors": [
+      "gemini"
+     ],
+     "payload": {
+      "fact": "year",
+      "author": "Gemini (3 Pro · Thinking)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C255_obv.webp",
+        "file": "C255_obv.webp",
+        "original": "C255_Netherlands_1892_1Cent_obv.jpeg",
+        "drive": null
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C255_obv.webp"
+     ]
+    },
+    {
+     "item": "verify:type:NL.KM.107.2:denomination.value",
+     "kind": "verify",
+     "entity": "type",
+     "id": "NL.KM.107.2",
+     "field": "denomination.value",
+     "coins": [
+      "C255"
+     ],
+     "label": "denomination of C255 · Netherlands · 1892",
+     "authors": [
+      "ledger"
+     ],
+     "payload": {
+      "fact": "denomination",
+      "author": "ledger",
+      "ledger": true,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C255_obv.webp",
+        "file": "C255_obv.webp",
+        "original": "C255_Netherlands_1892_1Cent_obv.jpeg",
+        "drive": null
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C255_obv.webp"
+     ]
+    },
+    {
+     "item": "verify:specimen:C254:issue.year",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C254",
+     "field": "issue.year",
+     "coins": [
+      "C254"
+     ],
+     "label": "year of C254 · Vatican City · 10 lire · VAL",
+     "authors": [
+      "gemini"
+     ],
+     "payload": {
+      "fact": "year",
+      "author": "Gemini (3 Pro · Thinking)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C254_rev.webp",
+        "file": "C254_rev.webp",
+        "original": "C254_Vatican-City_1951_10Lire_rev.jpeg",
+        "drive": null
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C254_rev.webp"
+     ]
+    },
+    {
+     "item": "verify:type:VA.KM.52.1:denomination.value",
+     "kind": "verify",
+     "entity": "type",
+     "id": "VA.KM.52.1",
+     "field": "denomination.value",
+     "coins": [
+      "C254"
+     ],
+     "label": "denomination of C254 · Vatican City · 1951",
+     "authors": [
+      "gemini"
+     ],
+     "payload": {
+      "fact": "denomination",
+      "author": "Gemini (3 Pro · Thinking)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C254_rev.webp",
+        "file": "C254_rev.webp",
+        "original": "C254_Vatican-City_1951_10Lire_rev.jpeg",
+        "drive": null
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C254_rev.webp"
+     ]
+    },
+    {
+     "item": "verify:specimen:C231:issue.year",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C231",
+     "field": "issue.year",
+     "coins": [
+      "C231"
+     ],
+     "label": "year of C231 · Saudi Arabia · 1 qirsh · SAR",
+     "authors": [
+      "gemini"
+     ],
+     "payload": {
+      "fact": "year",
+      "author": "Gemini (3 Pro · Thinking)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C231_rev.webp",
+        "file": "C231_rev.webp",
+        "original": "C231_Saudi-Arabia_1958_1Qirsh_rev.jpeg",
+        "drive": null
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C231_rev.webp"
+     ]
+    },
+    {
+     "item": "verify:type:SA.KM.20:denomination.value",
+     "kind": "verify",
+     "entity": "type",
+     "id": "SA.KM.20",
+     "field": "denomination.value",
+     "coins": [
+      "C231"
+     ],
+     "label": "denomination of C231 · Saudi Arabia · AH 1378 (1958)",
+     "authors": [
+      "gemini"
+     ],
+     "payload": {
+      "fact": "denomination",
+      "author": "Gemini (3 Pro · Thinking)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C231_rev.webp",
+        "file": "C231_rev.webp",
+        "original": "C231_Saudi-Arabia_1958_1Qirsh_rev.jpeg",
+        "drive": null
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C231_rev.webp"
+     ]
+    },
+    {
+     "item": "verify:specimen:C256:issue.year",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C256",
+     "field": "issue.year",
+     "coins": [
+      "C256"
+     ],
+     "label": "year of C256 · Switzerland · 20 rappen · CHF",
+     "authors": [
+      "gemini"
+     ],
+     "payload": {
+      "fact": "year",
+      "author": "Gemini (3 Pro · Thinking)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C256_obv.webp",
+        "file": "C256_obv.webp",
+        "original": "C256_Switzerland_1959_20Rappen_obv.jpeg",
+        "drive": null
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C256_obv.webp"
+     ]
+    },
+    {
+     "item": "verify:specimen:C256:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C256",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C256"
+     ],
+     "label": "mint of C256 · Switzerland · 1959 · 20 rappen · CHF",
+     "authors": [
+      "ledger"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "ledger",
+      "ledger": true,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C256_obv.webp",
+        "file": "C256_obv.webp",
+        "original": "C256_Switzerland_1959_20Rappen_obv.jpeg",
+        "drive": null
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C256_obv.webp"
+     ]
+    },
+    {
+     "item": "verify:specimen:C119:issue.year",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C119",
+     "field": "issue.year",
+     "coins": [
+      "C119"
+     ],
+     "label": "year of C119 · France · 1 franc · FRF (nouveau franc)",
+     "authors": [
+      "gemini"
+     ],
+     "payload": {
+      "fact": "year",
+      "author": "Gemini (3 Pro · Thinking)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C119_rev.webp",
+        "file": "C119_rev.webp",
+        "original": "C117_C118_C119_France_1Franc_rev.jpg",
+        "drive": "https://drive.google.com/file/d/1rR2Qlbp7MzfusVEe4BNwutA9boG7IMvD/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C119_rev.webp"
+     ]
+    },
+    {
+     "item": "verify:specimen:C245:issue.year",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C245",
+     "field": "issue.year",
+     "coins": [
+      "C245"
+     ],
+     "label": "year of C245 · Greece · 2 drachmai · GRD",
+     "authors": [
+      "ledger"
+     ],
+     "payload": {
+      "fact": "year",
+      "author": "ledger",
+      "ledger": true,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C245_rev.webp",
+        "file": "C245_rev.webp",
+        "original": "C245_Greece_1970_2Drachmai_rev.jpeg",
+        "drive": null
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C245_rev.webp"
+     ]
+    },
+    {
+     "item": "verify:type:GR.KM.90:denomination.value",
+     "kind": "verify",
+     "entity": "type",
+     "id": "GR.KM.90",
+     "field": "denomination.value",
+     "coins": [
+      "C245"
+     ],
+     "label": "denomination of C245 · Greece · 1970",
+     "authors": [
+      "gemini"
+     ],
+     "payload": {
+      "fact": "denomination",
+      "author": "Gemini (3 Pro · Thinking)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C245_rev.webp",
+        "file": "C245_rev.webp",
+        "original": "C245_Greece_1970_2Drachmai_rev.jpeg",
+        "drive": null
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C245_rev.webp"
+     ]
+    },
+    {
+     "item": "verify:specimen:C113:issue.year",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C113",
+     "field": "issue.year",
+     "coins": [
+      "C113"
+     ],
+     "label": "year of C113 · United Kingdom · 1 penny · GBP (decimal)",
+     "authors": [
+      "gemini"
+     ],
+     "payload": {
+      "fact": "year",
+      "author": "Gemini (3 Pro · Thinking)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C113_obv.webp",
+        "file": "C113_obv.webp",
+        "original": "C105_C106_C107_C108_C109_C110_C111_C112_C113_United-Kingdom_1Penny_obv.jpg",
+        "drive": "https://drive.google.com/file/d/1HkdYwHrtrG8ncXRbOrkLfL8yaANeAWbg/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C113_obv.webp"
+     ]
+    },
+    {
+     "item": "verify:specimen:C107:issue.year",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C107",
+     "field": "issue.year",
+     "coins": [
+      "C107"
+     ],
+     "label": "year of C107 · United Kingdom · 1 penny · GBP (decimal)",
+     "authors": [
+      "gemini"
+     ],
+     "payload": {
+      "fact": "year",
+      "author": "Gemini (3 Pro · Thinking)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C107_obv.webp",
+        "file": "C107_obv.webp",
+        "original": "C105_C106_C107_C108_C109_C110_C111_C112_C113_United-Kingdom_1Penny_obv.jpg",
+        "drive": "https://drive.google.com/file/d/1HkdYwHrtrG8ncXRbOrkLfL8yaANeAWbg/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C107_obv.webp"
+     ]
+    },
+    {
+     "item": "verify:specimen:C241:issue.year",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C241",
+     "field": "issue.year",
+     "coins": [
+      "C241"
+     ],
+     "label": "year of C241 · United Kingdom · 1 penny · GBP (decimal)",
+     "authors": [
+      "gemini"
+     ],
+     "payload": {
+      "fact": "year",
+      "author": "Gemini (3 Pro · Thinking)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C241_obv.webp",
+        "file": "C241_obv.webp",
+        "original": "C241_United-Kingdom_1997_1Penny_obv.jpeg",
+        "drive": null
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C241_obv.webp"
+     ]
+    },
+    {
+     "item": "verify:type:GB.KM.935a:denomination.value",
      "kind": "verify",
      "entity": "type",
      "id": "GB.KM.935a",
-     "field": "period",
+     "field": "denomination.value",
      "coins": [
-      "C109",
-      "C110",
-      "C111",
       "C241"
      ],
-     "label": "period of C109 · United Kingdom · 1995 · 1 penny · GBP (decimal)",
+     "label": "denomination of C241 · United Kingdom · 1997",
      "authors": [
-      "gemini"
+      "ledger"
      ],
      "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "British decimal",
-      "their_source": "https://en.numista.com/catalogue/pieces860.html (\"Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (decim",
-      "links": [
-       "https://en.numista.com/catalogue/pieces860.html"
+      "fact": "denomination",
+      "author": "ledger",
+      "ledger": true,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C241_obv.webp",
+        "file": "C241_obv.webp",
+        "original": "C241_United-Kingdom_1997_1Penny_obv.jpeg",
+        "drive": null
+       }
       ],
-      "photos": [],
       "audit": true,
       "lookup_blind": false,
       "recheck": false,
       "ai_guess": false
      },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:ES.KM.1042:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "ES.KM.1042",
-     "field": "period",
-     "coins": [
-      "C098"
-     ],
-     "label": "period of C098 · Spain · 2000 · 5 euro cent · EUR",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Eurozone",
-      "their_source": "https://en.numista.com/catalogue/pieces83.html (\"Issuer: Spain · King: Juan Carlos I (1975-2014) · Currency: Euro (2002-date)\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces83.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:NL.KM.236:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "NL.KM.236",
-     "field": "period",
-     "coins": [
-      "C004"
-     ],
-     "label": "period of C004 · Netherlands · 2000 · 5 euro cent · EUR",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Eurozone",
-      "their_source": "https://en.numista.com/catalogue/pieces147.html (\"Issuer: Netherlands · Queen: Beatrix (1980-2013) · Currency: Euro (1999-date)\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces147.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:NL.KM.346:period",
-     "kind": "verify",
-     "entity": "type",
-     "id": "NL.KM.346",
-     "field": "period",
-     "coins": [
-      "C045"
-     ],
-     "label": "period of C045 · Netherlands · 2014 · 5 euro cent · EUR",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "period",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Eurozone",
-      "their_source": "https://en.numista.com/catalogue/pieces54953.html (\"Issuer: Netherlands · King: Willem-Alexander (2013-date) · Currency: Euro (1999-date)\")",
-      "links": [
-       "https://en.numista.com/catalogue/pieces54953.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
+     "blind": true,
+     "inputs": [
+      "C241_obv.webp"
+     ]
     }
    ]
   }

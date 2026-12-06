@@ -170,7 +170,7 @@
       if (!w || w === lastW) return;
       lastW = w;
       cancelAnimationFrame(raf);
-      raf = requestAnimationFrame(() => { try { window.TitanHallChart && window.TitanHallChart(); } catch (_) {} });
+      raf = requestAnimationFrame(() => { try { window.TitanHallChart && window.TitanHallChart(); } catch (e) { (window.titanQuiet || Function.prototype)("hall.chart", e); } });
     });
     roStage.observe(stage);
   }
@@ -178,7 +178,7 @@
   /* ---------- wiring ---------- */
   // a new quote (prices loaded, live price fetched): repaint the tiles and the as-of line after app.js repainted the hero and ticker
   window.addEventListener("titan:value", () => setTimeout(() => {
-    try { const v = getVault(); if (!v) return; renderGlance(v); renderAsOf(v); markTickerDupes(); fitMeltLabels(); } catch (_) {}
+    try { const v = getVault(); if (!v) return; renderGlance(v); renderAsOf(v); markTickerDupes(); fitMeltLabels(); } catch (e) { (window.titanQuiet || Function.prototype)("hall.glance", e); }
   }, 0));
   function paintAll() {
     const v = getVault();

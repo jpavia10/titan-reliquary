@@ -923,7 +923,7 @@
       osc2.start(now);
       osc1.stop(now + 1.25);
       osc2.stop(now + 1.25);
-    } catch (_) {}
+    } catch (e) { (window.titanQuiet || Function.prototype)("sound.chime", e); }
   }
   function playStapleClick() {
     try {
@@ -943,7 +943,7 @@
       gain.connect(fxAudioCtx.destination);
       osc.start(now);
       osc.stop(now + 0.05);
-    } catch (_) {}
+    } catch (e) { (window.titanQuiet || Function.prototype)("sound.staple", e); }
   }
 
   /** Render an authentic struck specimen minted medallion placeholder waiting for Phase 2 raw photography. */
@@ -1474,8 +1474,8 @@
     if (["portfolio", "growth", "ag", "au", "ratio"].includes(s.series)) term.series = s.series;
     if (TERM_TF[s.tf]) term.tf = s.tf;
     if (s.mode === "candle") term.mode = "candle";
-  } catch (_) {}
-  const termSave = () => { try { localStorage.setItem("tr_term_v1", JSON.stringify({ series: term.series, tf: term.tf, mode: term.mode })); } catch (_) {} };
+  } catch (_) { /* storage blocked (private mode): the default stands */ }
+  const termSave = () => { try { localStorage.setItem("tr_term_v1", JSON.stringify({ series: term.series, tf: term.tf, mode: term.mode })); } catch (_) { /* storage blocked (private mode): the default stands */ } };
 
   const termDate = (iso) => {
     const d = new Date(String(iso).slice(0, 10) + "T12:00:00");
@@ -1544,14 +1544,14 @@
              label: q.asOf || "ledger quote", stale: true };
   }
   window.TitanValueNow = () => (vault ? valueNow() : null);
-  window.addEventListener("titan:value", () => { try { if (vault && $("#hero-grand")) { renderHero(); renderMarketTickerTape(); } } catch (_) {} });
+  window.addEventListener("titan:value", () => { try { if (vault && $("#hero-grand")) { renderHero(); renderMarketTickerTape(); } } catch (e) { (window.titanQuiet || Function.prototype)("hero.render", e); } });
   let lastValueKey = "";
   function announceValue() {
     if (!vault) return;
     const v = valueNow(), key = v.kind + ":" + v.total;
     if (key === lastValueKey) return;
     lastValueKey = key;
-    try { window.dispatchEvent(new CustomEvent("titan:value", { detail: v })); } catch (_) {}
+    try { window.dispatchEvent(new CustomEvent("titan:value", { detail: v })); } catch (e) { (window.titanQuiet || Function.prototype)("value.event", e); }
   }
 
   async function termFetchLive() {
@@ -1559,7 +1559,7 @@
     term.liveTried = true;
     if (typeof navigator !== "undefined" && navigator.onLine === false) return;
     const ctl = typeof AbortController === "function" ? new AbortController() : null;
-    const timer = setTimeout(() => { try { ctl && ctl.abort(); } catch (_) {} }, 4000);
+    const timer = setTimeout(() => { try { ctl && ctl.abort(); } catch (_) { /* the fetch already finished */ } }, 4000);
     try {
       const get = (sym) => Promise.race([
         fetch("https://api.gold-api.com/price/" + sym, { cache: "no-store", signal: ctl ? ctl.signal : undefined }).then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }),
@@ -1962,7 +1962,7 @@
     exhibitIdx = 0;
     const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     let loupeActive = false;
-    try { loupeActive = localStorage.getItem("tr_loupe_v1") === "1"; } catch (_) {}
+    try { loupeActive = localStorage.getItem("tr_loupe_v1") === "1"; } catch (_) { /* storage blocked (private mode): the default stands */ }
     
     const paint = () => {
       if (!exhibitMasters.length) {
@@ -2318,7 +2318,7 @@
       loupeBtn.onclick = (e) => {
         e.stopPropagation();
         loupeActive = !loupeActive;
-        try { localStorage.setItem("tr_loupe_v1", loupeActive ? "1" : "0"); } catch (_) {}
+        try { localStorage.setItem("tr_loupe_v1", loupeActive ? "1" : "0"); } catch (_) { /* storage blocked (private mode): the default stands */ }
         loupeBtn.classList.toggle("active", loupeActive);
         if (!loupeActive) {
           $$(".forensic-loupe").forEach((l) => l.hidden = true);
@@ -2596,7 +2596,7 @@
   let cfCurrentIndex = 0;
   let cfIsFlipped = false;
   let cfLoupeActive = false;
-  try { cfLoupeActive = localStorage.getItem("tr_loupe_v1") === "1"; } catch (_) {}
+  try { cfLoupeActive = localStorage.getItem("tr_loupe_v1") === "1"; } catch (_) { /* storage blocked (private mode): the default stands */ }
   let cfDragging = false;
   let cfStartX = 0;
   let cfDragDistance = 0;
@@ -2763,7 +2763,7 @@
 
   function toggleCoverFlowLoupe() {
     cfLoupeActive = !cfLoupeActive;
-    try { localStorage.setItem("tr_loupe_v1", cfLoupeActive ? "1" : "0"); } catch (_) {}
+    try { localStorage.setItem("tr_loupe_v1", cfLoupeActive ? "1" : "0"); } catch (_) { /* storage blocked (private mode): the default stands */ }
     updateCoverFlowControls();
     if (!cfLoupeActive) {
       $$(".cf-card .forensic-loupe").forEach(l => l.hidden = true);
@@ -2774,7 +2774,7 @@
 
   function toggleCoverFlowCaliper() {
     caliperActive = !caliperActive;
-    try { localStorage.setItem("tr_caliper_v1", caliperActive ? "1" : "0"); } catch (_) {}
+    try { localStorage.setItem("tr_caliper_v1", caliperActive ? "1" : "0"); } catch (_) { /* storage blocked (private mode): the default stands */ }
     updateCoverFlowControls();
     $$(".ex-caliper-hud").forEach(h => h.classList.toggle("active", caliperActive));
     $$(".ex-optical-reticle").forEach(r => r.classList.toggle("active", caliperActive));
@@ -2967,7 +2967,7 @@
         cfDragDistance = 0;
         cfStartTime = performance.now();
         viewport.classList.add("is-dragging");
-        try { viewport.setPointerCapture(e.pointerId); } catch (_) {}
+        try { viewport.setPointerCapture(e.pointerId); } catch (_) { /* the pointer is already gone */ }
       });
 
       viewport.addEventListener("click", (e) => {
@@ -3021,7 +3021,7 @@
         if (!cfDragging) return;
         cfDragging = false;
         viewport.classList.remove("is-dragging");
-        try { viewport.releasePointerCapture(e.pointerId); } catch (_) {}
+        try { viewport.releasePointerCapture(e.pointerId); } catch (_) { /* never captured or already released */ }
 
         const dx = e.clientX - cfStartX;
         const dt = performance.now() - cfStartTime;
@@ -3476,7 +3476,7 @@
       btn.onclick = (e) => {
         e.stopPropagation();
         galleryMode = btn.dataset.gmode;
-        try { localStorage.setItem("tr_gallery_mode_v1", galleryMode); } catch (_) {}
+        try { localStorage.setItem("tr_gallery_mode_v1", galleryMode); } catch (_) { /* storage blocked (private mode): the default stands */ }
         renderGallery();
         lazyThumbs($("#gallery-body"));
         playStapleClick();
@@ -7111,7 +7111,7 @@
     // Only when the atmosphere really changed: opening the picker calls setAtmo(current)
     // just to refresh the "On display" marks and must not start or reset the soundscape.
     if (changed && window.TitanAmbient) {
-      try { window.TitanAmbient.applyPreset(ATMOS[atmo].preset); } catch (_) {}
+      try { window.TitanAmbient.applyPreset(ATMOS[atmo].preset); } catch (e) { (window.titanQuiet || Function.prototype)("atmo.preset", e); }
     }
   }
   // "Set the scene": the atmosphere plus its paired ambience and music station, all at once.
