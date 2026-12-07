@@ -1,1 +1,1 @@
-tr289 2026-12-07 disagreements 25 to 3 (Numista API and the photos), the last silent errors
+tr290 2026-12-07 Numista refresh, per-mint mintages, 4 research questions closed, C300 photo (613c86d9)
