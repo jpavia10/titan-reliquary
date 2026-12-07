@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-07T06:54:21Z",
+ "updated": "2026-12-07T15:22:34Z",
  "pools": {
   "cite": 26,
   "story-check": 13,
   "value": 1,
   "read-mint": 4,
-  "arbitrate": 3,
+  "arbitrate": 4,
   "fill": 41,
-  "verify": 397
+  "verify": 389
  },
  "agents": {
   "claude": {
@@ -25,13 +25,13 @@
    ]
   },
   "grok": {
-   "confirmed": 1475,
+   "confirmed": 1476,
    "wrong": 19,
    "checks_done": 434,
    "disagreements_open": 0,
    "canaries_caught": 6,
    "canaries_missed": 1,
-   "checked_n": 1494,
+   "checked_n": 1495,
    "error_rate": 0.013,
    "error_ci95": [
     0.008,
@@ -40,46 +40,46 @@
    "model_changed": "2026-12-06"
   },
   "gemini": {
-   "confirmed": 1484,
-   "wrong": 36,
+   "confirmed": 1490,
+   "wrong": 37,
    "checks_done": 693,
    "disagreements_open": 2,
    "canaries_caught": 22,
    "canaries_missed": 0,
-   "checked_n": 1520,
+   "checked_n": 1527,
    "error_rate": 0.024,
    "error_ci95": [
-    0.017,
+    0.018,
     0.033
    ],
    "model_changed": "2026-12-06"
   },
   "muse": {
-   "confirmed": 1035,
+   "confirmed": 1043,
    "wrong": 27,
-   "checks_done": 442,
+   "checks_done": 449,
    "disagreements_open": 1,
    "canaries_caught": 11,
    "canaries_missed": 0,
-   "checked_n": 1062,
+   "checked_n": 1070,
    "error_rate": 0.025,
    "error_ci95": [
-    0.018,
-    0.037
+    0.017,
+    0.036
    ]
   },
   "gemini-api": {
-   "confirmed": 46,
+   "confirmed": 47,
    "wrong": 9,
-   "checks_done": 49,
-   "disagreements_open": 2,
+   "checks_done": 50,
+   "disagreements_open": 4,
    "canaries_caught": 0,
    "canaries_missed": 0,
    "models": {
     "gemini-3.6-flash": {
      "confirmed": 0,
      "wrong": 8,
-     "checks_done": 13,
+     "checks_done": 14,
      "checked_n": 8,
      "error_rate": 1.0,
      "error_ci95": [
@@ -99,11 +99,11 @@
      ]
     }
    },
-   "checked_n": 55,
-   "error_rate": 0.164,
+   "checked_n": 56,
+   "error_rate": 0.161,
    "error_ci95": [
-    0.089,
-    0.283
+    0.087,
+    0.278
    ]
   },
   "ledger": {
@@ -288,6 +288,7 @@
   "verify:specimen:C273:issue.mint_marks",
   "verify:specimen:C287:issue.mint_marks",
   "verify:specimen:C293:issue.year",
+  "verify:specimen:C298:issue.mint_marks",
   "verify:specimen:C301:issue.year",
   "verify:specimen:C303:issue.year",
   "verify:specimen:C351:issue.mint_marks",
@@ -407,7 +408,7 @@
  "open_assignments": {
   "grok": 4,
   "muse": 3,
-  "gemini": 6,
+  "gemini": 7,
   "chatgpt": 0,
   "gemini-api": 1
  }

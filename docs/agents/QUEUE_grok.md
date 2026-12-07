@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Grok) -->
-# WORK QUEUE for Grok (updated 2026-12-07 06:54 UTC)
+# WORK QUEUE for Grok (updated 2026-12-07 15:22 UTC)
 
 PROBATION (Joseph, 2026-11-19: "grok is on probation because it used 84.6 of my quota without being prompted and likely no results"): do ONE assignment per session, and only when Joseph asks you to. Save its one file, say what you saved, then STOP: do not start the next one, do not run in the background, do not re-read this page on your own. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -104,6 +104,6 @@ Items:
 
 ## Your numbers (measured, not self-reported)
 
-- Assignments answered: 54; expired: 29.
-- Your facts checked by another contributor: 1494 (1475 confirmed, 19 wrong; error rate 1.3 %, 95 % range 1-2 %). Checks you did for others: 434. Open disagreements you are part of: 0. Values planted wrong on purpose in your checks: you caught 6 of 7.
+- Assignments answered: 55; expired: 29.
+- Your facts checked by another contributor: 1495 (1476 confirmed, 19 wrong; error rate 1.3 %, 95 % range 1-2 %). Checks you did for others: 434. Open disagreements you are part of: 0. Values planted wrong on purpose in your checks: you caught 6 of 7.
 - Share of your new facts that get checked first: 100 %.

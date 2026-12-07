@@ -752,6 +752,15 @@ class Provenance(unittest.TestCase):
             self.assertEqual(A.check_verdict("value.est_usd", cur, new)[0], want, (cur, new))
         self.assertEqual(A.check_verdict("issues.0.mintage", 1000, 1100)[0], "differs")     # only values carry the band
 
+    def test_composition_compares_every_period(self):
+        """2026-12-07 (Muse, EC.X.10-cents): a change in the second period's alloy is a different value, not the same one typed differently."""
+        import apply_changes as A
+        two = "Copper-nickel (1981-2000); Nickel-plated steel (2002-date)"
+        self.assertEqual(A.check_verdict("composition.text", two, "Copper-nickel (1981-2000); Copper-nickel (2002-2007)")[0], "differs")
+        self.assertEqual(A.check_verdict("composition.text", two, "Copper-nickel (1981-2000)")[0], "differs")
+        self.assertEqual(A.check_verdict("composition.text", two, "Cupronickel (1981-2000); Nickel-plated steel (2002-date)")[0], "same")
+        self.assertEqual(A.check_verdict("composition.text", "CuNi 75/25", "copper-nickel (75% copper, 25% nickel)")[0], "same")
+
     def test_history_grouping(self):
         P = self.P
         evs = [self.E(field="story", ts="2026-10-03T10:00:00Z"), self.E(entity="type", id="XX.KM.1", field="ruler", ts="2026-10-03T10:00:01Z"),

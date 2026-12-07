@@ -1,10 +1,10 @@
 {
  "about": "Titan Reliquary full export (fix list #104): the master record of collection/ in one file, plus certainty per piece.",
- "generated_at": "2026-12-07T03:30:32Z",
- "content_hash": "4c6987a0e12f3ddb",
+ "generated_at": "2026-12-07T15:22:34Z",
+ "content_hash": "2a2a83c37fc28f13",
  "schema": 2,
  "board": {
-  "ledger_version": "v3:4c6987a0e12f3ddb",
+  "ledger_version": "v3:2a2a83c37fc28f13",
   "vault": 1636,
   "next_soft_beat": 1700,
   "grand": 5404.72,
@@ -5968,7 +5968,7 @@
    "composition": {
     "fineness": null,
     "metal_class": "cupronickel",
-    "text": "Copper-nickel (1981-2000); Nickel-plated steel (2002-date)"
+    "text": "Copper-nickel (1981-2000); Copper-nickel (2002-2007)"
    },
    "country": "EC",
    "denomination": {
@@ -26372,8 +26372,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T05:44:53Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-11-23T18:56:29Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-07T15:04:04Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -95143,15 +95143,21 @@
   "C046": {
    "year": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-05",
-    "source": "C046_obv.webp / C046_Germany_2010_2EuroCent_rev.jpeg (read year '2010' to the right of the oak twig stem opposite 'A')",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-07",
+    "source": "C046_obv.webp: 2010 on C046_obv.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-07"
      },
      {
       "a": "muse",
@@ -109723,21 +109729,28 @@
     ]
    },
    "design": {
-    "level": "reference",
-    "by": "Grok (Bot · Thinking)",
-    "ts": "2026-12-05",
-    "source": "https://en.numista.com/catalogue/pieces32634.html (N#32634 State of Chihuahua 5 Centavos 1914, KM#612: Obverse \"Cap and rays surrounded by l",
+    "level": "checked",
+    "by": "Grok (Bot · Thinking) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-07",
+    "source": "Verify read 2026-12-07: https://en.numista.com/catalogue/pieces32634.html (Numista N#32634) - Obverse 'Cap and rays surrounded by legend.', ",
     "readers": [
      {
       "a": "grok",
       "m": "Grok Bot",
       "e": "Thinking",
       "ts": "2026-12-05"
+     },
+     {
+      "a": "muse",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces32634.html"
-    ]
+    ],
+    "n": 2
    },
    "period": {
     "level": "reference",
@@ -133380,21 +133393,29 @@
     "n": 3
    },
    "composition": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-21",
-    "source": "uCoin Y# 73a (https://en.ucoin.net/coin/japan-10-yen-1959-1989/?tid=2361, read 2026-11-21): Japan 10 yen 1959-1989 composition confirmed as ",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-07",
+    "source": "Verify read 2026-12-07: https://en.numista.com/catalogue/pieces922.html (Numista N#922) - Composition Bronze (95% Copper, 4-3% Zinc, 1-2% Ti",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-21"
+     },
+     {
+      "a": "muse",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/pieces922.html",
      "https://en.ucoin.net/coin/japan-10-yen-1959-1989/?tid=2361"
-    ]
+    ],
+    "n": 2
    },
    "mintage": {
     "level": "checked",
@@ -144957,21 +144978,29 @@
     "n": 3
    },
    "composition": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-21",
-    "source": "uCoin Y# 73a (https://en.ucoin.net/coin/japan-10-yen-1959-1989/?tid=2361, read 2026-11-21): Japan 10 yen 1959-1989 composition confirmed as ",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-07",
+    "source": "Verify read 2026-12-07: https://en.numista.com/catalogue/pieces922.html (Numista N#922) - Composition Bronze (95% Copper, 4-3% Zinc, 1-2% Ti",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-21"
+     },
+     {
+      "a": "muse",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/pieces922.html",
      "https://en.ucoin.net/coin/japan-10-yen-1959-1989/?tid=2361"
-    ]
+    ],
+    "n": 2
    },
    "mintage": {
     "level": "checked",
@@ -155949,21 +155978,28 @@
     "n": 2
    },
    "catalog": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces5628.html (\"Number: N# 5628; References: KM# 1111, Sp# G4\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-07",
+    "source": "Verify read 2026-12-07: https://en.numista.com/catalogue/pieces5628.html (Numista N#5628) - References KM#1111, Sp#G4, N#5628; exact match t",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "muse",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces5628.html"
-    ]
+    ],
+    "n": 2
    },
    "composition": {
     "level": "checked",
@@ -160247,21 +160283,28 @@
     "n": 2
    },
    "mintage": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces108.html (\"2002 A | 696 245 000 | $ 0.11 | $ 0.11 | $ 0.11 | $ 0.11 | $ 0.11 | $ 0.11 | $ 0.48 (separ",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-07",
+    "source": "Verify read 2026-12-07: https://en.numista.com/catalogue/pieces108.html (Numista N#108) - years table circulation row '2002 A' mintage 696 2",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "muse",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces108.html"
-    ]
+    ],
+    "n": 2
    },
    "value": {
     "level": "reference",
@@ -160637,21 +160680,28 @@
     "n": 2
    },
    "catalog": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces934.html (\"Number: N# 934 | References: KM# 47, Schön# 25, Y# 31\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-07",
+    "source": "Verify read 2026-12-07: https://en.numista.com/catalogue/pieces934.html (Numista N#934) - References KM#47, Schön#25, Y#31, N#934; exact mat",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "muse",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces934.html"
-    ]
+    ],
+    "n": 2
    },
    "composition": {
     "level": "checked",
@@ -162005,22 +162055,29 @@
     "n": 2
    },
    "catalog": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "https://en.numista.com/3047 (\"Number N# 3047 References Y# 97 , JNDA# 02-9 , Schön# 74\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-07",
+    "source": "Verify read 2026-12-07: https://en.numista.com/catalogue/pieces3047.html (Numista N#3047) - References Y#97, N#3047 match the record (the ye",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "muse",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
      }
     ],
     "links": [
-     "https://en.numista.com/3047",
-     "https://en.numista.com/catalogue/pieces3047.html"
-    ]
+     "https://en.numista.com/catalogue/pieces3047.html",
+     "https://en.numista.com/3047"
+    ],
+    "n": 2
    },
    "composition": {
     "level": "checked",
@@ -163358,19 +163415,18 @@
    },
    "composition": {
     "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "https://en.numista.com/932 (\"N# 932: Composition Copper-nickel; N# 5712: Composition Nickel-plated steel\")",
+    "by": "Claude",
+    "ts": "2026-12-07",
+    "source": "Numista API, read 2026-12-07: https://en.numista.com/catalogue/pieces932.html (N#932, KM#13, 1981-2000: Copper-nickel (75% Copper, 25% Nicke",
     "readers": [
      {
-      "a": "gemini",
+      "a": "claude",
       "m": null,
       "e": null,
-      "ts": "2026-11-19"
+      "ts": "2026-12-07"
      }
     ],
     "links": [
-     "https://en.numista.com/932",
      "https://en.numista.com/catalogue/pieces932.html",
      "https://en.numista.com/catalogue/pieces5712.html"
     ]
@@ -163504,22 +163560,29 @@
     ]
    },
    "catalog": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "https://en.numista.com/480 (\"Number N# 480 References Franc 2014# 134 , Gad 1789# 253 , KM# 798\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-07",
+    "source": "Verify read 2026-12-07: https://en.numista.com/catalogue/pieces480.html (Numista N#480) - References KM#798, N#480 match the record. NOTE: p",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "muse",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
      }
     ],
     "links": [
-     "https://en.numista.com/480",
-     "https://en.numista.com/catalogue/pieces480.html"
-    ]
+     "https://en.numista.com/catalogue/pieces480.html",
+     "https://en.numista.com/480"
+    ],
+    "n": 2
    },
    "composition": {
     "level": "checked",
@@ -163918,22 +163981,29 @@
     "n": 2
    },
    "catalog": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "https://en.numista.com/3047 (\"Number N# 3047 References Y# 97 , JNDA# 02-9 , Schön# 74\")",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-07",
+    "source": "Verify read 2026-12-07: https://en.numista.com/catalogue/pieces3047.html (Numista N#3047) - References Y#97, N#3047 match the record (the ye",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "muse",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
      }
     ],
     "links": [
-     "https://en.numista.com/3047",
-     "https://en.numista.com/catalogue/pieces3047.html"
-    ]
+     "https://en.numista.com/catalogue/pieces3047.html",
+     "https://en.numista.com/3047"
+    ],
+    "n": 2
    },
    "composition": {
     "level": "checked",

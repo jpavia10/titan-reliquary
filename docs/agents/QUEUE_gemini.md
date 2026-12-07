@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Gemini) -->
-# WORK QUEUE for Gemini (updated 2026-12-07 06:54 UTC)
+# WORK QUEUE for Gemini (updated 2026-12-07 15:22 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -162,6 +162,23 @@ Answer sheet (the same as the link):
 {"ts": "2026-12-07T02:45:07Z", "by": "model:gemini", "entity": "specimen", "id": "C300", "op": "set", "field": "issue.mint_text", "old": "not read (no photo of this coin yet)", "new": "not read (no photo of this coin yet)", "source": "FILL (C300 · Bahamas · 1984 · 25 cents · BSD): the photo file you read it from, e.g. C300_obv.webp, and where on the coin the mark is", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-07", "workflow": "homework-read-mint", "assignment": "HW-gemini-read-mint-20261207-1", "run_id": "HW-gemini-read-mint-20261207-1", "inputs": [{"file": "C300_obv.webp"}]}}
 ```
 
+### 7. HW-gemini-verify-20261207-3 · Second reader · Check 1 facts another AI wrote · due 2026-12-14  (fix list #18)
+
+Each fact was written by ANOTHER contributor with one source. Find your own source for it: a different page is best, the same entry read again is fine. If your source agrees, send the value back unchanged with YOUR source: the fact becomes 'Checked' (two independent sources). If it disagrees, put your value in `new` with your source: nothing is overwritten; it is filed as a disagreement for a third reader or Joseph. Blind items (photo readings) do not show the current value: read the photo yourself.
+
+**Done when:** One change file; a fact you could not check is left out.
+
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-gemini-verify-20261207-3.jsonl (save your edited copy as changes_gemini_YYYYMMDD-HHMM.jsonl)
+
+Items:
+- **composition of C350 · East Caribbean States · 1991 · 10 cents · XCD** `type EC.X.10-cents composition.text` = `Copper-nickel (1981-2000); Copper-nickel (2002-2007)` (written by Claude: «Numista API, read 2026-12-07: https://en.numista.com/catalogue/pieces932.html (N#932, KM#13, 1981-2000: Copper-nickel (75% Copper, 25% Nicke») [audit sample]
+
+Answer sheet (the same as the link):
+
+```jsonl
+{"ts": "2026-12-07T15:20:52Z", "by": "model:gemini", "entity": "type", "id": "EC.X.10-cents", "op": "set", "field": "composition.text", "old": "Copper-nickel (1981-2000); Copper-nickel (2002-2007)", "new": "Copper-nickel (1981-2000); Copper-nickel (2002-2007)", "source": "FILL (composition of C350 · East Caribbean States · 1991 · 10 cents · XCD): YOUR own exact source for this value (not the one shown), e.g. https://en.numista.com/catalogue/pieces1234.html + the row you read", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-07", "workflow": "homework-verify", "assignment": "HW-gemini-verify-20261207-3", "run_id": "HW-gemini-verify-20261207-3", "inputs": []}}
+```
+
 ## Projects (after the homework)
 
 ### Read new coin photos as a blind reader (with Muse)  [ALWAYS]  (fix list #55)
@@ -187,5 +204,5 @@ Parked (2026-10-29): Claude now builds the depth and 3D work in the app itself (
 ## Your numbers (measured, not self-reported)
 
 - Assignments answered: 83; expired: 13.
-- Your facts checked by another contributor: 1520 (1484 confirmed, 36 wrong; error rate 2.4 %, 95 % range 2-3 %). Checks you did for others: 693. Open disagreements you are part of: 2. Values planted wrong on purpose in your checks: you caught 22 of 22.
+- Your facts checked by another contributor: 1527 (1490 confirmed, 37 wrong; error rate 2.4 %, 95 % range 2-3 %). Checks you did for others: 693. Open disagreements you are part of: 2. Values planted wrong on purpose in your checks: you caught 22 of 22.
 - Share of your new facts that get checked first: 100 %.

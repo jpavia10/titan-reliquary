@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Muse) -->
-# WORK QUEUE for Muse (updated 2026-12-07 06:54 UTC)
+# WORK QUEUE for Muse (updated 2026-12-07 15:22 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -144,24 +144,16 @@ Items:
 - **C344 · Japan · Heisei 14 (2002) · 10 yen · JPY**: «A Japanese 10 yen in bronze, dated Heisei 14 (2002), the fourteenth year of Emperor Akihito's reign. One side shows the Phoenix Hall of Byodoin temple in Uji, a thousand-year-old building whose rooftop phoenix statue also appeared on the 10,000 yen note. The other side frames a big 10 in a wreath of evergreen leaves. Japan has struck this design, nearly unchanged, since 1951, and it is still the 10 yen in everyday pockets today. The collection already holds two Showa-era strikes of the same design from 1982 and 1988; this is its first Heisei one.» Record: «{"country": "Japan", "year": "Heisei 14 (2002)", "denom": "10 yen · JPY", "mint": "Japan Mint (no mint mark on this type)", "refs": "Y#97 · Numista#3047", "metal": "Bronze (95% Copper, 3-4% Zinc, 1-2% Tin) · 4.50 g · 23.5 mm · Plain", "specs": "thickness 1.5 mm · medal alignment", "mintage": "388,702,200", "ruler": "Heisei", "period": "Heisei era"}»
 - **C347 · Guernsey · 1893 · 8 doubles · GGP**: «This 1893 eight doubles coin from Guernsey is the oldest coin in this batch, struck during Queen Victoria's reign, though Guernsey's coins show no royal portrait and instead feature the island's shield with three lions from its Norman past and a sprig of leaves. The double was Guernsey's own Channel Islands currency counted eight to a British penny, so this large bronze piece matched the size of a penny, and Guernsey kept its doubles for a century before adopting the pound in full. It is the first coin from Guernsey in the collection. This piece shows plenty of age, with dark toning, smooth wear in places, and pale corrosion spots on the shield side.» Record: «{"country": "Guernsey", "year": "1893", "denom": "8 doubles · GGP", "mint": "no mint mark read — the area below the date is too dark in the photos to call", "refs": "KM#7 · Numista#5044", "metal": "Bronze · 9.60 g · 31.6 mm · Plain", "specs": "thickness 2 mm · medal alignment", "mintage": "118,000", "ruler": "Victoria"}»
 
-### 3. HW-muse-verify-20261207-1 · Second reader · Check 9 facts another AI wrote · due 2026-12-14  (fix list #18)
+### 3. HW-muse-arbitrate-20261207-1 · Arbiter · Settle 1 disagreements between two AIs · due 2026-12-14  (fix list #18)
 
-Each fact was written by ANOTHER contributor with one source. Find your own source for it: a different page is best, the same entry read again is fine. If your source agrees, send the value back unchanged with YOUR source: the fact becomes 'Checked' (two independent sources). If it disagrees, put your value in `new` with your source: nothing is overwritten; it is filed as a disagreement for a third reader or Joseph. Blind items (photo readings) do not show the current value: read the photo yourself.
+Two contributors disagree; you are neither of them. Read both sources and find a third if you can. Send the field with the value your source supports (the record's, the other claim's, or a third value), with your exact source. Leave it out if the sources really disagree and say so in your note.
 
-**Done when:** One change file; a fact you could not check is left out.
+**Done when:** One change file; unsettled items left out.
 
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-verify-20261207-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-arbitrate-20261207-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
 
 Items:
-- **design of C114 · Mexico (Chihuahua) · 1914 · 5 centavos · MXN revolutionary peso (Chihuahua · 1913–1915)** `type MX-CHI.KM.612 design.text` = `reverse value in the center, date below, legend EJERCITO CONSTITUCIONALISTA · 5 ₵ · 1914 …` (written by Grok (Bot · Thinking): «https://en.numista.com/catalogue/pieces32634.html (N#32634 State of Chihuahua 5 Centavos 1914, KM#612: Obverse "Cap and rays surrounded by l») [audit sample]
-- **catalog of C316 · United Kingdom · 2014 · 20 pence · GBP** (blind: look it up yourself in your own exact source; the first value is not shown) `type GB.X.20-pence catalogs` [audit sample]
-- **composition of C350 · East Caribbean States · 1991 · 10 cents · XCD** `type EC.X.10-cents composition.text` = `Copper-nickel (1981-2000); Nickel-plated steel (2002-date)` (written by Gemini (model not recorded): «https://en.numista.com/932 ("N# 932: Composition Copper-nickel; N# 5712: Composition Nickel-plated steel")») [audit sample]
-- **catalog of C351 · France · 1867 · 10 centimes · FRF** (blind: look it up yourself in your own exact source; the first value is not shown) `type FR.X.10-centimes catalogs` [audit sample]
-- **composition of C220 · Japan · 1982 · 10 yen · JPY** `type JP.Y.73a composition.text` = `bronze (Cu 95% · Zn 3–4% · Sn 1–2%)` (written by Gemini (model not recorded): «uCoin Y# 73a (https://en.ucoin.net/coin/japan-10-yen-1959-1989/?tid=2361, read 2026-11-21): Japan 10 yen 1959-1989 composition confirmed as») [audit sample]
-- **mint of C298 · Italy · 1978 · 50 lire · ITL** (blind: read it yourself; `new` = the mint letters as a list, e.g. ["D"], or [] when the coin has none) `specimen C298 issue.mint_marks`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C298_rev.webp
-- **catalog of C338 · Jamaica · 1977 · 10 cents · JMD** (blind: look it up yourself in your own exact source; the first value is not shown) `type JM.X.10-cents catalogs` [audit sample]
-- **catalog of C344 · Japan · Heisei 14 (2002) · 10 yen · JPY** (blind: look it up yourself in your own exact source; the first value is not shown) `type JP.X.10-yen catalogs` [audit sample]
-- **mintage of C336 · Germany · 2002 · 10 euro cent · EUR** (blind: look it up yourself in your own exact source; the first value is not shown) `type DE.KM.210 issues.3.mintage` [audit sample]
+- **D0253 C046 issue.year**: record `2010` (model:gemini-api:gemini-3.6-flash: «C046_obv.webp: 2010 on C046_obv.webp (read by the Gemini API, gemini-3.6-flash) [phase 2; confidence high]») vs claim `2011` (model:gemini-api:gemini-3.6-flash: «C046_obv.webp: 2011 at the bottom right of the oak twig on C046_obv.webp (read by the Gemini API, gemini-3.6-flash)»)
 
 ## Projects (after the homework)
 
@@ -181,6 +173,6 @@ Whenever NOID photos appear in STAGING: Phase 1 change file per AI_START_HERE, w
 
 ## Your numbers (measured, not self-reported)
 
-- Assignments answered: 76; expired: 16.
-- Your facts checked by another contributor: 1062 (1035 confirmed, 27 wrong; error rate 2.5 %, 95 % range 2-4 %). Checks you did for others: 442. Open disagreements you are part of: 1. Values planted wrong on purpose in your checks: you caught 11 of 11.
+- Assignments answered: 77; expired: 16.
+- Your facts checked by another contributor: 1070 (1043 confirmed, 27 wrong; error rate 2.5 %, 95 % range 2-4 %). Checks you did for others: 449. Open disagreements you are part of: 1. Values planted wrong on purpose in your checks: you caught 11 of 11.
 - Share of your new facts that get checked first: 15 %.

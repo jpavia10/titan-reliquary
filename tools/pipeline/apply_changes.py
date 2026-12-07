@@ -127,8 +127,10 @@ def check_verdict(field, cur, new):
             return ("same" if set(a) <= shared else "partial"), note
     if isinstance(cur, str) and isinstance(new, str) and norm_text(cur) == norm_text(new): return "same", ""
     if field.endswith("composition.text") and isinstance(cur, str) and isinstance(new, str):
-        (ba, pa), (bb, pb) = alloy_key(cur), alloy_key(new)
-        if ba and ba == bb and (pa == pb or not pa or not pb): return "same", ""
+        # One alloy per period, compared period by period (2026-12-07: 'Copper-nickel (1981-2000); Nickel-plated steel (2002-date)' was
+        # judged the same as '...; Copper-nickel (2002-2007)' because only the text before the first bracket was read).
+        ka, kb = [alloy_key(x) for x in cur.split(";") if x.strip()], [alloy_key(x) for x in new.split(";") if x.strip()]
+        if len(ka) == len(kb) and all(ba and ba == bb and (pa == pb or not pa or not pb) for (ba, pa), (bb, pb) in zip(ka, kb)): return "same", ""
     if isinstance(cur, list) and len(cur) == 1 and not isinstance(new, (list, dict)): return check_verdict(field, cur[0], new)   # "B" for ["B"] (Grok, 2026-10-28)
     return "differs", ""
 

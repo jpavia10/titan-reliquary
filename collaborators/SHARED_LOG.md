@@ -5,6 +5,10 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-07] Claude: tr291: Muse's verify sheet and the daily Gemini API run merged; a composition comparison fixed
+- Muse (HW-muse-verify-20261207-1): 8 re-citations hold; its correction (Eastern Caribbean 10 cents 2002-2007 is copper-nickel, N#5712) was first counted as agreeing because `check_verdict` compared multi-period compositions on the first period only. Fixed in `apply_changes.py` (period by period) with a test; D0254 settled for Muse on the Numista API; EC.X.10-cents composition corrected (C350).
+- Gemini API (3.6 Flash): 2 calls before both photo models returned 503 high demand; C177 2005 (wrong, the coin shows 2009 upside down), C046 2010 then 2011 (D0253 open: unclear at 512 px). Scores Muse #55 (9), Gemini API #5 (6, 5).
+
 ### [2026-12-07] Claude: Gemini loaded again; homework minimums in every pillar (owner)
 - Joseph, a few hours after the no-floor tick: "Ensure theres a lot of homework for all agents for all pillars moving forward" and "I want to push gemini hard". `docs/agents/roles.json` Gemini back to capacity 400 and up to 40 of a kind; CLAUDE.md rule 10b says the hub now holds Gemini 3, Muse 2 and Grok 2 open tasks in every pillar, checked in its CI (prometheus-hub d160). The entry below is superseded.
 

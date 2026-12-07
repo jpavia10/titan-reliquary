@@ -1,7 +1,7 @@
 {
  "schema": "titan-homework/1",
  "about": "Assignment state of the research loop (tools/agents/homework.py; docs/agents/RESEARCH_LOOP.md). Generated: do not edit by hand. Assignments keep their items until answered or past the lease; `tried` remembers who could not do an item.",
- "updated": "2026-12-07T06:54:21Z",
+ "updated": "2026-12-07T15:22:34Z",
  "seq": {
   "grok-cite-20261009": 1,
   "grok-catno-20261009": 1,
@@ -234,11 +234,14 @@
   "gemini-verify-20261206": 1,
   "grok-arbitrate-20261206": 1,
   "grok-verify-20261206": 1,
-  "gemini-verify-20261207": 2,
+  "gemini-verify-20261207": 3,
   "gemini-cite-20261207": 1,
   "grok-verify-20261207": 1,
   "muse-verify-20261207": 1,
-  "gemini-read-mint-20261207": 1
+  "gemini-read-mint-20261207": 1,
+  "muse-arbitrate-20261207": 1,
+  "gemini-api-verify-20261207": 1,
+  "grok-arbitrate-20261207": 1
  },
  "assignments": [
   {
@@ -39068,9 +39071,13 @@
    "kind": "verify",
    "issued": "2026-12-06T09:15:04Z",
    "lease_until": "2026-12-13T09:15:04Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-07T15:19:42Z",
+   "result": {
+    "items": 40,
+    "closed": 1,
+    "left": 39
+   },
    "items": [
     {
      "item": "rotate:specimen:C046:issue.year",
@@ -39608,9 +39615,13 @@
    "kind": "verify",
    "issued": "2026-12-07T01:56:47Z",
    "lease_until": "2026-12-14T01:56:47Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-07T15:19:42Z",
+   "result": {
+    "items": 9,
+    "closed": 8,
+    "left": 1
+   },
    "items": [
     {
      "item": "verify:type:MX-CHI.KM.612:design.text",
@@ -39725,6 +39736,316 @@
      "entity": "specimen",
      "id": "C300",
      "field": "issue"
+    }
+   ]
+  },
+  {
+   "id": "HW-muse-arbitrate-20261207-1",
+   "agent": "muse",
+   "kind": "arbitrate",
+   "issued": "2026-12-07T15:19:42Z",
+   "lease_until": "2026-12-14T15:19:42Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "arb:D0253",
+     "entity": "specimen",
+     "id": "C046",
+     "field": "issue.year"
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-api-verify-20261207-1",
+   "agent": "gemini-api",
+   "kind": "verify",
+   "issued": "2026-12-07T15:19:42Z",
+   "lease_until": "2026-12-14T15:19:42Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "rotate:specimen:C058:issue.year",
+     "entity": "specimen",
+     "id": "C058",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C068:issue.year",
+     "entity": "specimen",
+     "id": "C068",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C162:issue.year",
+     "entity": "specimen",
+     "id": "C162",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C177:issue.year",
+     "entity": "specimen",
+     "id": "C177",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C180:issue.year",
+     "entity": "specimen",
+     "id": "C180",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C193:issue.year",
+     "entity": "specimen",
+     "id": "C193",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C196:issue.year",
+     "entity": "specimen",
+     "id": "C196",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C197:issue.year",
+     "entity": "specimen",
+     "id": "C197",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C198:issue.year",
+     "entity": "specimen",
+     "id": "C198",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C204:issue.year",
+     "entity": "specimen",
+     "id": "C204",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C207:issue.year",
+     "entity": "specimen",
+     "id": "C207",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C210:issue.year",
+     "entity": "specimen",
+     "id": "C210",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C212:issue.year",
+     "entity": "specimen",
+     "id": "C212",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C219:issue.year",
+     "entity": "specimen",
+     "id": "C219",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C220:issue.year",
+     "entity": "specimen",
+     "id": "C220",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C221:issue.year",
+     "entity": "specimen",
+     "id": "C221",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C222:issue.year",
+     "entity": "specimen",
+     "id": "C222",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C227:issue.year",
+     "entity": "specimen",
+     "id": "C227",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C229:issue.year",
+     "entity": "specimen",
+     "id": "C229",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C234:issue.year",
+     "entity": "specimen",
+     "id": "C234",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C244:issue.year",
+     "entity": "specimen",
+     "id": "C244",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C250:issue.year",
+     "entity": "specimen",
+     "id": "C250",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C275:issue.year",
+     "entity": "specimen",
+     "id": "C275",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C281:issue.year",
+     "entity": "specimen",
+     "id": "C281",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C338:issue.year",
+     "entity": "specimen",
+     "id": "C338",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C339:issue.year",
+     "entity": "specimen",
+     "id": "C339",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C340:issue.year",
+     "entity": "specimen",
+     "id": "C340",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C341:issue.year",
+     "entity": "specimen",
+     "id": "C341",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C342:issue.year",
+     "entity": "specimen",
+     "id": "C342",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C343:issue.year",
+     "entity": "specimen",
+     "id": "C343",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C344:issue.year",
+     "entity": "specimen",
+     "id": "C344",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C345:issue.year",
+     "entity": "specimen",
+     "id": "C345",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C346:issue.year",
+     "entity": "specimen",
+     "id": "C346",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C347:issue.year",
+     "entity": "specimen",
+     "id": "C347",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C348:issue.year",
+     "entity": "specimen",
+     "id": "C348",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C349:issue.year",
+     "entity": "specimen",
+     "id": "C349",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C350:issue.year",
+     "entity": "specimen",
+     "id": "C350",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C352:issue.year",
+     "entity": "specimen",
+     "id": "C352",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C353:issue.year",
+     "entity": "specimen",
+     "id": "C353",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C354:issue.year",
+     "entity": "specimen",
+     "id": "C354",
+     "field": "issue.year"
+    }
+   ]
+  },
+  {
+   "id": "HW-grok-arbitrate-20261207-1",
+   "agent": "grok",
+   "kind": "arbitrate",
+   "issued": "2026-12-07T15:19:42Z",
+   "lease_until": "2026-12-14T15:19:42Z",
+   "status": "done",
+   "closed": "2026-12-07T15:20:22Z",
+   "result": {
+    "items": 1,
+    "closed": 1,
+    "left": 0
+   },
+   "items": [
+    {
+     "item": "arb:D0254",
+     "entity": "type",
+     "id": "EC.X.10-cents",
+     "field": "composition.text"
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-verify-20261207-3",
+   "agent": "gemini",
+   "kind": "verify",
+   "issued": "2026-12-07T15:20:52Z",
+   "lease_until": "2026-12-14T15:20:52Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "verify:type:EC.X.10-cents:composition.text",
+     "entity": "type",
+     "id": "EC.X.10-cents",
+     "field": "composition.text"
     }
    ]
   }
@@ -45642,6 +45963,12 @@
     "assignment": "HW-grok-verify-20261106-2",
     "outcome": "left out",
     "ts": "2026-11-07T01:56:41Z"
+   },
+   {
+    "agent": "muse",
+    "assignment": "HW-muse-verify-20261207-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
    }
   ],
   "verify:specimen:C078:issue.mint_marks": [
@@ -47384,6 +47711,12 @@
     "assignment": "HW-gemini-api-verify-20261205-2",
     "outcome": "attempted",
     "ts": "2026-12-06T09:15:04Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
    }
   ],
   "rotate:specimen:C338:issue.year": [
@@ -47392,6 +47725,12 @@
     "assignment": "HW-gemini-api-verify-20261205-1",
     "outcome": "left out",
     "ts": "2026-12-05T05:28:06Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
    }
   ],
   "rotate:specimen:C339:issue.year": [
@@ -47400,6 +47739,12 @@
     "assignment": "HW-gemini-api-verify-20261205-1",
     "outcome": "left out",
     "ts": "2026-12-05T05:28:06Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
    }
   ],
   "rotate:specimen:C340:issue.year": [
@@ -47408,6 +47753,12 @@
     "assignment": "HW-gemini-api-verify-20261205-1",
     "outcome": "left out",
     "ts": "2026-12-05T05:28:06Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
    }
   ],
   "rotate:specimen:C346:issue.year": [
@@ -47416,6 +47767,12 @@
     "assignment": "HW-gemini-api-verify-20261205-1",
     "outcome": "left out",
     "ts": "2026-12-05T05:28:06Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
    }
   ],
   "rotate:specimen:C031:issue.mint_marks": [
@@ -47424,6 +47781,12 @@
     "assignment": "HW-gemini-api-verify-20261205-1",
     "outcome": "left out",
     "ts": "2026-12-05T05:28:06Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
    }
   ],
   "rotate:specimen:C080:issue.mint_marks": [
@@ -47576,6 +47939,12 @@
     "assignment": "HW-gemini-api-verify-20261205-2",
     "outcome": "left out",
     "ts": "2026-12-06T09:15:04Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
    }
   ],
   "rotate:specimen:C180:issue.year": [
@@ -47584,6 +47953,12 @@
     "assignment": "HW-gemini-api-verify-20261205-2",
     "outcome": "attempted",
     "ts": "2026-12-06T09:15:04Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
    }
   ],
   "rotate:specimen:C193:issue.year": [
@@ -47592,6 +47967,12 @@
     "assignment": "HW-gemini-api-verify-20261205-2",
     "outcome": "attempted",
     "ts": "2026-12-06T09:15:04Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
    }
   ],
   "rotate:specimen:C197:issue.year": [
@@ -47600,6 +47981,12 @@
     "assignment": "HW-gemini-api-verify-20261205-2",
     "outcome": "attempted",
     "ts": "2026-12-06T09:15:04Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
    }
   ],
   "rotate:specimen:C198:issue.year": [
@@ -47608,6 +47995,12 @@
     "assignment": "HW-gemini-api-verify-20261205-2",
     "outcome": "attempted",
     "ts": "2026-12-06T09:15:04Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
    }
   ],
   "rotate:specimen:C204:issue.year": [
@@ -47616,6 +48009,12 @@
     "assignment": "HW-gemini-api-verify-20261205-2",
     "outcome": "attempted",
     "ts": "2026-12-06T09:15:04Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
    }
   ],
   "rotate:specimen:C207:issue.year": [
@@ -47624,6 +48023,12 @@
     "assignment": "HW-gemini-api-verify-20261205-2",
     "outcome": "attempted",
     "ts": "2026-12-06T09:15:04Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
    }
   ],
   "rotate:specimen:C210:issue.year": [
@@ -47632,6 +48037,12 @@
     "assignment": "HW-gemini-api-verify-20261205-2",
     "outcome": "attempted",
     "ts": "2026-12-06T09:15:04Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
    }
   ],
   "rotate:specimen:C212:issue.year": [
@@ -47640,6 +48051,12 @@
     "assignment": "HW-gemini-api-verify-20261205-2",
     "outcome": "attempted",
     "ts": "2026-12-06T09:15:04Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
    }
   ],
   "rotate:specimen:C219:issue.year": [
@@ -47648,6 +48065,12 @@
     "assignment": "HW-gemini-api-verify-20261205-2",
     "outcome": "attempted",
     "ts": "2026-12-06T09:15:04Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
    }
   ],
   "verify:specimen:C114:issue.year": [
@@ -47880,6 +48303,190 @@
     "assignment": "HW-grok-verify-20261205-2",
     "outcome": "left out",
     "ts": "2026-12-06T18:14:34Z"
+   }
+  ],
+  "rotate:specimen:C220:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C227:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C229:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C234:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C244:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C250:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C275:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C281:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C341:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C342:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C343:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C344:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C345:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C347:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C348:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C349:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C350:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C352:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C353:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C354:issue.year": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C001:issue.mint_marks": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C008:issue.mint_marks": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
+   }
+  ],
+  "rotate:specimen:C027:issue.mint_marks": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-07T15:19:42Z"
    }
   ]
  },

@@ -1,6 +1,6 @@
 {
  "agent": "muse",
- "updated": "2026-12-07T06:54:21Z",
+ "updated": "2026-12-07T15:22:34Z",
  "assignments": [
   {
    "id": "HW-muse-verify-20261202-1",
@@ -3360,360 +3360,52 @@
    ]
   },
   {
-   "id": "HW-muse-verify-20261207-1",
+   "id": "HW-muse-arbitrate-20261207-1",
    "agent": "muse",
-   "kind": "verify",
-   "issued": "2026-12-07T01:56:47Z",
-   "lease_until": "2026-12-14T01:56:47Z",
+   "kind": "arbitrate",
+   "issued": "2026-12-07T15:19:42Z",
+   "lease_until": "2026-12-14T15:19:42Z",
    "status": "open",
    "closed": null,
    "result": null,
    "items": [
     {
-     "item": "verify:type:MX-CHI.KM.612:design.text",
-     "entity": "type",
-     "id": "MX-CHI.KM.612",
-     "field": "design.text"
-    },
-    {
-     "item": "verify:type:GB.X.20-pence:catalogs",
-     "entity": "type",
-     "id": "GB.X.20-pence",
-     "field": "catalogs"
-    },
-    {
-     "item": "verify:type:EC.X.10-cents:composition.text",
-     "entity": "type",
-     "id": "EC.X.10-cents",
-     "field": "composition.text"
-    },
-    {
-     "item": "verify:type:FR.X.10-centimes:catalogs",
-     "entity": "type",
-     "id": "FR.X.10-centimes",
-     "field": "catalogs"
-    },
-    {
-     "item": "verify:type:JP.Y.73a:composition.text",
-     "entity": "type",
-     "id": "JP.Y.73a",
-     "field": "composition.text"
-    },
-    {
-     "item": "verify:specimen:C298:issue.mint_marks",
+     "item": "arb:D0253",
      "entity": "specimen",
-     "id": "C298",
-     "field": "issue.mint_marks"
-    },
-    {
-     "item": "verify:type:JM.X.10-cents:catalogs",
-     "entity": "type",
-     "id": "JM.X.10-cents",
-     "field": "catalogs"
-    },
-    {
-     "item": "verify:type:JP.X.10-yen:catalogs",
-     "entity": "type",
-     "id": "JP.X.10-yen",
-     "field": "catalogs"
-    },
-    {
-     "item": "verify:type:DE.KM.210:issues.3.mintage",
-     "entity": "type",
-     "id": "DE.KM.210",
-     "field": "issues.3.mintage"
+     "id": "C046",
+     "field": "issue.year"
     }
    ],
    "items_full": [
     {
-     "item": "verify:type:MX-CHI.KM.612:design.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "MX-CHI.KM.612",
-     "field": "design.text",
-     "coins": [
-      "C114"
-     ],
-     "label": "design of C114 · Mexico (Chihuahua) · 1914 · 5 centavos · MXN revolutionary peso (Chihuahua · 1913–1915)",
-     "authors": [
-      "grok"
-     ],
-     "payload": {
-      "fact": "design",
-      "author": "Grok (Bot · Thinking)",
-      "ledger": false,
-      "value": "reverse value in the center, date below, legend EJERCITO CONSTITUCIONALISTA · 5 ₵ · 1914 · obverse cap and rays surrounded by legend · REPUBLICA MEXICANA · LIBERTAD · E. DE CHIHA",
-      "their_source": "https://en.numista.com/catalogue/pieces32634.html (N#32634 State of Chihuahua 5 Centavos 1914, KM#612: Obverse \"Cap and rays surrounded by l",
-      "links": [
-       "https://en.numista.com/catalogue/pieces32634.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:GB.X.20-pence:catalogs",
-     "kind": "verify",
-     "entity": "type",
-     "id": "GB.X.20-pence",
-     "field": "catalogs",
-     "coins": [
-      "C316"
-     ],
-     "label": "catalog of C316 · United Kingdom · 2014 · 20 pence · GBP",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "catalog",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:EC.X.10-cents:composition.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "EC.X.10-cents",
-     "field": "composition.text",
-     "coins": [
-      "C350"
-     ],
-     "label": "composition of C350 · East Caribbean States · 1991 · 10 cents · XCD",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "composition",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "Copper-nickel (1981-2000); Nickel-plated steel (2002-date)",
-      "their_source": "https://en.numista.com/932 (\"N# 932: Composition Copper-nickel; N# 5712: Composition Nickel-plated steel\")",
-      "links": [
-       "https://en.numista.com/932",
-       "https://en.numista.com/catalogue/pieces932.html",
-       "https://en.numista.com/catalogue/pieces5712.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:FR.X.10-centimes:catalogs",
-     "kind": "verify",
-     "entity": "type",
-     "id": "FR.X.10-centimes",
-     "field": "catalogs",
-     "coins": [
-      "C351"
-     ],
-     "label": "catalog of C351 · France · 1867 · 10 centimes · FRF",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "catalog",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:JP.Y.73a:composition.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "JP.Y.73a",
-     "field": "composition.text",
-     "coins": [
-      "C220",
-      "C270"
-     ],
-     "label": "composition of C220 · Japan · 1982 · 10 yen · JPY",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "composition",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": "bronze (Cu 95% · Zn 3–4% · Sn 1–2%)",
-      "their_source": "uCoin Y# 73a (https://en.ucoin.net/coin/japan-10-yen-1959-1989/?tid=2361, read 2026-11-21): Japan 10 yen 1959-1989 composition confirmed as ",
-      "links": [
-       "https://en.ucoin.net/coin/japan-10-yen-1959-1989/?tid=2361"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:specimen:C298:issue.mint_marks",
-     "kind": "verify",
+     "item": "arb:D0253",
+     "kind": "arbitrate",
      "entity": "specimen",
-     "id": "C298",
-     "field": "issue.mint_marks",
+     "id": "C046",
+     "field": "issue.year",
      "coins": [
-      "C298"
+      "C046"
      ],
-     "label": "mint of C298 · Italy · 1978 · 50 lire · ITL",
+     "label": "D0253 C046 issue.year",
      "authors": [
-      "gemini"
+      "gemini-api"
      ],
      "payload": {
-      "fact": "mint",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C298_rev.webp",
-        "file": "C298_rev.webp",
-        "original": "C298_Italy_1978_50Lire_rev.jpg",
-        "drive": null
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": true,
-     "inputs": [
-      "C298_rev.webp"
-     ]
-    },
-    {
-     "item": "verify:type:JM.X.10-cents:catalogs",
-     "kind": "verify",
-     "entity": "type",
-     "id": "JM.X.10-cents",
-     "field": "catalogs",
-     "coins": [
-      "C338"
-     ],
-     "label": "catalog of C338 · Jamaica · 1977 · 10 cents · JMD",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "catalog",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:JP.X.10-yen:catalogs",
-     "kind": "verify",
-     "entity": "type",
-     "id": "JP.X.10-yen",
-     "field": "catalogs",
-     "coins": [
-      "C344",
-      "C353"
-     ],
-     "label": "catalog of C344 · Japan · Heisei 14 (2002) · 10 yen · JPY",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "catalog",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "verify:type:DE.KM.210:issues.3.mintage",
-     "kind": "verify",
-     "entity": "type",
-     "id": "DE.KM.210",
-     "field": "issues.3.mintage",
-     "coins": [
-      "C336"
-     ],
-     "label": "mintage of C336 · Germany · 2002 · 10 euro cent · EUR",
-     "authors": [
-      "gemini"
-     ],
-     "payload": {
-      "fact": "mintage",
-      "author": "Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": true,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": [],
-     "issue_of": {
-      "issues.3.mintage": {
-       "year": 2002,
-       "mint": [
-        "A"
-       ],
-       "qualifier": null
+      "record": {
+       "by": "model:gemini-api:gemini-3.6-flash",
+       "source": "C046_obv.webp: 2010 on C046_obv.webp (read by the Gemini API, gemini-3.6-flash) [phase 2; confidence high]",
+       "ts": "2026-12-07T15:04:04Z",
+       "value": 2010
+      },
+      "claim": {
+       "value": 2011,
+       "by": "model:gemini-api:gemini-3.6-flash",
+       "source": "C046_obv.webp: 2011 at the bottom right of the oak twig on C046_obv.webp (read by the Gemini API, gemini-3.6-flash)",
+       "ts": "2026-12-07T15:11:59Z"
       }
-     }
+     },
+     "blind": false,
+     "inputs": []
     }
    ]
   }

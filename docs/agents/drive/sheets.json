@@ -52,6 +52,14 @@
      "path": "docs/agents/homework/sheets/HW-gemini-read-mint-20261207-1.jsonl",
      "sha256": "7fa332ef4d07a045b297f3ae29b00d385ace2e6479f8f86d037146e5eacbeb60",
      "lines": 2
+    },
+    {
+     "id": "HW-gemini-verify-20261207-3",
+     "kind": "verify",
+     "due": "2026-12-14",
+     "path": "docs/agents/homework/sheets/HW-gemini-verify-20261207-3.jsonl",
+     "sha256": "a59393fdba4d1bb1f09a15935e868556721c5e1e146fbbf146463a5418f5941b",
+     "lines": 1
     }
    ]
   },
@@ -75,12 +83,12 @@
      "lines": 7
     },
     {
-     "id": "HW-muse-verify-20261207-1",
-     "kind": "verify",
+     "id": "HW-muse-arbitrate-20261207-1",
+     "kind": "arbitrate",
      "due": "2026-12-14",
-     "path": "docs/agents/homework/sheets/HW-muse-verify-20261207-1.jsonl",
-     "sha256": "db4072d9b15ba698fc02b71e4e016ea04786ec6aa320255d6a27add99f5b2537",
-     "lines": 9
+     "path": "docs/agents/homework/sheets/HW-muse-arbitrate-20261207-1.jsonl",
+     "sha256": "32440c1ac19d84120a31c3ab211ecf875e04ff95c87b519aea3018d7978c7f33",
+     "lines": 1
     }
    ]
   },
@@ -125,11 +133,11 @@
    "name": "Gemini API",
    "sheets": [
     {
-     "id": "HW-gemini-api-verify-20261206-1",
+     "id": "HW-gemini-api-verify-20261207-1",
      "kind": "verify",
-     "due": "2026-12-13",
-     "path": "docs/agents/homework/sheets/HW-gemini-api-verify-20261206-1.jsonl",
-     "sha256": "df509ac368f145803bcdcba1b1abae7be8a34ef5f9c770989f06d3c1398d5de6",
+     "due": "2026-12-14",
+     "path": "docs/agents/homework/sheets/HW-gemini-api-verify-20261207-1.jsonl",
+     "sha256": "66076e59b1f3eab31dc891d8dcd6748152295c5e161dc9eed1fe4b5abed71a40",
      "lines": 40
     }
    ]
