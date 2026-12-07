@@ -5,6 +5,9 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-07] Claude: Gemini's floor dropped (owner, State Board t-floor)
+- Joseph ticked "Drop Gemini's 50-task floor": `docs/agents/roles.json` Gemini capacity 400 to 12 open sheets and per_kind 40 to 3, its status line (the top of its WORK QUEUE page) now says no floor, only work the collection needs and someone checks. The Forge's floor for Gemini is 0 in prometheus-hub (`tools/forge/build.py`). `homework.py --check` and `test_homework.py` pass.
+
 ### [2026-12-07] Claude: tr290: Numista refreshed from the session; per-mint mintages; four research questions closed; C300 photo
 - Numista values: the repo secret still can't be set from a session (the proxy refuses the Actions secrets API), so `fetch_numista_values.py` now also runs from a Claude session with `~/.numista_key` (never committed). Its matcher skips BU, proof and set rows and keeps the mint letter, and all 202 types were re-read with it. The weekly workflow stays idle until the owner adds NUMISTA_API_KEY to the repo's secrets.
 - `changes_claude_20261207-0400.jsonl`: C037 and C131 take their own mint's mintage (J Hamburg 758,640,000; G Karlsruhe 251,900,000; all-mint totals kept in mintage_text); C144's mint marks are corrected to crossed hammers and JEJ (my 6 Dec D0171 settlement had the GJL engraver's monogram wrong); Schön dropped from MT.KM.132; research questions closed on C064, C131, C144, C206.
