@@ -20,20 +20,28 @@
      "path": "docs/agents/homework/sheets/HW-gemini-verify-20261206-1.jsonl",
      "sha256": "b825fe00e105539c6f7b9b0dc310f4b2f4dde77a3b4055387754ea2b27fe4310",
      "lines": 1
+    },
+    {
+     "id": "HW-gemini-verify-20261207-1",
+     "kind": "verify",
+     "due": "2026-12-14",
+     "path": "docs/agents/homework/sheets/HW-gemini-verify-20261207-1.jsonl",
+     "sha256": "95739d29afb3b3489543ab544e3b3cd33188b073a920f7211a26fb4b1c4153db",
+     "lines": 7
+    },
+    {
+     "id": "HW-gemini-cite-20261207-1",
+     "kind": "cite",
+     "due": "2026-12-14",
+     "path": "docs/agents/homework/sheets/HW-gemini-cite-20261207-1.jsonl",
+     "sha256": "4a4e57f674cee170b156627a55e168a2fa06ffc0da1091308f2651c74f0f56ca",
+     "lines": 1
     }
    ]
   },
   "muse": {
    "name": "Muse",
    "sheets": [
-    {
-     "id": "HW-muse-arbitrate-20261202-1",
-     "kind": "arbitrate",
-     "due": "2026-12-09",
-     "path": "docs/agents/homework/sheets/HW-muse-arbitrate-20261202-1.jsonl",
-     "sha256": "0836e725fe0402d3be464ab3b56c04000259b3d0d90c7d0555a478ac05eb36a4",
-     "lines": 11
-    },
     {
      "id": "HW-muse-verify-20261202-1",
      "kind": "verify",
@@ -49,6 +57,14 @@
      "path": "docs/agents/homework/sheets/HW-muse-story-check-20261202-1.jsonl",
      "sha256": "8702d0775e34aadb75d7339ca2d7fefd5b423a9eb36460592489e8ff439bad82",
      "lines": 7
+    },
+    {
+     "id": "HW-muse-verify-20261207-1",
+     "kind": "verify",
+     "due": "2026-12-14",
+     "path": "docs/agents/homework/sheets/HW-muse-verify-20261207-1.jsonl",
+     "sha256": "db4072d9b15ba698fc02b71e4e016ea04786ec6aa320255d6a27add99f5b2537",
+     "lines": 9
     }
    ]
   },
@@ -76,8 +92,8 @@
      "kind": "arbitrate",
      "due": "2026-12-13",
      "path": "docs/agents/homework/sheets/HW-grok-arbitrate-20261206-1.jsonl",
-     "sha256": "8f7b36d92cb669eb69fb11ff183f1ce7a8232643691f13744dd3ba3f0c129321",
-     "lines": 7
+     "sha256": "5ac805e516e89ad39bada5a765651ea0e01496dadcddeafc51ecce49df5ed839",
+     "lines": 2
     },
     {
      "id": "HW-grok-verify-20261206-1",
@@ -86,6 +102,14 @@
      "path": "docs/agents/homework/sheets/HW-grok-verify-20261206-1.jsonl",
      "sha256": "e6c6afd8d6c46f8ff7a062beb30cbbdc48a1a3d72f99fe85ea06e0f50d290722",
      "lines": 19
+    },
+    {
+     "id": "HW-grok-verify-20261207-1",
+     "kind": "verify",
+     "due": "2026-12-14",
+     "path": "docs/agents/homework/sheets/HW-grok-verify-20261207-1.jsonl",
+     "sha256": "4d7366a4f9107f1e7bf8270e3a0ceafac8d5f2c630ef9530bf468076201943c0",
+     "lines": 1
     }
    ]
   },

@@ -1,6 +1,6 @@
 {
  "agent": "grok",
- "updated": "2026-12-06T18:22:05Z",
+ "updated": "2026-12-07T01:56:47Z",
  "assignments": [
   {
    "id": "HW-grok-research-20261205-1",
@@ -153,169 +153,6 @@
     }
    ],
    "items_full": [
-    {
-     "item": "arb:D0237",
-     "kind": "arbitrate",
-     "entity": "specimen",
-     "id": "T006",
-     "field": "value.est_usd",
-     "coins": [
-      "T006"
-     ],
-     "label": "D0237 T006 value.est_usd",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:muse-spark",
-       "source": "Dealer retail: MJM Magic, '$50.00 Single Prop Bill - Realistic Fake Money', $3.16, https://www.mjmmagic.com/store/5000-single-prop-bill-realistic-fake-money-p-35622.html . Single-bill replacement cost; grade N/A (not legal tender). [phase 2; confidence high]",
-       "ts": "2026-10-15T03:30:00Z",
-       "value": 3.16
-      },
-      "claim": {
-       "value": 0.2,
-       "by": "model:gemini",
-       "source": "Dependable Expendables (https://www.dependableexpendables.com/products/1-%E2%9C%94%EF%B8%8Frealaged%E2%84%A2-full-print-stack, read 2026-11-21): New Series $50 RealAged prop money 100-bill band = $19.99 USD ($0.20/bill retail equivalent; condition new/prop).",
-       "ts": "2026-11-21T19:59:54Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0241",
-     "kind": "arbitrate",
-     "entity": "specimen",
-     "id": "C312",
-     "field": "issue.mint_marks",
-     "coins": [
-      "C312"
-     ],
-     "label": "D0241 C312 issue.mint_marks",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:muse-spark",
-       "source": "photo NOID_CzechRepublic_2008_5Korun_obv.jpeg (pen label: CZECH REPUBLIC 2008 5 KORUN); identified from the owner's chat photo, 2026-11-02; denomination confirmed by the owner in chat; default value: catalog value for the type in circulated grade [phase 1; confidence med]",
-       "ts": "2026-11-04T17:30:19Z",
-       "value": []
-      },
-      "claim": {
-       "value": [
-        "b"
-       ],
-       "by": "model:gemini-task-mode",
-       "source": "Blind photo NOID_CzechRepublic_2008_5Korun_obv.jpeg clearly shows the crowned 'b' (Bizuterie Jablonec / Ceska mincovna) mintmark directly below '2008'; matches Numista N#2149 (https://en.numista.com/2149, 2008 b row).",
-       "ts": "2026-11-23T19:25:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0242",
-     "kind": "arbitrate",
-     "entity": "specimen",
-     "id": "C313",
-     "field": "issue.mint_marks",
-     "coins": [
-      "C313"
-     ],
-     "label": "D0242 C313 issue.mint_marks",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:muse-spark",
-       "source": "photo NOID_Russia_1992_20Roubles_rev.jpeg (pen label: RUSSIA 1992 20 ROUBLES); identified from the owner's chat photo, 2026-11-02; default value: catalog value for the type in circulated grade [phase 1; confidence low]",
-       "ts": "2026-11-04T17:30:22Z",
-       "value": []
-      },
-      "claim": {
-       "value": [
-        "ЛМД"
-       ],
-       "by": "model:gemini-task-mode",
-       "source": "Blind photo NOID_Russia_1992_20Roubles_rev.jpeg ultra-zoom clearly shows 'ЛМД' (Leningrad Mint) between 'РУБЛЕЙ' and '1992'; matches Numista N#4077 (https://en.numista.com/4077) and uCoin (https://en.ucoin.net/coin/russia-20-rubles-1992/?tid=3513, 1992 ЛМД row).",
-       "ts": "2026-11-23T19:25:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0243",
-     "kind": "arbitrate",
-     "entity": "specimen",
-     "id": "C333",
-     "field": "issue.mint_marks",
-     "coins": [
-      "C333"
-     ],
-     "label": "D0243 C333 issue.mint_marks",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:muse-spark",
-       "source": "photo NOID_Norway_1977_50Ore_obv.jpeg (pen label: NORWAY 1977 50 ORE); identified from the owner's chat photo, 2026-11-02; default value: catalog value for the type in circulated grade [phase 1; confidence med]",
-       "ts": "2026-11-04T17:31:10Z",
-       "value": []
-      },
-      "claim": {
-       "value": [
-        "⚒"
-       ],
-       "by": "model:gemini-task-mode",
-       "source": "Blind photos NOID_Norway_1977_50Ore_obv.jpeg and NOID_Norway_1977_50Ore_rev.jpeg clearly show the Kongsberg Mint crossed-hammers mark (⚒) below 'NORGE' flanked by mint director 'AB' and engraver 'ØH'; matches Numista N#1439 (https://en.numista.com/1439, 1977 AB row).",
-       "ts": "2026-11-23T19:25:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0245",
-     "kind": "arbitrate",
-     "entity": "specimen",
-     "id": "C347",
-     "field": "issue.mint_marks",
-     "coins": [
-      "C347"
-     ],
-     "label": "D0245 C347 issue.mint_marks",
-     "authors": [
-      "gemini",
-      "muse"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:muse-spark",
-       "source": "photo NOID_Guernsey_1893_8Doubles_obv.jpeg (pen label: GUERNSEY 1893 8 DOUBLES); identified from the owner's chat photos, 2026-11-09 [phase 1; confidence high]",
-       "ts": "2026-11-09T17:31:03Z",
-       "value": []
-      },
-      "claim": {
-       "value": [
-        "H"
-       ],
-       "by": "model:gemini-task-mode",
-       "source": "Blind photo NOID_Guernsey_1893_8Doubles_rev.jpeg ultra-zoom clearly shows 'H' (Heaton and Sons, Birmingham) below '1893' above the wreath bow; matches Numista N#5044 (https://en.numista.com/5044, 1893 H row).",
-       "ts": "2026-11-23T19:25:00Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
     {
      "item": "arb:D0246",
      "kind": "arbitrate",
@@ -1245,6 +1082,64 @@
      "inputs": [
       "C241_obv.webp"
      ]
+    }
+   ]
+  },
+  {
+   "id": "HW-grok-verify-20261207-1",
+   "agent": "grok",
+   "kind": "verify",
+   "issued": "2026-12-07T01:56:47Z",
+   "lease_until": "2026-12-14T01:56:47Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "verify:type:GG.X.8-doubles:issues.1.mintage",
+     "entity": "type",
+     "id": "GG.X.8-doubles",
+     "field": "issues.1.mintage"
+    }
+   ],
+   "items_full": [
+    {
+     "item": "verify:type:GG.X.8-doubles:issues.1.mintage",
+     "kind": "verify",
+     "entity": "type",
+     "id": "GG.X.8-doubles",
+     "field": "issues.1.mintage",
+     "coins": [
+      "C347"
+     ],
+     "label": "mintage of C347 · Guernsey · 1893 · 8 doubles · GGP",
+     "authors": [
+      "gemini"
+     ],
+     "payload": {
+      "fact": "mintage",
+      "author": "Gemini (model not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [],
+      "audit": true,
+      "lookup_blind": true,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": false,
+     "inputs": [],
+     "issue_of": {
+      "issues.1.mintage": {
+       "year": 1893,
+       "mint": [
+        "H"
+       ],
+       "qualifier": null
+      }
+     }
     }
    ]
   }

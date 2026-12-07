@@ -22,11 +22,11 @@
   var tilt, RATE = 1, ctx = null, master, limiter, agc, duckG, bed, dry, sends = {}, irs = {}, buffers = {}, loading = {};
   var preset = null, layers = [], timers = [], P = { intensity: 1, rain: .6, wind: .5, storm: 3, tod: 22, vol: .9, drag: 0, px: .5, py: .5 };
   var muted = false, vol = .9, sleepT = 0, listeners = {}, budget = 1, noiseBufs = {};
-  try { muted = localStorage.getItem("tr_mute_v1") === "1"; vol = +(localStorage.getItem("tr_scape_vol") || .9); } catch (e) {}
+  try { muted = localStorage.getItem("tr_mute_v1") === "1"; vol = +(localStorage.getItem("tr_scape_vol") || .9); } catch (e) { /* storage blocked (private mode): the default stands */ }
   var R = Math.random, clamp = function (v, a, b) { return v < a ? a : v > b ? b : v; };
   function rr(a, b) { return a + R() * (b - a); }
   function db(d) { return Math.pow(10, d / 20); }
-  function emit(type, d) { (listeners[type] || []).forEach(function (f) { try { f(d); } catch (e) {} }); }
+  function emit(type, d) { (listeners[type] || []).forEach(function (f) { try { f(d); } catch (e) { (window.titanQuiet || Function.prototype)("scape.listener", e); } }); }
   var useWebm = (function () { var a = document.createElement("audio"); return !!(a.canPlayType && a.canPlayType('audio/webm; codecs="opus"')) && !/^((?!chrome|android).)*safari/i.test(navigator.userAgent); })();
 
   function tier() { var q = window.TitanQuality; var t = q && (q.tier || (q.get && q.get())); var m = { low: .4, medium: .65, high: 1, ultra: 1.3, max: 1.6 }; return m[String(t || "").toLowerCase()] || 1; }
@@ -37,7 +37,7 @@
     if (ctx) return ctx;
     if (!AC && !ext) return null;
     if (ext) ctx = ext.ctx;
-    else { try { if (navigator.audioSession) navigator.audioSession.type = "ambient"; } catch (e) {} ctx = new AC({ latencyHint: "playback" }); }
+    else { try { if (navigator.audioSession) navigator.audioSession.type = "ambient"; } catch (e) { /* no audio-session API in this browser: the default applies */ } ctx = new AC({ latencyHint: "playback" }); }
     master = ctx.createGain(); master.gain.value = muted ? 0 : vol;
     limiter = ctx.createDynamicsCompressor();
     limiter.threshold.value = -4; limiter.knee.value = 2; limiter.ratio.value = 20; limiter.attack.value = .002; limiter.release.value = .18;
@@ -63,12 +63,12 @@
   addEventListener("pointermove", function (e) { var x = e.clientX / innerWidth, y = e.clientY / innerHeight, t = performance.now();
     if (lastPM && (e.buttons || e.pointerType === "touch")) { var v = Math.hypot(x - lastPM[0], y - lastPM[1]) / Math.max(8, t - lastPM[2]) * 1000; P.drag = clamp(P.drag * .7 + v * .3 * .5, 0, 1); }
     lastPM = [x, y, t]; P.px = x; P.py = y; }, { passive: true });
-  addEventListener("pointerdown", function (e) { P.px = e.clientX / innerWidth; P.py = e.clientY / innerHeight; if (preset && preset.on && ctx) try { preset.on({ type: "touch", x: P.px, y: P.py }, ctx.currentTime); } catch (er) {} }, { passive: true });
+  addEventListener("pointerdown", function (e) { P.px = e.clientX / innerWidth; P.py = e.clientY / innerHeight; if (preset && preset.on && ctx) try { preset.on({ type: "touch", x: P.px, y: P.py }, ctx.currentTime); } catch (er) { (window.titanQuiet || Function.prototype)("scape.preset", er); } }, { passive: true });
   setInterval(function () { P.drag *= .86; }, 50);
   ["pointerdown", "touchend", "keydown"].forEach(function (ev) { addEventListener(ev, function () { if (ctx && ctx.state !== "running") resume(); }, { passive: true, capture: true }); });
   document.addEventListener("visibilitychange", function () { if (!ctx || ext) return; if (document.hidden) ctx.suspend(); else if (preset && !muted) ctx.resume(); });
 
-  function setMuted(m, silent) { muted = !!m; try { localStorage.setItem("tr_mute_v1", muted ? "1" : "0"); } catch (e) {}
+  function setMuted(m, silent) { muted = !!m; try { localStorage.setItem("tr_mute_v1", muted ? "1" : "0"); } catch (e) { /* storage blocked (private mode): the default stands */ }
     if (master) master.gain.setTargetAtTime(muted ? 0 : vol, ctx.currentTime, .08);
     if (!silent) window.dispatchEvent(new CustomEvent("titan:mute", { detail: { muted: muted, from: "scape" } })); emit("mute", muted); }
   addEventListener("titan:mute", function (e) { if (e.detail && e.detail.from !== "scape") setMuted(e.detail.muted, true); });
@@ -261,7 +261,7 @@
   function stopAll(fade) {
     var old = layers; layers = [];
     old.forEach(function (L) { L.dead = true; clearTimeout(L._g); clearTimeout(L._w); (L.timers || []).forEach(clearTimeout); L.g.gain.setTargetAtTime(0, ctx.currentTime, (fade || .5) / 3);
-      setTimeout(function () { L.nodes.forEach(function (n) { try { n.stop(); } catch (e) {} }); try { L.g.disconnect(); L.wet.disconnect(); } catch (e) {} }, (fade || .5) * 1000 + 600); });
+      setTimeout(function () { L.nodes.forEach(function (n) { try { n.stop(); } catch (e) { /* already stopped or released: nothing left to clean up */ } }); try { L.g.disconnect(); L.wet.disconnect(); } catch (e) { /* already stopped or released: nothing left to clean up */ } }, (fade || .5) * 1000 + 600); });
     preset = null;
   }
   /* engine-originated visual events (e.g. its own lightning): tell the visuals */
@@ -277,11 +277,11 @@
     var b = new Float32Array(an.fftSize), depth = o.depth || 8, thr = o.threshold || -38;
     var id = setInterval(function () { an.getFloatTimeDomainData(b); var s = 0; for (var i = 0; i < b.length; i++) s += b[i] * b[i]; var lv = 10 * Math.log10(s / b.length + 1e-9);
       var red = clamp((lv - thr) * .5, 0, depth) + Math.abs(duckDb); duckG.gain.setTargetAtTime(db(-red), ctx.currentTime, red > 0 ? .05 : .5); }, 40);
-    return function () { clearInterval(id); try { node.disconnect(an); } catch (e) {} };
+    return function () { clearInterval(id); try { node.disconnect(an); } catch (e) { /* already stopped or released: nothing left to clean up */ } };
   }
 
   function setParam(k, v) { P[k] = v; layers.forEach(function (L) { if (L.update) L.update(k, v); }); if (preset && preset.update) preset.update(P, k); emit("param", { k: k, v: v }); }
-  function setVolume(v) { vol = clamp(v, 0, 1); try { localStorage.setItem("tr_scape_vol", vol); } catch (e) {} if (master && !muted) master.gain.setTargetAtTime(vol, ctx.currentTime, .1); }
+  function setVolume(v) { vol = clamp(v, 0, 1); try { localStorage.setItem("tr_scape_vol", vol); } catch (e) { /* storage blocked (private mode): the default stands */ } if (master && !muted) master.gain.setTargetAtTime(vol, ctx.currentTime, .1); }
   function sleep(min) { clearTimeout(sleepT); if (!min) return; sleepT = setTimeout(function () { master.gain.setTargetAtTime(0, ctx.currentTime, 20); setTimeout(function () { stopAll(1); master.gain.value = muted ? 0 : vol; }, 70000); }, min * 60000); }
 
   /* the listener turns with a room's camera (yaw right = positive, pitch up = positive, radians): sounds stay where they are in the

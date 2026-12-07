@@ -13,8 +13,8 @@
   var TIERS = { low: .45, medium: .65, high: .85, ultra: 1, max: 1.35 };
   /* Quality: TitanQuality.tier() first, then localStorage tr_quality (legacy tr_quality_v1), ?q= override; default High. Never auto-downgrades. */
   K.tier = function () { var Q = window.TitanQuality, v = null;
-    try { v = Q && (typeof Q.tier === "function" ? Q.tier() : typeof Q.level === "function" ? Q.level() : Q.tier || Q.level); } catch (e) {}
-    if (!v) try { v = localStorage.getItem("tr_quality") || localStorage.getItem("tr_quality_v1"); } catch (e) {}
+    try { v = Q && (typeof Q.tier === "function" ? Q.tier() : typeof Q.level === "function" ? Q.level() : Q.tier || Q.level); } catch (e) { (window.titanQuiet || Function.prototype)("scene.nms.quality", e); }
+    if (!v) try { v = localStorage.getItem("tr_quality") || localStorage.getItem("tr_quality_v1"); } catch (e) { /* storage blocked (private mode): the default stands */ }
     var m = /[?&]q=(low|medium|high|ultra|max)/i.exec(location.search); if (m) v = m[1];
     return TIERS[String(v || "high").toLowerCase()] || .85; };
   var HEAD = "#version 300 es\nprecision highp float;\nNOISE\nuniform vec2 uRes, uP, uTapP, uDrag; uniform float uT, uDown, uTap, uQ, uFl; out vec4 o;\n" +
@@ -813,7 +813,7 @@
   K.scenes = S;
   /* Sound sync (audio/scape engine listens for window "titan:fx"): what a tap means in each scene. */
   var TAPFX = { shatter: "shatter", arcane: "arc", portal: "arc", plasmaglobe: "arc", waterfall: "splash", spellorb: "arc", glowworms: "splash", jellyfish: "touch", frost: "frost", lava: "touch", crystals: "touch", glowforest: "touch" };
-  function fx(type, x, y, power) { try { dispatchEvent(new CustomEvent("titan:fx", { detail: { type: type, x: x, y: y, power: power, from: "scene" } })); } catch (e) {} }
+  function fx(type, x, y, power) { try { dispatchEvent(new CustomEvent("titan:fx", { detail: { type: type, x: x, y: y, power: power, from: "scene" } })); } catch (e) { (window.titanQuiet || Function.prototype)("scene.nms.event", e); } }
   /* Scene id -> soundscape preset id (audio/scape/presets.js) for pages that start sound by scene. */
   K.sceneSound = { nebula: "space", galaxy: "space", sun: "space", blackhole: "blackhole", rainforest: "rainforest", aurora: "aurora", lava: "lava", waterfall: "waterfall",
     glowforest: "fireflies", jellyfish: "underwater", orbit: "space", eclipse: "space", glowworms: "underwater", opal: "crystal", spellorb: "plasma", comet: "space", pulsar: "space", dunes: "sandstorm", frost: "blizzard", clockwork: "crystal", ringworld: "space", wormhole: "space", sakura: "rainforest", cathedral: "crystal", bubbles: "bubbles", shatter: "glass", crystals: "crystal", arcane: "plasma", portal: "plasma", plasmaglobe: "plasma" };

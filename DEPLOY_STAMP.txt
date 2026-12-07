@@ -1,1 +1,1 @@
-tr288 2026-12-06 Grok and Gemini intake (117 events, 47 to 25 disagreements), wants prices, explicit errors
+tr289 2026-12-07 disagreements 25 to 3 (Numista API and the photos), the last silent errors

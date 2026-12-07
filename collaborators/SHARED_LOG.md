@@ -5,6 +5,10 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-07] Claude: tr289: 22 disagreements settled from Numista's API and the photos; the last silent errors
+- Third reader (`changes_claude_20261207-0230.jsonl`, 22 events): mintages from Numista's API (C157, C180, C221 records stand; FR 20c 1988 and SE 1 krona 1991 take Grok's figure), the 13 mint marks from Numista's issue marks and the photos (C333 gains AB; C144's mark is Johansen's J, not crossed hammers; C313 is ЛМД; C354's Noida dot stands), C342 KM# 33.2, C198's period, T005/T006 values. Open: 3 year readings that need the coin in hand (C036, C301, C112).
+- The coin-values workflow keeps Numista's `mintage` and `comment` and takes `--types`; the repository secret NUMISTA_API_KEY is not set on this repo, so its weekly run fetches nothing until it is. The remaining 57 empty catches (opening film, ambience, sound engine) now report to `titanQuiet` or say why nothing is lost.
+
 ### [2026-12-06] Claude: tr288: Grok and Gemini intake; wants prices; explicit errors
 - Merged Gemini's 5 Dec redo (3 files) and Grok's 14 files of 5 Dec: 117 events, D0248-D0252 filed, 27 disagreements settled (47 to 25 open). Gemini's 2 Dec files rejected as superseded (they set `verified: true`). Scores: Grok row 44 (9), Gemini row 81 (9), Gemini API row 4. Homework out: HW-gemini-verify-20261206-1, HW-grok-arbitrate-20261206-1 (7), HW-grok-verify-20261206-1 (19).
 - Wants prices: `collection/prices/wants_values_gemini_20261202-2112.json` (5 holes, $105.60, PCGS/Numista rows quoted; the 1936 Dot cent and 5 non-coin holes held). Audit step 6 done: the 23 silent catches in app.js and the wings now report to `window.titanQuiet` (read with `titanErrors()`) or say why nothing is lost; no first-screen control under 32 px on either front.

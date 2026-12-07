@@ -71,7 +71,7 @@
     if (featured) return true;
     if (!v || !v.flips || !v.flips.length) return false;
     var pieces = null;
-    try { pieces = v.metals.inventory.ag.junk_flips.pieces; } catch (e) {}
+    try { pieces = v.metals.inventory.ag.junk_flips.pieces; } catch (e) { /* older data without the junk-flip count: the default stands */ }
     var list = v.flips.filter(function (f) { return f && f.country && f.year && f.denom && pieces && pieces[f.scan]; });
     var withPhoto = v.flips.filter(function (f) { return f && f.country && f.year && f.denom && f.photos && f.photos.obv; });
     if (withPhoto.length) list = withPhoto;
@@ -80,10 +80,10 @@
       if (withThumb.length) list = withThumb;
     }
     if (!list.length) return false;
-    var last = null; try { last = localStorage.getItem("tr_splash_feat_v3"); } catch (e) {}
+    var last = null; try { last = localStorage.getItem("tr_splash_feat_v3"); } catch (e) { /* storage blocked (private mode): the default stands */ }
     var f, tries = 0;
     do { f = list[Math.floor(Math.random() * list.length)]; } while (list.length > 1 && f.scan === last && ++tries < 10);
-    try { localStorage.setItem("tr_splash_feat_v3", f.scan || ""); } catch (e) {}
+    try { localStorage.setItem("tr_splash_feat_v3", f.scan || ""); } catch (e) { /* storage blocked (private mode): the default stands */ }
     featured = fromFlip(f);
     return true;
   }
@@ -92,7 +92,7 @@
     featured = FALLBACK[Math.floor(Math.random() * FALLBACK.length)];
   }
   function whenFeatured(cb) { if (featured) cb(); else featWait.push(cb); }
-  function gotFeatured() { var w = featWait; featWait = []; w.forEach(function (cb) { try { cb(); } catch (e) {} }); }
+  function gotFeatured() { var w = featWait; featWait = []; w.forEach(function (cb) { try { cb(); } catch (e) { (window.titanQuiet || Function.prototype)("splash.listener", e); } }); }
   if (pickFeatured(window.vault)) gotFeatured();
   else {
     var poll = setInterval(function () { if (pickFeatured(window.vault)) { clearInterval(poll); gotFeatured(); } }, 80);
@@ -109,7 +109,7 @@
      Browsers allow sound before a tap only for installed apps / engaged sites; if blocked, the first tap turns sound on instead of skipping. */
   var Sfx = (function () {
     var KEY = "tr_splash_sound_v2", on = true, ctx = null, out = null, noise = null, verb = null, room = null;
-    try { on = localStorage.getItem(KEY) !== "0"; } catch (e) {}
+    try { on = localStorage.getItem(KEY) !== "0"; } catch (e) { /* storage blocked (private mode): the default stands */ }
     function ensure() {
       if (!on) return null;
       try {
@@ -148,7 +148,7 @@
     var api = {
       isOn: function () { return on; },
       set: function (v) {
-        on = !!v; try { localStorage.setItem(KEY, on ? "1" : "0"); } catch (e) {}
+        on = !!v; try { localStorage.setItem(KEY, on ? "1" : "0"); } catch (e) { /* storage blocked (private mode): the default stands */ }
         if (on) ensure(); else api.stop(0.2);
       },
       gesture: function () { if (on) ensure(); },
@@ -200,8 +200,8 @@
       },
       stop: function (fade) {
         if (!ctx) return; var c = ctx, o = out; ctx = null; hum = null;
-        try { o.gain.setTargetAtTime(0.0001, c.currentTime, Math.max(fade, 0.01) / 3); } catch (e) {}
-        setTimeout(function () { try { c.close(); } catch (e) {} }, fade * 1000 + 300);
+        try { o.gain.setTargetAtTime(0.0001, c.currentTime, Math.max(fade, 0.01) / 3); } catch (e) { /* the media or audio node is gone: nothing to adjust */ }
+        setTimeout(function () { try { c.close(); } catch (e) { /* already stopped or released: nothing left to clean up */ } }, fade * 1000 + 300);
       }
     };
     return api;
@@ -231,7 +231,7 @@
   }
   function unlockSound() {
     soundUnlocked = true; Sfx.gesture();
-    var v = filmVideo(); if (v) { try { v.muted = false; if (v.paused) { var pp = v.play(); if (pp && pp.catch) pp.catch(function () {}); } } catch (e) {} }
+    var v = filmVideo(); if (v) { try { v.muted = false; if (v.paused) { var pp = v.play(); if (pp && pp.catch) pp.catch(function () {}); } } catch (e) { /* the media or audio node is gone: nothing to adjust */ } }
     if (soundHint) { soundHint.remove(); soundHint = null; }
     syncSound();
   }
@@ -245,7 +245,7 @@
     btnSound.addEventListener("pointerdown", function (e) { e.stopPropagation(); });
     btnSound.addEventListener("click", function (e) {
       e.stopPropagation();
-      if (audible()) { Sfx.set(false); var v = filmVideo(); if (v) { try { v.muted = true; } catch (er) {} } syncSound(); }
+      if (audible()) { Sfx.set(false); var v = filmVideo(); if (v) { try { v.muted = true; } catch (er) { /* the media or audio node is gone: nothing to adjust */ } } syncSound(); }
       else { Sfx.set(true); unlockSound(); }        // the tap itself is the gesture the browser wants: one tap = sound
     });
   }
@@ -287,7 +287,7 @@
   var filmEl = null;                                  // the playing opening film, if any (FILM path)
   var motion = null;                                  // the running theme motion splash, if any (MOTION path)
   /* A removed <video> keeps downloading the rest of the clip (up to ~15 MB) unless its source is dropped: always stop it this way. */
-  function dropVideo(v) { if (!v) return; try { v.pause(); v.removeAttribute("src"); v.load(); } catch (e) {} if (v.parentNode) v.parentNode.removeChild(v); }
+  function dropVideo(v) { if (!v) return; try { v.pause(); v.removeAttribute("src"); v.load(); } catch (e) { /* already stopped or released: nothing left to clean up */ } if (v.parentNode) v.parentNode.removeChild(v); }
   function finish(quick, ms) {
     if (finished) return;
     if (filmEl && quick) return filmExit(Math.max(ms || 0, 0.9));   // skip, cap or end: always the zoom-through, never a hard cut
@@ -314,7 +314,7 @@
     (function fade() {
       if (!v || state === "done") return;
       var k = Math.min(1, (performance.now() - t0) / (sec * 1000));
-      try { v.volume = v0 * (1 - k) * (1 - k); } catch (e) {}
+      try { v.volume = v0 * (1 - k) * (1 - k); } catch (e) { /* the media or audio node is gone: nothing to adjust */ }
       if (k < 1) requestAnimationFrame(fade);
     })();
     Sfx.stop(0.5);
@@ -330,16 +330,16 @@
     window.removeEventListener("popstate", onNav);
     document.removeEventListener("visibilitychange", onVis);
     root.removeEventListener("pointerdown", onPointer);
-    if (gl) { try { gl.dispose(); } catch (e) {} }
+    if (gl) { try { gl.dispose(); } catch (e) { /* already stopped or released: nothing left to clean up */ } }
     gl = null;
-    if (motion) { try { motion.stop(); } catch (e) {} motion = null; }
+    if (motion) { try { motion.stop(); } catch (e) { /* already stopped or released: nothing left to clean up */ } motion = null; }
     Sfx.stop(1.6);
     lockApp(false);
     html.classList.remove("ts-on", "ts-reveal", "ts-film-reveal", "ts-filmplay");
-    try { sessionStorage.setItem("tr_splash_v1", "1"); sessionStorage.removeItem("tr_splash_film_resume"); } catch (e) {}
+    try { sessionStorage.setItem("tr_splash_v1", "1"); sessionStorage.removeItem("tr_splash_film_resume"); } catch (e) { /* storage blocked (private mode): the default stands */ }
     Array.prototype.forEach.call(root.querySelectorAll("video"), dropVideo);
     if (root.parentNode) root.parentNode.removeChild(root);
-    try { window.dispatchEvent(new CustomEvent("titan:splash-done")); } catch (e) {}
+    try { window.dispatchEvent(new CustomEvent("titan:splash-done")); } catch (e) { (window.titanQuiet || Function.prototype)("splash.event", e); }
   }
   function onVis() { if (!document.hidden && performance.now() - tStart > CAP_MS) finish(true, 0.2); }
   document.addEventListener("visibilitychange", onVis);
@@ -357,7 +357,7 @@
 
   window.TitanSplash = {
     replay: function () {
-      try { sessionStorage.removeItem("tr_splash_v1"); } catch (e) {}
+      try { sessionStorage.removeItem("tr_splash_v1"); } catch (e) { /* storage blocked (private mode): the default stands */ }
       var u = new URL(location.href); u.searchParams.set("splash", "1"); u.hash = ""; location.href = u.toString();
     }
   };
@@ -407,7 +407,7 @@
     }
     whenFeatured(go);                                  // the coin is known (or fell back) within ~0.9 s; start by 0.3 s whatever happens
     later(go, 300);
-    whenFeatured(function () { if (motion && featured && featured.thumb) { try { motion.feature(featured); } catch (e) {} } });
+    whenFeatured(function () { if (motion && featured && featured.thumb) { try { motion.feature(featured); } catch (e) { (window.titanQuiet || Function.prototype)("splash.feature", e); } } });
     return true;
   }
 
@@ -433,10 +433,10 @@
     if (!list || !list.length) return null;
     var forced = /[?&]film=(\d+)/.exec(location.search);
     if (forced) return list[clamp(+forced[1], 0, list.length - 1)];
-    var last = null; try { last = localStorage.getItem("tr_splash_film_last"); } catch (e) {}
+    var last = null; try { last = localStorage.getItem("tr_splash_film_last"); } catch (e) { /* storage blocked (private mode): the default stands */ }
     var pool = list.length > 1 ? list.filter(function (f) { return f !== last; }) : list;
     var pick = pool[Math.floor(Math.random() * pool.length)];
-    try { localStorage.setItem("tr_splash_film_last", pick); } catch (e) {}
+    try { localStorage.setItem("tr_splash_film_last", pick); } catch (e) { /* storage blocked (private mode): the default stands */ }
     return pick;
   }
   /* On Data Saver or a 2g/3g connection the film is skipped (the theme's opening runs; nothing big to download). ?film=N still forces a
@@ -457,14 +457,14 @@
     var portrait = (window.innerHeight || 1) >= (window.innerWidth || 1);
     // One clip per launch: if the page reloaded mid-film (tab restore, manual refresh), resume the SAME clip where it was.
     var resume = null;
-    try { resume = JSON.parse(sessionStorage.getItem("tr_splash_film_resume") || "null"); } catch (e) {}
+    try { resume = JSON.parse(sessionStorage.getItem("tr_splash_film_resume") || "null"); } catch (e) { /* a damaged saved position: start from the beginning */ }
     if (resume && !(resume.src && /\.mp4$/.test(resume.src) && Date.now() - resume.at < 90000)) resume = null;
     var src = resume ? resume.src : pickFilm(portrait ? FILM.portrait : FILM.landscape);
     if (!src) return false;
     var v = document.createElement("video");
     if (!v.canPlayType || !v.canPlayType('video/mp4; codecs="avc1.640028, mp4a.40.2"')) return false;
     if (!resume) src = "/titan-media/" + src + ".mp4";   // the films live in the titan-media repo (moved 2026-12-05): live at /titan-media/, a local copy in ./titan-media/ for local runs and CI
-    if (resume && resume.t > 0.5) v.addEventListener("loadedmetadata", function () { try { v.currentTime = Math.min(resume.t, (v.duration || 99) - 2); } catch (e) {} }, { once: true });
+    if (resume && resume.t > 0.5) v.addEventListener("loadedmetadata", function () { try { v.currentTime = Math.min(resume.t, (v.duration || 99) - 2); } catch (e) { /* the media or audio node is gone: nothing to adjust */ } }, { once: true });
     var lastSave = 0;
     v.className = "ts-film"; v.muted = true; v.defaultMuted = true; v.playsInline = true; v.setAttribute("playsinline", ""); v.setAttribute("muted", "");
     v.preload = "auto"; v.src = src;
@@ -487,7 +487,7 @@
     var EXIT = FILM.exit || 1.6;                        // seconds: the hand-over starts this long before the last frame
     v.addEventListener("timeupdate", function () {
       if (v.duration && v.currentTime > v.duration - EXIT) filmEnd(EXIT);
-      if (performance.now() - lastSave > 500) { lastSave = performance.now(); try { sessionStorage.setItem("tr_splash_film_resume", JSON.stringify({ src: src, t: v.currentTime, at: Date.now() })); } catch (e) {} }
+      if (performance.now() - lastSave > 500) { lastSave = performance.now(); try { sessionStorage.setItem("tr_splash_film_resume", JSON.stringify({ src: src, t: v.currentTime, at: Date.now() })); } catch (e) { /* storage blocked (private mode): the default stands */ } }
       if (!shown && !after() && v.duration && v.currentTime > v.duration - tail - 1.2) {
         shown = true;
         whenFeatured(function () { if (state === "done") return; showFeatureText(); var f = $(".ts-feature"); if (f) { f.style.transition = "opacity .6s ease"; f.style.opacity = "1"; } });
@@ -534,7 +534,7 @@
     if (v) {
       var v0 = v.volume, t0 = performance.now();
       v.style.transition = "opacity .7s ease"; v.style.opacity = "0";
-      (function fade() { var k = Math.min(1, (performance.now() - t0) / 700); try { v.volume = v0 * (1 - k); } catch (e) {} if (k < 1 && state !== "done") requestAnimationFrame(fade); })();
+      (function fade() { var k = Math.min(1, (performance.now() - t0) / 700); try { v.volume = v0 * (1 - k); } catch (e) { /* the media or audio node is gone: nothing to adjust */ } if (k < 1 && state !== "done") requestAnimationFrame(fade); })();
       later(function () { dropVideo(v); root.classList.remove("ts-filmon"); }, 760);
     }
   }
@@ -543,7 +543,7 @@
   if (!window.THREE) { stillPath("nogl"); finish(true, 0.25); return; }
   try { initGL(); } catch (err) {
     if (window.console) console.warn("splash gl", err);
-    if (gl && gl.dispose) { try { gl.dispose(); } catch (e) {} } gl = null;
+    if (gl && gl.dispose) { try { gl.dispose(); } catch (e) { /* already stopped or released: nothing left to clean up */ } } gl = null;
     root.classList.remove("ts-glon"); finish(true, 0.25);          // WebGL failed: instant fade to the app
   }
   }
@@ -966,7 +966,7 @@
       var q = a.concat(b);
       if (f.photo) q.push(function () {                      // real obverse photo (Phase 2) replaces the medallion face
         var im = new Image(); im.crossOrigin = "anonymous";
-        im.onload = function () { if (!alive) return; try { var S = 1024, c = canvasEl(S), g = c.getContext("2d"); g.beginPath(); g.arc(S / 2, S / 2, S / 2, 0, 7); g.clip(); var m = Math.min(im.width, im.height); g.drawImage(im, (im.width - m) / 2, (im.height - m) / 2, m, m, 0, 0, S, S); var t = ctexture(c, { srgb: true }); faceMats[0].map = t; faceMats[0].color.set(0xffffff); faceMats[0].normalMap = null; faceMats[0].roughness = 0.35; faceMats[0].roughnessMap = null; faceMats[0].needsUpdate = true; } catch (e) {} };
+        im.onload = function () { if (!alive) return; try { var S = 1024, c = canvasEl(S), g = c.getContext("2d"); g.beginPath(); g.arc(S / 2, S / 2, S / 2, 0, 7); g.clip(); var m = Math.min(im.width, im.height); g.drawImage(im, (im.width - m) / 2, (im.height - m) / 2, m, m, 0, 0, S, S); var t = ctexture(c, { srgb: true }); faceMats[0].map = t; faceMats[0].color.set(0xffffff); faceMats[0].normalMap = null; faceMats[0].roughness = 0.35; faceMats[0].roughnessMap = null; faceMats[0].needsUpdate = true; } catch (e) { (window.titanQuiet || Function.prototype)("splash.image", e); } };
         im.src = f.photo;
       });
       q.push(function () { coinReady = true; coin.visible = true; if (then) then(); });
@@ -1351,7 +1351,7 @@
     layout();
     update(0, 0.016);
     var tb1 = performance.now();
-    try { renderer.compile(scene, camera); } catch (e) {}
+    try { renderer.compile(scene, camera); } catch (e) { (window.titanQuiet || Function.prototype)("splash.compile", e); }
     perf.boot = { marks: bootM, plate: Math.round(tq1 - tq0), turned: Math.round(tq2 - tq1), guil: Math.round(tq3 - tq2), env: Math.round(tbEnv), textures: Math.round(tbTex), build: Math.round(tb1 - tb0), compile: Math.round(performance.now() - tb1) };
     raf = requestAnimationFrame(frame);
 
@@ -1359,7 +1359,7 @@
       layout: layout,
       dispose: function () {
         alive = false; cancelAnimationFrame(raf);
-        try { window.__tsPerfLast = window.TitanSplash._debug.perf(); } catch (e) {}
+        try { window.__tsPerfLast = window.TitanSplash._debug.perf(); } catch (e) { (window.titanQuiet || Function.prototype)("splash.perf", e); }
         freeTargets();
         scene.traverse(function (o) {
           if (o.geometry) o.geometry.dispose();
@@ -1370,10 +1370,10 @@
         });
         mats.forEach(function (m) { ["normalMap", "roughnessMap", "bumpMap"].forEach(function (k) { if (m[k]) m[k].dispose(); }); m.dispose(); });
         pmats.forEach(function (m) { m.dispose(); }); mDepth.dispose(); quadGeo.dispose();
-        owned.forEach(function (x) { try { x.dispose(); } catch (e) {} });
+        owned.forEach(function (x) { try { x.dispose(); } catch (e) { /* already stopped or released: nothing left to clean up */ } });
         if (scene.environment) scene.environment = null;
         renderer.dispose(); if (renderer.forceContextLoss) renderer.forceContextLoss();
-        try { renderer.domElement.width = 1; renderer.domElement.height = 1; } catch (e) {}
+        try { renderer.domElement.width = 1; renderer.domElement.height = 1; } catch (e) { /* already stopped or released: nothing left to clean up */ }
         if (window.TitanSplash) delete window.TitanSplash._debug;
       }
     };

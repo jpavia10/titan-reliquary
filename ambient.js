@@ -423,11 +423,11 @@
   function setBinaural(type) {
     activeBinaural = type || "off";
     if (bbLeftOsc) {
-      try { bbLeftOsc.stop(); bbRightOsc.stop(); } catch (_) {}
+      try { bbLeftOsc.stop(); bbRightOsc.stop(); } catch (_) { /* already stopped or released: nothing left to clean up */ }
       bbLeftOsc = null; bbRightOsc = null;
     }
-    if (bbMerger) { try { bbMerger.disconnect(); } catch (_) {} bbMerger = null; }
-    if (bbGain) { try { bbGain.disconnect(); } catch (_) {} bbGain = null; }
+    if (bbMerger) { try { bbMerger.disconnect(); } catch (_) { /* already stopped or released: nothing left to clean up */ } bbMerger = null; }
+    if (bbGain) { try { bbGain.disconnect(); } catch (_) { /* already stopped or released: nothing left to clean up */ } bbGain = null; }
     if (activeBinaural === "off" || !activeBinaural) {
       panel.querySelectorAll(".amb-bb-btn").forEach((b) => b.classList.toggle("active", b.dataset.bb === "off"));
       return;
@@ -554,10 +554,10 @@
         delete pendingStopTimers[id];
         if (!state.layers[id].on) {
           if (n.el) {
-            try { n.el.pause(); n.el.currentTime = 0; } catch (_) {}
+            try { n.el.pause(); n.el.currentTime = 0; } catch (_) { /* already stopped or released: nothing left to clean up */ }
           }
           if (n.synth) {
-            try { n.synth.stop(); } catch (_) {}
+            try { n.synth.stop(); } catch (_) { /* already stopped or released: nothing left to clean up */ }
             n.synth = null;
           }
         }
@@ -1171,7 +1171,7 @@
     const from = el.volume, to = directLevel(target), t0 = performance.now();
     const done = () => {
       clearInterval(n.fadeT); n.fadeT = 0;
-      if (to === 0 && !state.layers[id].on) { try { el.pause(); el.currentTime = 0; } catch (_) {} }
+      if (to === 0 && !state.layers[id].on) { try { el.pause(); el.currentTime = 0; } catch (_) { /* already stopped or released: nothing left to clean up */ } }
     };
     if (dur <= 0 || from === to) { el.volume = to; done(); return; }
     n.fadeT = setInterval(() => {
@@ -1214,8 +1214,8 @@
     if (!n || n.el !== el || !el.getAttribute("src")) return;
     const code = el.error && el.error.code;
     if (code === 1) return; // aborted by us
-    el.removeAttribute("src"); try { el.load(); } catch (_) {}
-    if (n.mes) { try { n.mes.disconnect(); } catch (_) {} n.mes = null; }
+    el.removeAttribute("src"); try { el.load(); } catch (_) { /* already stopped or released: nothing left to clean up */ }
+    if (n.mes) { try { n.mes.disconnect(); } catch (_) { /* already stopped or released: nothing left to clean up */ } n.mes = null; }
     clearInterval(n.fadeT); n.fadeT = 0;
     n.el = null;
     if (!n.direct) {                       // CORS-mode failed: retry once as a plain element
@@ -1942,7 +1942,7 @@
   function stopSynths() {
     for (const id of Object.keys(SYNTH)) {
       const n = nodes[id];
-      if (n && n.synth) { try { n.synth.stop(); } catch (_) {} n.synth = null; }
+      if (n && n.synth) { try { n.synth.stop(); } catch (_) { /* already stopped or released: nothing left to clean up */ } n.synth = null; }
     }
   }
   function rebuildSynths() {
@@ -1965,7 +1965,7 @@
       hideTimer = 0;
       if (!hiddenSuspended || !ctx) return;
       stopSynths();                                   // their setTimeout schedulers would be throttled and pile up
-      eachRecorded((id, n) => { try { n.el.pause(); } catch (_) {} });
+      eachRecorded((id, n) => { try { n.el.pause(); } catch (_) { /* already stopped or released: nothing left to clean up */ } });
       stopPanDrift();
       ctx.suspend().catch(() => {});
     }, 160);

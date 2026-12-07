@@ -2536,7 +2536,7 @@
     if (html.classList.contains("tr-atmos")) return false;                            // the Atmosphere flies into the theme's own world instead
     /* every theme is a photograph now (wings/plate.js): the photo itself comes up with a short push in, nothing covers the screen */
     var PL = window.TitanPlate; if (PL && PL.has && PL.has(id) && motionLevel() === "full") { PL.arrive(id); return true; }
-    if (sw) { var old = sw; sw = null; window.removeEventListener("keydown", old.onKey, true); try { old.api && old.api.stop(); } catch (e) {} if (old.root.parentNode) old.root.parentNode.removeChild(old.root); }
+    if (sw) { var old = sw; sw = null; window.removeEventListener("keydown", old.onKey, true); try { old.api && old.api.stop(); } catch (e) { /* already stopped or released: nothing left to clean up */ } if (old.root.parentNode) old.root.parentNode.removeChild(old.root); }
     var root = document.createElement("div");
     root.className = "ts-switch"; root.setAttribute("role", "presentation");
     root.innerHTML = '<button type="button" class="ts-switch-skip">Skip</button>';
@@ -2549,7 +2549,7 @@
     need(id).then(function () {
       if (sw !== cur) return;
       try {
-        cur.api = play(root, id, null, function (info) { if (sw === cur) endSwitch(!!(info && info.wiped)); }, { tableOnly: true, cue: function () { try { if (window.TitanUISounds && window.TitanUISounds.play) window.TitanUISounds.play("coin-open"); } catch (e) {} } });
+        cur.api = play(root, id, null, function (info) { if (sw === cur) endSwitch(!!(info && info.wiped)); }, { tableOnly: true, cue: function () { try { if (window.TitanUISounds && window.TitanUISounds.play) window.TitanUISounds.play("coin-open"); } catch (e) { (window.titanQuiet || Function.prototype)("motion-splash.sound", e); } } });
       } catch (e) { if (window.console) console.warn("opening switch", e); endSwitch(true); return; }
       setTimeout(function () { if (sw === cur) endSwitch(false); }, 6000);   // backstop
     });

@@ -1,7 +1,7 @@
 {
  "schema": "titan-homework/1",
  "about": "Assignment state of the research loop (tools/agents/homework.py; docs/agents/RESEARCH_LOOP.md). Generated: do not edit by hand. Assignments keep their items until answered or past the lease; `tried` remembers who could not do an item.",
- "updated": "2026-12-06T18:22:05Z",
+ "updated": "2026-12-07T01:56:47Z",
  "seq": {
   "grok-cite-20261009": 1,
   "grok-catno-20261009": 1,
@@ -233,7 +233,11 @@
   "gemini-api-verify-20261206": 1,
   "gemini-verify-20261206": 1,
   "grok-arbitrate-20261206": 1,
-  "grok-verify-20261206": 1
+  "grok-verify-20261206": 1,
+  "gemini-verify-20261207": 1,
+  "gemini-cite-20261207": 1,
+  "grok-verify-20261207": 1,
+  "muse-verify-20261207": 1
  },
  "assignments": [
   {
@@ -37061,9 +37065,13 @@
    "kind": "arbitrate",
    "issued": "2026-12-02T17:28:51Z",
    "lease_until": "2026-12-09T17:28:51Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-07T01:56:47Z",
+   "result": {
+    "items": 11,
+    "closed": 11,
+    "left": 0
+   },
    "items": [
     {
      "item": "arb:D0164",
@@ -39496,6 +39504,162 @@
      "entity": "type",
      "id": "GB.KM.935a",
      "field": "denomination.value"
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-verify-20261207-1",
+   "agent": "gemini",
+   "kind": "verify",
+   "issued": "2026-12-07T01:56:47Z",
+   "lease_until": "2026-12-14T01:56:47Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "verify:specimen:C347:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C347",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "verify:specimen:C313:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C313",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "verify:type:FR.KM.930:issues.2.mintage",
+     "entity": "type",
+     "id": "FR.KM.930",
+     "field": "issues.2.mintage"
+    },
+    {
+     "item": "verify:type:NO.X.50-ore:issues.1.mintage",
+     "entity": "type",
+     "id": "NO.X.50-ore",
+     "field": "issues.1.mintage"
+    },
+    {
+     "item": "verify:specimen:C312:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C312",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "verify:specimen:C333:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C333",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "verify:type:SE.X.1-krona:issues.0.mintage",
+     "entity": "type",
+     "id": "SE.X.1-krona",
+     "field": "issues.0.mintage"
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-cite-20261207-1",
+   "agent": "gemini",
+   "kind": "cite",
+   "issued": "2026-12-07T01:56:47Z",
+   "lease_until": "2026-12-14T01:56:47Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "cite:CZ.X.5-korun",
+     "entity": "type",
+     "id": "CZ.X.5-korun",
+     "field": null
+    }
+   ]
+  },
+  {
+   "id": "HW-grok-verify-20261207-1",
+   "agent": "grok",
+   "kind": "verify",
+   "issued": "2026-12-07T01:56:47Z",
+   "lease_until": "2026-12-14T01:56:47Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "verify:type:GG.X.8-doubles:issues.1.mintage",
+     "entity": "type",
+     "id": "GG.X.8-doubles",
+     "field": "issues.1.mintage"
+    }
+   ]
+  },
+  {
+   "id": "HW-muse-verify-20261207-1",
+   "agent": "muse",
+   "kind": "verify",
+   "issued": "2026-12-07T01:56:47Z",
+   "lease_until": "2026-12-14T01:56:47Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "verify:type:MX-CHI.KM.612:design.text",
+     "entity": "type",
+     "id": "MX-CHI.KM.612",
+     "field": "design.text"
+    },
+    {
+     "item": "verify:type:GB.X.20-pence:catalogs",
+     "entity": "type",
+     "id": "GB.X.20-pence",
+     "field": "catalogs"
+    },
+    {
+     "item": "verify:type:EC.X.10-cents:composition.text",
+     "entity": "type",
+     "id": "EC.X.10-cents",
+     "field": "composition.text"
+    },
+    {
+     "item": "verify:type:FR.X.10-centimes:catalogs",
+     "entity": "type",
+     "id": "FR.X.10-centimes",
+     "field": "catalogs"
+    },
+    {
+     "item": "verify:type:JP.Y.73a:composition.text",
+     "entity": "type",
+     "id": "JP.Y.73a",
+     "field": "composition.text"
+    },
+    {
+     "item": "verify:specimen:C298:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C298",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "verify:type:JM.X.10-cents:catalogs",
+     "entity": "type",
+     "id": "JM.X.10-cents",
+     "field": "catalogs"
+    },
+    {
+     "item": "verify:type:JP.X.10-yen:catalogs",
+     "entity": "type",
+     "id": "JP.X.10-yen",
+     "field": "catalogs"
+    },
+    {
+     "item": "verify:type:DE.KM.210:issues.3.mintage",
+     "entity": "type",
+     "id": "DE.KM.210",
+     "field": "issues.3.mintage"
     }
    ]
   }

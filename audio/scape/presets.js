@@ -27,7 +27,7 @@
       o.type = "sawtooth"; o.frequency.value = k.rr(38, 60); olp.type = "lowpass"; olp.frequency.value = 220; og.gain.value = .25;
       n.connect(bp); bp.connect(g); g.connect(dest); o.connect(olp); olp.connect(og); og.connect(dest); var t = c.currentTime; n.start(t, Math.random() * 4); o.start(t);
       var f0 = o.frequency.value; return { rate: function (r) { n.playbackRate.setTargetAtTime(r, c.currentTime, .04); o.frequency.setTargetAtTime(f0 * r, c.currentTime, .04); },
-        stop: function () { try { n.stop(); o.stop(); } catch (e) {} } };
+        stop: function () { try { n.stop(); o.stop(); } catch (e) { /* already stopped or released: nothing left to clean up */ } } };
     }, { ref: 4 });
   }
   function nb(k) { if (!k.noiseBuf) { var c = k.ctx, b = c.createBuffer(1, c.sampleRate * 6, c.sampleRate), d = b.getChannelData(0); for (var i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; k.noiseBuf = b; } }
@@ -403,7 +403,7 @@
       k.poisson(drift, function () { return .6; }, function () { var dir = Math.random() < .5 ? 1 : -1, z = -k.rr(.6, 2.5), y = k.rr(-.5, 1.5);
         var V = k.mover(drift, k.rr(3, 6), function (u) { return [dir * (u - .5) * 4, y + u * .5, z]; }, function (dest) { var n = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain(); n.buffer = k.noiseBuf; n.loop = true;
           f.type = "bandpass"; f.frequency.value = k.rr(6000, 9000); f.Q.value = 6; g.gain.value = .03; n.connect(f); f.connect(g); g.connect(dest); n.start();
-          return { rate: function (r) { n.playbackRate.value = r; }, stop: function () { try { n.stop(); } catch (e) {} } }; }, { ref: .5 });
+          return { rate: function (r) { n.playbackRate.value = r; }, stop: function () { try { n.stop(); } catch (e) { /* already stopped or released: nothing left to clean up */ } } }; }, { ref: .5 });
         if (Math.random() < .5) setTimeout(function () { if (!drift.dead) pop(k, drift, .5 + V.pos[0] / 5, .5 - V.pos[1] / 3); }, k.rr(1.5, 3) * 1000); });
     },
     on: function (d) { if ((d.type === "touch" || d.type === "pop") && this._p && !this._p.dead) pop(this._k, this._p, d.x == null ? .5 : d.x, d.y == null ? .5 : d.y); } });
@@ -420,7 +420,7 @@
       k.poisson(fall, function () { return .25 * k.P.intensity; }, function () { var a0 = Math.random() * 6.28, r0 = k.rr(40, 80);
         k.mover(fall, k.rr(3, 6), function (u) { var r = r0 * Math.pow(1 - u, 2) + .5, a = a0 + u * u * 12; return [Math.cos(a) * r, k.rr(-.2, .2), Math.sin(a) * r]; }, function (dest) {
           var n = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain(); n.buffer = (nb(k), k.noiseBuf); n.loop = true; f.type = "bandpass"; f.frequency.value = 1200; f.Q.value = 3; g.gain.value = .5;
-          n.connect(f); f.connect(g); g.connect(dest); n.start(); return { rate: function (r) { n.playbackRate.setTargetAtTime(r, c.currentTime, .05); f.frequency.setTargetAtTime(1200 * r * r, c.currentTime, .05); }, stop: function () { try { n.stop(); } catch (e) {} } }; }, { ref: 4 }); });
+          n.connect(f); f.connect(g); g.connect(dest); n.start(); return { rate: function (r) { n.playbackRate.setTargetAtTime(r, c.currentTime, .05); f.frequency.setTargetAtTime(1200 * r * r, c.currentTime, .05); }, stop: function () { try { n.stop(); } catch (e) { /* already stopped or released: nothing left to clean up */ } } }; }, { ref: 4 }); });
       var gw = k.L("chirps", "Gravitational-wave chirps", .4, { wet: 1.5 });
       k.poisson(gw, function () { return 1 / 30; }, function (t) { var o = c.createOscillator(), g = c.createGain(), d = k.rr(1.5, 3); o.frequency.setValueAtTime(30, t); o.frequency.exponentialRampToValueAtTime(k.rr(250, 400), t + d);
         g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.25, t + d * .97); g.gain.linearRampToValueAtTime(0, t + d + .05); o.connect(g); g.connect(gw.g); o.start(t); o.stop(t + d + .1); k.emit("ripple", { at: t + d }); });
@@ -508,7 +508,7 @@
       var streak = k.L("streaks", "Streaks flying past", .6); k.poisson(streak, function () { return 1.4 * k.P.intensity; }, function () { var a = Math.random() * 6.28, r = k.rr(1.5, 4);
         k.mover(streak, k.rr(.8, 1.6), function (u) { return [Math.cos(a) * r, Math.sin(a) * r, -40 + u * 80]; }, function (dest) { var n = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain(); n.buffer = (nb(k), k.noiseBuf); n.loop = true;
           f.type = "bandpass"; f.frequency.value = k.rr(1500, 4000); f.Q.value = 4; g.gain.value = .5; n.connect(f); f.connect(g); g.connect(dest); n.start();
-          return { rate: function (rt) { n.playbackRate.setTargetAtTime(rt, c.currentTime, .03); }, stop: function () { try { n.stop(); } catch (e) {} } }; }, { ref: 2 }); });
+          return { rate: function (rt) { n.playbackRate.setTargetAtTime(rt, c.currentTime, .03); }, stop: function () { try { n.stop(); } catch (e) { /* already stopped or released: nothing left to clean up */ } } }; }, { ref: 2 }); });
       var spiral = k.L("spiral", "Spiral drop", .35, { wet: 1.2 }); k.poisson(spiral, function () { return 1 / 9; }, function (t) { swell(k, spiral, spiral.g, t, { f0: 3000, f1: 120, d: k.rr(3, 6), gain: .5, q: 6, peak: .3 }); k.emit("ripple", {}); });
     } });
 
@@ -549,11 +549,11 @@
   var TICKS = [[.664, .13], [1.67, .13], [2.664, .13], [3.67, .13]];   // onsets measured in audio/ambience/clock (tick, tock, tick, tock)
   var GONG = [13.735, .6];                                            // an isolated strike in audio/ambience/chimes (about 4.2 kHz)
   function audioAt(c, wallMs) { var pm = wallMs - (Date.now() - performance.now());
-    try { if (c.getOutputTimestamp) { var ts = c.getOutputTimestamp(); if (ts.performanceTime > 0) return ts.contextTime + (pm - ts.performanceTime) / 1000; } } catch (e) {}
+    try { if (c.getOutputTimestamp) { var ts = c.getOutputTimestamp(); if (ts.performanceTime > 0) return ts.contextTime + (pm - ts.performanceTime) / 1000; } } catch (e) { /* no output timestamp: fall back to the context clock below */ }
     return c.currentTime + (pm - performance.now()) / 1000 - (c.outputLatency || c.baseLatency || 0); }
   function cut(k, dest, name, t, seg, rate, gain, rel) { var c = k.ctx, g = c.createGain(); g.connect(dest); var end = t + seg[1] / rate;
     g.gain.setValueAtTime(gain, t); g.gain.setValueAtTime(gain, Math.max(t, end - rel)); g.gain.linearRampToValueAtTime(0, end);
-    k.oneShot(g, name, { t: t, segs: [seg], rate: rate }); setTimeout(function () { try { g.disconnect(); } catch (e) {} }, (end - c.currentTime) * 1000 + 400); }
+    k.oneShot(g, name, { t: t, segs: [seg], rate: rate }); setTimeout(function () { try { g.disconnect(); } catch (e) { /* already stopped or released: nothing left to clean up */ } }, (end - c.currentTime) * 1000 + 400); }
   TS.define("movement", { name: "Inside a watch movement", space: "hall", params: { intensity: 1 },
     build: function (k) { var c = k.ctx; this._k = k;
       var room = k.L("room", "Bench room", .42, { wet: .3 }); k.grains(room, "roomTone", { grain: 3, density: 1.6, spread: .4 });

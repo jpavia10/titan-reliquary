@@ -55,7 +55,7 @@
     return (loadP = src("audio/scape/engine.js").then(function () { return src("audio/scape/presets.js"); }).then(function () {
       TS = window.TitanScape; out = bus.ctx.createGain(); out.connect(bus.input); TS.attach(bus.ctx, out); vol();
       volT = setInterval(vol, 500);
-      try { var mb = G.musicBus(); if (mb && mb.input) unside = TS.sidechain(mb.input, { depth: 9, threshold: -40 }); } catch (e) {}
+      try { var mb = G.musicBus(); if (mb && mb.input) unside = TS.sidechain(mb.input, { depth: 9, threshold: -40 }); } catch (e) { (window.titanQuiet || Function.prototype)("scape.sidechain", e); }
       return TS; }).catch(function (e) { loadP = null; throw e; }));
   }
   function vol() { if (!out) return; var G = window.TitanGen, v = (G && G.getVolume ? G.getVolume() : .6) * lvl * (G && G.getLevels ? Math.min(1.2, G.getLevels().amb) : 1); out.gain.setTargetAtTime(v, out.context.currentTime, .2); }

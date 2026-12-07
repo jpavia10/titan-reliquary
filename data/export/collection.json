@@ -1,10 +1,10 @@
 {
  "about": "Titan Reliquary full export (fix list #104): the master record of collection/ in one file, plus certainty per piece.",
- "generated_at": "2026-12-06T18:22:05Z",
- "content_hash": "dcadb4fbbb4776bb",
+ "generated_at": "2026-12-07T01:56:47Z",
+ "content_hash": "24d5f2eb760e14fd",
  "schema": 2,
  "board": {
-  "ledger_version": "v3:dcadb4fbbb4776bb",
+  "ledger_version": "v3:24d5f2eb760e14fd",
   "vault": 1636,
   "next_soft_beat": 1700,
   "grand": 5404.72,
@@ -3459,6 +3459,16 @@
    "issues": [
     {
      "mint_marks": [],
+     "mint_text": "Jablonec mint monogram below the lion",
+     "mintage": 11617000,
+     "mintage_text": null,
+     "qualifier": null,
+     "year": 2008
+    },
+    {
+     "mint_marks": [
+      "b"
+     ],
      "mint_text": "Jablonec mint monogram below the lion",
      "mintage": 11617000,
      "mintage_text": null,
@@ -7527,7 +7537,7 @@
     {
      "mint_marks": [],
      "mint_text": "Pessac mint; cornucopia and dolphin privy marks",
-     "mintage": 223220011,
+     "mintage": 223230576,
      "mintage_text": null,
      "qualifier": null,
      "year": 1988
@@ -10515,6 +10525,16 @@
    "issues": [
     {
      "mint_marks": [],
+     "mint_text": "no mint mark read — the area below the date is too dark in the photos to call",
+     "mintage": 118000,
+     "mintage_text": null,
+     "qualifier": null,
+     "year": 1893
+    },
+    {
+     "mint_marks": [
+      "H"
+     ],
      "mint_text": "no mint mark read — the area below the date is too dark in the photos to call",
      "mintage": 118000,
      "mintage_text": null,
@@ -16974,6 +16994,17 @@
      "mintage_text": null,
      "qualifier": null,
      "year": 1977
+    },
+    {
+     "mint_marks": [
+      "AB",
+      "crossed hammers"
+     ],
+     "mint_text": "Kongsberg mint; crossed-hammers mint mark",
+     "mintage": 19411750,
+     "mintage_text": null,
+     "qualifier": null,
+     "year": 1977
     }
    ],
    "legal_tender": {
@@ -17501,6 +17532,16 @@
      "mintage_text": null,
      "qualifier": null,
      "year": 1992
+    },
+    {
+     "mint_marks": [
+      "ЛМД"
+     ],
+     "mint_text": "mint monogram under РУБЛЕЙ on this side, too small to read in the phone photo (ММД Moscow or ЛМД Leningrad)",
+     "mintage": null,
+     "mintage_text": null,
+     "qualifier": null,
+     "year": 1992
     }
    ],
    "legal_tender": {
@@ -17759,7 +17800,7 @@
     {
      "mint_marks": [],
      "mint_text": "Eskilstuna mint",
-     "mintage": 34179398,
+     "mintage": 34249994,
      "mintage_text": null,
      "qualifier": null,
      "year": 1991
@@ -25118,7 +25159,9 @@
    "insurance": null,
    "invoice_ref": null,
    "issue": {
-    "mint_marks": [],
+    "mint_marks": [
+     "b"
+    ],
     "mint_text": "Jablonec mint monogram below the lion",
     "mintage": 11617000,
     "mintage_text": null,
@@ -25148,8 +25191,8 @@
     "phase": 2,
     "phase1_at": "2026-11-04T17:30:19Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-06T23:26:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-07T02:30:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -31770,8 +31813,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T05:44:53Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-12-06T08:54:31Z",
-    "phase2_by": "model:gemini-api:gemini-4-hydrogen"
+    "phase2_at": "2026-12-07T02:30:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -32314,8 +32357,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T05:44:53Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-11-25T05:25:46Z",
-    "phase2_by": "model:muse-spark"
+    "phase2_at": "2026-12-07T02:30:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -33760,8 +33803,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T05:44:53Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-11-23T18:55:00Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-07T02:30:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -34473,8 +34516,8 @@
     "phase": 2,
     "phase1_at": "2026-10-03T16:14:37Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-12-05T18:33:46Z",
-    "phase2_by": "model:grok-bot"
+    "phase2_at": "2026-12-07T02:30:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -34793,7 +34836,7 @@
    "issue": {
     "mint_marks": [],
     "mint_text": "Pessac mint; cornucopia and dolphin privy marks",
-    "mintage": 223220011,
+    "mintage": 223230576,
     "mintage_text": null,
     "qualifier": null,
     "year": 1988
@@ -37049,8 +37092,8 @@
     "phase": 2,
     "phase1_at": "2026-11-18T17:10:00Z",
     "phase1_by": "model:gemini",
-    "phase2_at": "2026-11-23T18:55:00Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-07T02:30:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -38468,8 +38511,8 @@
     "phase": 2,
     "phase1_at": "2026-11-18T17:10:00Z",
     "phase1_by": "model:gemini",
-    "phase2_at": "2026-12-06T08:54:31Z",
-    "phase2_by": "model:gemini-api:gemini-3.6-flash"
+    "phase2_at": "2026-12-07T02:30:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -40370,7 +40413,9 @@
    "insurance": null,
    "invoice_ref": null,
    "issue": {
-    "mint_marks": [],
+    "mint_marks": [
+     "H"
+    ],
     "mint_text": "no mint mark read — the area below the date is too dark in the photos to call",
     "mintage": 118000,
     "mintage_text": null,
@@ -40401,8 +40446,8 @@
     "phase": 2,
     "phase1_at": "2026-11-09T17:31:03Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-21T05:03:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-07T02:30:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -41033,8 +41078,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T05:44:53Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-11-23T18:56:29Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-07T02:30:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -41564,8 +41609,8 @@
     "phase": 2,
     "phase1_at": "2026-11-09T20:42:02Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-12-05T18:33:23Z",
-    "phase2_by": "model:grok-bot"
+    "phase2_at": "2026-12-07T02:30:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -47549,8 +47594,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T05:44:53Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-11-23T18:56:29Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-07T02:30:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -47642,8 +47687,8 @@
     "phase": 2,
     "phase1_at": "2026-10-03T16:14:37Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-19T17:36:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-07T02:30:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -48005,8 +48050,8 @@
     "phase": 2,
     "phase1_at": "2026-10-03T16:14:37Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-19T17:36:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-07T02:30:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -48462,8 +48507,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T05:44:53Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-12-06T08:54:31Z",
-    "phase2_by": "model:gemini-api:gemini-4-hydrogen"
+    "phase2_at": "2026-12-07T02:30:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -48611,7 +48656,10 @@
    "insurance": null,
    "invoice_ref": null,
    "issue": {
-    "mint_marks": [],
+    "mint_marks": [
+     "AB",
+     "crossed hammers"
+    ],
     "mint_text": "Kongsberg mint; crossed-hammers mint mark",
     "mintage": 19411750,
     "mintage_text": null,
@@ -48642,8 +48690,8 @@
     "phase": 2,
     "phase1_at": "2026-11-04T17:31:10Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-06T23:27:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-07T02:30:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -49141,7 +49189,9 @@
    "insurance": null,
    "invoice_ref": null,
    "issue": {
-    "mint_marks": [],
+    "mint_marks": [
+     "ЛМД"
+    ],
     "mint_text": "mint monogram under РУБЛЕЙ on this side, too small to read in the phone photo (ММД Moscow or ЛМД Leningrad)",
     "mintage": null,
     "mintage_text": null,
@@ -49171,8 +49221,8 @@
     "phase": 2,
     "phase1_at": "2026-11-04T22:00:10Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-11-06T23:26:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-07T02:30:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -49414,7 +49464,7 @@
    "issue": {
     "mint_marks": [],
     "mint_text": "Eskilstuna mint",
-    "mintage": 34179398,
+    "mintage": 34249994,
     "mintage_text": null,
     "qualifier": null,
     "year": 1991
@@ -51068,8 +51118,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T06:20:29Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-10-30T02:55:30Z",
-    "phase2_by": "model:muse-spark"
+    "phase2_at": "2026-12-07T02:30:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -51162,8 +51212,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T06:20:29Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-10-23T16:46:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-07T02:30:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -85292,11 +85342,17 @@
     "n": 2
    },
    "mint": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "ARBITRATION D0190 (third value): C004_obv.webp 4x zoom + https://en.numista.com/147 (Netherlands 5 Euro Cents KM# 236, row 2000 Bow and arro",
+    "level": "checked",
+    "by": "Claude + Gemini (model not recorded)",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces147.html via Numista API v3 (api.numista.com/v3/types/147/issues, read 2026-12-07): every 2000 issue ",
     "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     },
      {
       "a": "gemini",
       "m": null,
@@ -85305,8 +85361,10 @@
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/pieces147.html",
      "https://en.numista.com/147"
-    ]
+    ],
+    "n": 2
    },
    "catalog": {
     "level": "checked",
@@ -86037,11 +86095,17 @@
     "n": 2
    },
    "mint": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "ARBITRATION D0191 (third value): C007_rev.webp 4x zoom + https://en.numista.com/3 (France 10 Centimes KM# 929, row 1963 Owl, 217 601 000; Mi",
+    "level": "checked",
+    "by": "Claude + Gemini (model not recorded)",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces3.html via Numista API v3 (api.numista.com/v3/types/3/issues, read 2026-12-07): the 1963 issue (id 67",
     "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     },
      {
       "a": "gemini",
       "m": null,
@@ -86050,8 +86114,10 @@
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/pieces3.html",
      "https://en.numista.com/3"
-    ]
+    ],
+    "n": 2
    },
    "catalog": {
     "level": "checked",
@@ -86790,11 +86856,17 @@
     "n": 2
    },
    "mint": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "ARBITRATION D0192 (third value): C010_rev.webp 4x zoom + https://en.numista.com/731 (Netherlands 25 Cents KM# 204, row 1996 Bow and arrow, 2",
+    "level": "checked",
+    "by": "Claude + Gemini (model not recorded)",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces731.html via Numista API v3 (api.numista.com/v3/types/731/issues, read 2026-12-07): the 1996 issue (i",
     "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     },
      {
       "a": "gemini",
       "m": null,
@@ -86803,8 +86875,10 @@
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/pieces731.html",
      "https://en.numista.com/731"
-    ]
+    ],
+    "n": 2
    },
    "catalog": {
     "level": "checked",
@@ -92012,11 +92086,17 @@
     "n": 2
    },
    "mint": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "ARBITRATION D0193 (claim wins): C032_rev.webp + https://en.numista.com/1124 (Hungary 1 Forint KM# 575, row 1967 BP., 60 000 000; Mint BP. Hu",
+    "level": "checked",
+    "by": "Claude + Gemini (model not recorded)",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces1124.html via Numista API v3 (api.numista.com/v3/types/1124/issues, read 2026-12-07): the 1967 issue ",
     "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     },
      {
       "a": "gemini",
       "m": null,
@@ -92025,8 +92105,10 @@
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/pieces1124.html",
      "https://en.numista.com/1124"
-    ]
+    ],
+    "n": 2
    },
    "catalog": {
     "level": "checked",
@@ -93932,11 +94014,17 @@
     "n": 2
    },
    "mint": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "ARBITRATION D0194 (claim wins): C041_rev.webp 4x zoom + https://en.numista.com/4 (France 20 Centimes KM# 930, row 1974 Owl, 54 348 811; Mint",
+    "level": "checked",
+    "by": "Claude + Gemini (model not recorded)",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces4.html via Numista API v3 (api.numista.com/v3/types/4/issues, read 2026-12-07): the 1974 issue (id 11",
     "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     },
      {
       "a": "gemini",
       "m": null,
@@ -93945,8 +94033,10 @@
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/pieces4.html",
      "https://en.numista.com/4"
-    ]
+    ],
+    "n": 2
    },
    "catalog": {
     "level": "checked",
@@ -107428,11 +107518,17 @@
     "n": 2
    },
    "mint": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "ARBITRATION D0197 (third value): C104_rev.webp 4x zoom + https://en.numista.com/731 (Netherlands 25 Cents KM# 204, row 1996 Bow and arrow, 2",
+    "level": "checked",
+    "by": "Claude + Gemini (model not recorded)",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces731.html via Numista API v3 (api.numista.com/v3/types/731/issues, read 2026-12-07): the 1996 issue (i",
     "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     },
      {
       "a": "gemini",
       "m": null,
@@ -107441,8 +107537,10 @@
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/pieces731.html",
      "https://en.numista.com/731"
-    ]
+    ],
+    "n": 2
    },
    "catalog": {
     "level": "checked",
@@ -111889,11 +111987,17 @@
     "n": 2
    },
    "mint": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "ARBITRATION D0198 (claim wins): C125_rev.webp 4x zoom + https://en.numista.com/3 (France 10 Centimes KM# 929, row 1984 Dolphin, 200 002 447;",
+    "level": "checked",
+    "by": "Claude + Gemini (model not recorded)",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces3.html via Numista API v3 (api.numista.com/v3/types/3/issues, read 2026-12-07): the 1984 issue (id 88",
     "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     },
      {
       "a": "gemini",
       "m": null,
@@ -111902,8 +112006,10 @@
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/pieces3.html",
      "https://en.numista.com/3"
-    ]
+    ],
+    "n": 2
    },
    "catalog": {
     "level": "checked",
@@ -115496,11 +115602,17 @@
     "n": 2
    },
    "mint": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "ARBITRATION D0199 (third value): C144_rev.webp 4x zoom + https://en.numista.com/1442 (Norway 50 Ore KM# 460, row 1998 JEJ, 30 898 003; Marks",
+    "level": "checked",
+    "by": "Claude + Gemini (model not recorded)",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces1442.html via Numista API v3 (api.numista.com/v3/types/1442/issues, read 2026-12-07): the 1998 issue ",
     "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     },
      {
       "a": "gemini",
       "m": null,
@@ -115509,8 +115621,10 @@
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/pieces1442.html",
      "https://en.numista.com/1442"
-    ]
+    ],
+    "n": 2
    },
    "catalog": {
     "level": "checked",
@@ -118479,10 +118593,16 @@
    },
    "mintage": {
     "level": "checked",
-    "by": "Grok (version not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-10-24",
-    "source": "Numista N#25746 https://en.numista.com/catalogue/pieces25746.html date table, 2014 row: Mintage 490 202 020. Read 2026-10-24.",
+    "by": "Claude + Grok (version not recorded) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces25746.html via Numista API v3 (api.numista.com/v3/types/25746/issues, read 2026-12-07): the 2014 circ",
     "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     },
      {
       "a": "grok",
       "m": null,
@@ -118499,7 +118619,7 @@
     "links": [
      "https://en.numista.com/catalogue/pieces25746.html"
     ],
-    "n": 2
+    "n": 3
    },
    "value": {
     "level": "checked",
@@ -123911,10 +124031,16 @@
    },
    "mintage": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Grok (version not recorded)",
-    "ts": "2026-11-05",
-    "source": "https://en.numista.com/catalogue/pieces25766.html (Numista N# 25766 2012 circulation row: 339,802,350)",
+    "by": "Claude + Gemini (model not recorded) + Grok (version not recorded)",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces25766.html via Numista API v3 (api.numista.com/v3/types/25766/issues, read 2026-12-07): the 2012 circ",
     "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     },
      {
       "a": "gemini",
       "m": null,
@@ -123931,7 +124057,7 @@
     "links": [
      "https://en.numista.com/catalogue/pieces25766.html"
     ],
-    "n": 2
+    "n": 3
    },
    "value": {
     "level": "checked",
@@ -128143,11 +128269,17 @@
     "n": 3
    },
    "period": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces2562.html (\"Issuer: Netherlands · Queen: Wilhelmina (1890-1948) · KONINGRIJK DER NEDERLANDEN\")",
+    "level": "checked",
+    "by": "Claude + Gemini (model not recorded)",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces2562.html: this type's coins (C198) are dated 1948, the bronze Wilhelmina cent KM# 175 of the Kingdom",
     "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     },
      {
       "a": "gemini",
       "m": null,
@@ -128156,8 +128288,10 @@
      }
     ],
     "links": [
-     "https://en.numista.com/catalogue/pieces2562.html"
-    ]
+     "https://en.numista.com/catalogue/pieces2562.html",
+     "https://en.numista.com/catalogue/pieces3368.html"
+    ],
+    "n": 2
    }
   },
   "C199": {
@@ -133468,10 +133602,16 @@
    },
    "mintage": {
     "level": "checked",
-    "by": "Grok (version not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-10-17",
-    "source": "Numista N#5 (https://en.numista.com/catalogue/pieces5.html): mintage table row '1986 — 110 003 011' (circulation strike).",
+    "by": "Claude + Grok (version not recorded) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces5.html via Numista API v3 (api.numista.com/v3/types/5/issues, read 2026-12-07): the 1986 issue (id 16",
     "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     },
      {
       "a": "grok",
       "m": null,
@@ -133488,7 +133628,7 @@
     "links": [
      "https://en.numista.com/catalogue/pieces5.html"
     ],
-    "n": 2
+    "n": 3
    },
    "value": {
     "level": "reference",
@@ -154895,8 +155035,21 @@
     ]
    },
    "mint": {
-    "level": "photo",
-    "like": "country"
+    "level": "reference",
+    "by": "Claude",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces2149.html via Numista API v3 (api.numista.com/v3/types/2149/issues, read 2026-12-07): both 2008 issue",
+    "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     }
+    ],
+    "links": [
+     "https://en.numista.com/catalogue/pieces2149.html"
+    ]
    },
    "catalog": {
     "level": "checked",
@@ -154947,30 +155100,18 @@
     "n": 2
    },
    "mintage": {
-    "level": "checked",
-    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
-    "ts": "2026-12-05",
-    "source": "https://www.coinsbook.net/index.php/coins/nickel-plated-steel-coin-5-korun-km-8 (KM# 8 table row \"2008 b 11,617,000\", Jablonec nad Nisou cro",
+    "level": "ai",
+    "by": "Muse (Spark, version not recorded)",
+    "ts": "2026-11-04",
+    "source": "photo NOID_CzechRepublic_2008_5Korun_obv.jpeg (pen label: CZECH REPUBLIC 2008 5 KORUN); identified from the owner's chat photo, 2026-11-02; ",
     "readers": [
      {
-      "a": "gemini",
+      "a": "muse",
       "m": null,
       "e": null,
-      "ts": "2026-11-06"
-     },
-     {
-      "a": "grok",
-      "m": "Grok Bot",
-      "e": "Thinking",
-      "ts": "2026-12-05"
+      "ts": "2026-11-04"
      }
-    ],
-    "links": [
-     "https://www.coinsbook.net/index.php/coins/nickel-plated-steel-coin-5-korun-km-8",
-     "https://www.allnumis.com/coins-catalog/czech/republic-1993-2010/5-korun-2008-5898",
-     "https://en.numista.com/catalogue/pieces2149.html"
-    ],
-    "n": 2
+    ]
    },
    "value": {
     "level": "reference",
@@ -155090,17 +155231,20 @@
     "n": 2
    },
    "mint": {
-    "level": "photo",
-    "by": "Claude (Opus)",
-    "ts": "2026-11-04",
-    "source": "photo NOID_Russia_1992_20Roubles_rev.jpeg: the monogram sits between РУБЛЕЙ and 1992 on the value side, but at this photo's size it cannot b",
+    "level": "reference",
+    "by": "Claude",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces4077.html via Numista API v3 (api.numista.com/v3/types/4077/issues, read 2026-12-07): 1992 was struck",
     "readers": [
      {
       "a": "claude",
-      "m": "claude-opus",
+      "m": null,
       "e": null,
-      "ts": "2026-11-04"
+      "ts": "2026-12-07"
      }
+    ],
+    "links": [
+     "https://en.numista.com/catalogue/pieces4077.html"
     ]
    },
    "catalog": {
@@ -156714,15 +156858,15 @@
    },
    "mintage": {
     "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces6862.html (\"1991 D | 34 179 398 | $ 0.03 | $ 0.11 | $ 0.19 | $ 0.21 | $ 0.21 | $ 0.37\")",
+    "by": "Claude",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces6862.html via Numista API v3 (api.numista.com/v3/types/6862/issues, read 2026-12-07): 1991 issue id 3",
     "readers": [
      {
-      "a": "gemini",
+      "a": "claude",
       "m": null,
       "e": null,
-      "ts": "2026-11-06"
+      "ts": "2026-12-07"
      }
     ],
     "links": [
@@ -156924,15 +157068,15 @@
    },
    "mintage": {
     "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces4.html (\"1988 Dolphin | 223 230 576 | Dont 9 000 en set FDC et 1 565 en set BU (223,220,011 circulati",
+    "by": "Claude",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces4.html via Numista API v3 (api.numista.com/v3/types/4/issues, read 2026-12-07): 1988 issue id 130, mi",
     "readers": [
      {
-      "a": "gemini",
+      "a": "claude",
       "m": null,
       "e": null,
-      "ts": "2026-11-06"
+      "ts": "2026-12-07"
      }
     ],
     "links": [
@@ -159392,8 +159536,21 @@
     "n": 2
    },
    "mint": {
-    "level": "photo",
-    "like": "country"
+    "level": "reference",
+    "by": "Claude",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces1439.html via Numista API v3 (api.numista.com/v3/types/1439/issues, read 2026-12-07): the 1977 issue ",
+    "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     }
+    ],
+    "links": [
+     "https://en.numista.com/catalogue/pieces1439.html"
+    ]
    },
    "catalog": {
     "level": "checked",
@@ -159444,28 +159601,21 @@
     "n": 2
    },
    "mintage": {
-    "level": "checked",
-    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
-    "ts": "2026-12-05",
-    "source": "https://en.numista.com/catalogue/pieces1439.html (N#1439 Norway 50 Øre, KM#418): row 1977 AB mintage 19 411 750 | note: Joseph explicitly to",
+    "level": "reference",
+    "by": "Claude",
+    "ts": "2026-12-07",
+    "source": "issue 1977 AB/crossed hammers added because specimen C333 needs it; https://en.numista.com/catalogue/pieces1439.html via Numista API v3 (api",
     "readers": [
      {
-      "a": "gemini",
+      "a": "claude",
       "m": null,
       "e": null,
-      "ts": "2026-11-06"
-     },
-     {
-      "a": "grok",
-      "m": "Grok Bot",
-      "e": "Thinking",
-      "ts": "2026-12-05"
+      "ts": "2026-12-07"
      }
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces1439.html"
-    ],
-    "n": 2
+    ]
    },
    "value": {
     "level": "reference",
@@ -161367,11 +161517,17 @@
     "n": 2
    },
    "catalog": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-06",
-    "source": "https://en.numista.com/catalogue/pieces978.html (\"Number: N# 978 | References: KM# 33, Schön# 79 | 2001 row: KM# 33.2 thicker value digits\")",
+    "level": "checked",
+    "by": "Claude + Gemini (model not recorded)",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces978.html: both readers quote the page: the type is KM# 33 and the 2001 row is KM# 33.2 (thicker value",
     "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     },
      {
       "a": "gemini",
       "m": null,
@@ -161381,7 +161537,8 @@
     ],
     "links": [
      "https://en.numista.com/catalogue/pieces978.html"
-    ]
+    ],
+    "n": 2
    },
    "composition": {
     "level": "checked",
@@ -162480,8 +162637,21 @@
     "n": 2
    },
    "mint": {
-    "level": "photo",
-    "like": "country"
+    "level": "reference",
+    "by": "Claude",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces5044.html via Numista API v3 (api.numista.com/v3/types/5044/issues, read 2026-12-07): the only 1893 i",
+    "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     }
+    ],
+    "links": [
+     "https://en.numista.com/catalogue/pieces5044.html"
+    ]
    },
    "catalog": {
     "level": "reference",
@@ -162519,29 +162689,21 @@
     ]
    },
    "mintage": {
-    "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-25",
-    "source": "https://en.numista.com/5044 - years table row '1893 H' mintage 118 000",
+    "level": "reference",
+    "by": "Gemini (model not recorded)",
+    "ts": "2026-11-19",
+    "source": "Numista N#5044 https://en.numista.com/catalogue/pieces5044.html, Mintage table row 1893 H (KM# 7)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
-     },
-     {
-      "a": "muse",
-      "m": null,
-      "e": null,
-      "ts": "2026-11-25"
      }
     ],
     "links": [
-     "https://en.numista.com/5044",
      "https://en.numista.com/catalogue/pieces5044.html"
-    ],
-    "n": 2
+    ]
    },
    "value": {
     "level": "reference",
@@ -163942,10 +164104,16 @@
    },
    "mint": {
     "level": "checked",
-    "by": "Gemini (Task Mode) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-23",
-    "source": "Blind photo NOID_India_2014_2Rupees_rev.jpeg ultra-zoom clearly shows the round dot ('•') mintmark of Noida Mint directly below '2014'; matc",
+    "by": "Claude + Gemini (Task Mode) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces24942.html via Numista API v3 (api.numista.com/v3/types/24942/issues, read 2026-12-07): 2014 was stru",
     "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     },
      {
       "a": "gemini",
       "m": "gemini-task-mode",
@@ -163960,11 +164128,11 @@
      }
     ],
     "links": [
+     "https://en.numista.com/catalogue/pieces24942.html",
      "https://en.numista.com/24942",
-     "https://en.ucoin.net/coin/india-2-rupees-2011-2019/?tid=15786",
-     "https://en.numista.com/catalogue/pieces24942.html"
+     "https://en.ucoin.net/coin/india-2-rupees-2011-2019/?tid=15786"
     ],
-    "n": 2
+    "n": 3
    },
    "catalog": {
     "level": "checked",
@@ -164389,11 +164557,17 @@
     "n": 2
    },
    "value": {
-    "level": "reference",
-    "by": "Muse (Spark, version not recorded)",
-    "ts": "2026-10-15",
-    "source": "No named catalog covers prop money; value is a novelty/resale estimate. Reference: MJM Magic sells single realistic prop bills retail (singl",
+    "level": "checked",
+    "by": "Claude + Muse (Spark, version not recorded)",
+    "ts": "2026-12-07",
+    "source": "https://www.mjmmagic.com/store/5000-single-prop-bill-realistic-fake-money-p-35622.html : a single prop bill costs about $1-3 at retail. Thir",
     "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     },
      {
       "a": "muse",
       "m": null,
@@ -164403,7 +164577,8 @@
     ],
     "links": [
      "https://www.mjmmagic.com/store/5000-single-prop-bill-realistic-fake-money-p-35622.html"
-    ]
+    ],
+    "n": 2
    },
    "story": {
     "level": "photo",
@@ -164443,11 +164618,17 @@
     "n": 2
    },
    "value": {
-    "level": "reference",
-    "by": "Muse (Spark, version not recorded)",
-    "ts": "2026-10-15",
-    "source": "Dealer retail: MJM Magic, '$50.00 Single Prop Bill - Realistic Fake Money', $3.16, https://www.mjmmagic.com/store/5000-single-prop-bill-real",
+    "level": "checked",
+    "by": "Claude + Muse (Spark, version not recorded)",
+    "ts": "2026-12-07",
+    "source": "https://www.mjmmagic.com/store/5000-single-prop-bill-realistic-fake-money-p-35622.html : \"$50.00 Single Prop Bill - Realistic Fake Money\", $",
     "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     },
      {
       "a": "muse",
       "m": null,
@@ -164457,7 +164638,8 @@
     ],
     "links": [
      "https://www.mjmmagic.com/store/5000-single-prop-bill-realistic-fake-money-p-35622.html"
-    ]
+    ],
+    "n": 2
    },
    "story": {
     "level": "photo",

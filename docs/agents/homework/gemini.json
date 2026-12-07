@@ -1,6 +1,6 @@
 {
  "agent": "gemini",
- "updated": "2026-12-06T18:22:05Z",
+ "updated": "2026-12-07T01:56:47Z",
  "assignments": [
   {
    "id": "HW-gemini-fill-20261128-1",
@@ -92,6 +92,426 @@
       "issues.2.mintage": {
        "year": 2007,
        "mint": [],
+       "qualifier": null
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-verify-20261207-1",
+   "agent": "gemini",
+   "kind": "verify",
+   "issued": "2026-12-07T01:56:47Z",
+   "lease_until": "2026-12-14T01:56:47Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "verify:specimen:C347:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C347",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "verify:specimen:C313:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C313",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "verify:type:FR.KM.930:issues.2.mintage",
+     "entity": "type",
+     "id": "FR.KM.930",
+     "field": "issues.2.mintage"
+    },
+    {
+     "item": "verify:type:NO.X.50-ore:issues.1.mintage",
+     "entity": "type",
+     "id": "NO.X.50-ore",
+     "field": "issues.1.mintage"
+    },
+    {
+     "item": "verify:specimen:C312:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C312",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "verify:specimen:C333:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C333",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "verify:type:SE.X.1-krona:issues.0.mintage",
+     "entity": "type",
+     "id": "SE.X.1-krona",
+     "field": "issues.0.mintage"
+    }
+   ],
+   "items_full": [
+    {
+     "item": "verify:specimen:C347:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C347",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C347"
+     ],
+     "label": "mint of C347 · Guernsey · 1893 · 8 doubles · GGP",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Claude",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C347_obv.webp",
+        "file": "C347_obv.webp",
+        "original": "NOID_Guernsey_1893_8Doubles_obv.jpeg",
+        "drive": "https://drive.google.com/file/d/1Wn9hxJooPZ10kXFBsLLJdnNZM1yvaZWm/view"
+       },
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C347_rev.webp",
+        "file": "C347_rev.webp",
+        "original": "NOID_Guernsey_1893_8Doubles_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1lNzB7mNHMciJClpTxgNNSZGHIgkg9CWB/view"
+       }
+      ],
+      "audit": false,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C347_obv.webp",
+      "C347_rev.webp"
+     ]
+    },
+    {
+     "item": "verify:specimen:C313:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C313",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C313"
+     ],
+     "label": "mint of C313 · Russia · 1992 · 20 roubles · RUR",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Claude",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C313_rev.webp",
+        "file": "C313_rev.webp",
+        "original": "NOID_Russia_1992_20Roubles_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1Y2NPCMjj2-BbT_wjhJUi8DgzOTn4lTgr/view"
+       }
+      ],
+      "audit": false,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C313_rev.webp"
+     ]
+    },
+    {
+     "item": "verify:type:FR.KM.930:issues.2.mintage",
+     "kind": "verify",
+     "entity": "type",
+     "id": "FR.KM.930",
+     "field": "issues.2.mintage",
+     "coins": [
+      "C321"
+     ],
+     "label": "mintage of C321 · France · 1988 · 20 centimes · FRF",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "mintage",
+      "author": "Claude",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [],
+      "audit": false,
+      "lookup_blind": true,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": false,
+     "inputs": [],
+     "issue_of": {
+      "issues.2.mintage": {
+       "year": 1988,
+       "mint": [],
+       "qualifier": null
+      }
+     }
+    },
+    {
+     "item": "verify:type:NO.X.50-ore:issues.1.mintage",
+     "kind": "verify",
+     "entity": "type",
+     "id": "NO.X.50-ore",
+     "field": "issues.1.mintage",
+     "coins": [
+      "C333"
+     ],
+     "label": "mintage of C333 · Norway · 1977 · 50 øre · NOK",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "mintage",
+      "author": "Claude",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [],
+      "audit": false,
+      "lookup_blind": true,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": false,
+     "inputs": [],
+     "issue_of": {
+      "issues.1.mintage": {
+       "year": 1977,
+       "mint": [
+        "AB",
+        "crossed hammers"
+       ],
+       "qualifier": null
+      }
+     }
+    },
+    {
+     "item": "verify:specimen:C312:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C312",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C312"
+     ],
+     "label": "mint of C312 · Czech Republic · 2008 · 5 korun · CZK",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Claude",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C312_obv.webp",
+        "file": "C312_obv.webp",
+        "original": "NOID_CzechRepublic_2008_5Korun_obv.jpeg",
+        "drive": "https://drive.google.com/file/d/1eNbiDKEMMK0nt8E86HmC7cDwjAEiXEkm/view"
+       }
+      ],
+      "audit": false,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C312_obv.webp"
+     ]
+    },
+    {
+     "item": "verify:specimen:C333:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C333",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C333"
+     ],
+     "label": "mint of C333 · Norway · 1977 · 50 øre · NOK",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Claude",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C333_obv.webp",
+        "file": "C333_obv.webp",
+        "original": "NOID_Norway_1977_50Ore_obv.jpeg",
+        "drive": "https://drive.google.com/file/d/1V6XKaSB1XcdomHH3rA8qfS1fDElvQpib/view"
+       },
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C333_rev.webp",
+        "file": "C333_rev.webp",
+        "original": "NOID_Norway_1977_50Ore_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1sVamQHEr8DIN4gj2o5OxheXdlY4TtEyg/view"
+       }
+      ],
+      "audit": false,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C333_obv.webp",
+      "C333_rev.webp"
+     ]
+    },
+    {
+     "item": "verify:type:SE.X.1-krona:issues.0.mintage",
+     "kind": "verify",
+     "entity": "type",
+     "id": "SE.X.1-krona",
+     "field": "issues.0.mintage",
+     "coins": [
+      "C320"
+     ],
+     "label": "mintage of C320 · Sweden · 1991 · 1 krona · SEK",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "mintage",
+      "author": "Claude",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [],
+      "audit": false,
+      "lookup_blind": true,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": false,
+     "inputs": [],
+     "issue_of": {
+      "issues.0.mintage": {
+       "year": 1991,
+       "mint": [],
+       "qualifier": null
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-cite-20261207-1",
+   "agent": "gemini",
+   "kind": "cite",
+   "issued": "2026-12-07T01:56:47Z",
+   "lease_until": "2026-12-14T01:56:47Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "cite:CZ.X.5-korun",
+     "entity": "type",
+     "id": "CZ.X.5-korun",
+     "field": null
+    }
+   ],
+   "items_full": [
+    {
+     "item": "cite:CZ.X.5-korun",
+     "kind": "cite",
+     "entity": "type",
+     "id": "CZ.X.5-korun",
+     "field": null,
+     "coins": [
+      "C312"
+     ],
+     "label": "CZ 5 korun (CZ.X.5-korun)",
+     "authors": [],
+     "payload": {
+      "issues": [
+       {
+        "N": 1,
+        "year": 2008,
+        "mint_marks": [
+         "b"
+        ],
+        "coins": [
+         "C312"
+        ],
+        "mintage": 11617000,
+        "mintage_label": "ai",
+        "mint_read": true
+       }
+      ],
+      "catalogs": [
+       {
+        "system": "KM",
+        "number": "8"
+       },
+       {
+        "system": "Schön",
+        "number": "177"
+       },
+       {
+        "system": "Numista",
+        "number": "2149"
+       }
+      ],
+      "weight_g": 4.8,
+      "diameter_mm": 23.0,
+      "composition": "nickel plated steel",
+      "ask": [
+       "issues.1.mintage: 2008 b"
+      ],
+      "note": null
+     },
+     "blind": false,
+     "inputs": [],
+     "issue_of": {
+      "issues.1.mintage": {
+       "year": 2008,
+       "mint": [
+        "b"
+       ],
        "qualifier": null
       }
      }

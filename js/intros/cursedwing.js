@@ -51,7 +51,7 @@
       A.noise(0, 4.5, { type: "bandpass", f: 900, to: 500, q: 10, shape: [[1.0, 0.04], [2.5, 0.08], [4.5, 0.0001]] });
       [0.4, 0.95, 1.5, 2.05, 2.55].forEach(function (s, i) { A.noise(s, 0.09, { type: "lowpass", f: 300, v: 0.2 }); A.tone(s, 70, 0.1, { v: 0.12 }); });   // footsteps on stone
       A.noise(0.2, 3.0, { type: "lowpass", f: 120, q: 0.5, shape: [[0.3, 0.05], [3.0, 0.0001]] });                       // candle flutter
-      var o = A.tone(3.0, 180, 1.0, { type: "sawtooth", v: 0.07, to: 120, glide: 1.0, lp: 1400, q: 8, a: 0.1 }); if (o) { try { var lfo = A.ctx.createOscillator(), lg = A.ctx.createGain(); lfo.frequency.value = 23; lg.gain.value = 25; lfo.connect(lg); lg.connect(o.frequency); lfo.start(A.t0 + 3.0); lfo.stop(A.t0 + 4.1); A.nodes.push(lfo); } catch (e) {} }   // the creak
+      var o = A.tone(3.0, 180, 1.0, { type: "sawtooth", v: 0.07, to: 120, glide: 1.0, lp: 1400, q: 8, a: 0.1 }); if (o) { try { var lfo = A.ctx.createOscillator(), lg = A.ctx.createGain(); lfo.frequency.value = 23; lg.gain.value = 25; lfo.connect(lg); lg.connect(o.frequency); lfo.start(A.t0 + 3.0); lfo.stop(A.t0 + 4.1); A.nodes.push(lfo); } catch (e) { (window.titanQuiet || Function.prototype)("intro.cursedwing.creak", e); } }   // the creak
     }
   });
 })();
