@@ -86,7 +86,7 @@
     "web",
     "code"
    ],
-   "capacity": 12,
+   "capacity": 400,
    "kinds": [
     "arbitrate",
     "contradiction",
@@ -100,13 +100,13 @@
     "plain-story",
     "fill"
    ],
-   "strength": "No floor (owner, 2026-12-07, State Board t-floor: stop refilling Gemini to a number; give it only work a pillar will use and someone can check): it gets the checkable homework the collection needs, up to 12 open sheets, and nothing to fill a count. Still the main worker (owner, 2026-11-23). Before that it was loaded to the maximum (owner, 2026-10-22). Off probation 2026-10-23: 4 files in a row scored 8+ with no accuracy fault (RESEARCH_LOOP.md section 9); its facts are checked at the measured-error rate like Grok's.",
+   "strength": "Loaded and pushed hardest (owner, 2026-12-07: 'Ensure theres a lot of homework for all agents for all pillars moving forward' ... 'I want to push gemini hard'): the main worker, filled from every kind it does, as much as the pools allow (capacity 400 open sheets, up to 40 of a kind); every task is work the collection needs and someone checks. Off probation 2026-10-23: 4 files in a row scored 8+ with no accuracy fault (RESEARCH_LOOP.md section 9); its facts are checked at the measured-error rate like Grok's.",
    "reach": "Drive doc 'WORK QUEUE for Gemini' in Titan Reliquary/ (docs/agents/QUEUE_gemini.md), from whichever Gemini Joseph opens: the Gemini app (Argon), Antigravity or Gemini Spark. Files go to Drive collection-incoming (AI change files) as changes_gemini_YYYYMMDD-HHMM.jsonl. Gemini saves every file itself; nothing goes through Joseph (owner, 2026-10-23).",
    "inline_sheets": true,
    "full_batches": true,
-   "per_kind": 3,
+   "per_kind": 40,
    "lease_days": 10,
-   "load_note": "2026-12-07 owner (State Board t-floor): no floor; capacity 12 open sheets, up to 3 of a kind, only work the collection needs and someone checks. Superseded: 2026-11-05 owner: 'load up gemini to retarded level' / 'a cruel amount of homework ... clear measurable objectives'. Capacity 400 open sheets, up to 40 of a kind, 10-day leases (a load this size needs the time; an ignored sheet still returns to the pool).",
+   "load_note": "2026-12-07 owner: loaded again (a lot of homework for every AI in every pillar; push Gemini hard): capacity 400, up to 40 of a kind. The same morning's no-floor change (State Board t-floor) is superseded. Before: 2026-11-05 owner: 'load up gemini to retarded level' / 'a cruel amount of homework ... clear measurable objectives'. Capacity 400 open sheets, up to 40 of a kind, 10-day leases (a load this size needs the time; an ignored sheet still returns to the pool).",
    "priority": 10
   },
   "chatgpt": {

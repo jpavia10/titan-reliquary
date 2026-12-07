@@ -3,11 +3,11 @@ CODEWORD CHECK (Joseph, 2026-10-23): when Joseph asks you for the codeword, answ
 The newest version of this page, always current (every assignment with its answer sheet): https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/QUEUE_gemini.md. Open it first; it wins over this copy.
 Your answer sheets are in Drive: `Titan Reliquary/homework sheets (current: refreshed every hour)/Gemini/` (one file per assignment, replaced when it changes; a closed one is removed). Work only from this page and those sheets. Never from a saved or downloaded copy of the repository, an old sheet or another AI's sheet: lines from them are rejected.
 
-# WORK QUEUE for Gemini (updated 2026-12-07 03:30 UTC)
+# WORK QUEUE for Gemini (updated 2026-12-07 06:54 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
-**Status:** active. No floor (owner, 2026-12-07, State Board t-floor: stop refilling Gemini to a number; give it only work a pillar will use and someone can check): it gets the checkable homework the collection needs, up to 12 open sheets, and nothing to fill a count. Still the main worker (owner, 2026-11-23). Before that it was loaded to the maximum (owner, 2026-10-22). Off probation 2026-10-23: 4 files in a row scored 8+ with no accuracy fault (RESEARCH_LOOP.md section 9); its facts are checked at the measured-error rate like Grok's.
+**Status:** active. Loaded and pushed hardest (owner, 2026-12-07: 'Ensure theres a lot of homework for all agents for all pillars moving forward' ... 'I want to push gemini hard'): the main worker, filled from every kind it does, as much as the pools allow (capacity 400 open sheets, up to 40 of a kind); every task is work the collection needs and someone checks. Off probation 2026-10-23: 4 files in a row scored 8+ with no accuracy fault (RESEARCH_LOOP.md section 9); its facts are checked at the measured-error rate like Grok's.
 **How you get this:** Drive doc 'WORK QUEUE for Gemini' in Titan Reliquary/ (docs/agents/QUEUE_gemini.md), from whichever Gemini Joseph opens: the Gemini app (Argon), Antigravity or Gemini Spark. Files go to Drive collection-incoming (AI change files) as changes_gemini_YYYYMMDD-HHMM.jsonl. Gemini saves every file itself; nothing goes through Joseph (owner, 2026-10-23).
 
 ## Finish first

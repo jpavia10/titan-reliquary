@@ -5,6 +5,9 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-07] Claude: Gemini loaded again; homework minimums in every pillar (owner)
+- Joseph, a few hours after the no-floor tick: "Ensure theres a lot of homework for all agents for all pillars moving forward" and "I want to push gemini hard". `docs/agents/roles.json` Gemini back to capacity 400 and up to 40 of a kind; CLAUDE.md rule 10b says the hub now holds Gemini 3, Muse 2 and Grok 2 open tasks in every pillar, checked in its CI (prometheus-hub d160). The entry below is superseded.
+
 ### [2026-12-07] Claude: Gemini's floor dropped (owner, State Board t-floor)
 - Joseph ticked "Drop Gemini's 50-task floor": `docs/agents/roles.json` Gemini capacity 400 to 12 open sheets and per_kind 40 to 3, its status line (the top of its WORK QUEUE page) now says no floor, only work the collection needs and someone checks. The Forge's floor for Gemini is 0 in prometheus-hub (`tools/forge/build.py`). `homework.py --check` and `test_homework.py` pass.
 
