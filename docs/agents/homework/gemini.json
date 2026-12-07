@@ -1,6 +1,6 @@
 {
  "agent": "gemini",
- "updated": "2026-12-07T01:56:47Z",
+ "updated": "2026-12-07T02:45:07Z",
  "assignments": [
   {
    "id": "HW-gemini-fill-20261128-1",
@@ -515,6 +515,300 @@
        "qualifier": null
       }
      }
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-verify-20261207-2",
+   "agent": "gemini",
+   "kind": "verify",
+   "issued": "2026-12-07T02:38:58Z",
+   "lease_until": "2026-12-14T02:38:58Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "verify:specimen:C206:issue.year",
+     "entity": "specimen",
+     "id": "C206",
+     "field": "issue.year"
+    },
+    {
+     "item": "verify:specimen:C144:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C144",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "verify:type:DE.KM.211:issues.1.mintage",
+     "entity": "type",
+     "id": "DE.KM.211",
+     "field": "issues.1.mintage"
+    },
+    {
+     "item": "verify:specimen:C131:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C131",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "verify:type:DE.KM.210:issues.2.mintage",
+     "entity": "type",
+     "id": "DE.KM.210",
+     "field": "issues.2.mintage"
+    }
+   ],
+   "items_full": [
+    {
+     "item": "verify:specimen:C206:issue.year",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C206",
+     "field": "issue.year",
+     "coins": [
+      "C206"
+     ],
+     "label": "year of C206 · Japan · 1 yen · JPY",
+     "authors": [
+      "grok"
+     ],
+     "payload": {
+      "fact": "year",
+      "author": "Grok (version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C206_obv.webp",
+        "file": "C206_obv.webp",
+        "original": "C206_Japan_1976_1Yen_obv.jpeg",
+        "drive": "https://drive.google.com/file/d/1zBW48zRQ6apEGo7SM3yvj56Y3IN_dVQP/view"
+       },
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C206_rev.webp",
+        "file": "C206_rev.webp",
+        "original": "C206_Japan_ND_1Yen_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1Ywh7hmsBa7-iyC38my3a8u65znlqZG5X/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C206_obv.webp",
+      "C206_rev.webp"
+     ]
+    },
+    {
+     "item": "verify:specimen:C144:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C144",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C144"
+     ],
+     "label": "mint of C144 · Norway · 1998 · 50 øre · NOK",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Claude",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C144_rev.webp",
+        "file": "C144_rev.webp",
+        "original": "C144_Norway_1998_50Ore_obv.jpeg",
+        "drive": "https://drive.google.com/file/d/12p2oRLzcUmmrWYpRfckX-TZBOkwiqENm/view"
+       }
+      ],
+      "audit": false,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C144_rev.webp"
+     ]
+    },
+    {
+     "item": "verify:type:DE.KM.211:issues.1.mintage",
+     "kind": "verify",
+     "entity": "type",
+     "id": "DE.KM.211",
+     "field": "issues.1.mintage",
+     "coins": [
+      "C131"
+     ],
+     "label": "mintage of C131 · Germany · 2002 · 20 euro cent · EUR",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "mintage",
+      "author": "Claude",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [],
+      "audit": false,
+      "lookup_blind": true,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": false,
+     "inputs": [],
+     "issue_of": {
+      "issues.1.mintage": {
+       "year": 2002,
+       "mint": [
+        "G"
+       ],
+       "qualifier": null
+      }
+     }
+    },
+    {
+     "item": "verify:specimen:C131:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C131",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C131"
+     ],
+     "label": "mint of C131 · Germany · 2002 · 20 euro cent · EUR",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Muse (Spark, version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C131_obv.webp",
+        "file": "C131_obv.webp",
+        "original": "C129_C130_C131_France-Germany_20EuroCent_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1dDIlK9QjkJHY60kWaQHUYXMKmXQGV0pq/view"
+       }
+      ],
+      "audit": false,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C131_obv.webp"
+     ]
+    },
+    {
+     "item": "verify:type:DE.KM.210:issues.2.mintage",
+     "kind": "verify",
+     "entity": "type",
+     "id": "DE.KM.210",
+     "field": "issues.2.mintage",
+     "coins": [
+      "C037"
+     ],
+     "label": "mintage of C037 · Germany · 2002 · 10 euro cent · EUR",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "mintage",
+      "author": "Claude",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [],
+      "audit": false,
+      "lookup_blind": true,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": false,
+     "inputs": [],
+     "issue_of": {
+      "issues.2.mintage": {
+       "year": 2002,
+       "mint": [
+        "J"
+       ],
+       "qualifier": null
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-read-mint-20261207-1",
+   "agent": "gemini",
+   "kind": "read-mint",
+   "issued": "2026-12-07T02:45:07Z",
+   "lease_until": "2026-12-14T02:45:07Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "mint:C300",
+     "entity": "specimen",
+     "id": "C300",
+     "field": "issue"
+    }
+   ],
+   "items_full": [
+    {
+     "item": "mint:C300",
+     "kind": "read-mint",
+     "entity": "specimen",
+     "id": "C300",
+     "field": "issue",
+     "coins": [
+      "C300"
+     ],
+     "label": "C300 · Bahamas · 1984 · 25 cents · BSD",
+     "authors": [],
+     "payload": {
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C300_obv.webp",
+        "file": "C300_obv.webp",
+        "original": "NOID_Bahamas_1984_25Cents_obv.jpg",
+        "drive": null
+       }
+      ],
+      "hint": "Look up where this country puts its mint mark (the Numista entry shows it); many coins carry none.",
+      "mint_text_now": "not read (no photo of this coin yet)"
+     },
+     "blind": false,
+     "inputs": [
+      "C300_obv.webp"
+     ]
     }
    ]
   }

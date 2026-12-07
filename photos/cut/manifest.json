@@ -3238,6 +3238,19 @@
    "thumb": "photos/cut/t/C299_rev.webp",
    "v": "d602a3e2"
   },
+  "C300_obv": {
+   "source_file": "photos/p1/C300_obv.webp",
+   "source_sha256": "6653d26622d7f5f1a5053b0f11529c1fc5d9741b5cc0fe8833f302dad7ac8c61",
+   "cx": 248.0,
+   "cy": 265.0,
+   "r": 248.8,
+   "confidence": 6.51,
+   "ok": true,
+   "tool_version": "1",
+   "file": "photos/cut/C300_obv.webp",
+   "thumb": "photos/cut/t/C300_obv.webp",
+   "v": "6653d266"
+  },
   "C301_obv": {
    "source_file": "photos/p1/C301_obv.webp",
    "source_sha256": "557ccbbb5466d7c3143712b08f84cefb63088e298e8d61aff0fad4da243a6ece",

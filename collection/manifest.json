@@ -16,10 +16,10 @@
   "albums": 33,
   "issuers": 58,
   "countries": 55,
-  "photos": 326,
+  "photos": 327,
   "valuations": 750,
   "spot_days": 87,
-  "changes": 11362,
+  "changes": 11377,
   "lots_by_kind": {
    "bullion": 21,
    "housing": 4,
@@ -45,7 +45,7 @@
    "total": 0.1322
   }
  },
- "content_hash": "1835341d334b87cbb9693bcf2f4a768474b31e5316c3e47e609d519895fba553",
+ "content_hash": "0f807e5577b2aef7386789da0f924aace7a00eacf712dd211e122e8fb263e3cf",
  "files": [
   {
    "path": "CURATION_OPEN.md",
@@ -74,18 +74,18 @@
   },
   {
    "path": "boot.json",
-   "sha256": "61db494097ceac3dcb39401d92984794fa93f1f70a507f1bf0d2cd577a8819d8",
+   "sha256": "321360d29294279b775475ca96ab41b6dfa4483e659ec3cc4305e050e7de4443",
    "bytes": 22265
   },
   {
    "path": "changes.chain",
-   "sha256": "67f2e889e7681bb768231686c47eb9fac948902a61d936cf681e9e0f538144dc",
-   "bytes": 448798
+   "sha256": "b2e1c58b76bc7634e902fa23f6575f4172dfa686551f6a2f1bc7a7e2008d3fbb",
+   "bytes": 449398
   },
   {
    "path": "changes.jsonl",
-   "sha256": "fd8d52a89a1a0e000423a884b2c9a8c944b554e9276c3d54203d8a233c7757ab",
-   "bytes": 8457735
+   "sha256": "d743e8f2a463ad23a9e5241381ea823be56673f1e657d662662f5302efee538f",
+   "bytes": 8470605
   },
   {
    "path": "disagreements.jsonl",
@@ -109,8 +109,8 @@
   },
   {
    "path": "photos.json",
-   "sha256": "53dbd5657e1dda1a67377bf0a040a392e3032fcc0285a223e76fe3691fe52772",
-   "bytes": 218178
+   "sha256": "95ec7ff8b77571512eaf0de9e183f8733afd571a8d45cdb8d4191bc81c4ef9bc",
+   "bytes": 218852
   },
   {
    "path": "prices/album_values_gemini_20261106.json",
@@ -124,8 +124,8 @@
   },
   {
    "path": "prices/numista_values.json",
-   "sha256": "3951a7c9950464d2d7effca144a401be49a945eeee803346ab361a8b5d3549e5",
-   "bytes": 89805
+   "sha256": "7b27f92592118e46ee1a9f2a962c0a8442286ec0acf105cad4a005412cfe9b90",
+   "bytes": 129310
   },
   {
    "path": "prices/spot_daily.jsonl",
@@ -214,8 +214,8 @@
   },
   {
    "path": "specimens/BS.json",
-   "sha256": "1705ecf71ed15017ef32a47a1fa584f17155c03b177d743e116f53897ab73a45",
-   "bytes": 12195
+   "sha256": "00c883b8980932b9c818914a608602873b52bc59854467a88bfdac1d5914bd3b",
+   "bytes": 12263
   },
   {
    "path": "specimens/BZ.json",
@@ -264,8 +264,8 @@
   },
   {
    "path": "specimens/DE.json",
-   "sha256": "a4e3f8654a6233ca1761cab7a0a0d787df70320f7082d62e6be98df3d175f0bd",
-   "bytes": 126378
+   "sha256": "cc81a855398c5632bdbc4411eafadbf6d8abfd6bc85a378ef2149586cc411308",
+   "bytes": 126237
   },
   {
    "path": "specimens/EC.json",
@@ -344,8 +344,8 @@
   },
   {
    "path": "specimens/JP.json",
-   "sha256": "ef8f66510ce06f8f3f09fcdd6ea043d9b44182058fb49408e73aef4149ceea8f",
-   "bytes": 15888
+   "sha256": "0f5c9230b2e47deaeb88b5302ecb097a239227c5555964185cc2007441ece06d",
+   "bytes": 15695
   },
   {
    "path": "specimens/KR.json",
@@ -359,8 +359,8 @@
   },
   {
    "path": "specimens/MT.json",
-   "sha256": "c71d80e87767500c9fb03a7c87777d3473aced7ff1fd694fc54fc46ec2867f7a",
-   "bytes": 6014
+   "sha256": "3c681b80d988d03c26f92ab851de7aad19de2f99b8ea9eb4c471500379d9ee32",
+   "bytes": 5785
   },
   {
    "path": "specimens/MX.json",
@@ -379,8 +379,8 @@
   },
   {
    "path": "specimens/NO.json",
-   "sha256": "5bbebc094960087b007bd69776406ecfc0fd8893c6aecf5fde2091998c2db6ba",
-   "bytes": 7036
+   "sha256": "6c34473d36874f96517eedbd6e43b3019fadcf712a059ac69b4121043cbb7fda",
+   "bytes": 6867
   },
   {
    "path": "specimens/PH.json",
@@ -559,8 +559,8 @@
   },
   {
    "path": "types/DE.json",
-   "sha256": "f064a436cfe91a6769ad92bdda5a5cfb7690967c2c466e244da336e5c2ce4d42",
-   "bytes": 39801
+   "sha256": "10ac62f98b2ed36c8d0bdb3553a21bca59da33e4756bb23b889fa36e26b7c5eb",
+   "bytes": 39799
   },
   {
    "path": "types/EC.json",
@@ -654,8 +654,8 @@
   },
   {
    "path": "types/MT.json",
-   "sha256": "9fc6949dc29916c54d4ad5b612c4f31c07b8a140f3e6383e702f8f34f0e4feb7",
-   "bytes": 4995
+   "sha256": "1d3d4205ad9883cf4127a927288d92e1c43165bccdcff1ce5565fde1c9e08f58",
+   "bytes": 4960
   },
   {
    "path": "types/MX.json",
@@ -674,8 +674,8 @@
   },
   {
    "path": "types/NO.json",
-   "sha256": "0232709cf72fc551aecf52ea427fa71b8cc5e7ca09cc36c08c2ea24ebb955a42",
-   "bytes": 4098
+   "sha256": "fb4ccc213ca07e4b78ab4d4de1123f4595eff2c7224bf6dc273913793ef2c900",
+   "bytes": 4280
   },
   {
    "path": "types/PH.json",

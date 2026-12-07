@@ -1,10 +1,10 @@
 {
  "about": "Titan Reliquary full export (fix list #104): the master record of collection/ in one file, plus certainty per piece.",
- "generated_at": "2026-12-07T01:56:47Z",
- "content_hash": "24d5f2eb760e14fd",
+ "generated_at": "2026-12-07T02:45:07Z",
+ "content_hash": "0f807e5577b2aef7",
  "schema": 2,
  "board": {
-  "ledger_version": "v3:24d5f2eb760e14fd",
+  "ledger_version": "v3:0f807e5577b2aef7",
   "vault": 1636,
   "next_soft_beat": 1700,
   "grand": 5404.72,
@@ -5158,7 +5158,7 @@
       "J"
      ],
      "mint_text": "unknown (mint letter below 2002 date present but not legible at this resolution — unidentifiable bump; cannot confirm A/D/F/G/J)",
-     "mintage": 3509935000,
+     "mintage": 758640000,
      "mintage_text": "all mints: A 696,245,000 + D 721,950,000 + F 838,800,000 + G 494,300,000 + J 758,640,000 = 3,509,935,000 (circulation; BU-set and proof rows excluded)",
      "qualifier": null,
      "year": 2002
@@ -5270,7 +5270,7 @@
       "G"
      ],
      "mint_text": "unknown (letter not clear on photo (A/D/F/G/J by the Gate — flip if you want it locked))",
-     "mintage": 1859645000,
+     "mintage": 251900000,
      "mintage_text": "all mints: A 378,145,000 + D 367,000,000 + F 421,600,000 + G 251,900,000 + J 441,000,000 = 1,859,645,000 (circulation; BU-set and proof rows excluded)",
      "qualifier": null,
      "year": 2002
@@ -14206,10 +14206,6 @@
      "system": "KM"
     },
     {
-     "number": "132",
-     "system": "Schön"
-    },
-    {
      "number": "2187",
      "system": "Numista",
      "url": "https://en.numista.com/catalogue/pieces2187.html"
@@ -16899,6 +16895,17 @@
     },
     {
      "mint_marks": [
+      "JEJ"
+     ],
+     "mint_text": "Kongsberg · crossed-hammers mark (between NORGE and date)",
+     "mintage": 30898003,
+     "mintage_text": null,
+     "qualifier": null,
+     "year": 1998
+    },
+    {
+     "mint_marks": [
+      "crossed hammers",
       "JEJ"
      ],
      "mint_text": "Kongsberg · crossed-hammers mark (between NORGE and date)",
@@ -21505,18 +21512,20 @@
     "weight_g": null
    },
    "notes": "Phase 1; Muse's reading, checked by the owner with Muse; re-filed by Claude.",
-   "photos": [],
+   "photos": [
+    "C300-obv-p1"
+   ],
    "provenance_chain": null,
    "related_specimens": null,
    "research": {
     "open_questions": [
-     "Numista N#9352 (Bahamas 25 cents 1974-1989, KM#63.1) lists 1984 only as a Franklin Mint proof (1,036 struck), with no circulation coins dated 1984 (uCoin agrees). C300 may be a proof from a 1984 set, or its year may be misread. Check the year and the finish when its photo arrives (found by Gemini, HW-gemini-value-20261015-1)."
+     "Year 1984 read on the arms side (NOID_Bahamas_1984_25Cents_obv.jpg, the photo now registered as C300-obv-p1); the surface looks worn and hairlined, not proof-like, at phone resolution. Numista N#9352 lists 1984 only as a Franklin Mint proof (1,036 struck): a handled proof from a 1984 set, or a strike Numista does not list. The pro photos (Phase 2) of both sides decide the finish."
     ],
     "phase": 2,
     "phase1_at": "2026-10-14T18:10:00Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-11-18T16:10:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-07T05:00:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -26244,8 +26253,8 @@
      "J"
     ],
     "mint_text": "J (Hamburg), below the date",
-    "mintage": 3509935000,
-    "mintage_text": "all mints: A 696,245,000 + D 721,950,000 + F 838,800,000 + G 494,300,000 + J 758,640,000 = 3,509,935,000 (circulation; BU-set and proof rows excluded)",
+    "mintage": 758640000,
+    "mintage_text": "J (Hamburg) 758,640,000; all mints 3,509,935,000 (A 696,245,000 + D 721,950,000 + F 838,800,000 + G 494,300,000 + J 758,640,000; circulation, BU-set and proof rows excluded)",
     "qualifier": null,
     "year": 2002
    },
@@ -26275,8 +26284,8 @@
     "phase": 2,
     "phase1_at": "2026-11-11T15:40:00Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-11-23T18:56:29Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-07T04:00:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -28246,8 +28255,8 @@
      "G"
     ],
     "mint_text": "Karlsruhe mint (G mint mark below 2002 date, Brandenburg Gate national side)",
-    "mintage": 1859645000,
-    "mintage_text": "all mints: A 378,145,000 + D 367,000,000 + F 421,600,000 + G 251,900,000 + J 441,000,000 = 1,859,645,000 (circulation; BU-set and proof rows excluded)",
+    "mintage": 251900000,
+    "mintage_text": "G (Karlsruhe) 251,900,000; all mints 1,859,645,000 (A 378,145,000 + D 367,000,000 + F 421,600,000 + G 251,900,000 + J 441,000,000; circulation, BU-set and proof rows excluded)",
     "qualifier": null,
     "year": 2002
    },
@@ -28274,14 +28283,12 @@
    "provenance_chain": null,
    "related_specimens": null,
    "research": {
-    "open_questions": [
-     "Mint letter reads G on the Phase 1 photo (small size); the record's mint is unknown. Confirm at Phase 2 (pro photos); the owner's pen label may be wrong."
-    ],
+    "open_questions": [],
     "phase": 2,
     "phase1_at": "2026-10-04T05:44:53Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-12-06T08:54:31Z",
-    "phase2_by": "model:gemini-api:gemini-4-hydrogen"
+    "phase2_at": "2026-12-07T04:00:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -43397,14 +43404,12 @@
    "provenance_chain": null,
    "related_specimens": null,
    "research": {
-    "open_questions": [
-     "Date reads Showa 4x (likely 昭和四十六年 = 1971) on the Phase 1 photo; the record says 1976 (would be 五十一年). Confirm at Phase 2 (pro photos); the owner's pen label may be wrong."
-    ],
+    "open_questions": [],
     "phase": 2,
     "phase1_at": "2026-11-18T17:10:00Z",
     "phase1_by": "model:gemini",
-    "phase2_at": "2026-10-30T02:48:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-07T04:00:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -45431,14 +45436,12 @@
    "provenance_chain": null,
    "related_specimens": null,
    "research": {
-    "open_questions": [
-     "The Schön number 132 may be a copy of the old, wrong KM number (KM was 132, now 131); Numista N#2187 lists no Schön number. Find the Schön Euro catalogue entry for the Malta 1 euro, or the number should be removed."
-    ],
+    "open_questions": [],
     "phase": 2,
     "phase1_at": "2026-10-04T05:44:53Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-11-23T18:56:29Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-07T04:00:00Z",
+    "phase2_by": "model:claude"
    },
    "seller_type": null,
    "sentimental": null,
@@ -48469,6 +48472,7 @@
    "invoice_ref": null,
    "issue": {
     "mint_marks": [
+     "crossed hammers",
      "JEJ"
     ],
     "mint_text": "Kongsberg · crossed-hammers mark (between NORGE and date)",
@@ -48501,13 +48505,11 @@
    "provenance_chain": null,
    "related_specimens": null,
    "research": {
-    "open_questions": [
-     "The Phase 1 photo shows the animal/value side; the record calls the crowned monogram the obverse (side labels only). Confirm at Phase 2 (pro photos); the owner's pen label may be wrong."
-    ],
+    "open_questions": [],
     "phase": 2,
     "phase1_at": "2026-10-04T05:44:53Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-12-07T02:30:00Z",
+    "phase2_at": "2026-12-07T04:00:00Z",
     "phase2_by": "model:claude"
    },
    "seller_type": null,
@@ -84084,6 +84086,36 @@
    "specimen": "C113",
    "superseded_by": null,
    "width": 512
+  },
+  {
+   "captured_at": null,
+   "crop": {
+    "cx": 427,
+    "cy": 1101,
+    "method": "crop_coin.py circle v1",
+    "out_px": 512,
+    "pad_pct": 3.0,
+    "r": 189,
+    "rotation_deg": 0,
+    "source_file": "NOID_Bahamas_1984_25Cents_obv.jpg",
+    "source_sha256": "31bede8f10a6f7ec49ba09a4004df7a772ce21bbb2d4adce972d34fc7a07d6bf",
+    "tool_version": "1",
+    "ts": "2026-12-07T02:44:48Z"
+   },
+   "height": 512,
+   "id": "C300-obv-p1",
+   "kind": "crop_circle",
+   "path": "photos/p1/C300_obv.webp",
+   "phase": 1,
+   "review": {
+    "reason": "rim-safe circle cut checked edge by edge (N/E/S/W zooms) and reviewed by Claude",
+    "status": "approved"
+   },
+   "sha256": "6653d26622d7f5f1a5053b0f11529c1fc5d9741b5cc0fe8833f302dad7ac8c61",
+   "side": "obv",
+   "specimen": "C300",
+   "superseded_by": null,
+   "width": 512
   }
  ],
  "issuers": {
@@ -93220,36 +93252,21 @@
     "n": 2
    },
    "mintage": {
-    "level": "checked",
-    "by": "Gemini (model not recorded) + Grok (version not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-18",
-    "source": "Standard Catalog of World Coins (Krause-Mishler Schön# 209) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — 2002  ",
+    "level": "reference",
+    "by": "Claude",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces107.html via Numista API v3 (api.numista.com/v3, read 2026-12-07): the 2002 J issue (Hamburg) has min",
     "readers": [
      {
-      "a": "gemini",
+      "a": "claude",
       "m": null,
       "e": null,
-      "ts": "2026-11-18"
-     },
-     {
-      "a": "grok",
-      "m": null,
-      "e": null,
-      "ts": "2026-10-15"
-     },
-     {
-      "a": "muse",
-      "m": null,
-      "e": null,
-      "ts": "2026-10-17"
+      "ts": "2026-12-07"
      }
     ],
     "links": [
-     "https://www.ngccoin.com/price-guide/world/",
-     "https://en.numista.com/catalogue/pieces108.html",
-     "https://en.numista.com/catalogue/pieces10.html"
-    ],
-    "n": 3
+     "https://en.numista.com/catalogue/pieces107.html"
+    ]
    },
    "value": {
     "level": "checked",
@@ -99132,10 +99149,28 @@
     "n": 2
    },
    "catalog": {
-    "level": "review",
-    "by": "Grok (version not recorded)",
-    "ts": "2026-10-08",
-    "source": "Numista N#2187 (https://en.numista.com/catalogue/pieces2187.html): references KM# 131 (confirmed); entry url added; Numista lists no Schön n"
+    "level": "checked",
+    "by": "Claude + Grok (version not recorded)",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces2187.html via Numista API v3 (api.numista.com/v3, read 2026-12-07): the type's references are KM# 131",
+    "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     },
+     {
+      "a": "grok",
+      "m": null,
+      "e": null,
+      "ts": "2026-10-08"
+     }
+    ],
+    "links": [
+     "https://en.numista.com/catalogue/pieces2187.html"
+    ],
+    "n": 2
    },
    "composition": {
     "level": "checked",
@@ -113170,10 +113205,18 @@
     "n": 2
    },
    "mint": {
-    "level": "review",
+    "level": "photo",
     "by": "Muse (Spark, version not recorded)",
     "ts": "2026-10-15",
-    "source": "C131_obv.webp: 'G' clearly legible below '2002' date, centered between two stars"
+    "source": "C131_obv.webp: 'G' clearly legible below '2002' date, centered between two stars",
+    "readers": [
+     {
+      "a": "muse",
+      "m": null,
+      "e": null,
+      "ts": "2026-10-15"
+     }
+    ]
    },
    "catalog": {
     "level": "checked",
@@ -113231,36 +113274,21 @@
     "n": 2
    },
    "mintage": {
-    "level": "checked",
-    "by": "Gemini (model not recorded) + Grok (version not recorded) + Muse (version not recorded)",
-    "ts": "2026-11-18",
-    "source": "Standard Catalog of World Coins (Krause-Mishler Schön# 210) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — 2002  ",
+    "level": "reference",
+    "by": "Claude",
+    "ts": "2026-12-07",
+    "source": "https://en.numista.com/catalogue/pieces109.html via Numista API v3 (api.numista.com/v3, read 2026-12-07): the 2002 G issue (Karlsruhe) has m",
     "readers": [
      {
-      "a": "gemini",
+      "a": "claude",
       "m": null,
       "e": null,
-      "ts": "2026-11-18"
-     },
-     {
-      "a": "grok",
-      "m": null,
-      "e": null,
-      "ts": "2026-10-15"
-     },
-     {
-      "a": "muse",
-      "m": null,
-      "e": null,
-      "ts": "2026-10-03"
+      "ts": "2026-12-07"
      }
     ],
     "links": [
-     "https://www.ngccoin.com/price-guide/world/",
-     "https://en.numista.com/catalogue/pieces109.html",
-     "https://www.euronumi.eu/germany/euro/20-eurocent"
-    ],
-    "n": 3
+     "https://en.numista.com/catalogue/pieces109.html"
+    ]
    },
    "value": {
     "level": "checked",
@@ -115602,29 +115630,21 @@
     "n": 2
    },
    "mint": {
-    "level": "checked",
-    "by": "Claude + Gemini (model not recorded)",
+    "level": "reference",
+    "by": "Claude",
     "ts": "2026-12-07",
-    "source": "https://en.numista.com/catalogue/pieces1442.html via Numista API v3 (api.numista.com/v3/types/1442/issues, read 2026-12-07): the 1998 issue ",
+    "source": "https://en.numista.com/catalogue/pieces1442.html via Numista API v3 (api.numista.com/v3, read 2026-12-07): obverse \"Large crown with crossed",
     "readers": [
      {
       "a": "claude",
       "m": null,
       "e": null,
       "ts": "2026-12-07"
-     },
-     {
-      "a": "gemini",
-      "m": null,
-      "e": null,
-      "ts": "2026-11-19"
      }
     ],
     "links": [
-     "https://en.numista.com/catalogue/pieces1442.html",
-     "https://en.numista.com/1442"
-    ],
-    "n": 2
+     "https://en.numista.com/catalogue/pieces1442.html"
+    ]
    },
    "catalog": {
     "level": "checked",
@@ -115678,15 +115698,15 @@
    },
    "mintage": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-21",
-    "source": "Numista N#1442 https://en.numista.com/1442 (KM# 460, Norway 50 øre 1996-2011): 1998 JEJ circulation row reads \"1998 JEJ 30 898 003\" (separat",
+    "by": "Claude + Muse (Spark, version not recorded)",
+    "ts": "2026-12-07",
+    "source": "issue 1998 crossed hammers/JEJ added because specimen C144 needs it; https://en.numista.com/catalogue/pieces1442.html via Numista API v3 (ap",
     "readers": [
      {
-      "a": "gemini",
+      "a": "claude",
       "m": null,
       "e": null,
-      "ts": "2026-11-21"
+      "ts": "2026-12-07"
      },
      {
       "a": "muse",
@@ -115696,7 +115716,6 @@
      }
     ],
     "links": [
-     "https://en.numista.com/1442",
      "https://en.numista.com/catalogue/pieces1442.html"
     ],
     "n": 2
@@ -129932,10 +129951,18 @@
   },
   "C206": {
    "year": {
-    "level": "review",
+    "level": "photo",
     "by": "Grok (version not recorded)",
     "ts": "2026-10-28",
-    "source": "C206_obv.webp (photos/p1): date legend 昭和四十六年 — 5th char is boxed 四 (not 五), followed by 十 and 六 → Showa 46 = 1971. Mintage 928,800,000 is t"
+    "source": "C206_obv.webp (photos/p1): date legend 昭和四十六年 — 5th char is boxed 四 (not 五), followed by 十 and 六 → Showa 46 = 1971. Mintage 928,800,000 is t",
+    "readers": [
+     {
+      "a": "grok",
+      "m": null,
+      "e": null,
+      "ts": "2026-10-28"
+     }
+    ]
    },
    "denomination": {
     "level": "checked",
@@ -144462,10 +144489,16 @@
    },
    "mintage": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Grok (version not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-18",
-    "source": "Standard Catalog of World Coins (Krause-Mishler Schön# 107) & NGC World Coin Price Guide https://www.ngccoin.com/price-guide/world/ — 2000  ",
+    "by": "Claude + Gemini (model not recorded) + Grok (version not recorded) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-07",
+    "source": "issue 1998 crossed hammers/JEJ added because specimen C144 needs it; https://en.numista.com/catalogue/pieces1442.html via Numista API v3 (ap",
     "readers": [
+     {
+      "a": "claude",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-07"
+     },
      {
       "a": "gemini",
       "m": null,
@@ -144486,10 +144519,10 @@
      }
     ],
     "links": [
-     "https://www.ngccoin.com/price-guide/world/",
-     "https://en.numista.com/catalogue/pieces1442.html"
+     "https://en.numista.com/catalogue/pieces1442.html",
+     "https://www.ngccoin.com/price-guide/world/"
     ],
-    "n": 3
+    "n": 4
    },
    "value": {
     "level": "reference",

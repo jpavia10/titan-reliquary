@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Collector values from Numista's price estimates (fix list #62). Run by .github/workflows/coin-values.yml on GitHub's machines (the Claude
-container cannot reach Numista). Needs the repository secret NUMISTA_API_KEY (a free key from numista.com > API); without it, it does nothing.
+"""Collector values from Numista's price estimates (fix list #62). Run by .github/workflows/coin-values.yml on GitHub's machines, or from a Claude
+session with the key in ~/.numista_key (2026-12-07: the API is reachable from the session; the repository secret is not set on the renamed
+repo and the session cannot set it, so Claude runs it by hand after a publish: NUMISTA_API_KEY="$(cat ~/.numista_key)" python3 ...). Needs the repository secret NUMISTA_API_KEY (a free key from numista.com > API); without it, it does nothing.
 
 usage (repo root):  NUMISTA_API_KEY=... python3 tools/prices/fetch_numista_values.py [--max-requests 400] [--days 30] [--types 25746,978] [--dry-run]
 
@@ -17,7 +18,7 @@ Tier "system": this script is the only writer. It never changes a coin's value: 
 (tools/agents/homework.py, kind `value`), who picks the grade from the photo and cites the entry. A type fetched less than --days ago
 is skipped, so the free request budget covers the collection over a few runs. API: https://api.numista.com/v3 (header Numista-API-Key).
 """
-import datetime, json, os, sys, urllib.error, urllib.parse, urllib.request
+import datetime, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 API = "https://api.numista.com/v3"
@@ -49,11 +50,32 @@ def wanted(coll):
     return out
 
 
+SPECIAL = re.compile(r"\b(BU|proof|set|sets|semi-proof|specimen|FDC|mint set|in mint sets?)\b", re.I)
+
+
+def circulation(i):
+    """A row for coins struck to circulate, not one for BU or proof sets (Numista keeps those as separate rows of the same year)."""
+    return not SPECIAL.search(i.get("comment") or "")
+
+
 def match(issues, year, mint):
+    """The Numista issue a coin of this year (and mint mark) belongs to. Circulation rows come before BU and proof-set rows (Claude,
+    2026-12-07: the first row of a year was often the BU set, e.g. 78,421 for the 1992 UK 2p, so its prices and mintage were the set's).
+    Returns (issue, year total): the total is the sum of the year's circulation rows over every mint when the coin's mint is not recorded
+    and Numista lists the year by mint (German coins struck at A, D, F, G and J), else None."""
     hit = [i for i in issues if i.get("gregorian_year") == year or i.get("year") == year]
-    if mint: hit = [i for i in hit if (i.get("mint_letter") or "").replace(" ", "") == mint] or hit
-    else: hit = [i for i in hit if not i.get("mint_letter")] or hit
-    return hit[0] if len(hit) >= 1 else None
+    if not hit: return None, None
+    circ = [i for i in hit if circulation(i)] or hit
+    total = None
+    if mint:
+        pick = [i for i in circ if (i.get("mint_letter") or "").replace(" ", "").replace(".", "") == mint.replace(".", "")] or circ
+    else:
+        plain = [i for i in circ if not i.get("mint_letter")]
+        pick = plain or circ
+        if not plain and len({i.get("mint_letter") for i in circ}) > 1 and all(isinstance(i.get("mintage"), int) for i in circ):
+            total = sum(i["mintage"] for i in circ)
+    pick = sorted(pick, key=lambda i: -(i.get("mintage") or 0))
+    return pick[0], total
 
 
 def main(argv):
@@ -75,12 +97,13 @@ def main(argv):
             iss = get(f"/types/{num}/issues", key); used += 1
             rows = {}
             for y, m in sorted(held, key=lambda x: (x[0] or 0, x[1])):
-                i = match(iss if isinstance(iss, list) else iss.get("issues", []), y, m)
+                i, total = match(iss if isinstance(iss, list) else iss.get("issues", []), y, m)
                 if not i: rows[f"{y} {m}".strip()] = {"issue_id": None, "prices": {}, "note": "no matching issue on the entry"}; continue
                 p = get(f"/types/{num}/issues/{i['id']}/prices", key, {"currency": "USD"}); used += 1
                 rows[f"{y} {m}".strip()] = {"issue_id": i["id"], "prices": {r["grade"]: r["price"] for r in p.get("prices", []) if r.get("price") is not None}}
-                for k in ("mintage", "comment"):
+                for k in ("mintage", "comment", "mint_letter"):
                     if i.get(k) not in (None, ""): rows[f"{y} {m}".strip()][k] = i[k]
+                if total: rows[f"{y} {m}".strip()]["mintage_all_mints"] = total
             data["types"][tid] = {"numista": int(num), "url": f"https://en.numista.com/catalogue/pieces{num}.html", "fetched_at": now(), "issues": rows}
             done += 1
         except (urllib.error.URLError, urllib.error.HTTPError, ValueError, KeyError, TypeError) as x:

@@ -36,6 +36,22 @@
      "path": "docs/agents/homework/sheets/HW-gemini-cite-20261207-1.jsonl",
      "sha256": "4a4e57f674cee170b156627a55e168a2fa06ffc0da1091308f2651c74f0f56ca",
      "lines": 1
+    },
+    {
+     "id": "HW-gemini-verify-20261207-2",
+     "kind": "verify",
+     "due": "2026-12-14",
+     "path": "docs/agents/homework/sheets/HW-gemini-verify-20261207-2.jsonl",
+     "sha256": "40bfddcd584acf926a9b4961e4bedb82bd32cc273ba32f46b845f5eed66cbf0e",
+     "lines": 5
+    },
+    {
+     "id": "HW-gemini-read-mint-20261207-1",
+     "kind": "read-mint",
+     "due": "2026-12-14",
+     "path": "docs/agents/homework/sheets/HW-gemini-read-mint-20261207-1.jsonl",
+     "sha256": "7fa332ef4d07a045b297f3ae29b00d385ace2e6479f8f86d037146e5eacbeb60",
+     "lines": 2
     }
    ]
   },
@@ -71,14 +87,6 @@
   "grok": {
    "name": "Grok",
    "sheets": [
-    {
-     "id": "HW-grok-research-20261205-1",
-     "kind": "research",
-     "due": "2026-12-15",
-     "path": "docs/agents/homework/sheets/HW-grok-research-20261205-1.jsonl",
-     "sha256": "a0fd0f7f691884268048414f980e5b67c0ab242980ff85b3b58e217b1c79b090",
-     "lines": 1
-    },
     {
      "id": "HW-grok-value-20261205-1",
      "kind": "value",

@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-07T01:56:47Z",
-  "generated_at_pt": "2026-12-06 17:56 PT",
-  "generated_at_iso": "2026-12-06T17:56:47-08:00",
-  "content_hash": "24d5f2eb760e14fd",
-  "ledger_version": "v3:24d5f2eb760e14fd",
+  "generated_at": "2026-12-07T02:45:07Z",
+  "generated_at_pt": "2026-12-06 18:45 PT",
+  "generated_at_iso": "2026-12-06T18:45:07-08:00",
+  "content_hash": "0f807e5577b2aef7",
+  "ledger_version": "v3:0f807e5577b2aef7",
   "flips": 356,
   "newest_flip": "C354",
   "newest_ser": "AS-IN-002",
   "photos": {
-    "images": 326,
-    "coins_with_photos": 291,
+    "images": 327,
+    "coins_with_photos": 292,
     "phase2_done": 0,
-    "photographed": 291
+    "photographed": 292
   },
   "drip_active": false,
   "drip_until": null,
-  "build": "tr289"
+  "build": "tr290"
 }

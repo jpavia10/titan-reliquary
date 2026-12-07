@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Gemini) -->
-# WORK QUEUE for Gemini (updated 2026-12-07 01:56 UTC)
+# WORK QUEUE for Gemini (updated 2026-12-07 02:45 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -119,6 +119,49 @@ Answer sheet (the same as the link):
 {"ts": "2026-12-07T01:56:47Z", "by": "model:gemini", "entity": "type", "id": "CZ.X.5-korun", "op": "set", "field": "issues.1.mintage", "old": 11617000, "new": 11617000, "source": "FILL (CZ 5 korun (CZ.X.5-korun)): exact entry URL + the table row you read (this line is the 2008 b issue: read the 2008 b (that mint only, not all mints added) row, not the type's first year)", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-07", "workflow": "homework-cite", "assignment": "HW-gemini-cite-20261207-1", "run_id": "HW-gemini-cite-20261207-1", "inputs": []}}
 ```
 
+### 5. HW-gemini-verify-20261207-2 · Second reader · Check 5 facts another AI wrote · due 2026-12-14  (fix list #18)
+
+Each fact was written by ANOTHER contributor with one source. Find your own source for it: a different page is best, the same entry read again is fine. If your source agrees, send the value back unchanged with YOUR source: the fact becomes 'Checked' (two independent sources). If it disagrees, put your value in `new` with your source: nothing is overwritten; it is filed as a disagreement for a third reader or Joseph. Blind items (photo readings) do not show the current value: read the photo yourself.
+
+**Done when:** One change file; a fact you could not check is left out.
+
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-gemini-verify-20261207-2.jsonl (save your edited copy as changes_gemini_YYYYMMDD-HHMM.jsonl)
+
+Items:
+- **year of C206 · Japan · 1 yen · JPY** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C206 issue.year`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C206_obv.webp (original: https://drive.google.com/file/d/1zBW48zRQ6apEGo7SM3yvj56Y3IN_dVQP/view); rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C206_rev.webp (original: https://drive.google.com/file/d/1Ywh7hmsBa7-iyC38my3a8u65znlqZG5X/view)
+- **mint of C144 · Norway · 1998 · 50 øre · NOK** (blind: read it yourself; `new` = the mint letters as a list, e.g. ["D"], or [] when the coin has none) `specimen C144 issue.mint_marks`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C144_rev.webp (original: https://drive.google.com/file/d/12p2oRLzcUmmrWYpRfckX-TZBOkwiqENm/view)
+- **mintage of C131 · Germany · 2002 · 20 euro cent · EUR** (blind: look it up yourself in your own exact source; the first value is not shown) `type DE.KM.211 issues.1.mintage`
+- **mint of C131 · Germany · 2002 · 20 euro cent · EUR** (blind: read it yourself; `new` = the mint letters as a list, e.g. ["D"], or [] when the coin has none) `specimen C131 issue.mint_marks`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C131_obv.webp (original: https://drive.google.com/file/d/1dDIlK9QjkJHY60kWaQHUYXMKmXQGV0pq/view)
+- **mintage of C037 · Germany · 2002 · 10 euro cent · EUR** (blind: look it up yourself in your own exact source; the first value is not shown) `type DE.KM.210 issues.2.mintage`
+
+Answer sheet (the same as the link):
+
+```jsonl
+{"ts": "2026-12-07T02:38:58Z", "by": "model:gemini", "entity": "specimen", "id": "C206", "op": "set", "field": "issue.year", "new": null, "source": "FILL (year of C206 · Japan · 1 yen · JPY): the photo file you read it from, e.g. C206_obv.webp, and what you read on the coin (write null in new when you cannot read it)", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-07", "workflow": "homework-verify", "assignment": "HW-gemini-verify-20261207-2", "run_id": "HW-gemini-verify-20261207-2", "inputs": [{"file": "C206_obv.webp"}, {"file": "C206_rev.webp"}]}}
+{"ts": "2026-12-07T02:38:58Z", "by": "model:gemini", "entity": "specimen", "id": "C144", "op": "set", "field": "issue.mint_marks", "new": null, "source": "FILL (mint of C144 · Norway · 1998 · 50 øre · NOK): the photo file you read it from, e.g. C144_rev.webp, and what you read on the coin (write null in new when you cannot read it)", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-07", "workflow": "homework-verify", "assignment": "HW-gemini-verify-20261207-2", "run_id": "HW-gemini-verify-20261207-2", "inputs": [{"file": "C144_rev.webp"}]}}
+{"ts": "2026-12-07T02:38:58Z", "by": "model:gemini", "entity": "type", "id": "DE.KM.211", "op": "set", "field": "issues.1.mintage", "new": null, "source": "FILL (mintage of C131 · Germany · 2002 · 20 euro cent · EUR): YOUR own exact source for this value (not the one shown), e.g. https://en.numista.com/catalogue/pieces1234.html + the row you read (this line is the 2002 G issue: read the 2002 G (that mint only, not all mints added) row, not the type's first year)", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-07", "workflow": "homework-verify", "assignment": "HW-gemini-verify-20261207-2", "run_id": "HW-gemini-verify-20261207-2", "inputs": []}}
+{"ts": "2026-12-07T02:38:58Z", "by": "model:gemini", "entity": "specimen", "id": "C131", "op": "set", "field": "issue.mint_marks", "new": null, "source": "FILL (mint of C131 · Germany · 2002 · 20 euro cent · EUR): the photo file you read it from, e.g. C131_obv.webp, and what you read on the coin (write null in new when you cannot read it)", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-07", "workflow": "homework-verify", "assignment": "HW-gemini-verify-20261207-2", "run_id": "HW-gemini-verify-20261207-2", "inputs": [{"file": "C131_obv.webp"}]}}
+{"ts": "2026-12-07T02:38:58Z", "by": "model:gemini", "entity": "type", "id": "DE.KM.210", "op": "set", "field": "issues.2.mintage", "new": null, "source": "FILL (mintage of C037 · Germany · 2002 · 10 euro cent · EUR): YOUR own exact source for this value (not the one shown), e.g. https://en.numista.com/catalogue/pieces1234.html + the row you read (this line is the 2002 J issue: read the 2002 J (that mint only, not all mints added) row, not the type's first year)", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-07", "workflow": "homework-verify", "assignment": "HW-gemini-verify-20261207-2", "run_id": "HW-gemini-verify-20261207-2", "inputs": []}}
+```
+
+### 6. HW-gemini-read-mint-20261207-1 · Photo reader · Read the mint mark on 1 coins from their photos · due 2026-12-14  (fix list #57)
+
+Phase 1 cannot finish until every coin's mint mark is read. Open each coin's photo (GitHub link or Drive original), find the mint mark where this country puts it, and send `issue.mint_marks` (e.g. ["D"]) and `issue.mint_text` (e.g. "D (Denver), left of the date", or "no mint mark (Philadelphia)") with the photo file name in `source`. If the side with the mark is not in the photo, or you cannot read it at full zoom, leave the coin out: it goes on Joseph's shoot list. Never guess.
+
+**Done when:** One change file; unreadable coins left out.
+
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-gemini-read-mint-20261207-1.jsonl (save your edited copy as changes_gemini_YYYYMMDD-HHMM.jsonl)
+
+Items:
+- **C300 · Bahamas · 1984 · 25 cents · BSD**: mint text now «not read (no photo of this coin yet)». Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C300_obv.webp. Look up where this country puts its mint mark (the Numista entry shows it); many coins carry none.
+
+Answer sheet (the same as the link):
+
+```jsonl
+{"ts": "2026-12-07T02:45:07Z", "by": "model:gemini", "entity": "specimen", "id": "C300", "op": "set", "field": "issue.mint_marks", "old": [], "new": [], "source": "FILL (C300 · Bahamas · 1984 · 25 cents · BSD): the photo file you read it from, e.g. C300_obv.webp, and where on the coin the mark is", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-07", "workflow": "homework-read-mint", "assignment": "HW-gemini-read-mint-20261207-1", "run_id": "HW-gemini-read-mint-20261207-1", "inputs": [{"file": "C300_obv.webp"}]}}
+{"ts": "2026-12-07T02:45:07Z", "by": "model:gemini", "entity": "specimen", "id": "C300", "op": "set", "field": "issue.mint_text", "old": "not read (no photo of this coin yet)", "new": "not read (no photo of this coin yet)", "source": "FILL (C300 · Bahamas · 1984 · 25 cents · BSD): the photo file you read it from, e.g. C300_obv.webp, and where on the coin the mark is", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-07", "workflow": "homework-read-mint", "assignment": "HW-gemini-read-mint-20261207-1", "run_id": "HW-gemini-read-mint-20261207-1", "inputs": [{"file": "C300_obv.webp"}]}}
+```
+
 ## Projects (after the homework)
 
 ### Read new coin photos as a blind reader (with Muse)  [ALWAYS]  (fix list #55)
@@ -144,5 +187,5 @@ Parked (2026-10-29): Claude now builds the depth and 3D work in the app itself (
 ## Your numbers (measured, not self-reported)
 
 - Assignments answered: 83; expired: 13.
-- Your facts checked by another contributor: 1525 (1489 confirmed, 36 wrong; error rate 2.4 %, 95 % range 2-3 %). Checks you did for others: 693. Open disagreements you are part of: 2. Values planted wrong on purpose in your checks: you caught 22 of 22.
+- Your facts checked by another contributor: 1520 (1484 confirmed, 36 wrong; error rate 2.4 %, 95 % range 2-3 %). Checks you did for others: 693. Open disagreements you are part of: 2. Values planted wrong on purpose in your checks: you caught 22 of 22.
 - Share of your new facts that get checked first: 100 %.

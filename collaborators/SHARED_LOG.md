@@ -5,6 +5,11 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-07] Claude: tr290: Numista refreshed from the session; per-mint mintages; four research questions closed; C300 photo
+- Numista values: the repo secret still can't be set from a session (the proxy refuses the Actions secrets API), so `fetch_numista_values.py` now also runs from a Claude session with `~/.numista_key` (never committed). Its matcher skips BU, proof and set rows and keeps the mint letter, and all 202 types were re-read with it. The weekly workflow stays idle until the owner adds NUMISTA_API_KEY to the repo's secrets.
+- `changes_claude_20261207-0400.jsonl`: C037 and C131 take their own mint's mintage (J Hamburg 758,640,000; G Karlsruhe 251,900,000; all-mint totals kept in mintage_text); C144's mint marks are corrected to crossed hammers and JEJ (my 6 Dec D0171 settlement had the GJL engraver's monogram wrong); Schön dropped from MT.KM.132; research questions closed on C064, C131, C144, C206.
+- C300 (Bahamas 25 cents 1984) obverse registered from STAGING (`photos/p1/C300_obv.webp` and its cutout). Its question is narrowed to the finish; the year is read from the photo. Open disagreements: 3 (C036, C301, C112), all needing the coin in hand.
+
 ### [2026-12-07] Claude: tr289: 22 disagreements settled from Numista's API and the photos; the last silent errors
 - Third reader (`changes_claude_20261207-0230.jsonl`, 22 events): mintages from Numista's API (C157, C180, C221 records stand; FR 20c 1988 and SE 1 krona 1991 take Grok's figure), the 13 mint marks from Numista's issue marks and the photos (C333 gains AB; C144's mark is Johansen's J, not crossed hammers; C313 is ЛМД; C354's Noida dot stands), C342 KM# 33.2, C198's period, T005/T006 values. Open: 3 year readings that need the coin in hand (C036, C301, C112).
 - The coin-values workflow keeps Numista's `mintage` and `comment` and takes `--types`; the repository secret NUMISTA_API_KEY is not set on this repo, so its weekly run fetches nothing until it is. The remaining 57 empty catches (opening film, ambience, sound engine) now report to `titanQuiet` or say why nothing is lost.

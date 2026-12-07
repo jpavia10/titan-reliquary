@@ -1,24 +1,23 @@
 {
- "updated": "2026-12-07T01:56:47Z",
+ "updated": "2026-12-07T02:45:07Z",
  "pools": {
   "cite": 26,
   "story-check": 13,
-  "research": 1,
   "value": 1,
-  "read-mint": 3,
+  "read-mint": 4,
   "arbitrate": 3,
   "fill": 41,
-  "verify": 392
+  "verify": 397
  },
  "agents": {
   "claude": {
-   "confirmed": 424,
+   "confirmed": 425,
    "wrong": 3,
    "checks_done": 220,
    "disagreements_open": 0,
    "canaries_caught": 0,
    "canaries_missed": 0,
-   "checked_n": 427,
+   "checked_n": 428,
    "error_rate": 0.007,
    "error_ci95": [
     0.002,
@@ -26,13 +25,13 @@
    ]
   },
   "grok": {
-   "confirmed": 1477,
+   "confirmed": 1475,
    "wrong": 19,
    "checks_done": 434,
    "disagreements_open": 0,
    "canaries_caught": 6,
    "canaries_missed": 1,
-   "checked_n": 1496,
+   "checked_n": 1494,
    "error_rate": 0.013,
    "error_ci95": [
     0.008,
@@ -41,13 +40,13 @@
    "model_changed": "2026-12-06"
   },
   "gemini": {
-   "confirmed": 1489,
+   "confirmed": 1484,
    "wrong": 36,
    "checks_done": 693,
    "disagreements_open": 2,
    "canaries_caught": 22,
    "canaries_missed": 0,
-   "checked_n": 1525,
+   "checked_n": 1520,
    "error_rate": 0.024,
    "error_ci95": [
     0.017,
@@ -56,16 +55,16 @@
    "model_changed": "2026-12-06"
   },
   "muse": {
-   "confirmed": 1038,
+   "confirmed": 1035,
    "wrong": 27,
    "checks_done": 442,
    "disagreements_open": 1,
    "canaries_caught": 11,
    "canaries_missed": 0,
-   "checked_n": 1065,
+   "checked_n": 1062,
    "error_rate": 0.025,
    "error_ci95": [
-    0.017,
+    0.018,
     0.037
    ]
   },
@@ -406,9 +405,9 @@
   "verify:type:YU.X.50-para:design.text"
  ],
  "open_assignments": {
-  "grok": 5,
+  "grok": 4,
   "muse": 3,
-  "gemini": 4,
+  "gemini": 6,
   "chatgpt": 0,
   "gemini-api": 1
  }

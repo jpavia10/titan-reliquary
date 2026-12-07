@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Grok) -->
-# WORK QUEUE for Grok (updated 2026-12-07 01:56 UTC)
+# WORK QUEUE for Grok (updated 2026-12-07 02:45 UTC)
 
 PROBATION (Joseph, 2026-11-19: "grok is on probation because it used 84.6 of my quota without being prompted and likely no results"): do ONE assignment per session, and only when Joseph asks you to. Save its one file, say what you saved, then STOP: do not start the next one, do not run in the background, do not re-read this page on your own. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -31,18 +31,7 @@ How homework works (read once):
 9. A type id (e.g. MX.KM.433) is a permanent name, not always the catalogue number: find the coin by its country, year, denomination and the record's `catalogs` (MX.KM.433 is KM#432). A line on `issues.N` is one year (and mint): the sheet names it; read that row only.
 10. Keep the sheet's lines as they are: `provenance.assignment` stays, `old` stays as the sheet has it, `verified` stays false. Work you were not assigned (a bonus pass) goes in its own file without an assignment id, never on facts another AI is checking, and never changes the style of a field (stories stay short) without asking Claude first.
 
-### 1. HW-grok-research-20261205-1 · Researcher · Answer 1 open research questions · due 2026-12-15  (fix list #3)
-
-Each item is a question the record still carries ('Still being checked' in the app). Find the answer in an exact source. Send the corrected fact (if it needs one) AND the question-removal line (research.open_questions without that question), both with the exact source. If the answer needs the coin in Joseph's hand, leave it out and say so in your note.
-
-**Done when:** One change file; questions you could not settle left out.
-
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-grok-research-20261205-1.jsonl (save your edited copy as changes_grok_YYYYMMDD-HHMM.jsonl)
-
-Items:
-- **C300 · Bahamas · 1984 · 25 cents · BSD** (BS.X.25-cents): «Numista N#9352 (Bahamas 25 cents 1974-1989, KM#63.1) lists 1984 only as a Franklin Mint proof (1,036 struck), with no circulation coins dated 1984 (uCoin agrees). C300 may be a proof from a 1984 set, or its year may be misread. Check the year and the finish when its photo arrives (found by Gemini, HW-gemini-value-20261015-1).» Record: «{"country": "Bahamas", "year": "1984", "denom": "25 cents · BSD", "mint": "not read (no photo of this coin yet)", "refs": "KM#63.1 · Schön#38 · Numista#9352", "metal": "nickel · 6.90 g · 24.26 mm · Reeded", "specs": "thickness 1.9 mm · medal alignment", "mintage": "unknown", "design": "obverse coat…»
-
-### 2. HW-grok-value-20261205-1 · Appraiser · Cite collector values for 1 coins · due 2026-12-15  (fix list #62)
+### 1. HW-grok-value-20261205-1 · Appraiser · Cite collector values for 1 coins · due 2026-12-15  (fix list #62)
 
 For each coin, find the retail value for its type, date and mint in the grade its phone photo suggests, from a named price page (NGC World Price Guide, PCGS CoinFacts, or Numista's value table for that row). Send value.est_usd and value.confidence (med when the page gives that grade, low when you assumed it); source = the exact page URL and the grade you assumed and why. Silver coins are never below melt (data/prices.json has the spot). Leave a coin out when no page covers it.
 
@@ -51,9 +40,9 @@ For each coin, find the retail value for its type, date and mint in the grade it
 **Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-grok-value-20261205-1.jsonl (save your edited copy as changes_grok_YYYYMMDD-HHMM.jsonl)
 
 Items:
-- **C300 · Bahamas · 1984 · 25 cents · BSD**: now $0.25 (low)
+- **C300 · Bahamas · 1984 · 25 cents · BSD**: now $0.25 (low). Photo: https://jpavia10.github.io/titan-reliquary/photos/p1/C300_obv.webp
 
-### 3. HW-grok-arbitrate-20261206-1 · Arbiter · Settle 2 disagreements between two AIs · due 2026-12-13  (fix list #18)
+### 2. HW-grok-arbitrate-20261206-1 · Arbiter · Settle 2 disagreements between two AIs · due 2026-12-13  (fix list #18)
 
 Two contributors disagree; you are neither of them. Read both sources and find a third if you can. Send the field with the value your source supports (the record's, the other claim's, or a third value), with your exact source. Leave it out if the sources really disagree and say so in your note.
 
@@ -65,7 +54,7 @@ Items:
 - **D0246 C301 issue.year**: record `1989` (model:gemini-task-mode: «Blind photo C301_Mexico_1989_500Pesos_obv.jpeg clearly reads '1989' to the left of Madero ('Mo' right, '$500' below); m…») vs claim `1988` (model:gemini-api:gemini-3.6-flash: «C301_obv.webp: 1988 on the left side of the portrait in C301_obv.webp (read by the Gemini API, gemini-3.6-flash)»)
 - **D0248 C112 issue.year**: record `2003` (None: «null») vs claim `2008` (model:gemini: «C112_obv.webp: read '2008' along lower-right rim after 'ELIZABETH · II · D · G · REG · F · D'»)
 
-### 4. HW-grok-verify-20261206-1 · Second reader · Check 19 facts another AI wrote · due 2026-12-13  (fix list #18)
+### 3. HW-grok-verify-20261206-1 · Second reader · Check 19 facts another AI wrote · due 2026-12-13  (fix list #18)
 
 Each fact was written by ANOTHER contributor with one source. Find your own source for it: a different page is best, the same entry read again is fine. If your source agrees, send the value back unchanged with YOUR source: the fact becomes 'Checked' (two independent sources). If it disagrees, put your value in `new` with your source: nothing is overwritten; it is filed as a disagreement for a third reader or Joseph. Blind items (photo readings) do not show the current value: read the photo yourself.
 
@@ -94,7 +83,7 @@ Items:
 - **year of C241 · United Kingdom · 1 penny · GBP (decimal)** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C241 issue.year`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C241_obv.webp
 - **denomination of C241 · United Kingdom · 1997** (blind: read it yourself; `new` = the face value as a number, e.g. 50 for 50 centavos, 0.5 for a half franc) `type GB.KM.935a denomination.value`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C241_obv.webp
 
-### 5. HW-grok-verify-20261207-1 · Second reader · Check 1 facts another AI wrote · due 2026-12-14  (fix list #18)
+### 4. HW-grok-verify-20261207-1 · Second reader · Check 1 facts another AI wrote · due 2026-12-14  (fix list #18)
 
 Each fact was written by ANOTHER contributor with one source. Find your own source for it: a different page is best, the same entry read again is fine. If your source agrees, send the value back unchanged with YOUR source: the fact becomes 'Checked' (two independent sources). If it disagrees, put your value in `new` with your source: nothing is overwritten; it is filed as a disagreement for a third reader or Joseph. Blind items (photo readings) do not show the current value: read the photo yourself.
 
@@ -115,6 +104,6 @@ Items:
 
 ## Your numbers (measured, not self-reported)
 
-- Assignments answered: 53; expired: 29.
-- Your facts checked by another contributor: 1496 (1477 confirmed, 19 wrong; error rate 1.3 %, 95 % range 1-2 %). Checks you did for others: 434. Open disagreements you are part of: 0. Values planted wrong on purpose in your checks: you caught 6 of 7.
+- Assignments answered: 54; expired: 29.
+- Your facts checked by another contributor: 1494 (1475 confirmed, 19 wrong; error rate 1.3 %, 95 % range 1-2 %). Checks you did for others: 434. Open disagreements you are part of: 0. Values planted wrong on purpose in your checks: you caught 6 of 7.
 - Share of your new facts that get checked first: 100 %.
