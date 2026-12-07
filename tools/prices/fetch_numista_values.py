@@ -2,13 +2,16 @@
 """Collector values from Numista's price estimates (fix list #62). Run by .github/workflows/coin-values.yml on GitHub's machines (the Claude
 container cannot reach Numista). Needs the repository secret NUMISTA_API_KEY (a free key from numista.com > API); without it, it does nothing.
 
-usage (repo root):  NUMISTA_API_KEY=... python3 tools/prices/fetch_numista_values.py [--max-requests 400] [--days 30] [--dry-run]
+usage (repo root):  NUMISTA_API_KEY=... python3 tools/prices/fetch_numista_values.py [--max-requests 400] [--days 30] [--types 25746,978] [--dry-run]
+
+--types N,N,...  re-reads those Numista numbers now, however recently they were fetched (Claude, 2026-12-07: to settle mintage
+                 disagreements, every matched issue also keeps Numista's own `mintage` and `comment`, so a third reader can cite the API).
 
 For every coin type that carries a Numista number (catalogs system "Numista"), it reads the type's issues, matches each issue a coin in the
 collection holds (year + mint letter), and stores Numista's price estimates per grade in USD:
 
   collection/prices/numista_values.json   {"fetched_at", "source", "types": {type id: {"numista": N, "url", "fetched_at",
-                                            "issues": {"1968 B": {"issue_id", "prices": {"f": 0.4, "vf": 0.6, ...}}}}}}
+                                            "issues": {"1968 B": {"issue_id", "mintage", "comment", "prices": {"f": 0.4, ...}}}}}}
 
 Tier "system": this script is the only writer. It never changes a coin's value: the research loop shows the row to the appraiser
 (tools/agents/homework.py, kind `value`), who picks the grade from the photo and cites the entry. A type fetched less than --days ago
@@ -61,10 +64,12 @@ def main(argv):
     days = int(argv[argv.index("--days") + 1]) if "--days" in argv else 30
     data = json.load(open(OUT, encoding="utf-8")) if os.path.exists(OUT) else {"source": "Numista API v3 price estimates (USD)", "types": {}}
     cut = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    force = {x.strip() for x in (argv[argv.index("--types") + 1] if "--types" in argv else "").split(",") if x.strip()}
     used = 0; done = 0; errors = []
-    for tid, (num, held) in sorted(wanted(os.path.join(ROOT, "collection")).items()):
+    todo = sorted(wanted(os.path.join(ROOT, "collection")).items(), key=lambda kv: (kv[1][0] not in force, kv[0]))
+    for tid, (num, held) in todo:
         old = data["types"].get(tid)
-        if old and old.get("fetched_at", "") > cut and all(f"{y} {m}".strip() in old.get("issues", {}) for y, m in held): continue
+        if num not in force and old and old.get("fetched_at", "") > cut and all(f"{y} {m}".strip() in old.get("issues", {}) for y, m in held): continue
         if used + 1 + len(held) > budget: break
         try:
             iss = get(f"/types/{num}/issues", key); used += 1
@@ -74,6 +79,8 @@ def main(argv):
                 if not i: rows[f"{y} {m}".strip()] = {"issue_id": None, "prices": {}, "note": "no matching issue on the entry"}; continue
                 p = get(f"/types/{num}/issues/{i['id']}/prices", key, {"currency": "USD"}); used += 1
                 rows[f"{y} {m}".strip()] = {"issue_id": i["id"], "prices": {r["grade"]: r["price"] for r in p.get("prices", []) if r.get("price") is not None}}
+                for k in ("mintage", "comment"):
+                    if i.get(k) not in (None, ""): rows[f"{y} {m}".strip()][k] = i[k]
             data["types"][tid] = {"numista": int(num), "url": f"https://en.numista.com/catalogue/pieces{num}.html", "fetched_at": now(), "issues": rows}
             done += 1
         except (urllib.error.URLError, urllib.error.HTTPError, ValueError, KeyError, TypeError) as x:
