@@ -1,47 +1,7 @@
 {
  "agent": "gemini",
- "updated": "2026-12-07T15:22:34Z",
+ "updated": "2026-12-08T07:44:00Z",
  "assignments": [
-  {
-   "id": "HW-gemini-fill-20261128-1",
-   "agent": "gemini",
-   "kind": "fill",
-   "issued": "2026-11-28T03:55:09Z",
-   "lease_until": "2026-12-08T03:55:09Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
-   "items": [
-    {
-     "item": "fill:GT.KM.277.6a",
-     "entity": "type",
-     "id": "GT.KM.277.6a",
-     "field": null
-    }
-   ],
-   "items_full": [
-    {
-     "item": "fill:GT.KM.277.6a",
-     "kind": "fill",
-     "entity": "type",
-     "id": "GT.KM.277.6a",
-     "field": null,
-     "coins": [
-      "C202"
-     ],
-     "label": "C202 · Guatemala · 2010 · 10 centavos · GTQ (GT.KM.277.6a)",
-     "authors": [],
-     "payload": {
-      "blank": [
-       "designers"
-      ],
-      "numista_url": "https://en.numista.com/catalogue/pieces42670.html"
-     },
-     "blind": false,
-     "inputs": []
-    }
-   ]
-  },
   {
    "id": "HW-gemini-verify-20261206-1",
    "agent": "gemini",
@@ -858,6 +818,46 @@
       "lookup_blind": false,
       "recheck": false,
       "ai_guess": false
+     },
+     "blind": false,
+     "inputs": []
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-fill-20261208-1",
+   "agent": "gemini",
+   "kind": "fill",
+   "issued": "2026-12-08T07:44:00Z",
+   "lease_until": "2026-12-18T07:44:00Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "fill:GT.KM.277.6a",
+     "entity": "type",
+     "id": "GT.KM.277.6a",
+     "field": null
+    }
+   ],
+   "items_full": [
+    {
+     "item": "fill:GT.KM.277.6a",
+     "kind": "fill",
+     "entity": "type",
+     "id": "GT.KM.277.6a",
+     "field": null,
+     "coins": [
+      "C202"
+     ],
+     "label": "C202 · Guatemala · 2010 · 10 centavos · GTQ (GT.KM.277.6a)",
+     "authors": [],
+     "payload": {
+      "blank": [
+       "designers"
+      ],
+      "numista_url": "https://en.numista.com/catalogue/pieces42670.html"
      },
      "blind": false,
      "inputs": []
