@@ -45,7 +45,7 @@
    "total": 0.1322
   }
  },
- "content_hash": "2e7f966737bda46d6391a39cbbba1236b621fd703b5d4c5e16983f6e4e7ec369",
+ "content_hash": "d8582da94fdba8579fa2bf11dda9edbc29773e4baf935eba1bd2390910aab8d3",
  "files": [
   {
    "path": "CURATION_OPEN.md",
@@ -129,8 +129,8 @@
   },
   {
    "path": "prices/spot_daily.jsonl",
-   "sha256": "ed8b89d5d02996bdc0367e5a54573bd05967f82a5711458984a9f921fd5e919f",
-   "bytes": 15052
+   "sha256": "a71e7935dd80f8b037fc46efcf67bb70ccbf64b20862331d8b79a3e290237276",
+   "bytes": 14989
   },
   {
    "path": "prices/wants_values_gemini_20261024-1910.json",
