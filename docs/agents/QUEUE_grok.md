@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Grok) -->
-# WORK QUEUE for Grok (updated 2026-12-09 06:46 UTC)
+# WORK QUEUE for Grok (updated 2026-12-10 06:21 UTC)
 
 PROBATION (Joseph, 2026-11-19: "grok is on probation because it used 84.6 of my quota without being prompted and likely no results"): do ONE assignment per session, and only when Joseph asks you to. Save its one file, say what you saved, then STOP: do not start the next one, do not run in the background, do not re-read this page on your own. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -94,6 +94,34 @@ Each fact was written by ANOTHER contributor with one source. Find your own sour
 Items:
 - **mintage of C347 · Guernsey · 1893 · 8 doubles · GGP** (blind: look it up yourself in your own exact source; the first value is not shown) `type GG.X.8-doubles issues.1.mintage` [audit sample]
 
+### 5. HW-grok-story-check-20261210-1 · Fact-checker · Fact-check 7 coin stories · due 2026-12-17  (fix list #73)
+
+Check each story against its own record (below) and the exact catalogue entry. If every claim holds, send the story back unchanged with source 'checked against <entry URL>: all claims hold'. If a claim is wrong, change only that sentence and say in source what was wrong and which entry shows it. You never get a story you wrote.
+
+**Done when:** One change file covering every story you could check.
+
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-grok-story-check-20261210-1.jsonl (save your edited copy as changes_grok_YYYYMMDD-HHMM.jsonl)
+
+Items:
+- **C305 · Vatican City · 1958 · 20 lire · VAL**: «A 1958 Vatican 20 lire showing Charity (Caritas) standing with children. It was struck in Rome for Pope Pius XII as a standard circulation issue with a mintage of 60,000.» Record: «{"country": "Vatican City", "year": "1958", "denom": "20 lire · VAL", "mint": "no mint letter visible on the shown reverse; Rome mint", "refs": "KM#A52 · Berman#3409 · Numista#33337", "metal": "Aluminium bronze · 3.60 g · 21.25 mm · Reeded", "specs": "thickness unknown · coin alignment", "mintage": "60,000", "ruler": "Pius XII"}»
+- **C320 · Sweden · 1991 · 1 krona · SEK**: «A 1991 Swedish 1 krona with the stylized portrait of Carl XVI Gustaf. This copper-nickel design, used from 1982 to 2000, was succeeded by a new portrait in 2001 before the smaller modern coin arrived in 2016.» Record: «{"country": "Sweden", "year": "1991", "denom": "1 krona · SEK", "mint": "Eskilstuna mint", "refs": "KM#852a · Schön#74a · Numista#6862", "metal": "Copper-nickel (75% Copper, 25% Nickel) · 7.00 g · 25 mm · Reeded", "specs": "thickness 1.9 mm · medal alignment", "mintage": "34,249,994", "ruler": "Carl XVI Gustaf"}»
+- **C322 · Portugal · 1970 · 20 centavos · PTE**: «A 1970 Portuguese 20 centavos with the five escutcheons (quinas) of the Portuguese shield forming a cross.» Record: «{"country": "Portugal", "year": "1970", "denom": "20 centavos · PTE", "mint": "Lisbon mint (no mint mark on type)", "refs": "KM#595 · Gomes#R 17 · Schön#54 · Numista#3282", "metal": "Bronze (Cu 950 + Sn 30 + Zn 20) · 1.80 g · 16 mm · Plain", "specs": "thickness 1.15 mm · coin alignment", "mintage": "16,120,000", "period": "Second Republic"}»
+- **C323 · Mexico · 1994 · 10 centavos · MXN**: «A 1994 Mexican 10 centavos - the small stainless-steel coin with the Ring of the Sacrifice from the Aztec calendar stone on this side.» Record: «{"country": "Mexico", "year": "1994", "denom": "10 centavos · MXN", "mint": "Mo", "refs": "KM#547 · Schön#143 · Numista#581", "metal": "stainless steel · 2.08 g · 17 mm · plain", "specs": "thickness 1.33 mm · coin alignment", "mintage": "557,000,000", "design": "Obverse: The national emblem of Mexico depicting a Mexican golden eagle perched on a prickly pear cactus devouring a snake above a half-…»
+- **C326 · Bahamas · 1974 · 1 cent · BSD**: «A 1974 Bahamian cent - the first year the newly independent Bahamas put its own coat of arms on the cent. A starfish is on the other side.» Record: «{"country": "Bahamas", "year": "1974", "denom": "1 cent · BSD", "mint": "no mint mark on type", "refs": "KM#59 · Schön#34 · Numista#3159", "metal": "nickel brass (79% copper, 20% zinc, 1% nickel) · 3.16 g · 19.05 mm · Plain", "specs": "thickness 1.4 mm · medal alignment", "mintage": "11,000", "ruler": "Elizabeth II"}»
+- **C344 · Japan · Heisei 14 (2002) · 10 yen · JPY**: «A Japanese 10 yen in bronze, dated Heisei 14 (2002), the fourteenth year of Emperor Akihito's reign. One side shows the Phoenix Hall of Byodoin temple in Uji, a thousand-year-old building whose rooftop phoenix statue also appeared on the 10,000 yen note. The other side frames a big 10 in a wreath of evergreen leaves. Japan has struck this design, nearly unchanged, since 1951, and it is still the 10 yen in everyday pockets today. The collection already holds two Showa-era strikes of the same design from 1982 and 1988; this is its first Heisei one.» Record: «{"country": "Japan", "year": "Heisei 14 (2002)", "denom": "10 yen · JPY", "mint": "Japan Mint (no mint mark on this type)", "refs": "Y#97 · Numista#3047", "metal": "Bronze (95% Copper, 3-4% Zinc, 1-2% Tin) · 4.50 g · 23.5 mm · Plain", "specs": "thickness 1.5 mm · medal alignment", "mintage": "388,702,200", "ruler": "Heisei", "period": "Heisei era"}»
+- **C347 · Guernsey · 1893 · 8 doubles · GGP**: «This 1893 eight doubles coin from Guernsey is the oldest coin in this batch, struck during Queen Victoria's reign, though Guernsey's coins show no royal portrait and instead feature the island's shield with three lions from its Norman past and a sprig of leaves. The double was Guernsey's own Channel Islands currency counted eight to a British penny, so this large bronze piece matched the size of a penny, and Guernsey kept its doubles for a century before adopting the pound in full. It is the first coin from Guernsey in the collection. This piece shows plenty of age, with dark toning, smooth wear in places, and pale corrosion spots on the shield side.» Record: «{"country": "Guernsey", "year": "1893", "denom": "8 doubles · GGP", "mint": "no mint mark read — the area below the date is too dark in the photos to call", "refs": "KM#7 · Numista#5044", "metal": "Bronze · 9.60 g · 31.6 mm · Plain", "specs": "thickness 2 mm · medal alignment", "mintage": "118,000", "ruler": "Victoria"}»
+
+### 6. HW-grok-arbitrate-20261210-1 · Arbiter · Settle 1 disagreements between two AIs · due 2026-12-17  (fix list #18)
+
+Two contributors disagree; you are neither of them. Read both sources and find a third if you can. Send the field with the value your source supports (the record's, the other claim's, or a third value), with your exact source. Leave it out if the sources really disagree and say so in your note.
+
+**Done when:** One change file; unsettled items left out.
+
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-grok-arbitrate-20261210-1.jsonl (save your edited copy as changes_grok_YYYYMMDD-HHMM.jsonl)
+
+Items:
+- **D0258 C348 issue.year**: record `2004` (model:gemini: «C348_rev.webp ("Reverse reads EAST CARIBBEAN STATES 2004 around Golden Hind ship with 10 — 10 and TEN CENTS") [phase 2;…») vs claim `2002` (model:gemini-api:gemini-3.6-flash: «C348_obv.webp: 2002 on C348_rev.webp (read by the Gemini API, gemini-3.6-flash)»)
+
 ## Your recent files (what happened to each file you sent)
 
 - 2026-10-14 15:41 UTC `changes_grok-bot_20261012-0707.jsonl`: merged (17 event(s) merged)
@@ -105,5 +133,5 @@ Items:
 ## Your numbers (measured, not self-reported)
 
 - Assignments answered: 55; expired: 29.
-- Your facts checked by another contributor: 1495 (1476 confirmed, 19 wrong; error rate 1.3 %, 95 % range 1-2 %). Checks you did for others: 434. Open disagreements you are part of: 0. Values planted wrong on purpose in your checks: you caught 6 of 7.
+- Your facts checked by another contributor: 1496 (1477 confirmed, 19 wrong; error rate 1.3 %, 95 % range 1-2 %). Checks you did for others: 434. Open disagreements you are part of: 0. Values planted wrong on purpose in your checks: you caught 6 of 7.
 - Share of your new facts that get checked first: 100 %.

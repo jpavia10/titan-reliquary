@@ -5,6 +5,10 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-10] Claude: tr292: three daily Gemini API runs merged (8 and 10 Dec)
+- Free models only (gemini-4-hydrogen until its 503, then gemini-3.6-flash): verify sheets 20261207-1, 20261210-1 and -2 answered, 99 photo readings merged as unverified facts; 4 disagreements settled (D0255-D0257 for the record), 6 opened for second readers (D0258-D0263, years and mint marks). The 8 Dec run had been merged locally but never pushed; it ships here.
+- Research loop refilled (new Gemini API and Muse sheets); pipeline, parity and homework tests pass; deploy stamp tr292.
+
 ### [2026-12-07] Claude: tr291: Muse's verify sheet and the daily Gemini API run merged; a composition comparison fixed
 - Muse (HW-muse-verify-20261207-1): 8 re-citations hold; its correction (Eastern Caribbean 10 cents 2002-2007 is copper-nickel, N#5712) was first counted as agreeing because `check_verdict` compared multi-period compositions on the first period only. Fixed in `apply_changes.py` (period by period) with a test; D0254 settled for Muse on the Numista API; EC.X.10-cents composition corrected (C350).
 - Gemini API (3.6 Flash): 2 calls before both photo models returned 503 high demand; C177 2005 (wrong, the coin shows 2009 upside down), C046 2010 then 2011 (D0253 open: unclear at 512 px). Scores Muse #55 (9), Gemini API #5 (6, 5).

@@ -1,10 +1,10 @@
 {
  "about": "Titan Reliquary full export (fix list #104): the master record of collection/ in one file, plus certainty per piece.",
- "generated_at": "2026-12-09T06:46:01Z",
- "content_hash": "8ae49f4f56c0754b",
+ "generated_at": "2026-12-10T06:21:04Z",
+ "content_hash": "2e7f966737bda46d",
  "schema": 2,
  "board": {
-  "ledger_version": "v3:8ae49f4f56c0754b",
+  "ledger_version": "v3:2e7f966737bda46d",
   "vault": 1636,
   "next_soft_beat": 1700,
   "grand": 5404.72,
@@ -20998,8 +20998,8 @@
     "phase": 2,
     "phase1_at": "2026-11-09T17:31:02Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-23T19:25:00Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-10T06:07:27Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -21085,8 +21085,8 @@
     "phase": 2,
     "phase1_at": "2026-11-11T15:40:00Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-11-23T19:25:00Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-10T05:51:07Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -22220,8 +22220,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T06:20:29Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-18T17:10:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-10T05:51:07Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -22492,8 +22492,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T06:20:29Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-21T19:50:43Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-10T05:51:07Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -23039,8 +23039,8 @@
     "phase": 2,
     "phase1_at": "2026-10-10T17:11:58Z",
     "phase1_by": "model:muse",
-    "phase2_at": "2026-12-05T18:33:46Z",
-    "phase2_by": "model:grok-bot"
+    "phase2_at": "2026-12-08T09:23:59Z",
+    "phase2_by": "model:gemini-api:gemini-4-hydrogen"
    },
    "seller_type": null,
    "sentimental": null,
@@ -25026,8 +25026,8 @@
     "phase": 2,
     "phase1_at": "2026-11-11T15:40:00Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-11-23T19:25:00Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-10T06:07:27Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -25289,8 +25289,8 @@
     "phase": 2,
     "phase1_at": "2026-11-05T02:27:08Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-06T23:29:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-10T06:07:27Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -26914,8 +26914,8 @@
     "phase": 2,
     "phase1_at": "2026-10-10T17:11:58Z",
     "phase1_by": "model:muse",
-    "phase2_at": "2026-12-05T18:37:04Z",
-    "phase2_by": "model:grok-bot"
+    "phase2_at": "2026-12-08T09:23:59Z",
+    "phase2_by": "model:gemini-api:gemini-4-hydrogen"
    },
    "seller_type": null,
    "sentimental": null,
@@ -29582,7 +29582,7 @@
     "phase": 2,
     "phase1_at": "2026-11-18T17:10:00Z",
     "phase1_by": "model:gemini",
-    "phase2_at": "2026-12-06T08:54:31Z",
+    "phase2_at": "2026-12-10T06:07:27Z",
     "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
@@ -29673,7 +29673,7 @@
     "phase": 2,
     "phase1_at": "2026-11-18T17:10:00Z",
     "phase1_by": "model:gemini",
-    "phase2_at": "2026-12-06T08:54:31Z",
+    "phase2_at": "2026-12-10T06:07:27Z",
     "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
@@ -30037,8 +30037,8 @@
     "phase": 2,
     "phase1_at": "2026-11-18T17:10:00Z",
     "phase1_by": "model:gemini",
-    "phase2_at": "2026-11-25T05:25:46Z",
-    "phase2_by": "model:muse-spark"
+    "phase2_at": "2026-12-10T06:07:27Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -30219,8 +30219,8 @@
     "phase": 2,
     "phase1_at": "2026-11-18T17:10:00Z",
     "phase1_by": "model:gemini",
-    "phase2_at": "2026-11-25T05:25:46Z",
-    "phase2_by": "model:muse-spark"
+    "phase2_at": "2026-12-10T06:07:27Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -31198,8 +31198,8 @@
     "phase": 2,
     "phase1_at": "2026-11-11T15:40:00Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-11-23T19:25:00Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-10T05:51:07Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -31287,7 +31287,7 @@
     "phase": 2,
     "phase1_at": "2026-11-18T17:10:00Z",
     "phase1_by": "model:gemini",
-    "phase2_at": "2026-12-06T08:54:31Z",
+    "phase2_at": "2026-12-10T06:07:27Z",
     "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
@@ -34345,8 +34345,8 @@
     "phase": 2,
     "phase1_at": "2026-10-03T16:14:37Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-12-06T08:54:31Z",
-    "phase2_by": "model:gemini-api:gemini-3.6-flash"
+    "phase2_at": "2026-12-08T09:23:59Z",
+    "phase2_by": "model:gemini-api:gemini-4-hydrogen"
    },
    "seller_type": null,
    "sentimental": null,
@@ -34699,8 +34699,8 @@
     "phase": 2,
     "phase1_at": "2026-10-06T03:00:00Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-11-23T19:25:00Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-10T06:07:27Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -34957,8 +34957,8 @@
     "phase": 2,
     "phase1_at": "2026-11-05T02:27:03Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-23T19:25:00Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-10T06:07:27Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -38518,8 +38518,8 @@
     "phase": 2,
     "phase1_at": "2026-11-18T17:10:00Z",
     "phase1_by": "model:gemini",
-    "phase2_at": "2026-12-07T02:30:00Z",
-    "phase2_by": "model:claude"
+    "phase2_at": "2026-12-08T09:23:59Z",
+    "phase2_by": "model:gemini-api:gemini-4-hydrogen"
    },
    "seller_type": null,
    "sentimental": null,
@@ -39414,8 +39414,8 @@
     "phase": 2,
     "phase1_at": "2026-11-18T17:10:00Z",
     "phase1_by": "model:gemini",
-    "phase2_at": "2026-11-18T17:10:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-10T06:07:27Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -39590,8 +39590,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T03:43:43Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-23T19:25:00Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-10T06:07:27Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -40453,8 +40453,8 @@
     "phase": 2,
     "phase1_at": "2026-11-09T17:31:03Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-12-07T02:30:00Z",
-    "phase2_by": "model:claude"
+    "phase2_at": "2026-12-10T05:51:07Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -41616,8 +41616,8 @@
     "phase": 2,
     "phase1_at": "2026-11-09T20:42:02Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-12-07T02:30:00Z",
-    "phase2_by": "model:claude"
+    "phase2_at": "2026-12-10T05:51:07Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -41709,8 +41709,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T06:20:29Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-12-05T18:33:46Z",
-    "phase2_by": "model:grok-bot"
+    "phase2_at": "2026-12-10T05:51:07Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -41801,8 +41801,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T05:44:53Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-12-06T08:54:31Z",
-    "phase2_by": "model:gemini-api:gemini-4-hydrogen"
+    "phase2_at": "2026-12-10T05:51:07Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -43055,7 +43055,7 @@
     "phase": 2,
     "phase1_at": "2026-10-03T16:14:37Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-12-06T08:54:31Z",
+    "phase2_at": "2026-12-10T06:07:27Z",
     "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
@@ -43317,8 +43317,8 @@
     "phase": 2,
     "phase1_at": "2026-11-05T02:27:02Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-23T19:25:00Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-10T06:07:27Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -43588,8 +43588,8 @@
     "phase": 2,
     "phase1_at": "2026-11-18T17:10:00Z",
     "phase1_by": "model:gemini",
-    "phase2_at": "2026-12-05T18:43:01Z",
-    "phase2_by": "model:grok-bot"
+    "phase2_at": "2026-12-10T06:07:27Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -43766,8 +43766,8 @@
     "phase": 2,
     "phase1_at": "2026-11-05T02:27:05Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-23T19:25:00Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-10T06:07:27Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -43853,7 +43853,7 @@
     "phase": 2,
     "phase1_at": "2026-11-23T22:50:00Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-12-05T03:58:44Z",
+    "phase2_at": "2026-12-10T06:07:27Z",
     "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
@@ -43940,8 +43940,8 @@
     "phase": 2,
     "phase1_at": "2026-11-09T20:39:01Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-23T19:25:00Z",
-    "phase2_by": "model:gemini-task-mode"
+    "phase2_at": "2026-12-10T05:51:07Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -44029,7 +44029,7 @@
     "phase": 2,
     "phase1_at": "2026-10-03T16:14:37Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-12-06T08:54:31Z",
+    "phase2_at": "2026-12-10T06:07:27Z",
     "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
@@ -45989,8 +45989,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T06:20:29Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-21T19:59:54Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-10T06:07:27Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -47329,8 +47329,8 @@
     "phase": 2,
     "phase1_at": "2026-11-09T17:31:02Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-19T18:12:30Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-10T05:51:07Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -47418,8 +47418,8 @@
     "phase": 2,
     "phase1_at": "2026-11-09T20:15:02Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-19T18:12:30Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-10T05:51:07Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -48231,7 +48231,7 @@
     "phase": 2,
     "phase1_at": "2026-10-04T05:44:53Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-12-06T08:54:31Z",
+    "phase2_at": "2026-12-10T06:07:27Z",
     "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
@@ -49583,8 +49583,8 @@
     "phase": 2,
     "phase1_at": "2026-11-18T17:10:00Z",
     "phase1_by": "model:gemini",
-    "phase2_at": "2026-11-18T17:10:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-10T06:07:27Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -50476,7 +50476,7 @@
     "phase": 2,
     "phase1_at": "2026-10-04T05:44:53Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-12-06T08:54:31Z",
+    "phase2_at": "2026-12-10T06:07:27Z",
     "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
@@ -50562,7 +50562,7 @@
     "phase": 2,
     "phase1_at": "2026-10-04T05:44:53Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-12-06T08:54:31Z",
+    "phase2_at": "2026-12-10T06:07:27Z",
     "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
@@ -84752,15 +84752,21 @@
    },
    "mint": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-18",
-    "source": "photo C001_rev.webp & Standard Catalog of World Coins (KM# 24a.1, 1969 issue table): mint mark ['B'] verified independently on specimen phot",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-10",
+    "source": "C001_rev.webp: mint mark B visible at the bottom (6 o'clock position) below the wreath on C001_rev.webp (read by the Gemini API, gemini-3.6-",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-18"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      },
      {
       "a": "muse",
@@ -86390,15 +86396,21 @@
    },
    "mint": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-05",
-    "source": "C008_rev.webp / C008_Switzerland_1968_HalfFranc_rev.jpeg (read mint mark 'B' below the wreath ribbon tie under '½ Fr. 1968')",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-10",
+    "source": "C008_rev.webp: letter B at bottom center below wreath on C008_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      },
      {
       "a": "muse",
@@ -87174,15 +87186,21 @@
    },
    "mint": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
-    "ts": "2026-12-05",
-    "source": "C011_rev.webp: reverse shows 1970 and L.50 with a small letter R beside the foot of the L.50 (Rome mint); only one letter visible | note: Jo",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Grok (Bot · Thinking)",
+    "ts": "2026-12-10",
+    "source": "C011_rev.webp: mint mark 'R' visible to the right below 'L.50' on C011_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      },
      {
       "a": "grok",
@@ -91017,9 +91035,9 @@
    },
    "mint": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded)",
-    "ts": "2026-11-05",
-    "source": "C027_obv.webp — read 'R' (Rome mint mark) at upper right above '2002'",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
+    "ts": "2026-12-10",
+    "source": "C027_obv.webp: mint mark R visible to the right of the statue above 2002 on photo C027_obv.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -91032,6 +91050,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      }
     ],
     "n": 2
@@ -97763,15 +97787,21 @@
   "C058": {
    "year": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
-    "ts": "2026-12-05",
-    "source": "https://drive.google.com/file/d/1k0Xkr2HdmExUjMDFmvw1NQWRyr_90Jrb/view (original full-resolution reverse photo C058_Germany_1985_50Pfennig_r",
+    "by": "Gemini (model not recorded) + Gemini API (4 Hydrogen) + Grok (Bot · Thinking)",
+    "ts": "2026-12-08",
+    "source": "C058_rev.webp: At the bottom of C058_rev.webp below the kneeling figure, the four-digit year '1985' is visible ('1', '9', '8' with upper and",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-10-30"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-4-hydrogen",
+      "e": "thinking: model default",
+      "ts": "2026-12-08"
      },
      {
       "a": "grok",
@@ -100104,15 +100134,21 @@
   "C068": {
    "year": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
-    "ts": "2026-12-05",
-    "source": "C068_obv.webp: date under the Libertas bust reads 1963 (the 6 is a little worn and could be read 8, but 1963 B exists with 9 020 000 struck ",
+    "by": "Gemini (model not recorded) + Gemini API (4 Hydrogen) + Grok (Bot · Thinking)",
+    "ts": "2026-12-08",
+    "source": "C068_obv.webp: 1963 stamped at the bottom below the bust between two small stars on C068_obv.webp (read by the Gemini API, gemini-4-hydrogen",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-4-hydrogen",
+      "e": "thinking: model default",
+      "ts": "2026-12-08"
      },
      {
       "a": "grok",
@@ -123943,9 +123979,9 @@
   "C180": {
    "year": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash) + Grok (version not recorded)",
-    "ts": "2026-12-06",
-    "source": "C180_obv.webp: year 2012 on C180_obv.webp (read by the Gemini API, gemini-3.6-flash)",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (4 Hydrogen) + Grok (version not recorded)",
+    "ts": "2026-12-08",
+    "source": "C180_obv.webp: The year '2012' is clearly visible at the bottom right of the legend ('...REG·F·D·2012') on C180_obv.webp. (read by the Gemin",
     "readers": [
      {
       "a": "claude",
@@ -123961,9 +123997,9 @@
      },
      {
       "a": "gemini-api",
-      "m": "gemini-3.6-flash",
-      "e": "thinking low",
-      "ts": "2026-12-06"
+      "m": "gemini-4-hydrogen",
+      "e": "thinking: model default",
+      "ts": "2026-12-08"
      },
      {
       "a": "grok",
@@ -126906,9 +126942,9 @@
   "C193": {
    "year": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
-    "ts": "2026-12-06",
-    "source": "C193_rev.webp: year 1973 visible below CENTIMES on C193_rev.webp (read by the Gemini API, gemini-3.6-flash)",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (4 Hydrogen)",
+    "ts": "2026-12-08",
+    "source": "C193_rev.webp: 1973 below CENTIMES on C193_rev.webp (read by the Gemini API, gemini-4-hydrogen)",
     "readers": [
      {
       "a": "claude",
@@ -126924,9 +126960,9 @@
      },
      {
       "a": "gemini-api",
-      "m": "gemini-3.6-flash",
-      "e": "thinking low",
-      "ts": "2026-12-06"
+      "m": "gemini-4-hydrogen",
+      "e": "thinking: model default",
+      "ts": "2026-12-08"
      }
     ],
     "n": 2
@@ -127567,8 +127603,8 @@
    "year": {
     "level": "checked",
     "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
-    "ts": "2026-12-06",
-    "source": "C196_obv.webp: 1987 at the bottom of C196_obv.webp (read by the Gemini API, gemini-3.6-flash)",
+    "ts": "2026-12-10",
+    "source": "C196_obv.webp: 1987 at the bottom of the coin on C196_obv.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -127586,7 +127622,7 @@
       "a": "gemini-api",
       "m": "gemini-3.6-flash",
       "e": "thinking low",
-      "ts": "2026-12-06"
+      "ts": "2026-12-10"
      }
     ],
     "n": 2
@@ -127825,8 +127861,8 @@
    "year": {
     "level": "checked",
     "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
-    "ts": "2026-12-06",
-    "source": "C197_obv.webp: 1992 at the bottom of the obverse in photo C197_obv.webp (read by the Gemini API, gemini-3.6-flash)",
+    "ts": "2026-12-10",
+    "source": "C197_obv.webp: 1992 at the bottom of C197_obv.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -127844,7 +127880,7 @@
       "a": "gemini-api",
       "m": "gemini-3.6-flash",
       "e": "thinking low",
-      "ts": "2026-12-06"
+      "ts": "2026-12-10"
      }
     ],
     "n": 2
@@ -128076,8 +128112,8 @@
    "year": {
     "level": "checked",
     "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
-    "ts": "2026-12-06",
-    "source": "C198_obv.webp: 1948 on reverse (read by the Gemini API, gemini-3.6-flash)",
+    "ts": "2026-12-10",
+    "source": "C198_obv.webp: year 1948 split as 19 48 on C198_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -128095,7 +128131,7 @@
       "a": "gemini-api",
       "m": "gemini-3.6-flash",
       "e": "thinking low",
-      "ts": "2026-12-06"
+      "ts": "2026-12-10"
      }
     ],
     "n": 2
@@ -129458,8 +129494,8 @@
    "year": {
     "level": "checked",
     "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
-    "ts": "2026-12-06",
-    "source": "C204_obv.webp: the year 2014 at the bottom of C204_obv.webp (read by the Gemini API, gemini-3.6-flash)",
+    "ts": "2026-12-10",
+    "source": "C204_obv.webp: year 2014 visible at the bottom of C204_obv.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -129477,7 +129513,7 @@
       "a": "gemini-api",
       "m": "gemini-3.6-flash",
       "e": "thinking low",
-      "ts": "2026-12-06"
+      "ts": "2026-12-10"
      }
     ],
     "n": 2
@@ -130206,8 +130242,8 @@
    "year": {
     "level": "checked",
     "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
-    "ts": "2026-12-06",
-    "source": "C207_obv.webp: year 2016 at the bottom of C207_obv.webp (read by the Gemini API, gemini-3.6-flash)",
+    "ts": "2026-12-10",
+    "source": "C207_obv.webp: 2016 at the bottom of C207_obv.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -130225,7 +130261,7 @@
       "a": "gemini-api",
       "m": "gemini-3.6-flash",
       "e": "thinking low",
-      "ts": "2026-12-06"
+      "ts": "2026-12-10"
      }
     ],
     "n": 2
@@ -130926,8 +130962,8 @@
    "year": {
     "level": "checked",
     "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
-    "ts": "2026-12-06",
-    "source": "C210_rev.webp: year 2000 visible at the top of the coin on C210_rev.webp (read by the Gemini API, gemini-3.6-flash)",
+    "ts": "2026-12-10",
+    "source": "C210_rev.webp: year 2000 visible at the top of C210_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -130945,7 +130981,7 @@
       "a": "gemini-api",
       "m": "gemini-3.6-flash",
       "e": "thinking low",
-      "ts": "2026-12-06"
+      "ts": "2026-12-10"
      }
     ],
     "n": 2
@@ -131423,8 +131459,8 @@
    "year": {
     "level": "checked",
     "by": "Claude (Opus) + Gemini API (3.6 Flash)",
-    "ts": "2026-12-06",
-    "source": "C212_rev.webp: 1997 on top right rim of C212_rev.webp (read by the Gemini API, gemini-3.6-flash)",
+    "ts": "2026-12-10",
+    "source": "C212_rev.webp: 1997 at the top right of the coin on C212_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -131436,7 +131472,7 @@
       "a": "gemini-api",
       "m": "gemini-3.6-flash",
       "e": "thinking low",
-      "ts": "2026-12-06"
+      "ts": "2026-12-10"
      }
     ],
     "n": 2
@@ -133072,8 +133108,8 @@
    "year": {
     "level": "checked",
     "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
-    "ts": "2026-12-06",
-    "source": "C219_rev.webp: 2015 on C219_rev.webp (read by the Gemini API, gemini-3.6-flash)",
+    "ts": "2026-12-10",
+    "source": "C219_rev.webp: 2015 at the bottom right of C219_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -133091,7 +133127,7 @@
       "a": "gemini-api",
       "m": "gemini-3.6-flash",
       "e": "thinking low",
-      "ts": "2026-12-06"
+      "ts": "2026-12-10"
      }
     ],
     "n": 2
@@ -133772,15 +133808,21 @@
   "C222": {
    "year": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Grok (Bot · Thinking)",
-    "ts": "2026-12-05",
-    "source": "https://jpavia10.github.io/titan-reliquary/photos/p1/C222_rev.webp (reverse photo: large \"1\" with the era line below reading left to right 昭",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Grok (Bot · Thinking)",
+    "ts": "2026-12-10",
+    "source": "C222_rev.webp: Showa 40 (昭和四十 local date) on C222_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      },
      {
       "a": "grok",
@@ -134897,9 +134939,9 @@
   "C227": {
    "year": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded)",
-    "ts": "2026-11-05",
-    "source": "C227_obv.webp — read '· 1984 ·' at bottom below oak seedling",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
+    "ts": "2026-12-10",
+    "source": "C227_obv.webp: year 1984 at the bottom of the obverse in C227_obv.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -134912,6 +134954,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      }
     ],
     "n": 2
@@ -135349,15 +135397,21 @@
   "C229": {
    "year": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-05",
-    "source": "C229_obv.webp / C224_C225_C226_C227_C228_C229_Germany_10Pfennig_rev.jpeg (read year '1990' at the bottom of the rightmost coin below the oak",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-10",
+    "source": "C229_obv.webp: 1990 at the bottom of C229_obv.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      },
      {
       "a": "muse",
@@ -136425,9 +136479,9 @@
   "C234": {
    "year": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded)",
-    "ts": "2026-11-05",
-    "source": "C234_obv.webp — read '1968' at upper left after 'D · G · REG · F · D ·'",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
+    "ts": "2026-12-10",
+    "source": "C234_obv.webp: 1968 on C234_obv.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -136440,6 +136494,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      }
     ],
     "n": 2
@@ -138737,9 +138797,9 @@
   "C244": {
    "year": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded)",
-    "ts": "2026-11-05",
-    "source": "C244_rev.webp — read '1964' in exergue below 'CENTAVOS'",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
+    "ts": "2026-12-10",
+    "source": "C244_rev.webp: year 1964 at the bottom of C244_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -138752,6 +138812,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      }
     ],
     "n": 2
@@ -140071,9 +140137,9 @@
   "C250": {
    "year": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded)",
-    "ts": "2026-11-05",
-    "source": "C250_rev.webp — read '1967' at top above '20 CENTS'",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
+    "ts": "2026-12-10",
+    "source": "C250_rev.webp: 1967 at the top of C250_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -140086,6 +140152,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      }
     ],
     "n": 2
@@ -146142,15 +146214,21 @@
    },
    "year": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (version not recorded)",
-    "ts": "2026-10-12",
-    "source": "photos/p1/C275_obv.webp (obverse legend ELIZABETH II D·G·REG·F·D· 1992 read on coin; confirmed against https://en.numista.com/catalogue/piec",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (version not recorded)",
+    "ts": "2026-12-10",
+    "source": "C275_obv.webp: 1992 at the bottom right of C275_obv.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-10-12"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      },
      {
       "a": "muse",
@@ -147594,9 +147672,9 @@
    },
    "year": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded)",
-    "ts": "2026-10-12",
-    "source": "photos/p1/C281_rev.webp (reverse date 1994 read below 5 FRANCS on coin C281; confirmed against https://en.numista.com/catalogue/pieces8.html",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
+    "ts": "2026-12-10",
+    "source": "C281_rev.webp: the year '1994' at the bottom of C281_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -147609,6 +147687,12 @@
       "m": null,
       "e": null,
       "ts": "2026-10-12"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      }
     ],
     "links": [
@@ -160620,15 +160704,21 @@
    },
    "year": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-06",
-    "source": "C338_obv.webp (\"Obverse shows date 1977 at bottom below the Jamaican coat of arms and OUT OF MANY, ONE PEOPLE scroll.\")",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-10",
+    "source": "C338_obv.webp: 1977 at the bottom of C338_obv.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      },
      {
       "a": "muse",
@@ -160834,15 +160924,21 @@
    },
    "year": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-06",
-    "source": "C339_rev.webp (\"Reverse shows date 1983 at bottom below 20 CENTIMES, flanked by cornucopia and dolphin privy marks.\")",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-10",
+    "source": "C339_rev.webp: 1983 at the bottom of C339_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      },
      {
       "a": "muse",
@@ -161102,15 +161198,21 @@
    },
    "year": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-06",
-    "source": "C340_rev.webp (\"Reverse shows Japanese regnal date 平成27年 (Heisei 27 = 2015 CE) below large numeral 100.\")",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-10",
+    "source": "C340_obv.webp: 平成二十七年 (Heisei 27 = 2015) on reverse photo (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      },
      {
       "a": "muse",
@@ -161318,15 +161420,21 @@
    },
    "year": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-06",
-    "source": "C341_rev.webp (\"Reverse shows date 1968 at bottom below 10 and PFENNIG.\")",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-10",
+    "source": "C341_obv.webp: 1968 at the bottom on C341_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      },
      {
       "a": "muse",
@@ -161756,15 +161864,21 @@
    },
    "year": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-19",
-    "source": "C343_obv.webp (\"Obverse reads REPUBLICA DE COSTA RICA around coat of arms with date 2008 at bottom\")",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-10",
+    "source": "C343_obv.webp: 2008 at the bottom of C343_obv.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      },
      {
       "a": "muse",
@@ -161990,8 +162104,8 @@
    "year": {
     "level": "checked",
     "by": "Claude + Gemini API (3.6 Flash)",
-    "ts": "2026-12-05",
-    "source": "C344_obv.webp: 平成十九年 (Heisei 19 = 2007) on C344_rev.webp (read by the Gemini API, gemini-3.6-flash)",
+    "ts": "2026-12-10",
+    "source": "C344_obv.webp: 平成十九年 on C344_rev.webp (Heisei 19 = 2007) (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -162002,8 +162116,8 @@
      {
       "a": "gemini-api",
       "m": "gemini-3.6-flash",
-      "e": null,
-      "ts": "2026-12-05"
+      "e": "thinking low",
+      "ts": "2026-12-10"
      }
     ],
     "n": 2
@@ -162233,15 +162347,21 @@
    },
    "year": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-19",
-    "source": "C345_obv.webp (\"Obverse reads ELIZABETH II AUSTRALIA 2008 around crowned portrait right\")",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-10",
+    "source": "C345_obv.webp: 2008 at the bottom of the obverse photo (C345_obv.webp) (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      },
      {
       "a": "muse",
@@ -162465,15 +162585,21 @@
    },
    "year": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-19",
-    "source": "C346_obv.webp (\"Side with José María Morelos portrait left reads UN PESO at left, Mo mint mark at right, and 1975 at bottom\")",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-10",
+    "source": "C346_obv.webp: year 1975 at the bottom of C346_obv.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      },
      {
       "a": "muse",
@@ -162686,15 +162812,21 @@
    },
    "year": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-19",
-    "source": "C347_rev.webp (\"Reverse reads 8 DOUBLES 1893 inside laurel wreath with H mint mark below ribbon\")",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-10",
+    "source": "C347_obv.webp: 1893 at the bottom of C347_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      },
      {
       "a": "muse",
@@ -163120,15 +163252,21 @@
    },
    "year": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-19",
-    "source": "C349_obv.webp (\"Obverse reads ELIZABETH II AUSTRALIA 1977 around crowned portrait right\")",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-10",
+    "source": "C349_obv.webp: 1977 on C349_obv.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      },
      {
       "a": "muse",
@@ -163322,15 +163460,21 @@
    },
    "year": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-19",
-    "source": "C350_rev.webp (\"Reverse reads EAST CARIBBEAN STATES 1991 above Golden Hind sailing ship, 10 — 10, TEN CENTS\")",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-10",
+    "source": "C350_obv.webp: 1991 on reverse side C350_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      },
      {
       "a": "muse",
@@ -163709,15 +163853,21 @@
    },
    "year": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-19",
-    "source": "C352_rev.webp (\"Reverse reads 20 under radiant Phrygian cap, Mo mint mark, pyramid and volcanoes, CENTAVOS, and date 1943 at bottom\")",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-10",
+    "source": "C352_obv.webp: 1943 at the bottom of C352_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      },
      {
       "a": "muse",
@@ -163915,15 +164065,21 @@
    },
    "year": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-19",
-    "source": "C340_rev.webp (\"Reverse of Japan 10 yen reads large 10 above kanji 平成八年 (Heisei 8 = 1996)\")",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-10",
+    "source": "C353_obv.webp: Heisei 8 (平成八年) on C353_rev.webp, which corresponds to 1996 (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      },
      {
       "a": "muse",
@@ -164165,15 +164321,21 @@
    },
    "year": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-19",
-    "source": "C338_rev.webp (\"Reverse reads ₹ symbol above large numeral 2 and date 2014 below with dot mint mark\")",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-10",
+    "source": "C354_obv.webp: year 2014 below the digit 2 on C354_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-10"
      },
      {
       "a": "muse",

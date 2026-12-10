@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Muse) -->
-# WORK QUEUE for Muse (updated 2026-12-09 06:46 UTC)
+# WORK QUEUE for Muse (updated 2026-12-10 06:21 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -37,16 +37,27 @@ How homework works (read once):
 9. A type id (e.g. MX.KM.433) is a permanent name, not always the catalogue number: find the coin by its country, year, denomination and the record's `catalogs` (MX.KM.433 is KM#432). A line on `issues.N` is one year (and mint): the sheet names it; read that row only.
 10. Keep the sheet's lines as they are: `provenance.assignment` stays, `old` stays as the sheet has it, `verified` stays false. Work you were not assigned (a bonus pass) goes in its own file without an assignment id, never on facts another AI is checking, and never changes the style of a field (stories stay short) without asking Claude first.
 
-### 1. HW-muse-verify-20261202-1 · Second reader · Check 80 facts another AI wrote · due 2026-12-09  (fix list #18)
+### 1. HW-muse-arbitrate-20261207-1 · Arbiter · Settle 1 disagreements between two AIs · due 2026-12-14  (fix list #18)
+
+Two contributors disagree; you are neither of them. Read both sources and find a third if you can. Send the field with the value your source supports (the record's, the other claim's, or a third value), with your exact source. Leave it out if the sources really disagree and say so in your note.
+
+**Done when:** One change file; unsettled items left out.
+
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-arbitrate-20261207-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
+
+Items:
+- **D0253 C046 issue.year**: record `2010` (model:gemini-api:gemini-3.6-flash: «C046_obv.webp: 2010 on C046_obv.webp (read by the Gemini API, gemini-3.6-flash) [phase 2; confidence high]») vs claim `2011` (model:gemini-api:gemini-3.6-flash: «C046_obv.webp: 2011 at the bottom right of the oak twig on C046_obv.webp (read by the Gemini API, gemini-3.6-flash)»)
+
+### 2. HW-muse-verify-20261210-1 · Second reader · Check 80 facts another AI wrote · due 2026-12-17  (fix list #18)
 
 Each fact was written by ANOTHER contributor with one source. Find your own source for it: a different page is best, the same entry read again is fine. If your source agrees, send the value back unchanged with YOUR source: the fact becomes 'Checked' (two independent sources). If it disagrees, put your value in `new` with your source: nothing is overwritten; it is filed as a disagreement for a third reader or Joseph. Blind items (photo readings) do not show the current value: read the photo yourself.
 
 **Done when:** One change file; a fact you could not check is left out.
 
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-verify-20261202-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-verify-20261210-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
 
 Items:
-- **period of C114 · Mexico (Chihuahua) · 1914 · 5 centavos · MXN revolutionary peso (Chihuahua · 1913–1915)** `type MX-CHI.KM.612 period` = `Heisei era` (written by Gemini (model not recorded): «https://en.numista.com/catalogue/pieces32634.html ("Issuer: Chihuahua (Mexican revolutionary states) · Period: Mexican Revolution (1913-1917») [audit sample]
+- **period of C114 · Mexico (Chihuahua) · 1914 · 5 centavos · MXN revolutionary peso (Chihuahua · 1913–1915)** `type MX-CHI.KM.612 period` = `Mexican Revolution` (written by Gemini (model not recorded): «https://en.numista.com/catalogue/pieces32634.html ("Issuer: Chihuahua (Mexican revolutionary states) · Period: Mexican Revolution (1913-1917») [audit sample]
 - **design of C235 · Guatemala · 1934 · 10 centavos · GTQ** `type GT.KM.239.2 design.text` = `Obverse: Coat of arms, with legend at top, fineness and date at bottom. Reverse: Quetzal …` (written by Gemini (model not recorded): «Numista N#5128 https://en.numista.com/catalogue/pieces5128.html, Obverse and Reverse description (item 44: C235)») [audit sample]
 - **period of C223 · Netherlands · 1967 · 1 gulden · NLG** `type NL.KM.184 period` = `Kingdom of the Netherlands` (written by Gemini (model not recorded): «https://en.numista.com/catalogue/pieces737.html ("Issuer: Netherlands · Queen: Juliana (1948-1980) · Currency: Gulden (1817-2001)")») [audit sample]
 - **catalog of C347 · Guernsey · 1893 · 8 doubles · GGP** (blind: look it up yourself in your own exact source; the first value is not shown) `type GG.X.8-doubles catalogs` [audit sample]
@@ -63,6 +74,7 @@ Items:
 - **mintage of C328 · Switzerland · 1976 · 1 franc · CHF** (blind: look it up yourself in your own exact source; the first value is not shown) `type CH.KM.24a.1 issues.4.mintage` [audit sample]
 - **design of C094 · Switzerland · 1986 · 1 franc · CHF** `type CH.KM.24a.3 design.text` = `Obverse: Full-length figure of Helvetia, standing, facing left, wearing toga, holding spe…` (written by Gemini (model not recorded): «Numista N#185 https://en.numista.com/catalogue/pieces185.html, Obverse and Reverse description (item 14: C094)») [audit sample]
 - **period of C254 · Vatican City · 1951 · 10 lire · VAL** `type VA.KM.52.1 period` = `Vatican City` (written by Gemini (model not recorded): «https://en.numista.com/catalogue/pieces3935.html ("Issuer: Vatican City · Pope: Pius XII (1939-1958) · CITTA' DEL VATICANO")») [audit sample]
+- **period of C231 · Saudi Arabia · AH 1378 (1958) · 1 qirsh · SAR** `type SA.KM.20 period` = `Kingdom of Saudi Arabia` (written by Gemini (model not recorded): «https://en.numista.com/catalogue/pieces2940.html ("Issuer: Saudi Arabia · King: Saud (1953-1964) · المملكة العربية السعودية (Kingdom of Saud») [audit sample]
 - **catalog of C340 · Japan · 2015 · 100 yen · JPY** (blind: look it up yourself in your own exact source; the first value is not shown) `type JP.X.100-yen catalogs` [audit sample]
 - **mintage of C340 · Japan · 2015 · 100 yen · JPY** (blind: look it up yourself in your own exact source; the first value is not shown) `type JP.X.100-yen issues.0.mintage` [audit sample]
 - **composition of C340 · Japan · 2015 · 100 yen · JPY** `type JP.X.100-yen composition.text` = `copper-nickel (75% copper, 25% nickel)` (written by Gemini (model not recorded): «https://en.numista.com/catalogue/pieces2121.html ("Composition: Copper-nickel (75% Copper, 25% Nickel) | Weight: 4.8 g")») [audit sample]
@@ -74,7 +86,6 @@ Items:
 - **catalog of C309 · United Kingdom · 1937 · ½ penny · GBP** (blind: look it up yourself in your own exact source; the first value is not shown) `type GB.X.half-penny catalogs` [audit sample]
 - **mintage of C309 · United Kingdom · 1937 · ½ penny · GBP** (blind: look it up yourself in your own exact source; the first value is not shown) `type GB.X.half-penny issues.0.mintage` [audit sample]
 - **composition of C309 · United Kingdom · 1937 · ½ penny · GBP** `type GB.X.half-penny composition.text` = `Bronze` (written by Gemini (model not recorded): «https://en.numista.com/catalogue/pieces870.html ("Composition: Bronze")») [audit sample]
-- **period of C231 · Saudi Arabia · AH 1378 (1958) · 1 qirsh · SAR** `type SA.KM.20 period` = `Kingdom of Saudi Arabia` (written by Gemini (model not recorded): «https://en.numista.com/catalogue/pieces2940.html ("Issuer: Saudi Arabia · King: Saud (1953-1964) · المملكة العربية السعودية (Kingdom of Saud») [audit sample]
 - **catalog of C319 · Mexico · 1994 · 2 nuevos pesos · MXN** (blind: look it up yourself in your own exact source; the first value is not shown) `type MX.X.2-nuevos-pesos catalogs` [audit sample]
 - **mintage of C319 · Mexico · 1994 · 2 nuevos pesos · MXN** (blind: look it up yourself in your own exact source; the first value is not shown) `type MX.X.2-nuevos-pesos issues.1.mintage` [audit sample]
 - **composition of C319 · Mexico · 1994 · 2 nuevos pesos · MXN** `type MX.X.2-nuevos-pesos composition.text` = `Bimetallic: aluminium bronze centre in stainless steel ring` (written by Gemini (model not recorded): «https://en.numista.com/catalogue/pieces586.html ("Composition: Bimetallic: aluminium bronze centre in stainless steel ring")») [audit sample]
@@ -103,8 +114,8 @@ Items:
 - **catalog of C329 · United Kingdom · 1962 · 1 shilling · GBP** (blind: look it up yourself in your own exact source; the first value is not shown) `type GB.X.1-shilling catalogs` [audit sample]
 - **catalog of C313 · Russia · 1992 · 20 roubles · RUR** (blind: look it up yourself in your own exact source; the first value is not shown) `type RU.X.20-roubles catalogs` [audit sample]
 - **mintage of C329 · United Kingdom · 1962 · 1 shilling · GBP** (blind: look it up yourself in your own exact source; the first value is not shown) `type GB.X.1-shilling issues.0.mintage` [audit sample]
-- **composition of C329 · United Kingdom · 1962 · 1 shilling · GBP** `type GB.X.1-shilling composition.text` = `copper-nickel (75% Cu, 25% Ni)` (written by Gemini (model not recorded): «https://en.numista.com/catalogue/pieces882.html ("Features: Composition Copper-nickel (75% Cu, 25% Ni)")») [audit sample]
-- **composition of C313 · Russia · 1992 · 20 roubles · RUR** `type RU.X.20-roubles composition.text` = `Copper-nickel` (written by Gemini (model not recorded): «https://en.numista.com/catalogue/pieces4077.html ("Composition: Copper-nickel")») [audit sample]
+- **composition of C329 · United Kingdom · 1962 · 1 shilling · GBP** `type GB.X.1-shilling composition.text` = `Stainless steel` (written by Gemini (model not recorded): «https://en.numista.com/catalogue/pieces882.html ("Features: Composition Copper-nickel (75% Cu, 25% Ni)")») [audit sample]
+- **composition of C313 · Russia · 1992 · 20 roubles · RUR** `type RU.X.20-roubles composition.text` = `nickel-plated steel (magnetic)` (written by Gemini (model not recorded): «https://en.numista.com/catalogue/pieces4077.html ("Composition: Copper-nickel")») [audit sample]
 - **design of C249 · Australia · 1966 · 20 cents · AUD** `type AU.KM.66 design.text` = `obverse bust of Elizabeth II right · ELIZABETH II AUSTRALIA · reverse platypus swimming l…` (written by Gemini (model not recorded): «https://en.numista.com/catalogue/pieces1003.html ("Obverse: Second portrait of Queen Elizabeth II right, ELIZABETH II AUSTRALIA (Arnold Mach») [audit sample]
 - **catalog of C326 · Bahamas · 1974 · 1 cent · BSD** (blind: look it up yourself in your own exact source; the first value is not shown) `type BS.X.1-cent.2 catalogs` [audit sample]
 - **mintage of C326 · Bahamas · 1974 · 1 cent · BSD** (blind: look it up yourself in your own exact source; the first value is not shown) `type BS.X.1-cent.2 issues.0.mintage` [audit sample]
@@ -113,7 +124,7 @@ Items:
 - **design of C247 · South Korea · 1966 · 1 won · KRW** `type KR.KM.4 design.text` = `Obverse: Rose of Sharon (Hibiscus syriacus), South Korea national flower. Reverse: Denomi…` (written by Gemini (model not recorded): «Numista N#5993 https://en.numista.com/catalogue/pieces5993.html, Obverse and Reverse description (item 49: C247)») [audit sample]
 - **catalog of C330 · Ireland · 1995 · 10 pence · IEP** (blind: look it up yourself in your own exact source; the first value is not shown) `type IE.X.10-pence catalogs` [audit sample]
 - **mintage of C330 · Ireland · 1995 · 10 pence · IEP** (blind: look it up yourself in your own exact source; the first value is not shown) `type IE.X.10-pence issues.0.mintage` [audit sample]
-- **composition of C330 · Ireland · 1995 · 10 pence · IEP** `type IE.X.10-pence composition.text` = `Copper-nickel` (written by Gemini (model not recorded): «https://en.numista.com/catalogue/pieces1457.html ("Composition: Copper-nickel")») [audit sample]
+- **composition of C330 · Ireland · 1995 · 10 pence · IEP** `type IE.X.10-pence composition.text` = `Nordic gold (Cu 89 / Al 5 / Zn 5 / Sn 1)` (written by Gemini (model not recorded): «https://en.numista.com/catalogue/pieces1457.html ("Composition: Copper-nickel")») [audit sample]
 - **period of C152 · United Kingdom · 2001 · 10 pence · GBP** `type GB.KM.989 period` = `British decimal` (written by Gemini (model not recorded): «https://en.numista.com/catalogue/pieces2236.html ("Issuer: United Kingdom · Queen: Elizabeth II (1952-2022) · Currency: Pound sterling (deci») [audit sample]
 - **period of C269 · Cayman Islands · 1990 · 1 cent · KYD** `type KY.KM.87 period` = `Cayman Islands (British Overseas Territory)` (written by Gemini (model not recorded): «https://en.numista.com/catalogue/pieces7364.html ("Issuer: Cayman Islands (British Overseas Territories) · Queen: Elizabeth II (1952-2022)")») [audit sample]
 - **mintage of C325 · Italy · 1955 · 50 lire · ITL** (blind: look it up yourself in your own exact source; the first value is not shown) `type IT.KM.95.1 issues.5.mintage` [audit sample]
@@ -127,33 +138,19 @@ Items:
 - **mintage of C311 · South Korea · 1997 · 100 won · KRW** (blind: look it up yourself in your own exact source; the first value is not shown) `type KR.KM.35.2 issues.2.mintage` [audit sample]
 - **mintage of C335 · South Korea · 1994 · 100 won · KRW** (blind: look it up yourself in your own exact source; the first value is not shown) `type KR.KM.35.2 issues.3.mintage` [audit sample]
 
-### 2. HW-muse-story-check-20261202-1 · Fact-checker · Fact-check 7 coin stories · due 2026-12-09  (fix list #73)
-
-Check each story against its own record (below) and the exact catalogue entry. If every claim holds, send the story back unchanged with source 'checked against <entry URL>: all claims hold'. If a claim is wrong, change only that sentence and say in source what was wrong and which entry shows it. You never get a story you wrote.
-
-**Done when:** One change file covering every story you could check.
-
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-story-check-20261202-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
-
-Items:
-- **C305 · Vatican City · 1958 · 20 lire · VAL**: «A 1958 Vatican 20 lire showing Charity (Caritas) standing with children. It was struck in Rome for Pope Pius XII as a standard circulation issue with a mintage of 60,000.» Record: «{"country": "Vatican City", "year": "1958", "denom": "20 lire · VAL", "mint": "no mint letter visible on the shown reverse; Rome mint", "refs": "KM#A52 · Berman#3409 · Numista#33337", "metal": "Aluminium bronze · 3.60 g · 21.25 mm · Reeded", "specs": "thickness unknown · coin alignment", "mintage": "60,000", "ruler": "Pius XII"}»
-- **C320 · Sweden · 1991 · 1 krona · SEK**: «A 1991 Swedish 1 krona with the stylized portrait of Carl XVI Gustaf. This copper-nickel design, used from 1982 to 2000, was succeeded by a new portrait in 2001 before the smaller modern coin arrived in 2016.» Record: «{"country": "Sweden", "year": "1991", "denom": "1 krona · SEK", "mint": "Eskilstuna mint", "refs": "KM#852a · Schön#74a · Numista#6862", "metal": "Copper-nickel (75% Copper, 25% Nickel) · 7.00 g · 25 mm · Reeded", "specs": "thickness 1.9 mm · medal alignment", "mintage": "34,249,994", "ruler": "Carl XVI Gustaf"}»
-- **C322 · Portugal · 1970 · 20 centavos · PTE**: «A 1970 Portuguese 20 centavos with the five escutcheons (quinas) of the Portuguese shield forming a cross.» Record: «{"country": "Portugal", "year": "1970", "denom": "20 centavos · PTE", "mint": "Lisbon mint (no mint mark on type)", "refs": "KM#595 · Gomes#R 17 · Schön#54 · Numista#3282", "metal": "Bronze (Cu 950 + Sn 30 + Zn 20) · 1.80 g · 16 mm · Plain", "specs": "thickness 1.15 mm · coin alignment", "mintage": "16,120,000", "period": "Second Republic"}»
-- **C323 · Mexico · 1994 · 10 centavos · MXN**: «A 1994 Mexican 10 centavos - the small stainless-steel coin with the Ring of the Sacrifice from the Aztec calendar stone on this side.» Record: «{"country": "Mexico", "year": "1994", "denom": "10 centavos · MXN", "mint": "Mo", "refs": "KM#547 · Schön#143 · Numista#581", "metal": "stainless steel · 2.08 g · 17 mm · plain", "specs": "thickness 1.33 mm · coin alignment", "mintage": "557,000,000", "design": "Obverse: The national emblem of Mexico depicting a Mexican golden eagle perched on a prickly pear cactus devouring a snake above a half-…»
-- **C326 · Bahamas · 1974 · 1 cent · BSD**: «A 1974 Bahamian cent - the first year the newly independent Bahamas put its own coat of arms on the cent. A starfish is on the other side.» Record: «{"country": "Bahamas", "year": "1974", "denom": "1 cent · BSD", "mint": "no mint mark on type", "refs": "KM#59 · Schön#34 · Numista#3159", "metal": "nickel brass (79% copper, 20% zinc, 1% nickel) · 3.16 g · 19.05 mm · Plain", "specs": "thickness 1.4 mm · medal alignment", "mintage": "11,000", "ruler": "Elizabeth II"}»
-- **C344 · Japan · Heisei 14 (2002) · 10 yen · JPY**: «A Japanese 10 yen in bronze, dated Heisei 14 (2002), the fourteenth year of Emperor Akihito's reign. One side shows the Phoenix Hall of Byodoin temple in Uji, a thousand-year-old building whose rooftop phoenix statue also appeared on the 10,000 yen note. The other side frames a big 10 in a wreath of evergreen leaves. Japan has struck this design, nearly unchanged, since 1951, and it is still the 10 yen in everyday pockets today. The collection already holds two Showa-era strikes of the same design from 1982 and 1988; this is its first Heisei one.» Record: «{"country": "Japan", "year": "Heisei 14 (2002)", "denom": "10 yen · JPY", "mint": "Japan Mint (no mint mark on this type)", "refs": "Y#97 · Numista#3047", "metal": "Bronze (95% Copper, 3-4% Zinc, 1-2% Tin) · 4.50 g · 23.5 mm · Plain", "specs": "thickness 1.5 mm · medal alignment", "mintage": "388,702,200", "ruler": "Heisei", "period": "Heisei era"}»
-- **C347 · Guernsey · 1893 · 8 doubles · GGP**: «This 1893 eight doubles coin from Guernsey is the oldest coin in this batch, struck during Queen Victoria's reign, though Guernsey's coins show no royal portrait and instead feature the island's shield with three lions from its Norman past and a sprig of leaves. The double was Guernsey's own Channel Islands currency counted eight to a British penny, so this large bronze piece matched the size of a penny, and Guernsey kept its doubles for a century before adopting the pound in full. It is the first coin from Guernsey in the collection. This piece shows plenty of age, with dark toning, smooth wear in places, and pale corrosion spots on the shield side.» Record: «{"country": "Guernsey", "year": "1893", "denom": "8 doubles · GGP", "mint": "no mint mark read — the area below the date is too dark in the photos to call", "refs": "KM#7 · Numista#5044", "metal": "Bronze · 9.60 g · 31.6 mm · Plain", "specs": "thickness 2 mm · medal alignment", "mintage": "118,000", "ruler": "Victoria"}»
-
-### 3. HW-muse-arbitrate-20261207-1 · Arbiter · Settle 1 disagreements between two AIs · due 2026-12-14  (fix list #18)
+### 3. HW-muse-arbitrate-20261210-2 · Arbiter · Settle 4 disagreements between two AIs · due 2026-12-17  (fix list #18)
 
 Two contributors disagree; you are neither of them. Read both sources and find a third if you can. Send the field with the value your source supports (the record's, the other claim's, or a third value), with your exact source. Leave it out if the sources really disagree and say so in your note.
 
 **Done when:** One change file; unsettled items left out.
 
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-arbitrate-20261207-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-arbitrate-20261210-2.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
 
 Items:
-- **D0253 C046 issue.year**: record `2010` (model:gemini-api:gemini-3.6-flash: «C046_obv.webp: 2010 on C046_obv.webp (read by the Gemini API, gemini-3.6-flash) [phase 2; confidence high]») vs claim `2011` (model:gemini-api:gemini-3.6-flash: «C046_obv.webp: 2011 at the bottom right of the oak twig on C046_obv.webp (read by the Gemini API, gemini-3.6-flash)»)
+- **D0259 C004 issue.mint_marks**: record `["bow and arrow with star", "caduceus"]` (model:claude: «https://en.numista.com/catalogue/pieces147.html via Numista API v3 (api.numista.com/v3/types/147/issues, read 2026-12-0…») vs claim `[]` (model:gemini-api:gemini-3.6-flash: «C004_obv.webp: no letter mint marks visible around the edge or design on C004_obv.webp (read by the Gemini API, gemini-…»)
+- **D0260 C007 issue.mint_marks**: record `["cornucopia", "owl"]` (model:claude: «https://en.numista.com/catalogue/pieces3.html via Numista API v3 (api.numista.com/v3/types/3/issues, read 2026-12-07): …») vs claim `[]` (model:gemini-api:gemini-3.6-flash: «C007_rev.webp: no mint letters on C007_rev.webp (read by the Gemini API, gemini-3.6-flash)»)
+- **D0261 C010 issue.mint_marks**: record `["bow and arrow", "caduceus"]` (model:claude: «https://en.numista.com/catalogue/pieces731.html via Numista API v3 (api.numista.com/v3/types/731/issues, read 2026-12-0…») vs claim `[]` (model:gemini-api:gemini-3.6-flash: «C010_obv.webp: no mint letters visible on obverse or reverse (C010_obv.webp, C010_rev.webp) (read by the Gemini API, ge…»)
+- **D0262 C031 issue.mint_marks**: record `["S"]` (model:gemini: «photo C031_obv.webp & Standard Catalog of World Coins (Schön# 22a, 1943 issue table): mint mark ['S'] verified independ…») vs claim `["D"]` (model:gemini-api:gemini-3.6-flash: «C031_obv.webp: Small letter 'D' under the right ribbon above 'PENCE' on C031_rev.webp (read by the Gemini API, gemini-3…»)
 
 ## Projects (after the homework)
 
@@ -173,6 +170,6 @@ Whenever NOID photos appear in STAGING: Phase 1 change file per AI_START_HERE, w
 
 ## Your numbers (measured, not self-reported)
 
-- Assignments answered: 77; expired: 16.
+- Assignments answered: 78; expired: 18.
 - Your facts checked by another contributor: 1070 (1043 confirmed, 27 wrong; error rate 2.5 %, 95 % range 2-4 %). Checks you did for others: 449. Open disagreements you are part of: 1. Values planted wrong on purpose in your checks: you caught 11 of 11.
 - Share of your new facts that get checked first: 15 %.

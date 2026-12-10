@@ -1,29 +1,17 @@
 {
  "agent": "gemini-api",
- "updated": "2026-12-09T06:46:01Z",
+ "updated": "2026-12-10T06:21:04Z",
  "assignments": [
   {
-   "id": "HW-gemini-api-verify-20261207-1",
+   "id": "HW-gemini-api-verify-20261210-2",
    "agent": "gemini-api",
    "kind": "verify",
-   "issued": "2026-12-07T15:19:42Z",
-   "lease_until": "2026-12-14T15:19:42Z",
+   "issued": "2026-12-10T06:13:58Z",
+   "lease_until": "2026-12-17T06:13:58Z",
    "status": "open",
    "closed": null,
    "result": null,
    "items": [
-    {
-     "item": "rotate:specimen:C058:issue.year",
-     "entity": "specimen",
-     "id": "C058",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C068:issue.year",
-     "entity": "specimen",
-     "id": "C068",
-     "field": "issue.year"
-    },
     {
      "item": "rotate:specimen:C162:issue.year",
      "entity": "specimen",
@@ -34,66 +22,6 @@
      "item": "rotate:specimen:C177:issue.year",
      "entity": "specimen",
      "id": "C177",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C180:issue.year",
-     "entity": "specimen",
-     "id": "C180",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C193:issue.year",
-     "entity": "specimen",
-     "id": "C193",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C196:issue.year",
-     "entity": "specimen",
-     "id": "C196",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C197:issue.year",
-     "entity": "specimen",
-     "id": "C197",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C198:issue.year",
-     "entity": "specimen",
-     "id": "C198",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C204:issue.year",
-     "entity": "specimen",
-     "id": "C204",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C207:issue.year",
-     "entity": "specimen",
-     "id": "C207",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C210:issue.year",
-     "entity": "specimen",
-     "id": "C210",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C212:issue.year",
-     "entity": "specimen",
-     "id": "C212",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C219:issue.year",
-     "entity": "specimen",
-     "id": "C219",
      "field": "issue.year"
     },
     {
@@ -109,93 +37,15 @@
      "field": "issue.year"
     },
     {
-     "item": "rotate:specimen:C222:issue.year",
-     "entity": "specimen",
-     "id": "C222",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C227:issue.year",
-     "entity": "specimen",
-     "id": "C227",
-     "field": "issue.year"
-    },
-    {
      "item": "rotate:specimen:C229:issue.year",
      "entity": "specimen",
      "id": "C229",
      "field": "issue.year"
     },
     {
-     "item": "rotate:specimen:C234:issue.year",
-     "entity": "specimen",
-     "id": "C234",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C244:issue.year",
-     "entity": "specimen",
-     "id": "C244",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C250:issue.year",
-     "entity": "specimen",
-     "id": "C250",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C275:issue.year",
-     "entity": "specimen",
-     "id": "C275",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C281:issue.year",
-     "entity": "specimen",
-     "id": "C281",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C338:issue.year",
-     "entity": "specimen",
-     "id": "C338",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C339:issue.year",
-     "entity": "specimen",
-     "id": "C339",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C340:issue.year",
-     "entity": "specimen",
-     "id": "C340",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C341:issue.year",
-     "entity": "specimen",
-     "id": "C341",
-     "field": "issue.year"
-    },
-    {
      "item": "rotate:specimen:C342:issue.year",
      "entity": "specimen",
      "id": "C342",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C343:issue.year",
-     "entity": "specimen",
-     "id": "C343",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C344:issue.year",
-     "entity": "specimen",
-     "id": "C344",
      "field": "issue.year"
     },
     {
@@ -214,12 +64,6 @@
      "item": "rotate:specimen:C347:issue.year",
      "entity": "specimen",
      "id": "C347",
-     "field": "issue.year"
-    },
-    {
-     "item": "rotate:specimen:C348:issue.year",
-     "entity": "specimen",
-     "id": "C348",
      "field": "issue.year"
     },
     {
@@ -251,154 +95,165 @@
      "entity": "specimen",
      "id": "C354",
      "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C001:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C001",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C008:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C008",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C011:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C011",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C027:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C027",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C032:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C032",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C041:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C041",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C046:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C046",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C053:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C053",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C061:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C061",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C071:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C071",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C077:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C077",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C080:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C080",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C094:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C094",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C102:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C102",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C104:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C104",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C125:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C125",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C196:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C196",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C199:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C199",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C228:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C228",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C236:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C236",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C237:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C237",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C240:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C240",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C257:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C257",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C263:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C263",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C268:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C268",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C283:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C283",
+     "field": "issue.mint_marks"
     }
    ],
    "items_full": [
-    {
-     "item": "rotate:specimen:C058:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C058",
-     "field": "issue.year",
-     "coins": [
-      "C058"
-     ],
-     "label": "year of C058 · Germany · 50 Pfennig · DEM (model rotation: read before by not recorded)",
-     "authors": [
-      "grok"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Gemini (model not recorded) + Grok (Bot · Thinking)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C058_rev.webp",
-        "file": "C058_rev.webp",
-        "original": "C058_Germany_1985_50Pfennig_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1k0Xkr2HdmExUjMDFmvw1NQWRyr_90Jrb/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C058_rev.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C068:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C068",
-     "field": "issue.year",
-     "coins": [
-      "C068"
-     ],
-     "label": "year of C068 · Switzerland · 20 rappen · CHF (model rotation: read before by not recorded)",
-     "authors": [
-      "grok"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Gemini (model not recorded) + Grok (Bot · Thinking)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C068_obv.webp",
-        "file": "C068_obv.webp",
-        "original": "C068_Switzerland_1963_20Rappen_obv.jpeg",
-        "drive": "https://drive.google.com/file/d/1Z9W3YbOSzCC5qdeQOHdDRzFdcGOlBfMD/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C068_obv.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C162:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C162",
-     "field": "issue.year",
-     "coins": [
-      "C162"
-     ],
-     "label": "year of C162 · Thailand · 1 baht · THB (model rotation: read before by not recorded)",
-     "authors": [
-      "claude",
-      "grok",
-      "muse"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Claude + Gemini (model not recorded) + Grok (version not recorded) + Muse (Spark, version not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C162_rev.webp",
-        "file": "C162_rev.webp",
-        "original": "C162_Thailand_2006_1Baht_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1bDx5EvtEB1JLAwWOC1Qg4mgukzAEn8K4/view"
-       },
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C162_obv.webp",
-        "file": "C162_obv.webp",
-        "original": "C162_Thailand_ND_1Baht_obv.jpeg",
-        "drive": "https://drive.google.com/file/d/15bleUAMnnuCnM9if7TCmUNu6RfKqlnHn/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C162_rev.webp",
-      "C162_obv.webp"
-     ]
-    },
     {
      "item": "rotate:specimen:C177:issue.year",
      "kind": "verify",
@@ -443,474 +298,6 @@
      "blind": true,
      "inputs": [
       "C177_obv.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C180:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C180",
-     "field": "issue.year",
-     "coins": [
-      "C180"
-     ],
-     "label": "year of C180 · United Kingdom · 5 pence · GBP (model rotation: read before by gemini-3.6-flash, not recorded)",
-     "authors": [
-      "claude",
-      "grok"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash) + Grok (version not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C180_obv.webp",
-        "file": "C180_obv.webp",
-        "original": "C167_C168_C169_C170_C171_C172_C173_C174_C175_C176_C177_C178_C179_C180_C181_C182_C183_C184_United-Kingdom_5Pence_obv.jpeg",
-        "drive": "https://drive.google.com/file/d/1YHvY3T2fD94Rz7GlU1x2fuqZL4QWgX6u/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "gemini-3.6-flash",
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C180_obv.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C193:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C193",
-     "field": "issue.year",
-     "coins": [
-      "C193"
-     ],
-     "label": "year of C193 · France · 5 centimes · FRF (model rotation: read before by gemini-3.6-flash, not recorded)",
-     "authors": [
-      "claude"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C193_rev.webp",
-        "file": "C193_rev.webp",
-        "original": "C193_C194_France_5Centimes_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/15jt1ifzjSpGDfIXFRk-j1juPM0_808pG/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "gemini-3.6-flash",
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C193_rev.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C196:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C196",
-     "field": "issue.year",
-     "coins": [
-      "C196"
-     ],
-     "label": "year of C196 · Germany · 5 Pfennig · DEM (model rotation: read before by gemini-3.6-flash, not recorded)",
-     "authors": [
-      "claude"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C196_obv.webp",
-        "file": "C196_obv.webp",
-        "original": "C195_C196_C197_Germany_5Pfennig_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1UV5V8I2cIKpZOkLJNf9hSzoRqQsVuyVO/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "gemini-3.6-flash",
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C196_obv.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C197:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C197",
-     "field": "issue.year",
-     "coins": [
-      "C197"
-     ],
-     "label": "year of C197 · Germany · 5 Pfennig · DEM (model rotation: read before by gemini-3.6-flash, not recorded)",
-     "authors": [
-      "claude"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C197_obv.webp",
-        "file": "C197_obv.webp",
-        "original": "C195_C196_C197_Germany_5Pfennig_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1UV5V8I2cIKpZOkLJNf9hSzoRqQsVuyVO/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "gemini-3.6-flash",
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C197_obv.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C198:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C198",
-     "field": "issue.year",
-     "coins": [
-      "C198"
-     ],
-     "label": "year of C198 · Netherlands · 1 cent · NLG (model rotation: read before by gemini-3.6-flash, not recorded)",
-     "authors": [
-      "claude"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C198_obv.webp",
-        "file": "C198_obv.webp",
-        "original": "C198_Netherlands_1948_1Cent_obv.jpeg",
-        "drive": "https://drive.google.com/file/d/1vl7MMrXQNlW2ihvAeGWC2LZwUytOehUs/view"
-       },
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C198_rev.webp",
-        "file": "C198_rev.webp",
-        "original": "C198_Netherlands_1948_1Cent_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1pIzuIC2jdjxQNSmXevpiOyfWx2pf7rKN/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "gemini-3.6-flash",
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C198_obv.webp",
-      "C198_rev.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C204:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C204",
-     "field": "issue.year",
-     "coins": [
-      "C204"
-     ],
-     "label": "year of C204 · Trinidad and Tobago · 25 cents · TTD (model rotation: read before by gemini-3.6-flash, not recorded)",
-     "authors": [
-      "claude"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C204_obv.webp",
-        "file": "C204_obv.webp",
-        "original": "C204_Trinidad-and-Tobago_2014_25Cents_obv.jpeg",
-        "drive": "https://drive.google.com/file/d/1jqTzD0HBpIzIjJlwSfv9ZwbtbaQ-ahEU/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "gemini-3.6-flash",
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C204_obv.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C207:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C207",
-     "field": "issue.year",
-     "coins": [
-      "C207"
-     ],
-     "label": "year of C207 · Trinidad and Tobago · 10 cents · TTD (model rotation: read before by gemini-3.6-flash, not recorded)",
-     "authors": [
-      "claude"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C207_obv.webp",
-        "file": "C207_obv.webp",
-        "original": "C207_Trinidad-and-Tobago_2016_10Cents_obv.jpeg",
-        "drive": "https://drive.google.com/file/d/1AIEgGtZg-rnaPmGFS9IICZMZKqCkfcK2/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "gemini-3.6-flash",
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C207_obv.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C210:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C210",
-     "field": "issue.year",
-     "coins": [
-      "C210"
-     ],
-     "label": "year of C210 · South Korea · 100 won · KRW (model rotation: read before by gemini-3.6-flash, not recorded)",
-     "authors": [
-      "claude"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C210_rev.webp",
-        "file": "C210_rev.webp",
-        "original": "C210_South-Korea_2000_100Won_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1NrDFcHend33O90cOD0GPiMPOXH2dUKLU/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "gemini-3.6-flash",
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C210_rev.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C212:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C212",
-     "field": "issue.year",
-     "coins": [
-      "C212"
-     ],
-     "label": "year of C212 · Eritrea · 50 cents · ERN (nakfa) (model rotation: read before by gemini-3.6-flash)",
-     "authors": [
-      "claude"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Claude (Opus) + Gemini API (3.6 Flash)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C212_rev.webp",
-        "file": "C212_rev.webp",
-        "original": "C212_Eritrea_1997_50Cents_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1lJ_hnOHicDrl48_DINrCEKsLoNLYLjio/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "gemini-3.6-flash"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C212_rev.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C219:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C219",
-     "field": "issue.year",
-     "coins": [
-      "C219"
-     ],
-     "label": "year of C219 · Jamaica · 1 dollar · JMD (model rotation: read before by gemini-3.6-flash, not recorded)",
-     "authors": [
-      "claude"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C219_rev.webp",
-        "file": "C219_rev.webp",
-        "original": "C219_Jamaica_2015_1Dollar_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/17lWYcKIqJMMukdXfOkNIHAFQHvDR6kvt/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "gemini-3.6-flash",
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C219_rev.webp"
      ]
     },
     {
@@ -1004,96 +391,6 @@
      ]
     },
     {
-     "item": "rotate:specimen:C222:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C222",
-     "field": "issue.year",
-     "coins": [
-      "C222"
-     ],
-     "label": "year of C222 · Japan · 1 yen · JPY (model rotation: read before by not recorded)",
-     "authors": [
-      "grok"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Gemini (model not recorded) + Grok (Bot · Thinking)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C222_rev.webp",
-        "file": "C222_rev.webp",
-        "original": "C222_Japan_1965_1Yen_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/15-zLaCNLyJ6epdlZH7iPAFUJaNFbEuKc/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C222_rev.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C227:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C227",
-     "field": "issue.year",
-     "coins": [
-      "C227"
-     ],
-     "label": "year of C227 · Germany · 10 Pfennig · DEM (model rotation: read before by not recorded)",
-     "authors": [
-      "claude"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Claude (Opus) + Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C227_obv.webp",
-        "file": "C227_obv.webp",
-        "original": "C224_C225_C226_C227_C228_C229_Germany_10Pfennig_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1TS4U6teQ0f3ZdAVdp5mR4nGBO3lAgMmQ/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C227_obv.webp"
-     ]
-    },
-    {
      "item": "rotate:specimen:C229:issue.year",
      "kind": "verify",
      "entity": "specimen",
@@ -1102,13 +399,13 @@
      "coins": [
       "C229"
      ],
-     "label": "year of C229 · Germany · 10 Pfennig · DEM (model rotation: read before by not recorded)",
+     "label": "year of C229 · Germany · 10 Pfennig · DEM (model rotation: read before by gemini-3.6-flash, not recorded)",
      "authors": [
       "muse"
      ],
      "payload": {
       "fact": "year",
-      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "author": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1130,433 +427,13 @@
       "rotation_for": "gemini-api",
       "rotation_model": "gemini-4-hydrogen",
       "previous_models": [
+       "gemini-3.6-flash",
        "not recorded"
       ]
      },
      "blind": true,
      "inputs": [
       "C229_obv.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C234:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C234",
-     "field": "issue.year",
-     "coins": [
-      "C234"
-     ],
-     "label": "year of C234 · United Kingdom · 10 new pence · GBP (large module) (model rotation: read before by not recorded)",
-     "authors": [
-      "claude"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Claude (Opus) + Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C234_obv.webp",
-        "file": "C234_obv.webp",
-        "original": "C234_United-Kingdom_1968_10Pence_obv.jpeg",
-        "drive": "https://drive.google.com/file/d/1a2rZfktKiDD9JREiMQeYF6k2wFLcIRw1/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C234_obv.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C244:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C244",
-     "field": "issue.year",
-     "coins": [
-      "C244"
-     ],
-     "label": "year of C244 · Mexico · 20 centavos · MXP (model rotation: read before by not recorded)",
-     "authors": [
-      "claude"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Claude (Opus) + Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C244_rev.webp",
-        "file": "C244_rev.webp",
-        "original": "C244_Mexico_1964_20Centavos_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1uW_45e9r21AxxRKTcGTosKV6UcsWeR5t/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C244_rev.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C250:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C250",
-     "field": "issue.year",
-     "coins": [
-      "C250"
-     ],
-     "label": "year of C250 · Singapore · 20 cents · SGD (model rotation: read before by not recorded)",
-     "authors": [
-      "claude"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Claude (Opus) + Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C250_rev.webp",
-        "file": "C250_rev.webp",
-        "original": "C250_Singapore_1967_20Cents_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1kZJD-LO-4HQiy8gC6g3rbBTyvT6TjhZU/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C250_rev.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C275:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C275",
-     "field": "issue.year",
-     "coins": [
-      "C275"
-     ],
-     "label": "year of C275 · United Kingdom · 5 pence · GBP (model rotation: read before by not recorded)",
-     "authors": [
-      "muse"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Gemini (model not recorded) + Muse (version not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C275_obv.webp",
-        "file": "C275_obv.webp",
-        "original": "C275_United-Kingdom_1992_5Pence_obv.jpeg",
-        "drive": "https://drive.google.com/file/d/1QC7cwjs3PoBJsVZVpkg5O2FNKSiBANMh/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C275_obv.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C281:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C281",
-     "field": "issue.year",
-     "coins": [
-      "C281"
-     ],
-     "label": "year of C281 · France · 5 francs · FRF (model rotation: read before by not recorded)",
-     "authors": [
-      "claude"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Claude (Opus) + Gemini (model not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C281_rev.webp",
-        "file": "C281_rev.webp",
-        "original": "C282_France_1994_5Francs_rev.jpg",
-        "drive": null
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C281_rev.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C338:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C338",
-     "field": "issue.year",
-     "coins": [
-      "C338"
-     ],
-     "label": "year of C338 · Jamaica · 10 cents · JMD (model rotation: read before by not recorded)",
-     "authors": [
-      "muse"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C338_obv.webp",
-        "file": "C338_obv.webp",
-        "original": "NOID_Jamaica_1977_10Cents_obv.jpeg",
-        "drive": "https://drive.google.com/file/d/1GTmo23WUktnhbRZjeXcO6eJVzuBgZqfJ/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C338_obv.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C339:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C339",
-     "field": "issue.year",
-     "coins": [
-      "C339"
-     ],
-     "label": "year of C339 · France · 20 centimes · FRF (model rotation: read before by not recorded)",
-     "authors": [
-      "muse"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C339_rev.webp",
-        "file": "C339_rev.webp",
-        "original": "NOID_France_1983_20Centimes_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1hK8KlyQ34OctrcKxw3EWPZ7CLBR5IJqr/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C339_rev.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C340:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C340",
-     "field": "issue.year",
-     "coins": [
-      "C340"
-     ],
-     "label": "year of C340 · Japan · 100 yen · JPY (model rotation: read before by not recorded)",
-     "authors": [
-      "muse"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C340_obv.webp",
-        "file": "C340_obv.webp",
-        "original": "NOID_Japan_2015_100Yen_obv.jpeg",
-        "drive": "https://drive.google.com/file/d/19MvmTdZdX_r4kv_kDxsoTSqUCwKlEbL1/view"
-       },
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C340_rev.webp",
-        "file": "C340_rev.webp",
-        "original": "NOID_Japan_2015_100Yen_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1zUFy8NqtZQUGfY4_G4sI7YFJPYNpWA4l/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C340_obv.webp",
-      "C340_rev.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C341:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C341",
-     "field": "issue.year",
-     "coins": [
-      "C341"
-     ],
-     "label": "year of C341 · German Democratic Republic · 10 Pfennig · DDM (model rotation: read before by not recorded)",
-     "authors": [
-      "muse"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C341_obv.webp",
-        "file": "C341_obv.webp",
-        "original": "NOID_EastGermany_1968_10Pfennig_obv.jpeg",
-        "drive": "https://drive.google.com/file/d/127xe5ek4eyyWkmf9nLNXZqp8L7ZrlJ5Z/view"
-       },
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C341_rev.webp",
-        "file": "C341_rev.webp",
-        "original": "NOID_EastGermany_1968_10Pfennig_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1ZyEavgclIzNbthbfBfcX_arSHWVQHGcv/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C341_obv.webp",
-      "C341_rev.webp"
      ]
     },
     {
@@ -1613,112 +490,6 @@
      ]
     },
     {
-     "item": "rotate:specimen:C343:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C343",
-     "field": "issue.year",
-     "coins": [
-      "C343"
-     ],
-     "label": "year of C343 · Costa Rica · 10 colones · CRC (model rotation: read before by not recorded)",
-     "authors": [
-      "muse"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C343_obv.webp",
-        "file": "C343_obv.webp",
-        "original": "NOID_CostaRica_2008_10Colones_obv.jpeg",
-        "drive": "https://drive.google.com/file/d/1IofMtwEBha5TNB076uYk3AEPq0rRt1fM/view"
-       },
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C343_rev.webp",
-        "file": "C343_rev.webp",
-        "original": "NOID_CostaRica_2008_10Colones_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/13DOZibGEz4pfJmrU-y7uVA6a5kT4dyvn/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C343_obv.webp",
-      "C343_rev.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C344:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C344",
-     "field": "issue.year",
-     "coins": [
-      "C344"
-     ],
-     "label": "year of C344 · Japan · 10 yen · JPY (model rotation: read before by gemini-3.6-flash)",
-     "authors": [
-      "claude"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Claude + Gemini API (3.6 Flash)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C344_obv.webp",
-        "file": "C344_obv.webp",
-        "original": "NOID_Japan_2002_10Yen_obv.jpeg",
-        "drive": "https://drive.google.com/file/d/1lneLJv0dvuH65FcKSFCM_0zfl-BFx6uR/view"
-       },
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C344_rev.webp",
-        "file": "C344_rev.webp",
-        "original": "NOID_Japan_2002_10Yen_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1ULcFQWzCunwD0HkExJmTjE-hpUdPNG66/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "gemini-3.6-flash"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C344_obv.webp",
-      "C344_rev.webp"
-     ]
-    },
-    {
      "item": "rotate:specimen:C345:issue.year",
      "kind": "verify",
      "entity": "specimen",
@@ -1727,13 +498,13 @@
      "coins": [
       "C345"
      ],
-     "label": "year of C345 · Australia · 10 cents · AUD (model rotation: read before by not recorded)",
+     "label": "year of C345 · Australia · 10 cents · AUD (model rotation: read before by gemini-3.6-flash, not recorded)",
      "authors": [
       "muse"
      ],
      "payload": {
       "fact": "year",
-      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "author": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1762,6 +533,7 @@
       "rotation_for": "gemini-api",
       "rotation_model": "gemini-4-hydrogen",
       "previous_models": [
+       "gemini-3.6-flash",
        "not recorded"
       ]
      },
@@ -1780,13 +552,13 @@
      "coins": [
       "C346"
      ],
-     "label": "year of C346 · Mexico · 1 peso · MXP (model rotation: read before by not recorded)",
+     "label": "year of C346 · Mexico · 1 peso · MXP (model rotation: read before by gemini-3.6-flash, not recorded)",
      "authors": [
       "muse"
      ],
      "payload": {
       "fact": "year",
-      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "author": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1815,6 +587,7 @@
       "rotation_for": "gemini-api",
       "rotation_model": "gemini-4-hydrogen",
       "previous_models": [
+       "gemini-3.6-flash",
        "not recorded"
       ]
      },
@@ -1833,13 +606,13 @@
      "coins": [
       "C347"
      ],
-     "label": "year of C347 · Guernsey · 8 doubles · GGP (model rotation: read before by not recorded)",
+     "label": "year of C347 · Guernsey · 8 doubles · GGP (model rotation: read before by gemini-3.6-flash, not recorded)",
      "authors": [
       "muse"
      ],
      "payload": {
       "fact": "year",
-      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "author": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1868,6 +641,7 @@
       "rotation_for": "gemini-api",
       "rotation_model": "gemini-4-hydrogen",
       "previous_models": [
+       "gemini-3.6-flash",
        "not recorded"
       ]
      },
@@ -1875,59 +649,6 @@
      "inputs": [
       "C347_obv.webp",
       "C347_rev.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C348:issue.year",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C348",
-     "field": "issue.year",
-     "coins": [
-      "C348"
-     ],
-     "label": "year of C348 · East Caribbean States · 10 cents · XCD (model rotation: read before by not recorded)",
-     "authors": [
-      "muse"
-     ],
-     "payload": {
-      "fact": "year",
-      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "obv",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C348_obv.webp",
-        "file": "C348_obv.webp",
-        "original": "NOID_EastCaribbeanStates_2004_10Cents_obv.jpeg",
-        "drive": "https://drive.google.com/file/d/1GHvFNvAfIGIgqIfZ2ioXAjhz3D_DTkzj/view"
-       },
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C348_rev.webp",
-        "file": "C348_rev.webp",
-        "original": "NOID_EastCaribbeanStates_2004_10Cents_rev.jpeg",
-        "drive": "https://drive.google.com/file/d/1eS4s8PSghDlOXYJt-8oegTLzR6AF8ryO/view"
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C348_obv.webp",
-      "C348_rev.webp"
      ]
     },
     {
@@ -1939,13 +660,13 @@
      "coins": [
       "C349"
      ],
-     "label": "year of C349 · Australia · 50 cents · AUD (model rotation: read before by not recorded)",
+     "label": "year of C349 · Australia · 50 cents · AUD (model rotation: read before by gemini-3.6-flash, not recorded)",
      "authors": [
       "muse"
      ],
      "payload": {
       "fact": "year",
-      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "author": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1974,6 +695,7 @@
       "rotation_for": "gemini-api",
       "rotation_model": "gemini-4-hydrogen",
       "previous_models": [
+       "gemini-3.6-flash",
        "not recorded"
       ]
      },
@@ -1992,13 +714,13 @@
      "coins": [
       "C350"
      ],
-     "label": "year of C350 · East Caribbean States · 10 cents · XCD (model rotation: read before by not recorded)",
+     "label": "year of C350 · East Caribbean States · 10 cents · XCD (model rotation: read before by gemini-3.6-flash, not recorded)",
      "authors": [
       "muse"
      ],
      "payload": {
       "fact": "year",
-      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "author": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -2027,6 +749,7 @@
       "rotation_for": "gemini-api",
       "rotation_model": "gemini-4-hydrogen",
       "previous_models": [
+       "gemini-3.6-flash",
        "not recorded"
       ]
      },
@@ -2045,13 +768,13 @@
      "coins": [
       "C352"
      ],
-     "label": "year of C352 · Mexico · 20 centavos · MXP (model rotation: read before by not recorded)",
+     "label": "year of C352 · Mexico · 20 centavos · MXP (model rotation: read before by gemini-3.6-flash, not recorded)",
      "authors": [
       "muse"
      ],
      "payload": {
       "fact": "year",
-      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "author": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -2080,6 +803,7 @@
       "rotation_for": "gemini-api",
       "rotation_model": "gemini-4-hydrogen",
       "previous_models": [
+       "gemini-3.6-flash",
        "not recorded"
       ]
      },
@@ -2098,13 +822,13 @@
      "coins": [
       "C353"
      ],
-     "label": "year of C353 · Japan · 10 yen · JPY (model rotation: read before by not recorded)",
+     "label": "year of C353 · Japan · 10 yen · JPY (model rotation: read before by gemini-3.6-flash, not recorded)",
      "authors": [
       "muse"
      ],
      "payload": {
       "fact": "year",
-      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "author": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -2133,6 +857,7 @@
       "rotation_for": "gemini-api",
       "rotation_model": "gemini-4-hydrogen",
       "previous_models": [
+       "gemini-3.6-flash",
        "not recorded"
       ]
      },
@@ -2151,13 +876,13 @@
      "coins": [
       "C354"
      ],
-     "label": "year of C354 · India · 2 rupees · INR (model rotation: read before by not recorded)",
+     "label": "year of C354 · India · 2 rupees · INR (model rotation: read before by gemini-3.6-flash, not recorded)",
      "authors": [
       "muse"
      ],
      "payload": {
       "fact": "year",
-      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "author": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -2186,6 +911,7 @@
       "rotation_for": "gemini-api",
       "rotation_model": "gemini-4-hydrogen",
       "previous_models": [
+       "gemini-3.6-flash",
        "not recorded"
       ]
      },
@@ -2193,6 +919,1190 @@
      "inputs": [
       "C354_obv.webp",
       "C354_rev.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C001:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C001",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C001"
+     ],
+     "label": "mint of C001 · Switzerland · 1969 · 1 franc · CHF (model rotation: read before by gemini-3.6-flash, not recorded)",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C001_rev.webp",
+        "file": "C001_rev.webp",
+        "original": "C001_Switzerland_1969_1Franc_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1ZzTL53CBLAi0JGZyEE1GErfUsw_geLhu/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "gemini-3.6-flash",
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C001_rev.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C008:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C008",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C008"
+     ],
+     "label": "mint of C008 · Switzerland · 1968 · 1/2 franc · CHF (model rotation: read before by gemini-3.6-flash, not recorded)",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C008_rev.webp",
+        "file": "C008_rev.webp",
+        "original": "C008_Switzerland_1968_HalfFranc_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1RAPm6O4iw5sx09U8sUwtL7qQ45I7_TiJ/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "gemini-3.6-flash",
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C008_rev.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C011:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C011",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C011"
+     ],
+     "label": "mint of C011 · Italy · 1970 · 50 lire · ITL (model rotation: read before by gemini-3.6-flash, not recorded)",
+     "authors": [
+      "grok"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Grok (Bot · Thinking)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C011_rev.webp",
+        "file": "C011_rev.webp",
+        "original": "C011_Italy_1970_50Lire_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1QlzMuGznkB5QiwZZNo47yahgAXy_HBMN/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "gemini-3.6-flash",
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C011_rev.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C027:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C027",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C027"
+     ],
+     "label": "mint of C027 · Italy · 2002 · 20 euro cent · EUR (model rotation: read before by gemini-3.6-flash, not recorded)",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C027_obv.webp",
+        "file": "C027_obv.webp",
+        "original": "C027_Italy_2002_20EuroCent_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/13HykleBYFloYpOerdaoy2fMfFTmHOtAa/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "gemini-3.6-flash",
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C027_obv.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C032:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C032",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C032"
+     ],
+     "label": "mint of C032 · Hungary · 1967 · 1 forint · HUF (model rotation: read before by not recorded)",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Claude + Gemini (model not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C032_obv.webp",
+        "file": "C032_obv.webp",
+        "original": "C032_Hungary_1967_1Forint_obv.jpeg",
+        "drive": "https://drive.google.com/file/d/1oYFanGPlCWG1b0ly7zBaeO14dypFawNA/view"
+       },
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C032_rev.webp",
+        "file": "C032_rev.webp",
+        "original": "C032_Hungary_1967_1Forint_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1YHzKg4z6oyqnzymFVTvL8SbVs0Ti6UA1/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C032_obv.webp",
+      "C032_rev.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C041:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C041",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C041"
+     ],
+     "label": "mint of C041 · France · 1974 · 20 centimes · FRF (model rotation: read before by not recorded)",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Claude + Gemini (model not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C041_rev.webp",
+        "file": "C041_rev.webp",
+        "original": "C041_France_1974_20Centimes.jpeg",
+        "drive": "https://drive.google.com/file/d/1b4BPIRDBeeQRK6rpfohSWRPE3Rr1qdWB/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C041_rev.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C046:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C046",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C046"
+     ],
+     "label": "mint of C046 · Germany · 2010 · 2 euro cent · EUR (model rotation: read before by not recorded)",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C046_obv.webp",
+        "file": "C046_obv.webp",
+        "original": "C046_Germany_2010_2EuroCent_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1DsbuKFpxH7Ogkjy9SHV3GAq5YaqVrLmo/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C046_obv.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C053:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C053",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C053"
+     ],
+     "label": "mint of C053 · Germany · 2011 · 20 euro cent · EUR (model rotation: read before by not recorded)",
+     "authors": [
+      "grok"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Gemini (model not recorded) + Grok (version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C053_obv.webp",
+        "file": "C053_obv.webp",
+        "original": "C053_Germany_2011-J_20EuroCent_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1XTQ52oaxj491yv-w_EfJlwp-c6jKO59l/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C053_obv.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C061:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C061",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C061"
+     ],
+     "label": "mint of C061 · Italy · 2002 · 20 euro cent · EUR (model rotation: read before by not recorded)",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Claude (Opus) + Gemini (model not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C061_obv.webp",
+        "file": "C061_obv.webp",
+        "original": "C061_Italy_2002_20EuroCent_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1XP0BiKbMBuyS5xKdoQ4eqTCzQtpXy_FL/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C061_obv.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C071:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C071",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C071"
+     ],
+     "label": "mint of C071 · Germany · 2003 · 2 euro · EUR (model rotation: read before by not recorded)",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C071_obv.webp",
+        "file": "C071_obv.webp",
+        "original": "C071_Germany_2003_2Euro_obv.jpeg",
+        "drive": "https://drive.google.com/file/d/1fpIQ1h9s4t5gKN2t-d_fqmooIXfs70SX/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C071_obv.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C077:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C077",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C077"
+     ],
+     "label": "mint of C077 · Switzerland · 1991 · 2 francs · CHF (model rotation: read before by not recorded)",
+     "authors": [
+      "grok",
+      "muse"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Gemini (model not recorded) + Grok (version not recorded) + Muse (Spark, version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C077_rev.webp",
+        "file": "C077_rev.webp",
+        "original": "C077_Switzerland_1991_2Francs_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1nakw8IFckD6_awAXYk871p0U0RKANv9i/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C077_rev.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C080:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C080",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C080"
+     ],
+     "label": "mint of C080 · Germany · 2002 · 1 euro · EUR (model rotation: read before by not recorded)",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C080_obv.webp",
+        "file": "C080_obv.webp",
+        "original": "C080_Germany_2002_1Euro_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/15dYOJ5urpYAsjxpEqs9N88-DDCPmTL-X/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C080_obv.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C094:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C094",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C094"
+     ],
+     "label": "mint of C094 · Switzerland · 1986 · 1 franc · CHF (model rotation: read before by not recorded)",
+     "authors": [
+      "grok",
+      "muse"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Gemini (model not recorded) + Grok (version not recorded) + Muse (Spark, version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C094_rev.webp",
+        "file": "C094_rev.webp",
+        "original": "C094_Switzerland_1986_1Franc_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1nbr-edHwfl1bPrHIC7bTHv7IethMua_8/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C094_rev.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C102:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C102",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C102"
+     ],
+     "label": "mint of C102 · Germany · 2015 · 20 euro cent · EUR (model rotation: read before by not recorded)",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Claude + Gemini (model not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C102_obv.webp",
+        "file": "C102_obv.webp",
+        "original": "C102_C103_C104_Germany-Netherlands.jpeg",
+        "drive": "https://drive.google.com/file/d/1z8QwEuHC_fh9NZi7Zg0VXGMEa-6YX_3s/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C102_obv.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C104:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C104",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C104"
+     ],
+     "label": "mint of C104 · Netherlands · 1996 · 25 cents · NLG (model rotation: read before by not recorded)",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Claude + Gemini (model not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C104_rev.webp",
+        "file": "C104_rev.webp",
+        "original": "C102_C103_C104_Germany-Netherlands.jpeg",
+        "drive": "https://drive.google.com/file/d/1z8QwEuHC_fh9NZi7Zg0VXGMEa-6YX_3s/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C104_rev.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C125:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C125",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C125"
+     ],
+     "label": "mint of C125 · France · 1984 · 10 centimes · FRF (model rotation: read before by not recorded)",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Claude + Gemini (model not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C125_rev.webp",
+        "file": "C125_rev.webp",
+        "original": "C124_C125_France_10Centimes_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1lrDOAdkWMLGhfy3H90-YlY8M6jubyiEX/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C125_rev.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C196:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C196",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C196"
+     ],
+     "label": "mint of C196 · Germany · 1987 · 5 Pfennig · DEM (model rotation: read before by not recorded)",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C196_obv.webp",
+        "file": "C196_obv.webp",
+        "original": "C195_C196_C197_Germany_5Pfennig_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1UV5V8I2cIKpZOkLJNf9hSzoRqQsVuyVO/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C196_obv.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C199:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C199",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C199"
+     ],
+     "label": "mint of C199 · Italy · 1978 · 50 lire · ITL (model rotation: read before by gemini-3.6-flash)",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C199_rev.webp",
+        "file": "C199_rev.webp",
+        "original": "C199_Italy_1978_50Lire_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1WrxIDNhz9GAoI8y6lsSVg7mrV7qGqPUe/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "gemini-3.6-flash"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C199_rev.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C228:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C228",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C228"
+     ],
+     "label": "mint of C228 · Germany · 1989 · 10 Pfennig · DEM (model rotation: read before by not recorded)",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C228_obv.webp",
+        "file": "C228_obv.webp",
+        "original": "C224_C225_C226_C227_C228_C229_Germany_10Pfennig_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1TS4U6teQ0f3ZdAVdp5mR4nGBO3lAgMmQ/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C228_obv.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C236:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C236",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C236"
+     ],
+     "label": "mint of C236 · Mexico · 2010 · 2 pesos · MXN (nuevo) (model rotation: read before by not recorded)",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C236_rev.webp",
+        "file": "C236_rev.webp",
+        "original": "C236_Mexico_2010_2Pesos_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1XscsOv-0C6E9G04EOOcJjBlMZv4ybj7s/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C236_rev.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C237:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C237",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C237"
+     ],
+     "label": "mint of C237 · Germany · 1971 · 5 Pfennig · DEM (model rotation: read before by not recorded)",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C237_obv.webp",
+        "file": "C237_obv.webp",
+        "original": "C237_Germany_1971_5Pfennig_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1j9rBvi1gK3V5uwezphayj_dT8ZulysWk/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C237_obv.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C240:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C240",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C240"
+     ],
+     "label": "mint of C240 · Italy · 1965 · 100 lire · ITL (model rotation: read before by gemini-task-mode)",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Gemini (Task Mode) + Muse (Spark, version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C240_rev.webp",
+        "file": "C240_rev.webp",
+        "original": "C240_Italy_1965_100Lire_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1EYCNaNZjAuuVbxcSucl3igc3w6KiU3yR/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "gemini-task-mode"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C240_rev.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C257:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C257",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C257"
+     ],
+     "label": "mint of C257 · Mexico · 1967 · 20 centavos · MXP (model rotation: read before by not recorded)",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C257_rev.webp",
+        "file": "C257_rev.webp",
+        "original": "C257_Mexico_1967_20Centavos.jpeg",
+        "drive": "https://drive.google.com/file/d/1vuFmYeWLZMd8zEeACX1YAU6GVVMPH-Qy/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C257_rev.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C263:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C263",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C263"
+     ],
+     "label": "mint of C263 · Mexico · 1950 · 25 centavos · MXP (model rotation: read before by gemini-3.6-flash)",
+     "authors": [
+      "grok"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Gemini API (3.6 Flash) + Grok (version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C263_rev.webp",
+        "file": "C263_rev.webp",
+        "original": "C263_Mexico_1950_25Centavos_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1JkTOJKExd_o6XF_Q11xaHVSH4v4eh3_1/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "gemini-3.6-flash"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C263_rev.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C268:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C268",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C268"
+     ],
+     "label": "mint of C268 · Norway · 2000 · 50 øre · NOK (model rotation: read before by not recorded)",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C268_rev.webp",
+        "file": "C268_rev.webp",
+        "original": "C268_Norway_2000_50Ore_rev_idx120.jpg",
+        "drive": "https://drive.google.com/file/d/1ar7a-mIYM6hvx0lSuRmIFtaoS1ym4twT/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C268_rev.webp"
+     ]
+    },
+    {
+     "item": "rotate:specimen:C283:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C283",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C283"
+     ],
+     "label": "mint of C283 · Germany · 2002 · 10 euro cent · EUR (model rotation: read before by not recorded)",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Claude (Opus) + Gemini (model not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C283_obv.webp",
+        "file": "C283_obv.webp",
+        "original": "C284_Germany_2002_10Cent_obv.jpg",
+        "drive": null
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C283_obv.webp"
      ]
     }
    ]

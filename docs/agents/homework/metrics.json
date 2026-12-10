@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-09T06:46:01Z",
+ "updated": "2026-12-10T06:21:04Z",
  "pools": {
   "cite": 26,
   "story-check": 13,
   "value": 1,
   "read-mint": 4,
-  "arbitrate": 4,
+  "arbitrate": 10,
   "fill": 41,
-  "verify": 389
+  "verify": 379
  },
  "agents": {
   "claude": {
    "confirmed": 425,
    "wrong": 3,
    "checks_done": 220,
-   "disagreements_open": 0,
+   "disagreements_open": 4,
    "canaries_caught": 0,
    "canaries_missed": 0,
    "checked_n": 428,
@@ -25,13 +25,13 @@
    ]
   },
   "grok": {
-   "confirmed": 1476,
+   "confirmed": 1477,
    "wrong": 19,
    "checks_done": 434,
    "disagreements_open": 0,
    "canaries_caught": 6,
    "canaries_missed": 1,
-   "checked_n": 1495,
+   "checked_n": 1496,
    "error_rate": 0.013,
    "error_ci95": [
     0.008,
@@ -41,18 +41,56 @@
   },
   "gemini": {
    "confirmed": 1490,
-   "wrong": 37,
+   "wrong": 39,
    "checks_done": 693,
-   "disagreements_open": 2,
+   "disagreements_open": 4,
    "canaries_caught": 22,
    "canaries_missed": 0,
-   "checked_n": 1527,
-   "error_rate": 0.024,
+   "checked_n": 1529,
+   "error_rate": 0.026,
    "error_ci95": [
-    0.018,
-    0.033
+    0.019,
+    0.035
    ],
    "model_changed": "2026-12-06"
+  },
+  "gemini-api": {
+   "confirmed": 76,
+   "wrong": 10,
+   "checks_done": 77,
+   "disagreements_open": 10,
+   "canaries_caught": 0,
+   "canaries_missed": 0,
+   "models": {
+    "gemini-3.6-flash": {
+     "confirmed": 2,
+     "wrong": 9,
+     "checks_done": 22,
+     "checked_n": 11,
+     "error_rate": 0.818,
+     "error_ci95": [
+      0.523,
+      0.949
+     ]
+    },
+    "gemini-4-hydrogen": {
+     "confirmed": 0,
+     "wrong": 1,
+     "checks_done": 47,
+     "checked_n": 1,
+     "error_rate": 1.0,
+     "error_ci95": [
+      0.207,
+      1.0
+     ]
+    }
+   },
+   "checked_n": 86,
+   "error_rate": 0.116,
+   "error_ci95": [
+    0.064,
+    0.201
+   ]
   },
   "muse": {
    "confirmed": 1043,
@@ -66,44 +104,6 @@
    "error_ci95": [
     0.017,
     0.036
-   ]
-  },
-  "gemini-api": {
-   "confirmed": 47,
-   "wrong": 9,
-   "checks_done": 50,
-   "disagreements_open": 4,
-   "canaries_caught": 0,
-   "canaries_missed": 0,
-   "models": {
-    "gemini-3.6-flash": {
-     "confirmed": 0,
-     "wrong": 8,
-     "checks_done": 14,
-     "checked_n": 8,
-     "error_rate": 1.0,
-     "error_ci95": [
-      0.676,
-      1.0
-     ]
-    },
-    "gemini-4-hydrogen": {
-     "confirmed": 0,
-     "wrong": 1,
-     "checks_done": 32,
-     "checked_n": 1,
-     "error_rate": 1.0,
-     "error_ci95": [
-      0.207,
-      1.0
-     ]
-    }
-   },
-   "checked_n": 56,
-   "error_rate": 0.161,
-   "error_ci95": [
-    0.087,
-    0.278
    ]
   },
   "ledger": {
@@ -406,7 +406,7 @@
   "verify:type:YU.X.50-para:design.text"
  ],
  "open_assignments": {
-  "grok": 4,
+  "grok": 6,
   "muse": 3,
   "gemini": 7,
   "chatgpt": 0,
