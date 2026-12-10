@@ -3,10 +3,4 @@
 
 Drafted from the merge and the cross-checks since (rubric: top of `collaborators/CONTRIBUTOR_SCORES.md`). For each row: check it, adjust (a file you edited before merging is accepted 1, not 2), add what it did right and the initiative note, then move it into the scorecard and the AI's FEEDBACK doc. A file named in the scorecard drops off this page on the next publish.
 
-## Gemini API
-
-| File | Draft | Place | Accepted | Accurate | Complete | Tier | Found by the pipeline |
-|---|---|---|---|---|---|---|---|
-| `changes_gemini-api_20261208-0945.jsonl` | **9 / 10** | 2 | 2 | 2 | 2 | 1 | 38 lines: 33 in the change log, 4 filed as disagreements, 1 not written (stale, no change or already applied); answered 38 of 40 items of HW-gemini-api-verify-20261207-1 (with its other files for the same sheet); D0256 went against it (C221 issue.year: C221_rev read by Claude at 4x zoom, 10 Dec 2026: 1986, the third digit has two closed loop); cross-checked so far: 35 held, 1 wrong |
-| `changes_gemini-api_20261210-0613.jsonl` | **10 / 10** | 2 | 2 | 3 | 2 | 1 | 38 lines: 33 in the change log, 4 filed as disagreements, 1 not written (stale, no change or already applied); answered 40 of 40 items of HW-gemini-api-verify-20261210-1 (with its other files for the same sheet); cross-checked so far: 33 held, 0 wrong |
-| `changes_gemini-api_20261210-0618.jsonl` | **10 / 10** | 2 | 2 | 3 | 2 | 1 | 25 lines: 23 in the change log, 1 filed as disagreements, 1 not written (stale, no change or already applied); answered 40 of 40 items of HW-gemini-api-verify-20261210-1 (with its other files for the same sheet); cross-checked so far: 23 held, 0 wrong |
+Nothing waiting: every outside AI's file is scored.

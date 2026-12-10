@@ -5,6 +5,9 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-10] Claude: Gemini API runs scored; today's daily run merged nothing
+- Scorecard row 6 (Gemini API): -20261208-0945 9, -20261210-0613 10, -0618 10 (56 of 56 cross-checked held), so it leaves probation; today's -1333 run scored 5 (both free models gave HTTP 503 after 3 answers, and the 3 answers re-read coins with settled disagreements: C177 and C221 wrong again). Publish wrote nothing, so no release. Score drafts: none waiting.
+
 ### [2026-12-10] Claude: tr292: three daily Gemini API runs merged (8 and 10 Dec)
 - Free models only (gemini-4-hydrogen until its 503, then gemini-3.6-flash): verify sheets 20261207-1, 20261210-1 and -2 answered, 99 photo readings merged as unverified facts; 4 disagreements settled (D0255-D0257 for the record), 6 opened for second readers (D0258-D0263, years and mint marks). The 8 Dec run had been merged locally but never pushed; it ships here.
 - Research loop refilled (new Gemini API and Muse sheets); pipeline, parity and homework tests pass; deploy stamp tr292.
