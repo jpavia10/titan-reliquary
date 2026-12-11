@@ -530,6 +530,19 @@ class LoopUpgrades(unittest.TestCase):
         self.assertTrue(HW.eligible("grok", it, roles, {"tried": {}}, {}))
         self.assertEqual(HW._author({"by": "Muse"}), "muse", "the value's certainty entry names Muse, so Muse is its author")
 
+    def test_a_new_spelling_of_the_same_model_is_not_a_new_model(self):
+        ev = lambda ts, m: {"ts": ts, "by": "model:muse-spark", "provenance": {"model": m}}
+        state = {"models": {"muse": {"seen": ["muse-spark-1.3"], "current": "muse-spark-1.3", "changed": None, "from": None},
+                            "grok": {"seen": ["grok bot"], "current": "grok bot", "changed": None, "from": None}}}
+        ctx = {"col": {"events": [ev("2026-12-11T18:00:00Z", "Muse Spark 1.3"), {**ev("2026-12-11T18:01:00Z", "Grok Bot (grok bot)"), "by": "model:grok-bot"}]}}
+        log = []
+        self.assertEqual(HW.model_watch(ctx, state, "2026-12-11T19:00:00Z", log), {}, log)
+        self.assertEqual(log, [])
+        ctx["col"]["events"].append(ev("2026-12-11T18:30:00Z", "Muse Spark 2"))
+        self.assertEqual(HW.model_watch(ctx, state, "2026-12-11T19:00:00Z", log), {"muse": "2026-12-11"}, "a real new model still counts")
+        self.assertEqual((HW.model_key("Grok Bot (grok bot)"), HW.model_key("muse_spark  1.3"), HW.model_key("Gemini 4 (Carbon)")),
+                         ("grok bot", "muse spark 1.3", "gemini 4 (carbon)"))
+
     def test_the_gemini_api_is_one_source_with_a_sub_source_per_model(self):
         """Owner, 2026-10-31: 'Gemini api will be a new source and sub sources based on model used'."""
         flash, lite = "model:gemini-api:gemini-3.6-flash", "model:gemini-api:gemini-3.5-flash-lite"

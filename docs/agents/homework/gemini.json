@@ -1,6 +1,6 @@
 {
  "agent": "gemini",
- "updated": "2026-12-11T15:16:07Z",
+ "updated": "2026-12-11T19:04:43Z",
  "assignments": [
   {
    "id": "HW-gemini-verify-20261206-1",
@@ -861,6 +861,117 @@
      },
      "blind": false,
      "inputs": []
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-verify-20261211-1",
+   "agent": "gemini",
+   "kind": "verify",
+   "issued": "2026-12-11T18:59:30Z",
+   "lease_until": "2026-12-18T18:59:30Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "verify:type:AU.KM.37:issues.1.mintage",
+     "entity": "type",
+     "id": "AU.KM.37",
+     "field": "issues.1.mintage"
+    },
+    {
+     "item": "verify:specimen:C031:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C031",
+     "field": "issue.mint_marks"
+    }
+   ],
+   "items_full": [
+    {
+     "item": "verify:type:AU.KM.37:issues.1.mintage",
+     "kind": "verify",
+     "entity": "type",
+     "id": "AU.KM.37",
+     "field": "issues.1.mintage",
+     "coins": [
+      "C031"
+     ],
+     "label": "mintage of C031 · Australia · 1943 · Threepence (3d) · AUD",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "fact": "mintage",
+      "author": "Muse (Spark, version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [],
+      "audit": false,
+      "lookup_blind": true,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": false,
+     "inputs": [],
+     "issue_of": {
+      "issues.1.mintage": {
+       "year": 1943,
+       "mint": [
+        "D"
+       ],
+       "qualifier": null
+      }
+     }
+    },
+    {
+     "item": "verify:specimen:C031:issue.mint_marks",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C031",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C031"
+     ],
+     "label": "mint of C031 · Australia · 1943 · Threepence (3d) · AUD",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "fact": "mint",
+      "author": "Muse (Spark 1.3 · Thinking)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C031_obv.webp",
+        "file": "C031_obv.webp",
+        "original": "C031_Australia_1943_Threepence_obv.jpeg",
+        "drive": "https://drive.google.com/file/d/1D2qXgqAFhvlHDHJd-nHrrzVFVoSGr4dC/view"
+       },
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C031_rev.webp",
+        "file": "C031_rev.webp",
+        "original": "C031_Australia_1943_Threepence_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1N28t8LVi9jImV6k4wfS3rKlcdNrfbyLk/view"
+       }
+      ],
+      "audit": false,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C031_obv.webp",
+      "C031_rev.webp"
+     ]
     }
    ]
   }

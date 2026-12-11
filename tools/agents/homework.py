@@ -626,13 +626,21 @@ def subs(ctx, m, row):
 MODEL_RECHECK_DAYS = 30     # fix list #100: after an AI's model changes, its facts are checked first for this long
 
 
+def model_key(name):
+    """One spelling per model: case, hyphens, underscores and spacing do not make a new model ("muse-spark-1.3" is "Muse Spark 1.3"),
+    and nor does a bracket that only repeats the name ("Grok Bot (grok bot)"). 11 Dec 2026: both reset an AI as new by spelling alone."""
+    m = " ".join(re.split(r"[\s_\-]+", str(name or "").strip().lower())).strip()
+    p = re.match(r"^(.*?)\s*\((.*)\)$", m)
+    return p.group(1).strip() if p and p.group(2).strip() == p.group(1).strip() else m
+
+
 def model_watch(ctx, state, now, log=None):
     """Fix list #100: a model name never seen before for an AI (in its files' provenance.model) makes it new again. -> {agent: change date}
     for changes in the last MODEL_RECHECK_DAYS. The first time an AI is seen, its names are recorded without counting as a change."""
     seen = state.setdefault("models", {}); latest = {}; names = {}
     for e in ctx["col"]["events"]:
         pv = e.get("provenance") if isinstance(e.get("provenance"), dict) else {}
-        m = str(pv.get("model") or "").strip().lower()
+        m = model_key(pv.get("model"))
         if not m or m.startswith("fill"): continue      # a sheet's placeholder, not a model
         a = PV.agent_of(e.get("by"))
         if a in PV.SUB_SOURCES: continue            # each of its models is a sub-source, measured on its own (measure() "models"): a new one never resets the source
@@ -641,7 +649,7 @@ def model_watch(ctx, state, now, log=None):
     for a, (_, m) in latest.items():
         r = seen.get(a)
         if r is None: seen[a] = {"seen": sorted(names[a]), "current": m, "changed": None, "from": None}; continue
-        if m not in r["seen"]:
+        if m not in {model_key(x) for x in r["seen"]}:
             r.update(seen=sorted(set(r["seen"]) | {m}), current=m, changed=now[:10], **{"from": r.get("current")})
             if log is not None: log.append(f"{a}: new model {m!r} (was {r['from']!r}): its facts are checked first again and both photo tests are due")
     today = datetime.date.fromisoformat(now[:10])

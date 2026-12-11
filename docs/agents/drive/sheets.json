@@ -38,14 +38,6 @@
      "lines": 1
     },
     {
-     "id": "HW-grok-story-check-20261210-1",
-     "kind": "story-check",
-     "due": "2026-12-17",
-     "path": "docs/agents/homework/sheets/HW-grok-story-check-20261210-1.jsonl",
-     "sha256": "12840040c51e243f644cf3a56a0c9976c1d0e252de740c31ca3d1131d2e95412",
-     "lines": 7
-    },
-    {
      "id": "HW-grok-arbitrate-20261210-1",
      "kind": "arbitrate",
      "due": "2026-12-17",
@@ -113,6 +105,14 @@
      "path": "docs/agents/homework/sheets/HW-gemini-fill-20261208-1.jsonl",
      "sha256": "0544c0475be1c1c0a4f7e5af6fea93d273b2e57d9006d85be21aa773629f1da5",
      "lines": 1
+    },
+    {
+     "id": "HW-gemini-verify-20261211-1",
+     "kind": "verify",
+     "due": "2026-12-18",
+     "path": "docs/agents/homework/sheets/HW-gemini-verify-20261211-1.jsonl",
+     "sha256": "3041d1bd5bf57831401779d5bf61b2ba16eefe11d42fa99faf37be9a389f987b",
+     "lines": 2
     }
    ]
   },
@@ -128,20 +128,12 @@
      "lines": 1
     },
     {
-     "id": "HW-muse-verify-20261210-1",
-     "kind": "verify",
-     "due": "2026-12-17",
-     "path": "docs/agents/homework/sheets/HW-muse-verify-20261210-1.jsonl",
-     "sha256": "ad80e3c9686a23c5d38177a7e963b10983a1997fd25c8095fdd5c177e860509d",
-     "lines": 80
-    },
-    {
-     "id": "HW-muse-arbitrate-20261210-2",
-     "kind": "arbitrate",
-     "due": "2026-12-17",
-     "path": "docs/agents/homework/sheets/HW-muse-arbitrate-20261210-2.jsonl",
-     "sha256": "b64c28fd5c50ccc5f93fd62c43162b6adc24690a528aa9f6bbc1404e2d830bc7",
-     "lines": 4
+     "id": "HW-muse-story-check-20261211-1",
+     "kind": "story-check",
+     "due": "2026-12-18",
+     "path": "docs/agents/homework/sheets/HW-muse-story-check-20261211-1.jsonl",
+     "sha256": "0dc4df50029e88f5cd3628ed4fcb3d05dc206b94d5c5876ef4f739aead5790b8",
+     "lines": 1
     }
    ]
   },
@@ -176,6 +168,14 @@
      "path": "docs/agents/homework/sheets/HW-chatgpt-fill-20261211-1.jsonl",
      "sha256": "e94f97ff33eb404faa9164f7094337af584b99a5be75f663794068815fd02836",
      "lines": 5
+    },
+    {
+     "id": "HW-chatgpt-verify-20261211-1",
+     "kind": "verify",
+     "due": "2026-12-18",
+     "path": "docs/agents/homework/sheets/HW-chatgpt-verify-20261211-1.jsonl",
+     "sha256": "164f074baa43d951d2418245c75af302417876fd33de33394b58ab58675b99de",
+     "lines": 12
     }
    ]
   }

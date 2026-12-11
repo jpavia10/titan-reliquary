@@ -3,7 +3,7 @@ MODEST LOAD (Joseph, 2026-11-23: Gemini does most of the work now). Your open wo
 The newest version of this page, always current (every assignment with its answer sheet): https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/QUEUE_muse.md. Open it first; it wins over this copy.
 Your answer sheets are in Drive: `Titan Reliquary/homework sheets (current: refreshed every hour)/Muse/` (one file per assignment, replaced when it changes; a closed one is removed). Work only from this page and those sheets. Never from a saved or downloaded copy of the repository, an old sheet or another AI's sheet: lines from them are rejected.
 
-# WORK QUEUE for Muse (updated 2026-12-11 15:16 UTC)
+# WORK QUEUE for Muse (updated 2026-12-11 19:04 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -32,10 +32,8 @@ Each assignment below has a pre-filled answer sheet; the full instructions and e
 
 - 1. HW-muse-arbitrate-20261207-1 · Arbiter · Settle 1 disagreements between two AIs · due 2026-12-14  (fix list #18)
   **Answer sheet:** Drive `Titan Reliquary/homework sheets (current: refreshed every hour)/Muse/HW-muse-arbitrate-20261207-1.jsonl` (the same file: https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-arbitrate-20261207-1.jsonl)
-- 2. HW-muse-verify-20261210-1 · Second reader · Check 80 facts another AI wrote · due 2026-12-17  (fix list #18)
-  **Answer sheet:** Drive `Titan Reliquary/homework sheets (current: refreshed every hour)/Muse/HW-muse-verify-20261210-1.jsonl` (the same file: https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-verify-20261210-1.jsonl)
-- 3. HW-muse-arbitrate-20261210-2 · Arbiter · Settle 4 disagreements between two AIs · due 2026-12-17  (fix list #18)
-  **Answer sheet:** Drive `Titan Reliquary/homework sheets (current: refreshed every hour)/Muse/HW-muse-arbitrate-20261210-2.jsonl` (the same file: https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-arbitrate-20261210-2.jsonl)
+- 2. HW-muse-story-check-20261211-1 · Fact-checker · Fact-check 1 coin stories · due 2026-12-18  (fix list #73)
+  **Answer sheet:** Drive `Titan Reliquary/homework sheets (current: refreshed every hour)/Muse/HW-muse-story-check-20261211-1.jsonl` (the same file: https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-story-check-20261211-1.jsonl)
 ## Projects (after the homework)
 
 ### Read new coin photos (with Gemini, blind)  [ALWAYS]  (fix list #55)
@@ -46,6 +44,6 @@ Whenever NOID photos appear in STAGING: Phase 1 change file per AI_START_HERE, w
 
 ## Your numbers (measured, not self-reported)
 
-- Assignments answered: 78; expired: 18.
-- Your facts checked by another contributor: 1070 (1043 confirmed, 27 wrong; error rate 2.5 %, 95 % range 2-4 %). Checks you did for others: 449. Open disagreements you are part of: 1. Values planted wrong on purpose in your checks: you caught 11 of 11.
+- Assignments answered: 80; expired: 18.
+- Your facts checked by another contributor: 1137 (1110 confirmed, 27 wrong; error rate 2.4 %, 95 % range 2-3 %). Checks you did for others: 503. Open disagreements you are part of: 2. Values planted wrong on purpose in your checks: you caught 14 of 14.
 - Share of your new facts that get checked first: 15 %.

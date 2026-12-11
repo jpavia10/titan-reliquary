@@ -1,7 +1,7 @@
 {
  "schema": "titan-homework/1",
  "about": "Assignment state of the research loop (tools/agents/homework.py; docs/agents/RESEARCH_LOOP.md). Generated: do not edit by hand. Assignments keep their items until answered or past the lease; `tried` remembers who could not do an item.",
- "updated": "2026-12-11T15:16:07Z",
+ "updated": "2026-12-11T19:04:43Z",
  "seq": {
   "grok-cite-20261009": 1,
   "grok-catno-20261009": 1,
@@ -249,7 +249,10 @@
   "grok-arbitrate-20261210": 1,
   "muse-arbitrate-20261210": 2,
   "chatgpt-arbitrate-20261211": 1,
-  "chatgpt-fill-20261211": 1
+  "chatgpt-fill-20261211": 1,
+  "gemini-verify-20261211": 1,
+  "muse-story-check-20261211": 1,
+  "chatgpt-verify-20261211": 1
  },
  "assignments": [
   {
@@ -40097,9 +40100,13 @@
    "kind": "story-check",
    "issued": "2026-12-10T05:39:31Z",
    "lease_until": "2026-12-17T05:39:31Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-11T18:59:30Z",
+   "result": {
+    "items": 7,
+    "closed": 3,
+    "left": 4
+   },
    "items": [
     {
      "item": "story:C305",
@@ -40151,9 +40158,13 @@
    "kind": "verify",
    "issued": "2026-12-10T05:39:31Z",
    "lease_until": "2026-12-17T05:39:31Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-11T18:59:30Z",
+   "result": {
+    "items": 80,
+    "closed": 67,
+    "left": 13
+   },
    "items": [
     {
      "item": "verify:type:MX-CHI.KM.612:period",
@@ -41203,9 +41214,13 @@
    "kind": "arbitrate",
    "issued": "2026-12-10T06:13:58Z",
    "lease_until": "2026-12-17T06:13:58Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-11T18:59:30Z",
+   "result": {
+    "items": 4,
+    "closed": 4,
+    "left": 0
+   },
    "items": [
     {
      "item": "arb:D0259",
@@ -41296,6 +41311,132 @@
      "entity": "type",
      "id": "MX.X.1-peso",
      "field": null
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-verify-20261211-1",
+   "agent": "gemini",
+   "kind": "verify",
+   "issued": "2026-12-11T18:59:30Z",
+   "lease_until": "2026-12-18T18:59:30Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "verify:type:AU.KM.37:issues.1.mintage",
+     "entity": "type",
+     "id": "AU.KM.37",
+     "field": "issues.1.mintage"
+    },
+    {
+     "item": "verify:specimen:C031:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C031",
+     "field": "issue.mint_marks"
+    }
+   ]
+  },
+  {
+   "id": "HW-muse-story-check-20261211-1",
+   "agent": "muse",
+   "kind": "story-check",
+   "issued": "2026-12-11T18:59:30Z",
+   "lease_until": "2026-12-18T18:59:30Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "story:C347",
+     "entity": "specimen",
+     "id": "C347",
+     "field": "story"
+    }
+   ]
+  },
+  {
+   "id": "HW-chatgpt-verify-20261211-1",
+   "agent": "chatgpt",
+   "kind": "verify",
+   "issued": "2026-12-11T18:59:30Z",
+   "lease_until": "2026-12-18T18:59:30Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "verify:type:JP.X.100-yen:catalogs",
+     "entity": "type",
+     "id": "JP.X.100-yen",
+     "field": "catalogs"
+    },
+    {
+     "item": "verify:type:JP.X.100-yen:issues.0.mintage",
+     "entity": "type",
+     "id": "JP.X.100-yen",
+     "field": "issues.0.mintage"
+    },
+    {
+     "item": "verify:type:CH.KM.26:issues.1.mintage",
+     "entity": "type",
+     "id": "CH.KM.26",
+     "field": "issues.1.mintage"
+    },
+    {
+     "item": "verify:type:HU.KM.575:issues.1.mintage",
+     "entity": "type",
+     "id": "HU.KM.575",
+     "field": "issues.1.mintage"
+    },
+    {
+     "item": "verify:type:IT.KM.95.1:issues.5.mintage",
+     "entity": "type",
+     "id": "IT.KM.95.1",
+     "field": "issues.5.mintage"
+    },
+    {
+     "item": "verify:type:MX.KM.604:issues.2.mintage",
+     "entity": "type",
+     "id": "MX.KM.604",
+     "field": "issues.2.mintage"
+    },
+    {
+     "item": "verify:type:AU.X.10-cents.2:catalogs",
+     "entity": "type",
+     "id": "AU.X.10-cents.2",
+     "field": "catalogs"
+    },
+    {
+     "item": "verify:type:PT.X.20-centavos:catalogs",
+     "entity": "type",
+     "id": "PT.X.20-centavos",
+     "field": "catalogs"
+    },
+    {
+     "item": "verify:type:AU.X.10-cents.2:issues.0.mintage",
+     "entity": "type",
+     "id": "AU.X.10-cents.2",
+     "field": "issues.0.mintage"
+    },
+    {
+     "item": "verify:type:KR.KM.35.2:issues.1.mintage",
+     "entity": "type",
+     "id": "KR.KM.35.2",
+     "field": "issues.1.mintage"
+    },
+    {
+     "item": "verify:type:KR.KM.35.2:issues.2.mintage",
+     "entity": "type",
+     "id": "KR.KM.35.2",
+     "field": "issues.2.mintage"
+    },
+    {
+     "item": "verify:type:KR.KM.35.2:issues.3.mintage",
+     "entity": "type",
+     "id": "KR.KM.35.2",
+     "field": "issues.3.mintage"
     }
    ]
   }
@@ -47751,6 +47892,12 @@
     "assignment": "HW-gemini-story-check-20261104-1",
     "outcome": "attempted",
     "ts": "2026-11-16T02:10:27Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-story-check-20261210-1",
+    "outcome": "left out",
+    "ts": "2026-12-11T18:59:30Z"
    }
   ],
   "story:C322": [
@@ -47775,6 +47922,12 @@
     "assignment": "HW-gemini-story-check-20261104-1",
     "outcome": "attempted",
     "ts": "2026-11-16T02:10:27Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-story-check-20261210-1",
+    "outcome": "left out",
+    "ts": "2026-12-11T18:59:30Z"
    }
   ],
   "story:C334": [
@@ -47925,6 +48078,12 @@
     "assignment": "HW-gemini-verify-20261105-1",
     "outcome": "attempted",
     "ts": "2026-11-16T02:10:27Z"
+   },
+   {
+    "agent": "muse",
+    "assignment": "HW-muse-verify-20261210-1",
+    "outcome": "left out",
+    "ts": "2026-12-11T18:59:30Z"
    }
   ],
   "verify:type:IE.KM.34:period": [
@@ -48947,6 +49106,12 @@
     "assignment": "HW-gemini-story-check-20261123-1",
     "outcome": "attempted",
     "ts": "2026-11-25T17:15:47Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-story-check-20261210-1",
+    "outcome": "left out",
+    "ts": "2026-12-11T18:59:30Z"
    }
   ],
   "rotate:specimen:C196:issue.year": [
@@ -50025,6 +50190,110 @@
     "assignment": "HW-gemini-api-verify-20261210-1",
     "outcome": "attempted",
     "ts": "2026-12-10T06:13:58Z"
+   }
+  ],
+  "story:C347": [
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-story-check-20261210-1",
+    "outcome": "left out",
+    "ts": "2026-12-11T18:59:30Z"
+   }
+  ],
+  "verify:type:JP.X.100-yen:catalogs": [
+   {
+    "agent": "muse",
+    "assignment": "HW-muse-verify-20261210-1",
+    "outcome": "attempted",
+    "ts": "2026-12-11T18:59:30Z"
+   }
+  ],
+  "verify:type:JP.X.100-yen:issues.0.mintage": [
+   {
+    "agent": "muse",
+    "assignment": "HW-muse-verify-20261210-1",
+    "outcome": "attempted",
+    "ts": "2026-12-11T18:59:30Z"
+   }
+  ],
+  "verify:type:CH.KM.26:issues.1.mintage": [
+   {
+    "agent": "muse",
+    "assignment": "HW-muse-verify-20261210-1",
+    "outcome": "left out",
+    "ts": "2026-12-11T18:59:30Z"
+   }
+  ],
+  "verify:type:HU.KM.575:issues.1.mintage": [
+   {
+    "agent": "muse",
+    "assignment": "HW-muse-verify-20261210-1",
+    "outcome": "left out",
+    "ts": "2026-12-11T18:59:30Z"
+   }
+  ],
+  "verify:type:IT.KM.95.1:issues.5.mintage": [
+   {
+    "agent": "muse",
+    "assignment": "HW-muse-verify-20261210-1",
+    "outcome": "left out",
+    "ts": "2026-12-11T18:59:30Z"
+   }
+  ],
+  "verify:type:MX.KM.604:issues.2.mintage": [
+   {
+    "agent": "muse",
+    "assignment": "HW-muse-verify-20261210-1",
+    "outcome": "left out",
+    "ts": "2026-12-11T18:59:30Z"
+   }
+  ],
+  "verify:type:AU.X.10-cents.2:catalogs": [
+   {
+    "agent": "muse",
+    "assignment": "HW-muse-verify-20261210-1",
+    "outcome": "left out",
+    "ts": "2026-12-11T18:59:30Z"
+   }
+  ],
+  "verify:type:PT.X.20-centavos:catalogs": [
+   {
+    "agent": "muse",
+    "assignment": "HW-muse-verify-20261210-1",
+    "outcome": "left out",
+    "ts": "2026-12-11T18:59:30Z"
+   }
+  ],
+  "verify:type:AU.X.10-cents.2:issues.0.mintage": [
+   {
+    "agent": "muse",
+    "assignment": "HW-muse-verify-20261210-1",
+    "outcome": "left out",
+    "ts": "2026-12-11T18:59:30Z"
+   }
+  ],
+  "verify:type:KR.KM.35.2:issues.1.mintage": [
+   {
+    "agent": "muse",
+    "assignment": "HW-muse-verify-20261210-1",
+    "outcome": "left out",
+    "ts": "2026-12-11T18:59:30Z"
+   }
+  ],
+  "verify:type:KR.KM.35.2:issues.2.mintage": [
+   {
+    "agent": "muse",
+    "assignment": "HW-muse-verify-20261210-1",
+    "outcome": "left out",
+    "ts": "2026-12-11T18:59:30Z"
+   }
+  ],
+  "verify:type:KR.KM.35.2:issues.3.mintage": [
+   {
+    "agent": "muse",
+    "assignment": "HW-muse-verify-20261210-1",
+    "outcome": "left out",
+    "ts": "2026-12-11T18:59:30Z"
    }
   ]
  },

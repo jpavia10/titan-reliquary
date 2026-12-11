@@ -38,3 +38,6 @@
 {"ts": "2026-11-17T11:11:00Z", "assignment": "HW-muse-verify-20261113-1", "agent": "muse", "item": "verify:type:MX.KM.936:design.text", "outcome": "caught"}
 {"ts": "2026-11-17T11:12:00Z", "assignment": "HW-muse-verify-20261116-1", "agent": "muse", "item": "verify:type:IT.KM.211:period", "outcome": "caught"}
 {"ts": "2026-12-05T18:33:46Z", "assignment": "HW-grok-verify-20261205-1", "agent": "grok", "item": "verify:type:JP.Y.73a:composition.text", "outcome": "missed"}
+{"ts": "2026-12-11T18:12:43Z", "assignment": "HW-muse-verify-20261210-1", "agent": "muse", "item": "verify:type:GB.X.1-shilling:composition.text", "outcome": "caught"}
+{"ts": "2026-12-11T18:12:43Z", "assignment": "HW-muse-verify-20261210-1", "agent": "muse", "item": "verify:type:RU.X.20-roubles:composition.text", "outcome": "caught"}
+{"ts": "2026-12-11T18:12:43Z", "assignment": "HW-muse-verify-20261210-1", "agent": "muse", "item": "verify:type:IE.X.10-pence:composition.text", "outcome": "caught"}

@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Gemini) -->
-# WORK QUEUE for Gemini (updated 2026-12-11 15:16 UTC)
+# WORK QUEUE for Gemini (updated 2026-12-11 19:04 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -179,6 +179,25 @@ Answer sheet (the same as the link):
 {"ts": "2026-12-08T07:44:00Z", "by": "model:gemini", "entity": "type", "id": "GT.KM.277.6a", "op": "set", "field": "design.designers", "old": [], "new": [], "source": "FILL (C202 · Guatemala · 2010 · 10 centavos · GTQ (GT.KM.277.6a)): the exact entry URL for the coin we hold + the line you read (`new` = a list with each side in brackets, e.g. [\"Arnold Machin (obverse)\", \"Stuart Devlin (reverse)\"]; leave FILL when the entry does not say)", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-08", "workflow": "homework-fill", "assignment": "HW-gemini-fill-20261208-1", "run_id": "HW-gemini-fill-20261208-1", "inputs": []}}
 ```
 
+### 8. HW-gemini-verify-20261211-1 · Second reader · Check 2 facts another AI wrote · due 2026-12-18  (fix list #18)
+
+Each fact was written by ANOTHER contributor with one source. Find your own source for it: a different page is best, the same entry read again is fine. If your source agrees, send the value back unchanged with YOUR source: the fact becomes 'Checked' (two independent sources). If it disagrees, put your value in `new` with your source: nothing is overwritten; it is filed as a disagreement for a third reader or Joseph. Blind items (photo readings) do not show the current value: read the photo yourself.
+
+**Done when:** One change file; a fact you could not check is left out.
+
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-gemini-verify-20261211-1.jsonl (save your edited copy as changes_gemini_YYYYMMDD-HHMM.jsonl)
+
+Items:
+- **mintage of C031 · Australia · 1943 · Threepence (3d) · AUD** (blind: look it up yourself in your own exact source; the first value is not shown) `type AU.KM.37 issues.1.mintage`
+- **mint of C031 · Australia · 1943 · Threepence (3d) · AUD** (blind: read it yourself; `new` = the mint letters as a list, e.g. ["D"], or [] when the coin has none) `specimen C031 issue.mint_marks`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C031_obv.webp (original: https://drive.google.com/file/d/1D2qXgqAFhvlHDHJd-nHrrzVFVoSGr4dC/view); rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C031_rev.webp (original: https://drive.google.com/file/d/1N28t8LVi9jImV6k4wfS3rKlcdNrfbyLk/view)
+
+Answer sheet (the same as the link):
+
+```jsonl
+{"ts": "2026-12-11T18:59:30Z", "by": "model:gemini", "entity": "type", "id": "AU.KM.37", "op": "set", "field": "issues.1.mintage", "new": null, "source": "FILL (mintage of C031 · Australia · 1943 · Threepence (3d) · AUD): YOUR own exact source for this value (not the one shown), e.g. https://en.numista.com/catalogue/pieces1234.html + the row you read (this line is the 1943 D issue: read the 1943 D (that mint only, not all mints added) row, not the type's first year)", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-11", "workflow": "homework-verify", "assignment": "HW-gemini-verify-20261211-1", "run_id": "HW-gemini-verify-20261211-1", "inputs": []}}
+{"ts": "2026-12-11T18:59:30Z", "by": "model:gemini", "entity": "specimen", "id": "C031", "op": "set", "field": "issue.mint_marks", "new": null, "source": "FILL (mint of C031 · Australia · 1943 · Threepence (3d) · AUD): the photo file you read it from, e.g. C031_obv.webp, and what you read on the coin (write null in new when you cannot read it)", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-11", "workflow": "homework-verify", "assignment": "HW-gemini-verify-20261211-1", "run_id": "HW-gemini-verify-20261211-1", "inputs": [{"file": "C031_obv.webp"}, {"file": "C031_rev.webp"}]}}
+```
+
 ## Projects (after the homework)
 
 ### Read new coin photos as a blind reader (with Muse)  [ALWAYS]  (fix list #55)
@@ -204,5 +223,5 @@ Parked (2026-10-29): Claude now builds the depth and 3D work in the app itself (
 ## Your numbers (measured, not self-reported)
 
 - Assignments answered: 83; expired: 14.
-- Your facts checked by another contributor: 1529 (1490 confirmed, 39 wrong; error rate 2.6 %, 95 % range 2-4 %). Checks you did for others: 693. Open disagreements you are part of: 4. Values planted wrong on purpose in your checks: you caught 22 of 22.
+- Your facts checked by another contributor: 1598 (1558 confirmed, 40 wrong; error rate 2.5 %, 95 % range 2-3 %). Checks you did for others: 693. Open disagreements you are part of: 4. Values planted wrong on purpose in your checks: you caught 22 of 22.
 - Share of your new facts that get checked first: 100 %.

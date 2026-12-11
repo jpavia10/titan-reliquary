@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Gemini API) -->
-# WORK QUEUE for Gemini API (updated 2026-12-11 15:16 UTC)
+# WORK QUEUE for Gemini API (updated 2026-12-11 19:04 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -95,5 +95,5 @@ Whenever NOID photos appear in Drive STAGING, Claude runs each new photo through
 ## Your numbers (measured, not self-reported)
 
 - Assignments answered: 10; expired: 3.
-- Your facts checked by another contributor: 86 (76 confirmed, 10 wrong; error rate 11.6 %, 95 % range 6-20 %). Checks you did for others: 77. Open disagreements you are part of: 10.
+- Your facts checked by another contributor: 90 (77 confirmed, 13 wrong; error rate 14.4 %, 95 % range 9-23 %). Checks you did for others: 77. Open disagreements you are part of: 6.
 - Share of your new facts that get checked first: 100 %.
