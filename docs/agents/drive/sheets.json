@@ -157,6 +157,27 @@
      "lines": 39
     }
    ]
+  },
+  "chatgpt": {
+   "name": "ChatGPT",
+   "sheets": [
+    {
+     "id": "HW-chatgpt-arbitrate-20261211-1",
+     "kind": "arbitrate",
+     "due": "2026-12-18",
+     "path": "docs/agents/homework/sheets/HW-chatgpt-arbitrate-20261211-1.jsonl",
+     "sha256": "dffdd792688c4de6dcd53748c527054abffb234dce7c5d671a0e813c3acb368a",
+     "lines": 2
+    },
+    {
+     "id": "HW-chatgpt-fill-20261211-1",
+     "kind": "fill",
+     "due": "2026-12-21",
+     "path": "docs/agents/homework/sheets/HW-chatgpt-fill-20261211-1.jsonl",
+     "sha256": "e94f97ff33eb404faa9164f7094337af584b99a5be75f663794068815fd02836",
+     "lines": 5
+    }
+   ]
   }
  }
 }

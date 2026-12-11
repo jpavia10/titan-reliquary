@@ -1,5 +1,239 @@
 {
  "agent": "chatgpt",
- "updated": "2026-12-11T11:34:47Z",
- "assignments": []
+ "updated": "2026-12-11T15:16:07Z",
+ "assignments": [
+  {
+   "id": "HW-chatgpt-arbitrate-20261211-1",
+   "agent": "chatgpt",
+   "kind": "arbitrate",
+   "issued": "2026-12-11T15:15:52Z",
+   "lease_until": "2026-12-18T15:15:52Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "arb:D0151",
+     "entity": "specimen",
+     "id": "C036",
+     "field": "issue.year"
+    },
+    {
+     "item": "arb:D0263",
+     "entity": "specimen",
+     "id": "C162",
+     "field": "issue.year"
+    }
+   ],
+   "items_full": [
+    {
+     "item": "arb:D0151",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C036",
+     "field": "issue.year",
+     "coins": [
+      "C036"
+     ],
+     "label": "D0151 C036 issue.year",
+     "authors": [
+      "gemini-api",
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:muse-spark",
+       "source": "https://en.numista.com/catalogue/pieces132.html — mintage table row '2007 R' (circulation) = 104 955 490, matching this specimen's filed issue mintage; the '2002 R' circulation row is 1 142 083 000, a different issue [phase 2; confidence high]",
+       "ts": "2026-10-30T02:43:06Z",
+       "value": 2007
+      },
+      "claim": {
+       "value": 2002,
+       "by": "model:gemini-api:gemini-3.6-flash",
+       "source": "C036_obv.webp: year 2002 visible on the left side above RI monogram in photo C036_obv.webp (read by the Gemini API, gemini-3.6-flash)",
+       "ts": "2026-11-04T15:33:30Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0263",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C162",
+     "field": "issue.year",
+     "coins": [
+      "C162"
+     ],
+     "label": "D0263 C162 issue.year",
+     "authors": [
+      "claude",
+      "gemini-api"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:claude",
+       "source": "Claude read the reverse photo (photos/p1/C162_rev.webp, the date enlarged 6x): it reads พ.ศ. ๒๕๔๙, BE 2549 = 2006; the last digit has the tall rising tail of ๙ (nine), not the short loop of ๔ (four) that BE 2544 = 2001 would need (the third digit shows that ๔ for comparison). Third reader for D0247 (record 2006 vs Gemini API 4 Hydrogen 2001). [confidence high] [phase 1; confidence high]",
+       "ts": "2026-12-06T09:30:00Z",
+       "value": 2006
+      },
+      "claim": {
+       "value": 2001,
+       "by": "model:gemini-api:gemini-3.6-flash",
+       "source": "C162_obv.webp: Buddhist Era date พ.ศ. ๒๕๔๔ (2544 BE) on C162_rev.webp converts to 2001 AD (read by the Gemini API, gemini-3.6-flash)",
+       "ts": "2026-12-10T06:07:27Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    }
+   ]
+  },
+  {
+   "id": "HW-chatgpt-fill-20261211-1",
+   "agent": "chatgpt",
+   "kind": "fill",
+   "issued": "2026-12-11T15:16:07Z",
+   "lease_until": "2026-12-21T15:16:07Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "fill:CR.X.10-colones",
+     "entity": "type",
+     "id": "CR.X.10-colones",
+     "field": null
+    },
+    {
+     "item": "fill:GG.X.8-doubles",
+     "entity": "type",
+     "id": "GG.X.8-doubles",
+     "field": null
+    },
+    {
+     "item": "fill:IN.X.2-rupees",
+     "entity": "type",
+     "id": "IN.X.2-rupees",
+     "field": null
+    },
+    {
+     "item": "fill:JP.X.10-yen",
+     "entity": "type",
+     "id": "JP.X.10-yen",
+     "field": null
+    },
+    {
+     "item": "fill:MX.X.1-peso",
+     "entity": "type",
+     "id": "MX.X.1-peso",
+     "field": null
+    }
+   ],
+   "items_full": [
+    {
+     "item": "fill:CR.X.10-colones",
+     "kind": "fill",
+     "entity": "type",
+     "id": "CR.X.10-colones",
+     "field": null,
+     "coins": [
+      "C343"
+     ],
+     "label": "C343 · Costa Rica · 2008 · 10 colones · CRC (CR.X.10-colones)",
+     "authors": [],
+     "payload": {
+      "blank": [
+       "designers"
+      ],
+      "numista_url": "https://en.numista.com/3756"
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "fill:GG.X.8-doubles",
+     "kind": "fill",
+     "entity": "type",
+     "id": "GG.X.8-doubles",
+     "field": null,
+     "coins": [
+      "C347"
+     ],
+     "label": "C347 · Guernsey · 1893 · 8 doubles · GGP (GG.X.8-doubles)",
+     "authors": [],
+     "payload": {
+      "blank": [
+       "designers"
+      ],
+      "numista_url": "https://en.numista.com/5044"
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "fill:IN.X.2-rupees",
+     "kind": "fill",
+     "entity": "type",
+     "id": "IN.X.2-rupees",
+     "field": null,
+     "coins": [
+      "C354"
+     ],
+     "label": "C354 · India · 2014 · 2 rupees · INR (IN.X.2-rupees)",
+     "authors": [],
+     "payload": {
+      "blank": [
+       "designers"
+      ],
+      "numista_url": "https://en.numista.com/24942"
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "fill:JP.X.10-yen",
+     "kind": "fill",
+     "entity": "type",
+     "id": "JP.X.10-yen",
+     "field": null,
+     "coins": [
+      "C344",
+      "C353"
+     ],
+     "label": "C344 · Japan · Heisei 14 (2002) · 10 yen · JPY (JP.X.10-yen)",
+     "authors": [],
+     "payload": {
+      "blank": [
+       "designers"
+      ],
+      "numista_url": "https://en.numista.com/3047"
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "fill:MX.X.1-peso",
+     "kind": "fill",
+     "entity": "type",
+     "id": "MX.X.1-peso",
+     "field": null,
+     "coins": [
+      "C346"
+     ],
+     "label": "C346 · Mexico · 1975 · 1 peso · MXP (MX.X.1-peso)",
+     "authors": [],
+     "payload": {
+      "blank": [
+       "designers"
+      ],
+      "numista_url": "https://en.numista.com/1105"
+     },
+     "blind": false,
+     "inputs": []
+    }
+   ]
+  }
+ ]
 }

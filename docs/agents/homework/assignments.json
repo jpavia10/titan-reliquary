@@ -1,7 +1,7 @@
 {
  "schema": "titan-homework/1",
  "about": "Assignment state of the research loop (tools/agents/homework.py; docs/agents/RESEARCH_LOOP.md). Generated: do not edit by hand. Assignments keep their items until answered or past the lease; `tried` remembers who could not do an item.",
- "updated": "2026-12-11T11:34:47Z",
+ "updated": "2026-12-11T15:16:07Z",
  "seq": {
   "grok-cite-20261009": 1,
   "grok-catno-20261009": 1,
@@ -247,7 +247,9 @@
   "muse-verify-20261210": 1,
   "gemini-api-verify-20261210": 2,
   "grok-arbitrate-20261210": 1,
-  "muse-arbitrate-20261210": 2
+  "muse-arbitrate-20261210": 2,
+  "chatgpt-arbitrate-20261211": 1,
+  "chatgpt-fill-20261211": 1
  },
  "assignments": [
   {
@@ -41228,6 +41230,72 @@
      "entity": "specimen",
      "id": "C031",
      "field": "issue.mint_marks"
+    }
+   ]
+  },
+  {
+   "id": "HW-chatgpt-arbitrate-20261211-1",
+   "agent": "chatgpt",
+   "kind": "arbitrate",
+   "issued": "2026-12-11T15:15:52Z",
+   "lease_until": "2026-12-18T15:15:52Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "arb:D0151",
+     "entity": "specimen",
+     "id": "C036",
+     "field": "issue.year"
+    },
+    {
+     "item": "arb:D0263",
+     "entity": "specimen",
+     "id": "C162",
+     "field": "issue.year"
+    }
+   ]
+  },
+  {
+   "id": "HW-chatgpt-fill-20261211-1",
+   "agent": "chatgpt",
+   "kind": "fill",
+   "issued": "2026-12-11T15:16:07Z",
+   "lease_until": "2026-12-21T15:16:07Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "fill:CR.X.10-colones",
+     "entity": "type",
+     "id": "CR.X.10-colones",
+     "field": null
+    },
+    {
+     "item": "fill:GG.X.8-doubles",
+     "entity": "type",
+     "id": "GG.X.8-doubles",
+     "field": null
+    },
+    {
+     "item": "fill:IN.X.2-rupees",
+     "entity": "type",
+     "id": "IN.X.2-rupees",
+     "field": null
+    },
+    {
+     "item": "fill:JP.X.10-yen",
+     "entity": "type",
+     "id": "JP.X.10-yen",
+     "field": null
+    },
+    {
+     "item": "fill:MX.X.1-peso",
+     "entity": "type",
+     "id": "MX.X.1-peso",
+     "field": null
     }
    ]
   }

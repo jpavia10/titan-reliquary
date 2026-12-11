@@ -1,7 +1,7 @@
 {
  "schema": "titan-roles/1",
  "about": "Who does which homework (docs/agents/RESEARCH_LOOP.md). tools/agents/homework.py reads this file at every publish: it hands each active AI new assignments from the open work pools in the order of its `kinds` list, never gives an AI its own facts to check, and never lets one AI hold more than `capacity` open assignments. Claude edits this file when the owner changes who is active, or when the measured numbers say an AI should do more or less of a kind.",
- "updated": "2026-11-23",
+ "updated": "2026-12-11",
  "agents": {
   "grok": {
    "name": "Grok",
@@ -31,10 +31,9 @@
     "verify",
     "read-mint"
    ],
-   "strength": "Strongest contributor, treated as a top model (owner, 2026-10-10: \"Grok is basically opus if it needs to be so I think they get the hardest shit\"): research questions, disagreements to settle, catalogue numbers and citations first, plus the code and security reviews.",
+   "strength": "Strongest contributor, treated as a top model (owner, 2026-10-10: \"Grok is basically opus if it needs to be so I think they get the hardest shit\"): research questions, disagreements to settle, catalogue numbers and citations first, plus the code and security reviews. Joseph, 11 Dec 2026: full effort, no one-per-session pace; active through 21 Dec.",
    "reach": "Drive doc 'WORK QUEUE for Grok' in Titan Reliquary/ (the same page is docs/agents/QUEUE_grok.md on GitHub). Drops change files in Drive collection-incoming (AI change files).",
    "per_kind": 2,
-   "pace": "one",
    "pace_note": "\"grok is on probation because it used 84.6 of my quota without being prompted and likely no results\"",
    "probation_since": "2026-11-19",
    "probation_rule": "Owner 2026-11-19: Grok used 84.6% of his quota unprompted and nothing reached Drive after Nov 15. Small, checkable assignments only (capacity 6, 2 per kind), one per session and only when Joseph asks; every fact it writes is checked first. Off probation after 3 files in a row score 8+ (RESEARCH_LOOP.md section 9).",
@@ -57,14 +56,14 @@
     "vision",
     "web"
    ],
-   "capacity": 3,
+   "capacity": 8,
    "kinds": [
     "arbitrate",
     "verify",
     "story-check",
     "read-mint"
    ],
-   "strength": "Researcher and writer, loaded up (owner, 2026-10-23: \"Load up muse\"; 2026-10-10: \"I think muse wants to step up so maybe see what they got in them\"): capacity 40, up to 8 batches per kind, every kind incl. catalogue numbers and the new 'fill' sheets (blank specs, designers, obverse/reverse text on the types we hold). Harder work first (research questions, catalogue citations, collector values). Off probation 2026-10-24: 4 files in a row scored 10 with no accuracy fault (changes_muse_20261024-0509 to -0552; RESEARCH_LOOP.md section 9); its facts are now checked at the measured-error rate.",
+   "strength": "Researcher and writer, loaded up (owner, 2026-10-23: \"Load up muse\"; 2026-10-10: \"I think muse wants to step up so maybe see what they got in them\"): capacity 40, up to 8 batches per kind, every kind incl. catalogue numbers and the new 'fill' sheets (blank specs, designers, obverse/reverse text on the types we hold). Harder work first (research questions, catalogue citations, collector values). Off probation 2026-10-24: 4 files in a row scored 10 with no accuracy fault (changes_muse_20261024-0509 to -0552; RESEARCH_LOOP.md section 9); its facts are now checked at the measured-error rate. Joseph, 11 Dec 2026: Muse is idle with plenty of tokens: capacity 8.",
    "reach": "Drive doc 'WORK QUEUE for Muse' in Titan Reliquary/ (docs/agents/QUEUE_muse.md). Drops change files in Drive collection-incoming (AI change files).",
    "per_kind": 2,
    "full_batches": true,
@@ -111,7 +110,7 @@
   },
   "chatgpt": {
    "name": "ChatGPT",
-   "status": "parked",
+   "status": "active",
    "probation": false,
    "by": [
     "model:chatgpt",
@@ -120,11 +119,20 @@
    "model": "chatgpt",
    "caps": [
     "web",
-    "code"
+    "code",
+    "drive",
+    "vision",
+    "numista"
    ],
-   "capacity": 0,
-   "kinds": [],
-   "strength": "Parked (owner, 2026-10-10: \"Chatgpt is too manual so I dont expect stuff to come from there since it requires me\"): no Drive access, so every task needs Joseph to paste it. Its projects moved to Grok (reviews) and Muse (Dad's guide). Nothing is expected from it.",
+   "capacity": 6,
+   "kinds": [
+    "cite",
+    "value",
+    "arbitrate",
+    "fill",
+    "verify"
+   ],
+   "strength": "Live again (Joseph, 11 Dec 2026: 'Chatgpt is live now I need nothing parked on any ai. Full effort from everyone this is peak season'). It saves to Drive itself through its Google Drive connector (its Athenaeum package of 10 Dec arrived that way). Sourced work: catalogue citations, collector values, disagreements to settle, blank specs and photo checks.",
    "reach": "Its page is https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/QUEUE_chatgpt.md; it takes part only when it can save its files to Drive itself (ChatGPT's Google Drive connector). Joseph never pastes anything for it (owner, 2026-10-23)."
   },
   "gemini-api": {

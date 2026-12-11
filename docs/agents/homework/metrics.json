@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:34:47Z",
+ "updated": "2026-12-11T15:16:07Z",
  "pools": {
   "cite": 26,
   "story-check": 13,
@@ -409,7 +409,7 @@
   "grok": 6,
   "muse": 3,
   "gemini": 7,
-  "chatgpt": 0,
+  "chatgpt": 2,
   "gemini-api": 1
  }
 }
