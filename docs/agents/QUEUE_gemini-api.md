@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Gemini API) -->
-# WORK QUEUE for Gemini API (updated 2026-12-11 19:04 UTC)
+# WORK QUEUE for Gemini API (updated 2026-12-11 22:06 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -35,7 +35,7 @@ How homework works (read once):
 9. A type id (e.g. MX.KM.433) is a permanent name, not always the catalogue number: find the coin by its country, year, denomination and the record's `catalogs` (MX.KM.433 is KM#432). A line on `issues.N` is one year (and mint): the sheet names it; read that row only.
 10. Keep the sheet's lines as they are: `provenance.assignment` stays, `old` stays as the sheet has it, `verified` stays false. Work you were not assigned (a bonus pass) goes in its own file without an assignment id, never on facts another AI is checking, and never changes the style of a field (stories stay short) without asking Claude first.
 
-### 1. HW-gemini-api-verify-20261210-2 · Second reader · Check 39 facts another AI wrote · due 2026-12-17  (fix list #18)
+### 1. HW-gemini-api-verify-20261210-2 · Second reader · Check 40 facts another AI wrote · due 2026-12-17  (fix list #18)
 
 Each fact was written by ANOTHER contributor with one source. Find your own source for it: a different page is best, the same entry read again is fine. If your source agrees, send the value back unchanged with YOUR source: the fact becomes 'Checked' (two independent sources). If it disagrees, put your value in `new` with your source: nothing is overwritten; it is filed as a disagreement for a third reader or Joseph. Blind items (photo readings) do not show the current value: read the photo yourself.
 
@@ -44,6 +44,7 @@ Each fact was written by ANOTHER contributor with one source. Find your own sour
 **Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-gemini-api-verify-20261210-2.jsonl (save your edited copy as changes_gemini-api_YYYYMMDD-HHMM.jsonl)
 
 Items:
+- **year of C162 · Thailand · 1 baht · THB (model rotation: read before by not recorded)** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C162 issue.year`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C162_rev.webp (original: https://drive.google.com/file/d/1bDx5EvtEB1JLAwWOC1Qg4mgukzAEn8K4/view); obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C162_obv.webp (original: https://drive.google.com/file/d/15bleUAMnnuCnM9if7TCmUNu6RfKqlnHn/view)
 - **year of C177 · United Kingdom · 5 pence · GBP (model rotation: read before by not recorded)** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C177 issue.year`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C177_obv.webp (original: https://drive.google.com/file/d/1YHvY3T2fD94Rz7GlU1x2fuqZL4QWgX6u/view)
 - **year of C220 · Japan · 10 yen · JPY (model rotation: read before by not recorded)** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C220 issue.year`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C220_rev.webp (original: https://drive.google.com/file/d/1BrB1q-McMnGiYY1oDceA7UKGEVq8xKfp/view)
 - **year of C221 · France · 1/2 franc · FRF (model rotation: read before by not recorded)** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C221 issue.year`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C221_rev.webp (original: https://drive.google.com/file/d/1WPbtSoJxu4yWCRuBjuaHAZqQvWAE8xQu/view)
@@ -95,5 +96,5 @@ Whenever NOID photos appear in Drive STAGING, Claude runs each new photo through
 ## Your numbers (measured, not self-reported)
 
 - Assignments answered: 10; expired: 3.
-- Your facts checked by another contributor: 90 (77 confirmed, 13 wrong; error rate 14.4 %, 95 % range 9-23 %). Checks you did for others: 77. Open disagreements you are part of: 6.
+- Your facts checked by another contributor: 91 (77 confirmed, 14 wrong; error rate 15.4 %, 95 % range 9-24 %). Checks you did for others: 77. Open disagreements you are part of: 5.
 - Share of your new facts that get checked first: 100 %.

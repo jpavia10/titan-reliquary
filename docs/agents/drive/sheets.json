@@ -145,22 +145,14 @@
      "kind": "verify",
      "due": "2026-12-17",
      "path": "docs/agents/homework/sheets/HW-gemini-api-verify-20261210-2.jsonl",
-     "sha256": "8c1e51712f07378325fa590b5eb6b23e76b0dd742e58045d02f8226d52709c9a",
-     "lines": 39
+     "sha256": "b526d959240918e46bee5928a419e47c14fdd0ba714347cd09f17a843d5f798b",
+     "lines": 40
     }
    ]
   },
   "chatgpt": {
    "name": "ChatGPT",
    "sheets": [
-    {
-     "id": "HW-chatgpt-arbitrate-20261211-1",
-     "kind": "arbitrate",
-     "due": "2026-12-18",
-     "path": "docs/agents/homework/sheets/HW-chatgpt-arbitrate-20261211-1.jsonl",
-     "sha256": "dffdd792688c4de6dcd53748c527054abffb234dce7c5d671a0e813c3acb368a",
-     "lines": 2
-    },
     {
      "id": "HW-chatgpt-fill-20261211-1",
      "kind": "fill",
@@ -176,6 +168,14 @@
      "path": "docs/agents/homework/sheets/HW-chatgpt-verify-20261211-1.jsonl",
      "sha256": "164f074baa43d951d2418245c75af302417876fd33de33394b58ab58675b99de",
      "lines": 12
+    },
+    {
+     "id": "HW-chatgpt-arbitrate-20261211-2",
+     "kind": "arbitrate",
+     "due": "2026-12-18",
+     "path": "docs/agents/homework/sheets/HW-chatgpt-arbitrate-20261211-2.jsonl",
+     "sha256": "cf7028050d9af8461a46650bfb78ed986dd100423caf9090226deba6927ba3d3",
+     "lines": 1
     }
    ]
   }

@@ -15,3 +15,4 @@
 {"agent": "gemini-api", "pack": "main", "made": "2026-10-08", "date": "2026-12-06", "core_accuracy": 0.728, "invented_rate": 0.18, "false_confidence": 0.4, "answered": 30, "photos": 30}
 {"agent": "gemini-api", "pack": "main", "made": "2026-10-08", "date": "2026-12-06", "core_accuracy": 0.709, "invented_rate": 0.18, "false_confidence": 0.393, "answered": 30, "photos": 30}
 {"agent": "gemini-api", "pack": "main", "made": "2026-10-08", "date": "2026-12-06", "core_accuracy": 0.796, "invented_rate": 0.188, "false_confidence": 0.267, "answered": 30, "photos": 30}
+{"agent": "chatgpt", "pack": "main", "made": "2026-10-08", "date": "2026-12-11", "core_accuracy": 0.748, "invented_rate": 0.015, "false_confidence": 0.083, "answered": 30, "photos": 30}

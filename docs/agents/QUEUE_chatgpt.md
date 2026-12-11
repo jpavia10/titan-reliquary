@@ -1,14 +1,14 @@
 <!-- doc-status: current; normative: yes (for ChatGPT) -->
-# WORK QUEUE for ChatGPT (updated 2026-12-11 19:04 UTC)
+# WORK QUEUE for ChatGPT (updated 2026-12-11 22:06 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
 **Status:** active. Live again (Joseph, 11 Dec 2026: 'Chatgpt is live now I need nothing parked on any ai. Full effort from everyone this is peak season'). It saves to Drive itself through its Google Drive connector (its Athenaeum package of 10 Dec arrived that way). Sourced work: catalogue citations, collector values, disagreements to settle, blank specs and photo checks.
 **How you get this:** Its page is https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/QUEUE_chatgpt.md; it takes part only when it can save its files to Drive itself (ChatGPT's Google Drive connector). Joseph never pastes anything for it (owner, 2026-10-23).
 
-## Calibration test due: the main photo pack (30 coins)  (fix list #4)
+## Calibration test due: the locked photo pack (15 coins)  (fix list #19)
 
-Open https://github.com/jpavia10/titan-reliquary/tree/main/docs/bakeoff/pack-20261008-main and follow its PROMPT.md (raw: https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/bakeoff/pack-20261008-main/PROMPT.md). Answer ONLY from the photos: never search this repository or its data for the coins. Save `bakeoff_chatgpt_YYYYMMDD-HHMM.json` in Drive `Titan Reliquary/bakeoff (blind photo test)/` (or reply with it in chat). This is your first time with this pack.
+Open https://github.com/jpavia10/titan-reliquary/tree/main/docs/bakeoff/pack-20261008-locked and follow its PROMPT.md (raw: https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/bakeoff/pack-20261008-locked/PROMPT.md). Answer ONLY from the photos: never search this repository or its data for the coins. Save `bakeoff_chatgpt_YYYYMMDD-HHMM.json` in Drive `Titan Reliquary/bakeoff (blind photo test)/` (or reply with it in chat). This is your first time with this pack. Its coin ids exist only in Claude's locked key; it decides which AI reads the Phase 2 pro photos.
 
 **Done when:** the answer file is in Drive; Claude scores it and your numbers appear in collaborators/MODEL_ACCURACY.md.
 
@@ -27,19 +27,7 @@ How homework works (read once):
 9. A type id (e.g. MX.KM.433) is a permanent name, not always the catalogue number: find the coin by its country, year, denomination and the record's `catalogs` (MX.KM.433 is KM#432). A line on `issues.N` is one year (and mint): the sheet names it; read that row only.
 10. Keep the sheet's lines as they are: `provenance.assignment` stays, `old` stays as the sheet has it, `verified` stays false. Work you were not assigned (a bonus pass) goes in its own file without an assignment id, never on facts another AI is checking, and never changes the style of a field (stories stay short) without asking Claude first.
 
-### 1. HW-chatgpt-arbitrate-20261211-1 · Arbiter · Settle 2 disagreements between two AIs · due 2026-12-18  (fix list #18)
-
-Two contributors disagree; you are neither of them. Read both sources and find a third if you can. Send the field with the value your source supports (the record's, the other claim's, or a third value), with your exact source. Leave it out if the sources really disagree and say so in your note.
-
-**Done when:** One change file; unsettled items left out.
-
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-chatgpt-arbitrate-20261211-1.jsonl (save your edited copy as changes_chatgpt_YYYYMMDD-HHMM.jsonl)
-
-Items:
-- **D0151 C036 issue.year**: record `2007` (model:muse-spark: «https://en.numista.com/catalogue/pieces132.html — mintage table row '2007 R' (circulation) = 104 955 490, matching this…») vs claim `2002` (model:gemini-api:gemini-3.6-flash: «C036_obv.webp: year 2002 visible on the left side above RI monogram in photo C036_obv.webp (read by the Gemini API, gem…»)
-- **D0263 C162 issue.year**: record `2006` (model:claude: «Claude read the reverse photo (photos/p1/C162_rev.webp, the date enlarged 6x): it reads พ.ศ. ๒๕๔๙, BE 2549 = 2006; the …») vs claim `2001` (model:gemini-api:gemini-3.6-flash: «C162_obv.webp: Buddhist Era date พ.ศ. ๒๕๔๔ (2544 BE) on C162_rev.webp converts to 2001 AD (read by the Gemini API, gemi…»)
-
-### 2. HW-chatgpt-fill-20261211-1 · Cataloguer · Fill the blank facts of 5 coin types · due 2026-12-21  (fix list #72)
+### 1. HW-chatgpt-fill-20261211-1 · Cataloguer · Fill the blank facts of 5 coin types · due 2026-12-21  (fix list #72)
 
 Each coin type below has Phase 2 facts that are still blank (listed per type). Open the Numista entry for the coin we hold (the sheet names the coin and its year: check the year is in the entry's range) and fill each blank line the entry states: edge, thickness, alignment, legal tender, era (period / ruler), designers with their side, and a short description of each side. One line per fact with the exact entry URL in `source`; leave a line as FILL when the entry does not give it. Never copy from a neighbouring type or from `design.text`.
 
@@ -54,7 +42,7 @@ Items:
 - **C344 · Japan · Heisei 14 (2002) · 10 yen · JPY (JP.X.10-yen)**: blank: designers. Entry on record: https://en.numista.com/3047
 - **C346 · Mexico · 1975 · 1 peso · MXP (MX.X.1-peso)**: blank: designers. Entry on record: https://en.numista.com/1105
 
-### 3. HW-chatgpt-verify-20261211-1 · Second reader · Check 12 facts another AI wrote · due 2026-12-18  (fix list #18)
+### 2. HW-chatgpt-verify-20261211-1 · Second reader · Check 12 facts another AI wrote · due 2026-12-18  (fix list #18)
 
 Each fact was written by ANOTHER contributor with one source. Find your own source for it: a different page is best, the same entry read again is fine. If your source agrees, send the value back unchanged with YOUR source: the fact becomes 'Checked' (two independent sources). If it disagrees, put your value in `new` with your source: nothing is overwritten; it is filed as a disagreement for a third reader or Joseph. Blind items (photo readings) do not show the current value: read the photo yourself.
 
@@ -76,8 +64,19 @@ Items:
 - **mintage of C311 · South Korea · 1997 · 100 won · KRW** (blind: look it up yourself in your own exact source; the first value is not shown) `type KR.KM.35.2 issues.2.mintage` [audit sample]
 - **mintage of C335 · South Korea · 1994 · 100 won · KRW** (blind: look it up yourself in your own exact source; the first value is not shown) `type KR.KM.35.2 issues.3.mintage` [audit sample]
 
+### 3. HW-chatgpt-arbitrate-20261211-2 · Arbiter · Settle 1 disagreements between two AIs · due 2026-12-18  (fix list #18)
+
+Two contributors disagree; you are neither of them. Read both sources and find a third if you can. Send the field with the value your source supports (the record's, the other claim's, or a third value), with your exact source. Leave it out if the sources really disagree and say so in your note.
+
+**Done when:** One change file; unsettled items left out.
+
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-chatgpt-arbitrate-20261211-2.jsonl (save your edited copy as changes_chatgpt_YYYYMMDD-HHMM.jsonl)
+
+Items:
+- **D0264 VA.X.20-lire catalogs**: record `[{"number": "A52", "system": "KM"}, {"number": "3409", "system": "Berman"}, {"number": "3…` (model:gemini: «https://en.numista.com/catalogue/pieces33337.html ("Number: N# 33337; References: KM# A52, Berman# 3409") [phase 2; con…») vs claim `[{"number": "A52.2", "system": "KM"}, {"number": "3409", "system": "Berman"}, {"number": …` (model:muse-spark: «Numista N#33337 https://en.numista.com/catalogue/pieces33337.html, Features References "KM# A52, Berman# 3409"; 1958 is…»)
+
 ## Your numbers (measured, not self-reported)
 
-- Assignments answered: 0; expired: 0.
-- None of your facts has been checked by another contributor yet.
+- Assignments answered: 1; expired: 0.
+- Your facts checked by another contributor: 1 (1 confirmed, 0 wrong; error rate 0.0 %, 95 % range 0-79 %). Checks you did for others: 0. Open disagreements you are part of: 0.
 - Share of your new facts that get checked first: 50 %.

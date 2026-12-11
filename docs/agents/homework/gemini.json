@@ -1,6 +1,6 @@
 {
  "agent": "gemini",
- "updated": "2026-12-11T19:04:43Z",
+ "updated": "2026-12-11T22:06:05Z",
  "assignments": [
   {
    "id": "HW-gemini-verify-20261206-1",
@@ -617,7 +617,8 @@
      ],
      "label": "mintage of C131 · Germany · 2002 · 20 euro cent · EUR",
      "authors": [
-      "claude"
+      "claude",
+      "script:pipeline"
      ],
      "payload": {
       "fact": "mintage",
@@ -694,7 +695,8 @@
      ],
      "label": "mintage of C037 · Germany · 2002 · 10 euro cent · EUR",
      "authors": [
-      "claude"
+      "claude",
+      "script:pipeline"
      ],
      "payload": {
       "fact": "mintage",

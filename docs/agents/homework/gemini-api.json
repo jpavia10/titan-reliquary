@@ -1,6 +1,6 @@
 {
  "agent": "gemini-api",
- "updated": "2026-12-11T19:04:43Z",
+ "updated": "2026-12-11T22:06:05Z",
  "assignments": [
   {
    "id": "HW-gemini-api-verify-20261210-2",
@@ -254,6 +254,62 @@
     }
    ],
    "items_full": [
+    {
+     "item": "rotate:specimen:C162:issue.year",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C162",
+     "field": "issue.year",
+     "coins": [
+      "C162"
+     ],
+     "label": "year of C162 · Thailand · 1 baht · THB (model rotation: read before by not recorded)",
+     "authors": [
+      "chatgpt",
+      "claude",
+      "grok",
+      "muse"
+     ],
+     "payload": {
+      "fact": "year",
+      "author": "ChatGPT + Claude + Gemini (model not recorded) + Grok (version not recorded) + Muse (Spark, version not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C162_rev.webp",
+        "file": "C162_rev.webp",
+        "original": "C162_Thailand_2006_1Baht_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1bDx5EvtEB1JLAwWOC1Qg4mgukzAEn8K4/view"
+       },
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C162_obv.webp",
+        "file": "C162_obv.webp",
+        "original": "C162_Thailand_ND_1Baht_obv.jpeg",
+        "drive": "https://drive.google.com/file/d/15bleUAMnnuCnM9if7TCmUNu6RfKqlnHn/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C162_rev.webp",
+      "C162_obv.webp"
+     ]
+    },
     {
      "item": "rotate:specimen:C177:issue.year",
      "kind": "verify",

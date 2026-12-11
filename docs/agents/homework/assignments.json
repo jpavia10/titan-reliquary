@@ -1,7 +1,7 @@
 {
  "schema": "titan-homework/1",
  "about": "Assignment state of the research loop (tools/agents/homework.py; docs/agents/RESEARCH_LOOP.md). Generated: do not edit by hand. Assignments keep their items until answered or past the lease; `tried` remembers who could not do an item.",
- "updated": "2026-12-11T19:04:43Z",
+ "updated": "2026-12-11T22:06:05Z",
  "seq": {
   "grok-cite-20261009": 1,
   "grok-catno-20261009": 1,
@@ -248,7 +248,7 @@
   "gemini-api-verify-20261210": 2,
   "grok-arbitrate-20261210": 1,
   "muse-arbitrate-20261210": 2,
-  "chatgpt-arbitrate-20261211": 1,
+  "chatgpt-arbitrate-20261211": 2,
   "chatgpt-fill-20261211": 1,
   "gemini-verify-20261211": 1,
   "muse-story-check-20261211": 1,
@@ -41254,9 +41254,13 @@
    "kind": "arbitrate",
    "issued": "2026-12-11T15:15:52Z",
    "lease_until": "2026-12-18T15:15:52Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-11T21:48:27Z",
+   "result": {
+    "items": 2,
+    "closed": 1,
+    "left": 1
+   },
    "items": [
     {
      "item": "arb:D0151",
@@ -41437,6 +41441,24 @@
      "entity": "type",
      "id": "KR.KM.35.2",
      "field": "issues.3.mintage"
+    }
+   ]
+  },
+  {
+   "id": "HW-chatgpt-arbitrate-20261211-2",
+   "agent": "chatgpt",
+   "kind": "arbitrate",
+   "issued": "2026-12-11T21:48:27Z",
+   "lease_until": "2026-12-18T21:48:27Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "arb:D0264",
+     "entity": "type",
+     "id": "VA.X.20-lire",
+     "field": "catalogs"
     }
    ]
   }
@@ -49736,6 +49758,12 @@
     "assignment": "HW-grok-arbitrate-20261205-1",
     "outcome": "left out",
     "ts": "2026-12-06T18:14:34Z"
+   },
+   {
+    "agent": "chatgpt",
+    "assignment": "HW-chatgpt-arbitrate-20261211-1",
+    "outcome": "left out",
+    "ts": "2026-12-11T21:48:27Z"
    }
   ],
   "verify:type:GB.X.20-pence:catalogs": [
@@ -50334,6 +50362,14 @@
    "current": "gemini 3 pro",
    "changed": "2026-12-06",
    "from": "gemini-task-mode"
+  },
+  "chatgpt": {
+   "seen": [
+    "chatgpt"
+   ],
+   "current": "chatgpt",
+   "changed": null,
+   "from": null
   }
  }
 }

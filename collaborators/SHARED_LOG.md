@@ -5,6 +5,10 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-11] Claude: tr294, second 3-hour intake: ChatGPT's arbitration and its first photo test
+- `changes_chatgpt_20261211-1745` (it waited unseen since 17:45, in the folder the last run did not search): C162 is 2549 BE = 2006 (D0263 settled for ChatGPT; Claude read ๒๕๔๙ on the photo), C036 left blank. Score row ChatGPT 3 (9).
+- `bakeoff_chatgpt_20261211-1745` on the main pack: core 74.8 %, invented values 1.5 % (the lowest yet), false confidence 8 %; in MODEL_ACCURACY.md and calibration.jsonl.
+
 ### [2026-12-11] Claude: tr293, first 3-hour intake: Muse and Grok merged, a model-name fix
 - Merged `changes_muse_20261211-1833` (66 verify lines, all 3 planted canaries caught, D0264 filed: Vatican 20 lire KM A52 vs A52.2), `-1834` (4 arbitrations: D0259-D0262 settled) and `changes_grok_20261211-1017` (3 story checks). Scores: Muse rows 56-57 (9, 10), Grok row 45 (8). Tests: pipeline 58 OK, parity OK, homework 30 OK, `--check` OK.
 - Fix (`tools/agents/homework.py` `model_key`): "muse-spark-1.3" vs "Muse Spark 1.3" and "Grok Bot (grok bot)" vs "grok bot" were counted as new models, which would have put both back on first-check for 30 days; spelling no longer makes a new model (test added).

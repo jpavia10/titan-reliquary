@@ -1,10 +1,10 @@
 {
  "about": "Titan Reliquary full export (fix list #104): the master record of collection/ in one file, plus certainty per piece.",
- "generated_at": "2026-12-11T19:04:43Z",
- "content_hash": "50a65a854d5a75bc",
+ "generated_at": "2026-12-11T22:06:05Z",
+ "content_hash": "800922709521a524",
  "schema": 2,
  "board": {
-  "ledger_version": "v3:50a65a854d5a75bc",
+  "ledger_version": "v3:800922709521a524",
   "vault": 1636,
   "next_soft_beat": 1700,
   "grand": 5404.72,
@@ -50310,8 +50310,8 @@
     "phase": 2,
     "phase1_at": "2026-12-06T09:30:00Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-11-18T17:10:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-11T17:45:32Z",
+    "phase2_by": "model:chatgpt"
    },
    "seller_type": null,
    "sentimental": null,
@@ -119807,10 +119807,16 @@
   "C162": {
    "year": {
     "level": "checked",
-    "by": "Claude + Gemini (model not recorded) + Grok (version not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-12-06",
-    "source": "Claude read the reverse photo (photos/p1/C162_rev.webp, the date enlarged 6x): it reads พ.ศ. ๒๕๔๙, BE 2549 = 2006; the last digit has the ta",
+    "by": "ChatGPT + Claude + Gemini (model not recorded) + Grok (version not recorded) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-11",
+    "source": "https://github.com/jpavia10/titan-reliquary/blob/main/photos/p1/C162_rev.webp — independent visual read พ.ศ. ๒๕๔๙; https://en.numista.com/11",
     "readers": [
+     {
+      "a": "chatgpt",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-11"
+     },
      {
       "a": "claude",
       "m": null,
@@ -119836,7 +119842,11 @@
       "ts": "2026-10-30"
      }
     ],
-    "n": 4
+    "links": [
+     "https://github.com/jpavia10/titan-reliquary/blob/main/photos/p1/C162_rev.webp",
+     "https://en.numista.com/1106"
+    ],
+    "n": 5
    },
    "denomination": {
     "level": "checked",
