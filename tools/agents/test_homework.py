@@ -312,7 +312,10 @@ class LoopUpgrades(unittest.TestCase):
                     if x.get("new") is not None and "old" in x and x["new"] != HW.get_path(rec, x["field"]):
                         planted.append((x, HW.get_path(rec, x["field"])))
             self.assertGreaterEqual(len(planted), 2, "with every item chosen, verify sheets must carry planted values")
-            agent = planted[0][0]["by"]; same = [p for p in planted if p[0]["by"] == agent][:3]
+            agent = planted[0][0]["by"]
+            # the reworded answer must read as a real difference: a composition with words added reads as the same metals (2026-12-11: which
+            # line is third changes with the data), so compositions go first and the reworded line is a text that words can change
+            same = sorted([p for p in planted if p[0]["by"] == agent], key=lambda p: not p[0]["field"].startswith("composition"))[:3]
             if len(same) < 3: self.skipTest("need three planted lines from one AI")
             src = "https://en.numista.com/catalogue/pieces1234.html, the Features table row"
             missed = dict(same[0][0], ts=LATER, source=src)                          # sent back as shown: rubber-stamped
@@ -427,7 +430,9 @@ class LoopUpgrades(unittest.TestCase):
         sp = os.path.join(tmp, "docs", "agents", "homework", "assignments.json"); st = json.load(open(sp, encoding="utf-8"))
         next(x for x in st["assignments"] if x["id"] == a["id"])["parts"] = 2
         with open(sp, "w", encoding="utf-8") as fh: json.dump(st, fh, indent=1, ensure_ascii=False)
-        line = copy.deepcopy(next(ln for ln in HW.sheet(a, r["pool"], r["roles"]) if ln.get("new") not in (None, "")))   # a line that shows its value
+        col = A.C.Collection(os.path.join(tmp, "collection"))
+        real = lambda ln: ln["new"] == HW.get_path(col.types.get(ln["id"]) if ln["entity"] == "type" else col.specs.get(ln["id"]), ln["field"])
+        line = copy.deepcopy(next(ln for ln in HW.sheet(a, r["pool"], r["roles"]) if ln.get("new") not in (None, "") and real(ln)))   # a line that shows its real value (not a planted one)
         line["source"] = "https://www.ngccoin.com/price-guide/world/test-part-cuid-4: the same value, read again from part 1"
         status, rep, _ = apply(tmp, [line])
         self.assertEqual(status, "applied", rep)
