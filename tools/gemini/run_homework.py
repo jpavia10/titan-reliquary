@@ -170,11 +170,13 @@ def answer_sheet(pool, asg, log, out):
     if not os.path.exists(p): print(f"{asg['id']}: no sheet file"); return []
     lines = [json.loads(l) for l in open(p, encoding="utf-8") if l.strip()]
     stamp = now_utc(); n0 = len(out)
-    def run(job, avoid=()):
-        """job(model) on the first live model of the pool (one not in `avoid` when there is one); a spent model hands over to the next."""
+    def run(job, avoid=(), fresh=False):
+        """job(model) on the first live model of the pool (one not in `avoid` when there is one); a spent model hands over to the next.
+        fresh: only a model not in `avoid`, else (None, None) and nothing is spent."""
         while True:
             m = pool.pick(avoid)
             if not m: raise Quota("every model of the pool is spent for today")
+            if fresh and m in avoid: return None, None
             try: return m, job(m)
             except Quota as e: pool.spent(m, str(e))
     def emit(ln, new, source, tok, model):
@@ -194,13 +196,29 @@ def answer_sheet(pool, asg, log, out):
     for ln in lines:
         if ln.get("field") in HOW and (ln.get("provenance") or {}).get("inputs"): by_coin.setdefault(ln["id"], []).append(ln)
         # a line needing a catalogue page (non-blind verify) is left out: it goes back to the pool for an AI with web access
+    waiting, filed = [], {}
+    # a reading this source already filed as a disagreement counts as read before, even where the sheet says "not recorded": the merge
+    # skips the same model's same answer (tools/pipeline/apply_changes.py, "already filed as disagreement")
+    dp = os.path.join(ROOT, "collection", "disagreements.jsonl")
+    for l in (open(dp, encoding="utf-8") if os.path.exists(dp) else []):
+        try: d = json.loads(l)
+        except ValueError: continue
+        by = str(((d.get("claim") or {}).get("by")) or "")
+        if d.get("entity") == "specimen" and by.startswith(f"model:{SOURCE}:"): filed.setdefault((d.get("rid"), d.get("field")), set()).add(by.split(":", 2)[2])
     for coin, ls in by_coin.items():
         prev = {x.strip() for ln in ls for x in (PREV.search(ln.get("source") or "") or [None, ""])[1].split(",") if x.strip()}
-        model, (res, tok) = run(lambda m: read_photos(m, coin, ls, log), avoid=prev)
+        prev |= {m for ln in ls for m in filed.get((coin, ln["field"]), ())}
+        # A re-read on the model rotation is for a model that has not read the coin; the same model again repeats its own reading, which
+        # the merge files as already settled. With only such models live (Hydrogen overloaded, 10 and 11 Dec 2026, so 3.6 Flash re-read
+        # C177, C220, C221 both days), the coin waits for another run and no quota is spent on it.
+        model, got = run(lambda m: read_photos(m, coin, ls, log), avoid=prev, fresh=bool(prev))
+        if model is None: waiting.append(coin); continue
+        res, tok = got
         for ln in ls:
             if ln["field"] in res:
                 v, seen, f = res[ln["field"]]
                 emit(ln, v, f"{f}: {seen} (read by the Gemini API, {model})", tok // max(1, len(res)), model)
+    if waiting: print(f"{asg['id']}: {len(waiting)} coin(s) wait for a model that has not read them ({', '.join(waiting[:8])}{' ...' if len(waiting) > 8 else ''})")
     return len(out) - n0
 
 

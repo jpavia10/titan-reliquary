@@ -5,6 +5,10 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-11] Claude: daily Gemini API run merged nothing again; the runner no longer re-asks a model its own coins
+- Free models only: gemini-4-hydrogen answered HTTP 503 "high demand" (still at a later probe), gemini-3.6-flash answered 3 of 40 lines of HW-gemini-api-verify-20261210-2 before its free quota ran out; all three were C177, C220 and C221 again with the same answers, so the merge filed them as already settled (scorecard row 7: 5 / 10). Publish changed nothing, so no release.
+- Cause and fix (`tools/gemini/run_homework.py`): with Hydrogen down the runner fell back to the model that had already read those coins. A coin now waits when only models that read it before are live, and a reading already filed as a disagreement counts as read before; checked offline on today's sheet (Hydrogen down: 17 new coins for 3.6 Flash, 22 wait; Hydrogen up: all 39 to Hydrogen).
+
 ### [2026-12-10] Claude: Gemini API runs scored; today's daily run merged nothing
 - Scorecard row 6 (Gemini API): -20261208-0945 9, -20261210-0613 10, -0618 10 (56 of 56 cross-checked held), so it leaves probation; today's -1333 run scored 5 (both free models gave HTTP 503 after 3 answers, and the 3 answers re-read coins with settled disagreements: C177 and C221 wrong again). Publish wrote nothing, so no release. Score drafts: none waiting.
 
