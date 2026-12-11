@@ -252,6 +252,15 @@ def pool_verify(ctx, audit_rate):
     rev = {v: k for k, v in PV.NAMES.items()}
     others = {}                 # fix list #99: the real values of a shown field, for planting a plausible wrong one
     rot = ctx.get("rotation") or {}; rot_model = rot.get("model"); rot_for = rot.get("agent", "gemini-api"); rotq = {}
+    # Never your own fact (2026-12-11: Muse was handed 15 periods it wrote on 10-03): every reader of a fact, and every AI whose change
+    # wrote the value it holds now, is one of its authors, not only the first reader the certainty entry names.
+    wrote = {}
+    for ev in col.get("events") or []:
+        if ev.get("old") != ev.get("new"): wrote.setdefault((ev.get("entity"), ev.get("id"), ev.get("field")), []).append((json.dumps(ev.get("new"), sort_keys=True), PV.agent_of(ev.get("by"))))
+    def authors_of(entry, ent, rid, fld, val, first):
+        cur = json.dumps(val, sort_keys=True)
+        found = [a for a in first.split(",") if a] + [r.get("a") for r in entry.get("readers") or [] if r.get("a")] + [a for v, a in wrote.get((ent, rid, fld), []) if v == cur and a]
+        return list(dict.fromkeys(found))
     for sid, s in sorted(ctx["live"].items()):
         cert = (det.get(sid) or {}).get("certainty") or {}
         t = col["types"].get(s["type"]) or {}
@@ -314,7 +323,7 @@ def pool_verify(ctx, audit_rate):
                 dec = CAN.decoy(iid, val, others[fact])
             it = _item("verify", iid, ent, rid, field_n, [sid], f"{fact} of {coin_line(ctx, sid, {fact} & BLIND)}" + (f" (re-check: cited {e.get('ts', '')[:10]})" if recheck else ""),
                        (0 if audit else 1, -est, order.index(fact), iid),
-                       authors=author.split(","), blind=fact in BLIND, inputs=[p["file"] for p in pics],
+                       authors=author.split(",") if ledger else authors_of(e, ent, rid, field_n, val, author), blind=fact in BLIND, inputs=[p["file"] for p in pics],
                        payload={"fact": fact, "author": e.get("by"), "ledger": ledger, "value": None if fact in BLIND | NUM_BLIND else val,
                                 "their_source": None if fact in BLIND | NUM_BLIND else e.get("source"), "links": [] if fact in BLIND | NUM_BLIND else e.get("links") or [],
                                 "photos": pics, "audit": audit, "lookup_blind": fact in NUM_BLIND, "recheck": recheck, "decoy": dec, "ai_guess": ai_guess},

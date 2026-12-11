@@ -69,6 +69,22 @@ class Loop(unittest.TestCase):
         busy = [it["item"] for a in st["assignments"] if a["status"] == "open" for it in a["items"]]
         self.assertEqual(len(busy), len(set(busy)), "an item is in two open assignments")
 
+    def test_1a_whoever_wrote_a_value_is_one_of_its_authors(self):
+        """2026-12-11: Muse was handed 15 periods it wrote on 10-03, because a fact's authors were only the first reader its entry named."""
+        pool = self.r1["pool"]
+        ev = [json.loads(l) for l in open(os.path.join(self.tmp, "collection", "changes.jsonl"), encoding="utf-8") if l.strip()]
+        wrote = {}
+        for e in ev:
+            if e.get("old") != e.get("new"): wrote.setdefault((e.get("entity"), e.get("id"), e.get("field")), []).append((json.dumps(e.get("new"), sort_keys=True), PV.agent_of(e.get("by"))))
+        checked = 0
+        for iid, it in pool.items():     # a model-rotation item is a blind re-read for the Gemini API by design: its authors are the other readers
+            if it.get("kind") != "verify" or iid.startswith("rotate:") or not it.get("lines") or (it.get("payload") or {}).get("ledger"): continue
+            ent, rid, fld, val = it["lines"][0]
+            for v, a in wrote.get((ent, rid, fld), []):
+                if v == json.dumps(val, sort_keys=True) and a not in ("owner", "claude", "script", ""):
+                    self.assertIn(a, it["authors"], f"{iid}: {a} wrote this value but is not one of its authors"); checked += 1
+        self.assertGreater(checked, 0)
+
     def test_1b_no_two_assignments_write_one_field(self):
         st, pool = self.r1["state"], self.r1["pool"]
         taken = {}
@@ -103,7 +119,9 @@ class Loop(unittest.TestCase):
         a = next(x for x in st["assignments"] if x["agent"] == "muse" and x["kind"] == "verify")
         sheet = HW.sheet(a, self.r1["pool"], self.r1["roles"])
         self.assertTrue(all(ln["provenance"]["assignment"] == a["id"] and ln["source"].startswith("FILL") for ln in sheet))
-        shown = [ln for ln in sheet if ln.get("new") not in (None, "")]   # blind lines show no value to agree with
+        col = A.C.Collection(os.path.join(tmp, "collection"))
+        real = lambda ln: ln["new"] == HW.get_path(col.types.get(ln["id"]) if ln["entity"] == "type" else col.specs.get(ln["id"]), ln["field"])
+        shown = [ln for ln in sheet if ln.get("new") not in (None, "") and real(ln)]   # blind lines show no value to agree with; a planted one is not the record's
         shown.sort(key=lambda ln: "text" in ln["field"])                 # a number or a list first: a text fact may already be someone else's correction
         rest = [ln for ln in sheet if ln is not shown[0] and ln is not shown[1]]
         agree, disagree, left = copy.deepcopy(shown[0]), copy.deepcopy(shown[1]), copy.deepcopy(rest[0])
@@ -116,7 +134,7 @@ class Loop(unittest.TestCase):
         text = "\n".join(rep)
         self.assertIn("re-cited", text); self.assertIn("filed as disagreements", text); self.assertIn("left out", text)
         dis = [json.loads(x) for x in open(os.path.join(tmp, "collection", "disagreements.jsonl"), encoding="utf-8")]
-        d = next(x for x in dis if x["field"] == disagree["field"] and x["rid"] == disagree["id"])
+        d = next(x for x in reversed(dis) if x["field"] == disagree["field"] and x["rid"] == disagree["id"])   # the one just filed: real data may hold an older, settled one
         self.assertEqual(d["status"], "open"); self.assertEqual(d["claim"]["assignment"], a["id"]); self.assertEqual(d["how"], "verify")
         if before is not None:     # nothing was overwritten
             now_t = json.load(open(os.path.join(tmp, "collection", "types", disagree["id"].split(".")[0] + ".json"), encoding="utf-8"))
