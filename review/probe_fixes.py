@@ -56,9 +56,9 @@ def main():
 
         # slot keys both pages name for A001 and A008
         ctx, errs = ctxp(); c = classic(ctx, errs, A); n = nxt(ctx, errs, A)
-        ck = c.evaluate("TitanStudy.buildVolume('A001').slots.map((x) => x.key)"); nk = n.evaluate("[...document.querySelectorAll('button.slot')].map((b) => b.dataset.slot)")
-        K = [k for k in ck if k in nk][:12]; print("shared A001 holes:", K)
-        n.goto(A + "next.html?nosplash#/albums/A008"); n.wait_for_selector(".slots"); n8 = n.evaluate("[...document.querySelectorAll('button.slot')].map((b) => b.dataset.slot)")
+        ck = c.evaluate("TitanStudy.buildVolume('A001').slots.map((x) => x.key)"); nk = n.evaluate("[...document.querySelectorAll('[data-slot]')].map((b) => b.dataset.slot)")
+        K = [k for k in ck if k in nk][:12]; print("shared A001 holes:", K, len(ck), len(nk), ck[:5], nk[:5])
+        n.goto(A + "next.html?nosplash#/albums/A008"); n.wait_for_selector(".slots"); n8 = n.evaluate("[...document.querySelectorAll('[data-slot]')].map((b) => b.dataset.slot)")
         c8 = c.evaluate("TitanStudy.buildVolume('A008').slots.map((x) => x.key)"); K8 = [k for k in c8 if k in n8][:2]; print("shared A008 holes:", K8); ctx.close()
         assert len(K) >= 10 and K8
 
