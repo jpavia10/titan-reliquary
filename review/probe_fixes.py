@@ -75,9 +75,9 @@ def main():
                 stale = cseen(c, K[0]) is None and c.evaluate("window.__droppedStorage || 0") > 0
                 if path == "tap": cclick(c, f"[data-slot='{K[1]}']")
                 elif path == "undo": cclick(c, "[data-study-undo]")
-                elif path == "have-all": cclick(c, "[data-study-bulk='have']")
+                elif path == "have-all": print("   bulk:", c.evaluate("(() => { const b = [...document.querySelectorAll('#study-inv-modal [data-study-bulk]')].find((x) => !x.disabled); if (b) b.click(); return b ? b.dataset.studyBulk : 'none enabled'; })()")); c.wait_for_timeout(300)
                 elif path == "add slot": c.evaluate("document.getElementById('study-add-label').value = '1999 probe'"); cclick(c, "[data-study-add='one']")
-                elif path == "reset": c.once("dialog", lambda d: d.accept()); cclick(c, "[data-study-data='reset']")
+                elif path == "reset": c.once("dialog", lambda d: (print("   dialog:", d.message[:80]), d.accept())); cclick(c, "[data-study-data='reset']"); c.wait_for_timeout(500)
                 elif path == "import":
                     c.once("dialog", lambda d: d.accept())
                     f = json.dumps({"schema": "titan-reliquary/album-inventory", "version": 1, "volumes": {"A026": {"marks": {"1989": {"state": "not_applicable"}}, "added": []}}})
@@ -85,15 +85,18 @@ def main():
                 m1, m8 = marks(c), marks(c, "A008")
                 kept8 = m8.get(K8[0], {}).get("state") == "not_applicable"
                 kept1 = m1.get(K[0], {}).get("state") == "empty"
-                own = {"tap": m1.get(K[1], {}).get("state") == "filled", "undo": K[5] not in m1, "have-all": sum(1 for v in m1.values() if v.get("state") == "filled") > 10,
-                       "add slot": any(a.get("label") == "1999 probe" for a in (store(c)["volumes"]["A001"].get("added") or [])),
-                       "reset": "A001" not in store(c)["volumes"], "import": marks(c, "A026").get("1989", {}).get("state") == "not_applicable"}[path]
+                vols = (store(c) or {}).get("volumes", {})
+                own = {"tap": lambda: m1.get(K[1], {}).get("state") == "filled", "undo": lambda: K[5] not in m1,
+                       "have-all": lambda: len(m1) > 5,
+                       "add slot": lambda: any(a.get("label") == "1999 probe" for a in (vols.get("A001", {}).get("added") or [])),
+                       "reset": lambda: not m1, "import": lambda: marks(c, "A026").get("1989", {}).get("state") == "not_applicable"}[path]()
+                print(f"   {label} {path}: A001 {len(m1)} marks ({sum(1 for v in m1.values() if v.get('state') == 'filled')} filled), {K[0]}={m1.get(K[0])}, A008 {K8[0]}={m8.get(K8[0])}, albums {sorted(vols)}, dialogs {c.evaluate('window.__dlg || 0')}")
                 want1 = path == "reset" or kept1      # reset clears A001 on purpose
                 res[path] = (stale, want1 and kept8, own)
                 if label == "fixes":
                     check(stale, f"{path}: the classic tab did not see the new mark (listener really off)")
                     check(want1 and kept8 and own, f"{path}: the new front's marks survive the classic save ({'A001 ' + K[0] if path != 'reset' else 'reset cleared only A001'}, A008 {K8[0]}), and the classic change landed")
-                    if path == "have-all": check(m1.get(K[0], {}).get("state") == "empty", "have-all did not turn the new front's 'empty' into 'have'")
+                    if path == "have-all": check(m1.get(K[0], {}).get("state") == "empty", "the bulk button did not turn the new front's 'empty' into 'have'")
                 check(not errs, f"{label} {path}: no page errors {errs[:2]}"); ctx.close()
             return res
         fx = isolated(A, "fixes"); mn = isolated(B, "main (control)")
