@@ -46,8 +46,10 @@ def main():
         def nxt(ctx, errs, root, vol="A001"):
             p = page(ctx, errs, None, "next: "); p.goto(root + f"next.html?nosplash#/albums/{vol}"); p.wait_for_selector(".slots", timeout=20000); p.wait_for_timeout(400); return p
         def ntap(p, slot, brush="empty"):
-            if p.evaluate("document.querySelector('.check-toggle').getAttribute('aria-pressed') !== 'true'"): p.click(".check-toggle")
-            p.click(f".check-bar [data-brush='{brush}']"); p.click(f"button.slot[data-slot='{slot}']"); p.wait_for_timeout(250)
+            p.wait_for_timeout(500)
+            if p.evaluate("document.querySelector('.check-toggle').getAttribute('aria-pressed') !== 'true'"): p.evaluate("document.querySelector('.check-toggle').click()"); p.wait_for_timeout(300)
+            p.evaluate(f"document.querySelector(\".check-bar [data-brush='{brush}']\").click()"); p.wait_for_timeout(150)
+            p.evaluate(f"document.querySelector(\"button.slot[data-slot='{slot}']\").click()"); p.wait_for_timeout(300)
         def cclick(c, sel): c.evaluate(f"document.querySelector(\"#study-inv-modal {sel}\").click()"); c.wait_for_timeout(250)
         def store(p): return json.loads(p.evaluate(f"localStorage.getItem('{KEY}') || 'null'") or "null")
         def raw(p): return p.evaluate(f"localStorage.getItem('{KEY}')")
