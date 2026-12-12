@@ -1,10 +1,10 @@
 {
  "about": "Titan Reliquary full export (fix list #104): the master record of collection/ in one file, plus certainty per piece.",
- "generated_at": "2026-12-12T07:05:57Z",
- "content_hash": "f5e496f2c8d9a301",
+ "generated_at": "2026-12-12T07:48:36Z",
+ "content_hash": "58d4d635f591c501",
  "schema": 2,
  "board": {
-  "ledger_version": "v3:f5e496f2c8d9a301",
+  "ledger_version": "v3:58d4d635f591c501",
   "vault": 1636,
   "next_soft_beat": 1700,
   "grand": 5404.72,
@@ -40473,7 +40473,7 @@
     "phase": 2,
     "phase1_at": "2026-11-09T17:31:03Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-12-08T01:59:00Z",
+    "phase2_at": "2026-12-12T03:54:21Z",
     "phase2_by": "model:muse-spark"
    },
    "seller_type": null,
@@ -163763,19 +163763,20 @@
    },
    "story": {
     "level": "reference",
-    "by": "Muse (Spark 1.3 · Thinking)",
-    "ts": "2026-12-08",
-    "source": "checked against https://en.numista.com/catalogue/pieces5044.html: one claim wrong, corrected in new - 'kept its doubles for a century before",
+    "by": "Muse (Spark 1.3 · Heavy)",
+    "ts": "2026-12-12",
+    "source": "checked against https://en.numista.com/catalogue/pieces5044.html (Numista N#5044, KM#7: Victoria, bronze 9.6 g 31.6 mm, value 8 doubles = 1/",
     "readers": [
      {
       "a": "muse",
       "m": "Muse Spark 1.3",
-      "e": "Thinking",
-      "ts": "2026-12-08"
+      "e": "Heavy",
+      "ts": "2026-12-12"
      }
     ],
     "links": [
-     "https://en.numista.com/catalogue/pieces5044.html"
+     "https://en.numista.com/catalogue/pieces5044.html",
+     "https://www.guernseyroyalcourt.gg/article/1925/Flags-and-Arms"
     ]
    },
    "ruler": {

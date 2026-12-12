@@ -13,9 +13,11 @@ what you could not test). Save both in Google Drive `Prometheus Hub/Pillars/Prom
 A shared branch named `duet/{ITEM}` is also fine. Never put a token, key or personal detail anywhere.
 
 ## 1. DUET-1: owner questions and the album shelves in Titan's new front
+**Done 12 Dec 2026 (Titan scores, Claude Duet row 1, 9/10): merged in tr297 after Claude's checks (CL-NEXT-01, smoke, 13 regression tests, perf no worse).**
 Full brief: `docs/agents/assignments/DUET-1.md` in `jpavia10/titan-reliquary`.
 
 ## 2. DUET-2: sound in Titan's new front (step 3 of the new front's plan)
+**Done 12 Dec 2026 (row 2, 9/10): merged in tr297 with DUET-1.**
 Repository `jpavia10/titan-reliquary`. Read `docs/audit/2026-11-12-flagship-audit.md`, `next/app.js`, `audio.js`, `ambient.js`,
 `wings/plate.js` and how the classic app plays the room's recording and the opening's music (the films and music live in
 `jpavia10/titan-media`, served at `/titan-media/`). Build one sound switch in the new front: the room's own recording in Worlds and
@@ -25,6 +27,7 @@ theme's recording with no page error, hiding the tab pauses it); no audio file r
 smoke tests unchanged; 44 px controls at 390 px. Deliver as `titan_duet_next-sound_…zip`.
 
 ## 3. DUET-3: a second red team on the hub's data safety
+**Done 12 Dec 2026 (hub row 607, 10/10): all three faults reproduced and fixed in deck d188, tests kept.**
 Repository `jpavia10/prometheus-hub`. Read `AI_START_HERE.md`, `docs/architecture/RECORDS.md`, `deck/core/store.js`,
 `deck/core/reach.js`, `deck/core/legacy.js`, `kit/records.js`, `kit/bus.js`, `pillars/continuity/` and the tests in
 `proofs/unit/hub-redteam-store.test.mjs` (ChatGPT's first red team, already fixed). Hunt for ways Joseph could lose or corrupt his

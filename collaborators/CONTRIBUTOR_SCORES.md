@@ -100,6 +100,8 @@ For a batch (many coins or slots in one run), the accuracy points are 3 times th
 | 60 | 2026-12-12 | `changes_muse_20261208-0159.jsonl` (7 story lines) | **9 / 10** | Place 2, accepted 2, accurate 2, complete 2, tier 1. Seven coin stories tightened to what the sources say. |
 | 61 | 2026-12-12 | `changes_muse_20261208-0201.jsonl` (20 lines) | **9 / 10** | Place 2, accepted 2, accurate 2, complete 2, tier 1. Design texts and four specimen fields; 10 lines changed a value, the rest confirmed it. |
 | 62 | 2026-12-12 | `changes_muse_20261208-0222.jsonl` (25 lines) | **7 / 10** | Place 2, accepted 1, accurate 2, complete 1, tier 1. 18 of 25 lines carry no value (mint or year left null), which the pipeline leaves out: a line you cannot fill is a note for the queue, not a change. Of the 7 with a value, 3 became disagreements (D0279-D0281) for a third reader. |
+| 63 | 2026-12-12 | `changes_muse_20261212-0354.jsonl` (HW-muse-story-check-20261211-1, 1 line) | **10 / 10** | Place 2, accepted 2, accurate 3, complete 2, tier 1. Checked C347's story (Guernsey 1893 8 doubles) against Numista N#5044 and the Royal Court's arms page: every claim holds; Claude's own Numista read agrees (KM 7, bronze 9.6 g 31.6 mm, arms in a wreath, no portrait). |
+| 64 | 2026-12-12 | `titan_muse_next-phone-walk_20261212-0410.json` (n16, 8 findings on the new front at 390 px) | **9 / 10** | Place 2, accepted 2, accurate 2, complete 2, tier 1. 5 fixed in tr297: a deep link no longer runs the opening over the view (it was taking the first taps), chips 44 px, the Vault's rows add up to the estimate (stamps and the rest shown), a line says what a piece counts, 11 px labels. 3 did not hold: '1893' finds C347 once the opening is out of the way, the story scrolls clear of the nav, and C347's record says added 2026-11-09. |
 
 **Muse leaves probation (2026-10-24):** 4 submissions in a row scored 8 or more (23-26), none owner-guided, no accuracy fault. Its facts are now checked at the measured-error rate like Grok's and Gemini's (RESEARCH_LOOP.md section 9).
 
@@ -262,6 +264,13 @@ Grok average so far: 8.6 / 10 (342 / 400; rows 1-40, rows 36 and 40 counted as 8
 **2026-10-22 (owner: "Load it up with an obscene amount of homework"):** 0 of 16 sheets issued since Oct 14 answered; capacity 40, up to 8 batches per kind, 5-day deadlines, six projects (docs/agents/roles.json, queues.json). Probation streak 0 of 3.
 
 Gemini is paused from 2026-10-14 (owner: the Argon release broke the Gemini Spark app). Its open homework stays leased to it until it is back; nothing new is issued to it meanwhile. **Unpaused 2026-10-15** (owner: "Unpause gemini I pay for the shit so I expect it to function as we desire. Whether on gemini argon in chat or antigravity or gemini spark"): arbitration first, then every kind; a new model name in its files puts it back on the photo tests (fix list #100).
+
+## Claude Duet
+
+| # | Date | Submission | Score | Notes |
+|---|---|---|---|---|
+| 1 | 2026-12-12 | `titan_duet_next-questions-albums_20261211-2159.zip` (DUET-1, branch duet/DUET-1 f6a0e61) | **9 / 10** | Place 2, accepted 2, accurate 2, complete 2, tier 1. The owner's questions and the 33 album shelves in the new front, on the classic app's own outbox and issue format. Claude's checks on tr296: CL-NEXT-01 PASS, smoke.py and the 13 regression tests pass, perf.py no worse than main; merged in tr297. Honest about what it could not run (perf, a real phone). One point off: the first delivery missed the offline-on-first-visit point and went back once before this one. |
+| 2 | 2026-12-12 | `titan_duet_next-sound_20261211-2159.zip` (DUET-2, branch duet/DUET-2 417b8ce) | **9 / 10** | Place 2, accepted 2, accurate 2, complete 2, tier 1. One sound switch on the classic engine, off by default, nothing fetched until on, a hidden tab pauses it; merged in tr297 with DUET-1. One point off: the first delivery cleared the classic app's mute and loaded sound before the first render; both fixed before this one. |
 
 ## Gemini API (run by Claude with the owner's keys, rule 13; on probation)
 

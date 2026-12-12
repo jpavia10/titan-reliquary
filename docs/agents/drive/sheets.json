@@ -157,19 +157,6 @@
      "lines": 3
     }
    ]
-  },
-  "muse": {
-   "name": "Muse",
-   "sheets": [
-    {
-     "id": "HW-muse-story-check-20261211-1",
-     "kind": "story-check",
-     "due": "2026-12-18",
-     "path": "docs/agents/homework/sheets/HW-muse-story-check-20261211-1.jsonl",
-     "sha256": "3e56e107b74cb8dd988ee09a7d4379e40260cf3318f750ce5667c5fb2c766cf4",
-     "lines": 1
-    }
-   ]
   }
  }
 }

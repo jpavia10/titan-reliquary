@@ -310,11 +310,32 @@
      "n": 16,
      "title": "Titan's new front on a phone: a walk through every view, 8 findings",
      "fix": "quality",
-     "state": "now",
+     "state": "done",
      "added": "2026-12-12",
      "due": "2026-12-19",
      "what": "Open https://jpavia10.github.io/titan-reliquary/next.html at 390 px (a phone, or a browser at phone size with touch). Use every view: the Hall, the Wall (search, filters, the empty state), a dozen specimen pages, the Vault, Worlds and a room, and the opening. Report what a phone user hits: a tap that does nothing, text that overflows, a control under 44 px, a number that disagrees with the classic app (index.html) for the same coin or total, a way back that loses your place, a page error. Follow the hub's phone-walk format (https://raw.githubusercontent.com/jpavia10/prometheus-hub/main/docs/architecture/assignments/PHONE-WALK.md): each finding with device, where, steps, what happens, what should happen, severity and a screenshot name. Save as titan_muse_next-phone-walk_{YYYYMMDD-HHMM}.json in Drive 'Prometheus Hub/Pillars/Prometheus Hub (the desk)/incoming (AI drop files)/'. Made-up data only; taste and wording are not findings.",
+     "done_when": "8 findings, 4 of them reproduced by Claude at 390 px.",
+     "review": "Reviewed by Claude 2026-12-12 (score 9, Titan Muse row 64): 8 findings, 5 fixed in tr297 (a deep link skips the opening, 44 px chips, the Vault rows add up to the estimate, a line says what a piece counts, 11 px labels); 3 did not hold ('1893' finds C347 once the opening is out of the way; the story scrolls clear of the nav; C347's record says added 2026-11-09)."
+    },
+    {
+     "n": 17,
+     "title": "Titan's new front on a phone, round 2: the questions and the album shelves (new in tr297), 8 findings",
+     "fix": "quality",
+     "state": "now",
+     "added": "2026-12-12",
+     "due": "2026-12-19",
+     "what": "Open https://jpavia10.github.io/titan-reliquary/next.html#/questions and #/albums at 390 px with touch. Answer a question and check it shows in the classic app's questions (index.html#questions) and the reverse; open five album volumes and compare filled / total with the classic albums view for the same volume; turn the sound switch on and off. Report what a phone user hits, in the hub's phone-walk format (https://raw.githubusercontent.com/jpavia10/prometheus-hub/main/docs/architecture/assignments/PHONE-WALK.md). Save as titan_muse_next-phone-walk-2_{YYYYMMDD-HHMM}.json in Drive 'Prometheus Hub/Pillars/Prometheus Hub (the desk)/incoming (AI drop files)/'. Made-up answers only (do not press Send to Claude).",
      "done_when": "8 findings, 4 of them reproduced by Claude at 390 px."
+    },
+    {
+     "n": 18,
+     "title": "Album shelves against the data: every volume's filled / total in the new front checked against data/wants.json and the classic app",
+     "fix": "accuracy",
+     "state": "now",
+     "added": "2026-12-12",
+     "due": "2026-12-19",
+     "what": "For all 33 volumes on https://jpavia10.github.io/titan-reliquary/next.html#/albums, write the filled / total the new front shows, the numbers in https://jpavia10.github.io/titan-reliquary/data/wants.json for that volume, and the classic app's albums view. Any volume where the three disagree is a finding (say which number is right and why). Save as titan_muse_album-shelves-check_{YYYYMMDD-HHMM}.md in the same Drive folder.",
+     "done_when": "33 rows, each with the three numbers and a verdict."
     }
    ],
    "drive_note": "MODEST LOAD (Joseph, 2026-11-23: Gemini does most of the work now). Your open work is short on purpose: the three research-loop sheets below, task 15 (20 spot-checks of Gemini's lines), the first 25 items of task 14, and new coin photos when they appear. You are the second reader Gemini cannot be for itself, so checking is your job, not new facts. FLEET COMMAND IS PAUSED: write nothing for it. Standing rules: open each answer sheet from its GitHub link below; read the coin's year before you answer; time stamps need seconds (2026-10-23T14:05:00Z)."

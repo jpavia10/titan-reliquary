@@ -1,7 +1,7 @@
 {
  "schema": "titan-homework/1",
  "about": "Assignment state of the research loop (tools/agents/homework.py; docs/agents/RESEARCH_LOOP.md). Generated: do not edit by hand. Assignments keep their items until answered or past the lease; `tried` remembers who could not do an item.",
- "updated": "2026-12-12T07:05:57Z",
+ "updated": "2026-12-12T07:48:36Z",
  "seq": {
   "grok-cite-20261009": 1,
   "grok-catno-20261009": 1,
@@ -41368,9 +41368,13 @@
    "kind": "story-check",
    "issued": "2026-12-11T18:59:30Z",
    "lease_until": "2026-12-18T18:59:30Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-12T07:48:36Z",
+   "result": {
+    "items": 1,
+    "closed": 0,
+    "left": 1
+   },
    "items": [
     {
      "item": "story:C347",
@@ -50470,6 +50474,12 @@
     "assignment": "HW-grok-story-check-20261210-1",
     "outcome": "left out",
     "ts": "2026-12-11T18:59:30Z"
+   },
+   {
+    "agent": "muse",
+    "assignment": "HW-muse-story-check-20261211-1",
+    "outcome": "attempted",
+    "ts": "2026-12-12T07:48:36Z"
    }
   ],
   "verify:type:JP.X.100-yen:catalogs": [

@@ -1,56 +1,5 @@
 {
  "agent": "muse",
- "updated": "2026-12-12T07:05:57Z",
- "assignments": [
-  {
-   "id": "HW-muse-story-check-20261211-1",
-   "agent": "muse",
-   "kind": "story-check",
-   "issued": "2026-12-11T18:59:30Z",
-   "lease_until": "2026-12-18T18:59:30Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
-   "items": [
-    {
-     "item": "story:C347",
-     "entity": "specimen",
-     "id": "C347",
-     "field": "story"
-    }
-   ],
-   "items_full": [
-    {
-     "item": "story:C347",
-     "kind": "story-check",
-     "entity": "specimen",
-     "id": "C347",
-     "field": "story",
-     "coins": [
-      "C347"
-     ],
-     "label": "C347 · Guernsey · 1893 · 8 doubles · GGP",
-     "authors": [
-      "muse"
-     ],
-     "payload": {
-      "story": "This 1893 eight doubles coin from Guernsey is the oldest coin in this batch, struck during Queen Victoria's reign, though Guernsey's coins show no royal portrait and instead feature the island's shield with three lions from its Norman past and a sprig of leaves. The double was Guernsey's own Channel Islands currency counted eight to a British penny, so this large bronze piece matched the size of a penny, and Guernsey kept its doubles for well over a century before decimalising in 1971. It is the first coin from Guernsey in the collection. This piece shows plenty of age, with dark toning, smooth wear in places, and pale corrosion spots on the shield side.",
-      "record": {
-       "country": "Guernsey",
-       "year": "1893",
-       "denom": "8 doubles · GGP",
-       "mint": "no mint mark read — the area below the date is too dark in the photos to call",
-       "refs": "KM#7 · Numista#5044",
-       "metal": "Bronze · 9.60 g · 31.6 mm · Plain",
-       "specs": "thickness 2 mm · medal alignment",
-       "mintage": "118,000",
-       "ruler": "Victoria"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    }
-   ]
-  }
- ]
+ "updated": "2026-12-12T07:48:36Z",
+ "assignments": []
 }

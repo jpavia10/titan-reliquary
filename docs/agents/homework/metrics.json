@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:05:57Z",
+ "updated": "2026-12-12T07:48:36Z",
  "pools": {
   "cite": 26,
   "story-check": 9,
@@ -238,6 +238,7 @@
   "story:C326",
   "story:C334",
   "story:C344",
+  "story:C347",
   "story:T001",
   "verify:specimen:C001:issue.mint_marks",
   "verify:specimen:C018:issue.mint_marks",
@@ -431,7 +432,7 @@
  ],
  "open_assignments": {
   "grok": 2,
-  "muse": 1,
+  "muse": 0,
   "gemini": 12,
   "chatgpt": 2,
   "gemini-api": 1

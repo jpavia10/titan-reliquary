@@ -60,7 +60,8 @@ function hall(root) {
       h("div.trio",
         h("a", { href: "#/wall" }, h("b", D.counts.vault.toLocaleString("en-US")), h("small", "pieces")),
         h("a", { href: "#/wall" }, h("b", String(D.counts.countries)), h("small", "countries")),
-        h("a", { href: "#/vault" }, h("b", String(B.albums.folders)), h("small", "albums")))),
+        h("a", { href: "#/vault" }, h("b", String(B.albums.folders)), h("small", "albums"))),
+      h("p.hero-note", `${D.counts.flips} specimens in flips; the rest of the ${D.counts.vault.toLocaleString("en-US")} pieces sit in albums, bullion lots and sets.`)),   // what a piece counts (Muse, 12 Dec 2026)
     shelf("Crown of the collection", best, "by estimate", true),
     shelf("Latest arrivals", newest, newest[0] ? "added " + newest[0].added : ""),
     h("section.glass", h("header", h("h2", "By the numbers")), h("div.facts4",
@@ -142,7 +143,10 @@ function vault(root) {
         h("div.ingot.au", h("small", "Gold"), h("b", oz(M.oz.au, 4), h("i", " oz")), h("span", `${usd(au)} at ${usd(M.spot.au_usd_oz)}`))),
       h("p.hero-line", `Metal is ${(share * 100).toFixed(0)}% of the ${usd(B.grand, 0)} estimate · spot recorded ${M.as_of_local || M.as_of || ""}`)),
     h("section.glass", h("header", h("h2", "Where the value sits")),
-      bar("Bullion", B.bullion.usd, B.grand, "ag"), bar("Albums", B.albums.usd, B.grand, "au"), bar("Flips", B.flips.usd, B.grand, "cu"), bar("Housing", B.housing.usd, B.grand, "st"), bar("Sets", B.sets.usd, B.grand, "st")),
+      bar("Bullion", B.bullion.usd, B.grand, "ag"), bar("Albums", B.albums.usd, B.grand, "au"), bar("Flips", B.flips.usd, B.grand, "cu"), bar("Housing", B.housing.usd, B.grand, "st"), bar("Sets", B.sets.usd, B.grand, "st"),
+      ...(B.stamps && B.stamps.usd ? [bar("Stamps", B.stamps.usd, B.grand, "st")] : []),
+      /* the rows add up to the estimate they are shares of: what no row names is shown as its own line (Muse, 12 Dec 2026: $17 short) */
+      ...(() => { const rest = B.grand - ["bullion", "albums", "flips", "housing", "sets", "stamps"].reduce((t, k) => t + ((B[k] && B[k].usd) || 0), 0); return rest > 0.5 ? [bar("Other (later records)", rest, B.grand, "st")] : []; })()),
     h("section.glass", h("header", h("h2", "Bullion lots"), h("small", String(lots.length))), h("div.rows", lots.map((l) => h("div.row", h("span.mark" + (l.is_gold ? ".au" : ".ag"), l.is_gold ? "Au" : "Ag"), h("span.row-main", h("b", l.label || l.denom), h("small", [l.asw_oz ? l.asw_oz + " oz" : "", l.melt_raw || "", l.scan].filter(Boolean).join(" · "))), h("b.num", usd(l.est, 0)))))),
     h("section.glass", h("header", h("h2", "Albums"), h("small", `${B.albums.folders} volumes · about ${B.albums.coins} coins`)), h("div.rows", [...(D.albums_glance || [])].sort((a, b) => (b.total || 0) - (a.total || 0)).slice(0, 14).map((a) => h("div.row", h("span.row-main", h("b", a.family), h("small", `${a.coins} coins · ${a.pulse || a.ids || ""}`)), h("b.num", usd(a.total, 0))))), h("a.more", { href: "#/albums" }, "Open the album shelves", svg(IC.next, 16))),
     h("footer.foot", "Totals are the ledger's own (collection/board.json). Estimates, not appraisals."));
@@ -288,7 +292,10 @@ function render() {
 function opening() {
   return new Promise((done) => {
     let seen = false; try { seen = !!sessionStorage.getItem("tn_opened"); sessionStorage.setItem("tn_opened", "1"); } catch (e) { /* private mode: play it */ }
-    if (params.has("nosplash") || seen || reduced()) return done();
+    /* a link straight to a view (#/wall, #/coin/C001, #/questions) opens that view: the opening is for arriving at the Hall
+       (Muse's phone walk, 12 Dec 2026: on a deep link the opening sat over the Wall and took the first taps) */
+    const deep = location.hash.replace(/^#\/?/, "") !== "";
+    if (params.has("nosplash") || seen || reduced() || deep) return done();
     const tall = innerHeight >= innerWidth; const films = tall ? ["titan_9x16", "hoard_9x16", "cathedral_9x16", "forge1_9x16", "coinrain_9x16", "zoom1_9x16"] : ["hoard_16x9", "cathedral_16x9", "forge_16x9", "zoom1_16x9"];
     const v = h("video", { src: `/titan-media/art/splash/${films[Math.floor(Math.random() * films.length)]}.mp4`, playsinline: true, muted: true, autoplay: true, preload: "auto", poster: "art/splash_poster.webp" }); v.muted = true;
     const title = h("div.open-title", h("p.eyebrow", "Titan Reliquary"), h("h1", ""));

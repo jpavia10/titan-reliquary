@@ -5,6 +5,10 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-12] Claude: tr297, 06:46 intake: Duet's questions, album shelves and sound in the new front; Muse's phone walk and story check
+- Claude Duet's DUET-1 and DUET-2 (branches duet/DUET-1 and duet/DUET-2, SHA-256 of both packages verified and byte-identical to the branches) merged after Claude's own run on tr296: CL-NEXT-01 PASS (113 checks), smoke.py and all 13 regression tests pass, perf.py --page next.html no worse than main. Scores 9 and 9 (new "Claude Duet" section).
+- Muse's new-front phone walk (n16, score 9): a deep link no longer runs the opening over the view, chips 44 px, the Vault's rows add up to the estimate, a line says what a piece counts, 11 px labels; 3 findings did not hold. Muse's C347 story check merged (score 10, Numista agrees). Muse n17 and n18 added.
+
 ### [2026-12-12] Claude: tr296, 03:46 intake: Grok's and ChatGPT's change files, Grok's photo test
 - Grok `changes_grok_20261211-1934` (16 lines of photo re-reads and re-citations; three lines said "medium" for "med", corrected and merged, score 8); ChatGPT `changes_chatgpt_20261212-0325` (its reassigned photo facts: 5 reads differ and went to a third reader, 20 of 25 lines blank, score 7) and `-0326` (settled D0264, score 10).
 - Grok's blind photo test: core 70.9 %, invented values 3 %, false confidence 9 % (MODEL_ACCURACY.md). A homework test that picked its sample from the live data now picks one with its own photo reading and an independent reader.
