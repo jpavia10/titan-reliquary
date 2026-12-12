@@ -5,6 +5,12 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-12] Claude Duet: tr299, DUET-4 in the new front: album checks, the shoot list, Scan a coin
+- Claude Duet's DUET-4 (branch duet/DUET-4 at 40175c0; package SHA-256 29a3762f verified, byte-identical to the branch) merged after a stand-in review: CL-NEXT-01 and smoke rerun green (run 49034804246), independent data-safety probes 0 fail (run 49036196440: unreadable, wrong-schema and newer records never written over; failed loads and a full quota leave marks intact; import replaces only the albums in the file), perf next.html no worse (+3 KB first visit, CLS 0).
+- Album marks share the classic Study's record (tr_study_albums_v1); slot keys agree with classic on all 33 albums. The new front names 1,775 holes from data/wants.json, the classic Study only 450 from wings/albums-data.js, so 1,337 marked holes show only in the new front (kept, never dropped). The panel's line now says so.
+- At merge: dropped DUET-4's screenshot step from smoke.yml (pictures only; tools/smoke/shots_duet4.py stays for manual runs).
+- Open: a classic Study tab opened before a mark saves its older copy over the new front's marks (classic reads the record once at load); fix in wings/study.js by re-reading before each save. Scan's "share with an AI app with the reading prompt" (classic has it) not in the new front yet. Real phone camera and share sheet not yet tried. DUET-4b: the full Lab workspace.
+
 ### [2026-12-12] Claude: design first, homework floors revoked (Joseph's directive)
 - Joseph's strategic redirection (prometheus-hub `docs/strategy/DESIGN-FIRST.md`): no homework floors, suspend rather than delete, effort 45% visual, 30% interaction, 15% cohesion, 10% essential engineering, 0% research without purpose.
 - `homework.py` MIN_OPEN 3 -> 0; `roles.json` Gemini capacity 400 -> 40, per_kind 40 -> 8 (old values kept); CLAUDE.md rule 10b superseded (no refill), rule 10's --check note updated; queue pages say no quota.

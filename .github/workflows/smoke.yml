@@ -62,16 +62,6 @@ jobs:
         run: python tools/smoke/test_regress_grk_q01.py
       - name: CL-NEXT-01 the new front (next.html)
         run: python tools/smoke/test_next_front.py
-      - name: DUET-4 before and after screenshots (design first; pictures only, never fails the run)
-        if: always()
-        continue-on-error: true
-        run: git fetch --depth 1 origin main && SHOTS_TO_LOG=1 python tools/smoke/shots_duet4.py --out next-shots --before FETCH_HEAD
-      - if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: next-shots
-          path: next-shots
-          if-no-files-found: ignore
       - name: theme framework status page matches the code (docs/themes/FRAMEWORK_STATUS.md)
         run: python tools/themes/framework_status.py --check
       - if: failure()

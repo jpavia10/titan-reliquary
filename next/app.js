@@ -254,7 +254,7 @@ function checksPanel(W, Wk, n, rs) {
     say.textContent = "Saved the checks file on this phone. It opens in either app."; };
   return h("section.glass.checks", h("header", h("h2", "Your album checks"), h("small", rs && !rs.ok ? "can't be read here" : n ? `${plural(n, "hole")} marked on this phone` : "none yet")),
     h("p.q-note", rs && !rs.ok ? "Something is saved under the album checks on this phone that this page can't read, so it won't write over it. The classic app's Study may still open it."
-      : "Open an album and tap Check this album to mark what you have. The marks stay on this phone and show in the classic app's Study too."),
+      : "Open an album and tap Check this album to mark what you have. The marks stay on this phone. The classic app's Study shows them on the holes its own album list names, and keeps the rest."),
     h("div.scan-send", h("button.pill", { type: "button", onclick: exp, disabled: rs && !rs.ok ? true : null }, "Export the checks"), h("label.pill.file-pill", "Import a checks file", pickFile)), say);
 }
 /* A volume page. With the workshop loaded, "Check this album" turns the holes into buttons: pick what a tap means, then tap holes.
