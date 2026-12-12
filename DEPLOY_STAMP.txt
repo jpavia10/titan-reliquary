@@ -1,1 +1,1 @@
-tr298 2026-12-12 tr298: daily Gemini API run (bb63385b)
+tr299 2026-12-12 tr299: Duet's DUET-4 in the new front (7636fbc)
