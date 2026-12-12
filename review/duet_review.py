@@ -20,9 +20,10 @@ with sync_playwright() as pw:
     try: pg.wait_for_function("window.TitanGen && TitanGen.isPlaying()", timeout=20000)
     except Exception: pass
     pg.wait_for_timeout(5000); say("A on, visible", pg.evaluate(ST))
-    other = ctx.new_page(); other.goto("about:blank"); other.bring_to_front(); time.sleep(2.5)
-    say("A after another tab came to the front", pg.evaluate(ST))
-    pg.bring_to_front(); time.sleep(2.5); say("A back in front", pg.evaluate(ST)); other.close()
+    cdp = ctx.new_cdp_session(pg); wid = cdp.send("Browser.getWindowForTarget")["windowId"]
+    cdp.send("Browser.setWindowBounds", {"windowId": wid, "bounds": {"windowState": "minimized"}}); time.sleep(3)
+    say("A after minimizing the window", pg.evaluate(ST))
+    cdp.send("Browser.setWindowBounds", {"windowId": wid, "bounds": {"windowState": "normal"}}); time.sleep(3); say("A window restored", pg.evaluate(ST))
     pg.click("#sound"); pg.wait_for_timeout(4000); say("B after turning sound off", pg.evaluate(ST))
     say("A/B page errors", errs[:3]); ctx.close()
     # ---- C: the classic app's global mute
@@ -41,7 +42,7 @@ with sync_playwright() as pw:
         pg.wait_for_timeout(1000)
     pg.wait_for_timeout(10000)
     def offline_try(tag):
-        ctx.set_offline(True); r = {}
+        pg.goto("about:blank"); ctx.set_offline(True); r = {}
         try:
             pg.goto(base + "?nosplash#/questions"); pg.wait_for_selector(".q, .q-fail, .empty", timeout=15000); pg.wait_for_timeout(1000)
             r["questions"] = pg.evaluate("[document.querySelectorAll('.q').length, (document.querySelector('.q-fail, .empty') || {}).textContent || '']")
@@ -52,6 +53,7 @@ with sync_playwright() as pw:
         say(f"D offline {tag}", r)
     offline_try("after the first visit")
     pg.goto(base + "?nosplash#/", wait_until="load"); pg.wait_for_selector(".grand", timeout=20000); pg.wait_for_timeout(15000)
+    say("D cached after second visit", pg.evaluate("caches.keys().then(async (ks) => { const o = {}; for (const k of ks) if (k.startsWith('titan-data')) { const c = await caches.open(k); o[k] = (await c.keys()).map((r) => r.url.split('/').pop()).filter((u) => /wants|questions|index/.test(u)); } return o; })"))
     offline_try("after a second online visit")
     say("D page errors", errs[:3]); ctx.close()
     # ---- E: album totals shown vs data/status.json
