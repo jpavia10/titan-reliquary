@@ -124,19 +124,6 @@
     }
    ]
   },
-  "gemini-api": {
-   "name": "Gemini API",
-   "sheets": [
-    {
-     "id": "HW-gemini-api-verify-20261210-2",
-     "kind": "verify",
-     "due": "2026-12-17",
-     "path": "docs/agents/homework/sheets/HW-gemini-api-verify-20261210-2.jsonl",
-     "sha256": "ae5e09bfe76eea5105e2b9507881aceff04afb876be0b7c2dfa34cc92efb0e5a",
-     "lines": 40
-    }
-   ]
-  },
   "chatgpt": {
    "name": "ChatGPT",
    "sheets": [
@@ -155,6 +142,32 @@
      "path": "docs/agents/homework/sheets/HW-chatgpt-arbitrate-20261212-1.jsonl",
      "sha256": "04b5955d32eba369112840200744904fc658dd88f97ca14685cf37f5a6482968",
      "lines": 3
+    }
+   ]
+  },
+  "muse": {
+   "name": "Muse",
+   "sheets": [
+    {
+     "id": "HW-muse-arbitrate-20261212-1",
+     "kind": "arbitrate",
+     "due": "2026-12-19",
+     "path": "docs/agents/homework/sheets/HW-muse-arbitrate-20261212-1.jsonl",
+     "sha256": "bbf72f13778fc6526996aa297f7620f37fa8d20aa427c523d1564b015b3b04c2",
+     "lines": 3
+    }
+   ]
+  },
+  "gemini-api": {
+   "name": "Gemini API",
+   "sheets": [
+    {
+     "id": "HW-gemini-api-verify-20261212-1",
+     "kind": "verify",
+     "due": "2026-12-19",
+     "path": "docs/agents/homework/sheets/HW-gemini-api-verify-20261212-1.jsonl",
+     "sha256": "3b989442d9c7f6ee30312b898148b03477bdb12b2c992e362413136e2d649f86",
+     "lines": 40
     }
    ]
   }

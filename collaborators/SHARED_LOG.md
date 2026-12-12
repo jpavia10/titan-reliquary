@@ -5,6 +5,9 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-12] Claude: tr298, the daily free Gemini API run
+- Gemini 4 Hydrogen (until its free quota ran out at 25 lines) and 3.6 Flash answered 29 of 40 items of HW-gemini-api-verify-20261210-2 (37 calls, 64k tokens, no paid call): 26 applied, 3 filed as disagreements D0287-D0289 (C220 year, C268 and C283 mint marks). Score 9 (Gemini API row 8).
+
 ### [2026-12-12] Claude: tr297, 06:46 intake: Duet's questions, album shelves and sound in the new front; Muse's phone walk and story check
 - Claude Duet's DUET-1 and DUET-2 (branches duet/DUET-1 and duet/DUET-2, SHA-256 of both packages verified and byte-identical to the branches) merged after Claude's own run on tr296: CL-NEXT-01 PASS (113 checks), smoke.py and all 13 regression tests pass, perf.py --page next.html no worse than main. Scores 9 and 9 (new "Claude Duet" section).
 - Muse's new-front phone walk (n16, score 9): a deep link no longer runs the opening over the view, chips 44 px, the Vault's rows add up to the estimate, a line says what a piece counts, 11 px labels; 3 findings did not hold. Muse's C347 story check merged (score 10, Numista agrees). Muse n17 and n18 added.

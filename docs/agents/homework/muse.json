@@ -1,5 +1,137 @@
 {
  "agent": "muse",
- "updated": "2026-12-12T12:54:55Z",
- "assignments": []
+ "updated": "2026-12-12T13:12:40Z",
+ "assignments": [
+  {
+   "id": "HW-muse-arbitrate-20261212-1",
+   "agent": "muse",
+   "kind": "arbitrate",
+   "issued": "2026-12-12T13:12:40Z",
+   "lease_until": "2026-12-19T13:12:40Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "arb:D0287",
+     "entity": "specimen",
+     "id": "C220",
+     "field": "issue.year"
+    },
+    {
+     "item": "arb:D0288",
+     "entity": "specimen",
+     "id": "C268",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "arb:D0289",
+     "entity": "specimen",
+     "id": "C283",
+     "field": "issue.mint_marks"
+    }
+   ],
+   "items_full": [
+    {
+     "item": "arb:D0287",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C220",
+     "field": "issue.year",
+     "coins": [
+      "C220"
+     ],
+     "label": "D0287 C220 issue.year",
+     "authors": [
+      "gemini",
+      "gemini-api"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:gemini",
+       "source": "uCoin Y# 73a (https://en.ucoin.net/coin/japan-10-yen-1959-1989/?tid=2361, read 2026-11-21): 1982 (昭和五十七年, Showa 57) 10 yen confirmed, mintage 890,000,000 [phase 2; confidence high]",
+       "ts": "2026-11-21T19:48:43Z",
+       "value": 1982
+      },
+      "claim": {
+       "value": 1975,
+       "by": "model:gemini-api:gemini-4-hydrogen",
+       "source": "C220_rev.webp: On C220_rev.webp below the large '10', the Japanese inscription reads '昭和五十年' (Showa 50), which converts to 1975 (1925 + 50). (read by the Gemini API, gemini-4-hydrogen)",
+       "ts": "2026-12-12T12:55:23Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0288",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C268",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C268"
+     ],
+     "label": "D0288 C268 issue.mint_marks",
+     "authors": [
+      "gemini",
+      "gemini-api"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:gemini",
+       "source": "C268_rev.webp — read Kongsberg crossed hammer and pick mintmark (with mintmaster 'JE' Jan Erik Johansen monogram) in center below 'NOREG' [phase 2; confidence high]",
+       "ts": "2026-11-05T14:25:00Z",
+       "value": [
+        "crossed hammers"
+       ]
+      },
+      "claim": {
+       "value": [],
+       "by": "model:gemini-api:gemini-3.6-flash",
+       "source": "C268_rev.webp: no mint mark letters seen on C268_rev.webp, only the mint symbol/initial above the central design (read by the Gemini API, gemini-3.6-flash)",
+       "ts": "2026-12-12T12:55:23Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0289",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C283",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C283"
+     ],
+     "label": "D0289 C283 issue.mint_marks",
+     "authors": [
+      "gemini",
+      "gemini-api"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:gemini",
+       "source": "C283_obv.webp — read 'D' (Munich mint mark) centered directly below '2002' under the Brandenburg Gate [phase 2; confidence high]",
+       "ts": "2026-11-05T14:37:00Z",
+       "value": [
+        "D"
+       ]
+      },
+      "claim": {
+       "value": [
+        "G"
+       ],
+       "by": "model:gemini-api:gemini-3.6-flash",
+       "source": "C283_obv.webp: mint mark G below the year 2002 on C283_obv.webp (read by the Gemini API, gemini-3.6-flash)",
+       "ts": "2026-12-12T12:55:23Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    }
+   ]
+  }
+ ]
 }
