@@ -7,7 +7,7 @@
    - On: the current theme's sound, from the tap that turned it on (browsers allow sound only after a tap). Picking another room in
      Worlds changes it (the bridge follows <html data-atmo> by itself; the scene is swapped here). The opening's music follows the film.
    - A hidden tab pauses it (TitanGen background pause, the scape's own context suspend) and it comes back on return.
-   - Turning it on also lifts the classic app's global mute (tr_mute_v1, "titan:mute"), since the switch is the one sound control here.
+   - The classic app's own mute (tr_mute_v1) is left as it is: this switch is the new front's own and never writes it.
    API (window.TitanNextSound): on() -> bool, set(bool) -> Promise, theme(id) -> Promise, debug() */
 const KEY = "titan.next.sound.v1";
 const FILES = ["wings/themes/manifest.js", "wings/music-recorded.js", "wings/score.js", "wings/scene-engine.js", "audio/scape/bridge.js"];
@@ -40,14 +40,11 @@ async function theme(id) {
   if (current === sc.id && G.isPlaying()) return true;
   current = sc.id; return G.play(sc.mix, { name: sc.name, fade: 2.5 });
 }
-function unmute() {
-  try { if (localStorage.getItem("tr_mute_v1") === "1") { localStorage.setItem("tr_mute_v1", "0"); window.dispatchEvent(new CustomEvent("titan:mute", { detail: { muted: false } })); } } catch (e) { /* storage blocked */ }
-}
 async function set(on) {
   want = !!on; try { localStorage.setItem(KEY, want ? "on" : "off"); } catch (e) { /* this visit only */ }
   sync();
   if (!want) { current = null; const G = window.TitanGen; if (G) G.stop(1); return false; }
-  unmute(); return theme();
+  return theme();
 }
 /* the switch: a round button in the top bar, aria-pressed, 44 px */
 const SPK = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/>';

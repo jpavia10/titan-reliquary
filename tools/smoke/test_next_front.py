@@ -15,9 +15,11 @@ The new front is a second page on the same published data and the same photograp
      names a catalogued coin opens that coin (synthetic data: no hole names one yet)
  10. both views at 390x844 with touch: nothing wider than the screen, every control at least 44 px tall, no layout shift, AA contrast over a
      white room photograph (the worst case for any theme) in a dark, a bright and a mid theme, no request for anything the view does not show
- 11. offline: after one online visit (service worker + the app's "save the data" step), both views open with the network off
+ 11. offline: after one online visit (service worker + the app's own "save the data" step, run when the worker first takes the page),
+     a reload with the network off opens the Hall, and both views open
  DUET-2 (one sound switch):
- 12. the switch is in the top bar, at least 44 px, and starts off; nothing for sound is requested while it is off, even after picking a room
+ 12. the switch is in the top bar, at least 44 px, and starts off; its code loads after the page is up; nothing for sound is requested
+     while it is off, even after picking a room; it never changes the classic app's own mute
  13. turning it on plays the theme's recordings with no page error and keeps the choice; hiding the tab pauses it, showing it plays again;
      another room changes it; it carries on in the room; turning it off stops it
  14. a new visit remembers it is on and fetches nothing for sound before the first tap; the opening film is muted and the theme's music
@@ -114,6 +116,8 @@ def issue_parts(url):
     q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query); title, body = q["title"][0], q["body"][0]
     head, js = body.split("```json\n", 1); j = json.loads(js.split("\n```", 1)[0]); made = j.pop("made")
     return title, head, j, made
+
+WARMED = "caches.keys().then((ks) => Promise.all(ks.map((k) => caches.open(k).then((c) => c.keys())))).then((ls) => ls.flat().some((r) => r.url.includes('/data/.warm-')))"
 
 def duet1(b, base, idx):
     root = base.rsplit("/", 1)[0] + "/"
@@ -213,9 +217,16 @@ def duet1(b, base, idx):
         if pg.evaluate("!!(navigator.serviceWorker && navigator.serviceWorker.controller)"): ok = True; break
     check(ok, "the service worker installs and takes the page")
     if ok:
-        warm = pg.evaluate("window.TitanWarm ? window.TitanWarm(false) : null"); check(bool(warm and warm.get("ok")), f"the data is saved for offline ({warm})")
+        # the page saves the data itself when the worker first takes it (no TitanWarm call here): wait for the save's end mark
+        saved = False
+        for _ in range(90):
+            pg.wait_for_timeout(1000)
+            if pg.evaluate(WARMED): saved = True; break
+        check(saved, "the page saves the data for offline on the first visit by itself")
         ctx.set_offline(True)
         try:
+            pg.reload(); pg.wait_for_selector(".grand, .empty", timeout=20000)
+            check(pg.evaluate("!!document.querySelector('.grand')"), "offline: a reload after one visit opens the Hall")
             pg.goto(base + "?nosplash#/questions"); pg.wait_for_selector(".q, .q-fail", timeout=20000)
             check(pg.evaluate("document.querySelectorAll('.q').length") == len(qs), "offline: the questions open")
             pg.evaluate("location.hash = '#/albums'"); pg.wait_for_selector(".vol, .q-fail", timeout=20000)
@@ -226,14 +237,17 @@ def duet1(b, base, idx):
     print("  (page errors while offline, not gated: " + ("; ".join(errs[:2]) or "none") + ")"); ctx.close()
 
 # ---------------------------------------------------------------- DUET-2: one sound switch ----------------------------------------------------------------
+SOUND_LATE = "(() => { const r = performance.getEntriesByType('resource').find((e) => e.name.includes('next/sound.js')); const n = performance.getEntriesByType('navigation')[0]; return r ? (r.startTime >= n.domContentLoadedEventEnd || ('started at ' + Math.round(r.startTime) + ' ms, page ready at ' + Math.round(n.domContentLoadedEventEnd))) : 'never requested'; })()"
 SOUND_FILES = ("/audio/", "scene-engine.js", "wings/score.js", "music-recorded.js", "themes/manifest.js", "titan-media/audio")
 HIDE = "(h) => { Object.defineProperty(document, 'hidden', { configurable: true, get: () => h }); Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => (h ? 'hidden' : 'visible') }); document.dispatchEvent(new Event('visibilitychange')); }"
 
 def duet2(b, base):
     print("DUET-2 sound"); ctx = b.new_context(viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True); pg = ctx.new_page(); errs, reqs = [], []
     pg.on("pageerror", lambda e: errs.append(str(e)[:200])); pg.on("request", lambda r: reqs.append(r.url))
-    pg.goto(base + "?nosplash#/", wait_until="load"); pg.wait_for_selector(".grand", timeout=20000); pg.wait_for_timeout(2500)
-    check(pg.evaluate("(document.getElementById('sound') || {}).getAttribute && document.getElementById('sound').getAttribute('aria-pressed')") == "false", "the sound switch is in the top bar and starts off")
+    pg.add_init_script("try { if (!sessionStorage.getItem('seeded')) { localStorage.setItem('tr_mute_v1', '1'); sessionStorage.setItem('seeded', '1'); } } catch (e) {}")   # the classic app is muted
+    pg.goto(base + "?nosplash#/", wait_until="load"); pg.wait_for_selector(".grand", timeout=20000); pg.wait_for_selector("#top #sound", timeout=15000)
+    check(pg.evaluate("document.getElementById('sound').getAttribute('aria-pressed')") == "false", "the sound switch is in the top bar and starts off")
+    late = pg.evaluate(SOUND_LATE); check(late is True, f"the sound code loads after the page is up, never holding up its start ({late})")
     check(pg.evaluate("document.getElementById('sound').getBoundingClientRect().height") >= 44, "the sound switch is at least 44 px")
     pg.goto(base + "?nosplash#/worlds"); pg.wait_for_selector(".world", timeout=15000); pg.click(".world:nth-child(3)"); pg.wait_for_timeout(1500)
     bad = [r for r in reqs if any(x in r for x in SOUND_FILES)]; check(not bad, "no sound file or sound script is requested while sound is off" + (f": {bad[:3]}" if bad else ""))
@@ -245,6 +259,7 @@ def duet2(b, base):
     pg.wait_for_timeout(4000)
     check(any("/audio/ambience/" in r for r in reqs), "the theme's recordings are requested once it is on")
     check(pg.evaluate("localStorage.getItem('titan.next.sound.v1')") == "on", "the choice is kept on the phone")
+    check(pg.evaluate("localStorage.getItem('tr_mute_v1')") == "1", "turning it on leaves the classic app's own mute as it was")
     pg.evaluate(HIDE, True); pg.wait_for_timeout(600); check(pg.evaluate("TitanGen.isPaused()"), "hiding the tab pauses it")
     pg.evaluate(HIDE, False); pg.wait_for_timeout(600); check(pg.evaluate("TitanGen.isPlaying()"), "showing the tab again plays it again")
     before = d["current"]; pg.click(".world:nth-child(5)"); pg.wait_for_timeout(2500); d2 = pg.evaluate("TitanNextSound.debug()")
@@ -253,11 +268,12 @@ def duet2(b, base):
     check(pg.evaluate("TitanNextSound.debug().playing"), "the sound carries on in the room"); pg.keyboard.press("Escape"); pg.wait_for_timeout(400)
     pg.click("#sound"); pg.wait_for_timeout(1500)
     check(not pg.evaluate("TitanGen.isPlaying()") and pg.evaluate("document.getElementById('sound').getAttribute('aria-pressed')") == "false", "turning it off stops it")
+    check(pg.evaluate("localStorage.getItem('tr_mute_v1')") == "1", "the classic app's mute is still on after the switch goes off")
     check(not errs, "DUET-2: no page errors" + (": " + "; ".join(errs[:3]) if errs else "")); ctx.close()
     # remembered on: a new visit plays nothing and asks for nothing before a tap, then the first tap starts it
     ctx = b.new_context(viewport={"width": 390, "height": 844}); pg = ctx.new_page(); errs, reqs = [], []
     pg.on("pageerror", lambda e: errs.append(str(e)[:200])); pg.on("request", lambda r: reqs.append(r.url)); pg.add_init_script("try { localStorage.setItem('titan.next.sound.v1', 'on'); } catch (e) {}")
-    pg.goto(base + "?nosplash#/", wait_until="load"); pg.wait_for_selector(".grand", timeout=20000); pg.wait_for_timeout(2000)
+    pg.goto(base + "?nosplash#/", wait_until="load"); pg.wait_for_selector(".grand", timeout=20000); pg.wait_for_selector("#top #sound", timeout=15000); pg.wait_for_timeout(1000)
     check(pg.evaluate("document.getElementById('sound').getAttribute('aria-pressed')") == "true", "a new visit remembers the switch is on")
     check(not [r for r in reqs if any(x in r for x in SOUND_FILES)], "nothing is fetched for sound before the first tap")
     pg.evaluate("document.body.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true }))")
