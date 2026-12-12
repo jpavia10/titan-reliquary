@@ -129,6 +129,7 @@ h2 { font: 500 19px/1.2 var(--serif); } header small, .count { color: var(--ink-
 .more { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin-top: 6px; color: var(--gold-2); font-size: 14px; }
 .q-list { display: grid; gap: 12px; } .q { display: grid; gap: 10px; } .q.answered { border-color: var(--line-2); }
 .q-coin { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; gap: 12px; min-height: 56px; color: var(--ink-2); } .q-coin .disc { width: 56px; }
+.q-coin .blank b { color: var(--gold-2); font-size: 16px; } .q-coin .blank small { display: none; }   /* the year is in the line beside it; AA on the small disc */
 .q-coin-t { display: grid; min-width: 0; } .q-coin-t b { font: 500 15px var(--serif); color: var(--gold-2); } .q-coin-t small { font-size: 12.5px; color: var(--ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .q-ask { font: 500 18px/1.35 var(--serif); color: var(--ink); text-wrap: pretty; } .q-why, .q-note { color: var(--ink-2); font-size: 14px; } .q-note b { color: var(--ink); font-weight: 600; }
 .q-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(128px, 1fr)); gap: 8px; margin-top: 2px; }

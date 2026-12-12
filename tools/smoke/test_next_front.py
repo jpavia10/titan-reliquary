@@ -173,7 +173,8 @@ def duet1(b, base, idx):
             taps = pg.evaluate(TAPS); check(not taps, "albums: every control at least 44 px tall" + (f": {taps[:4]}" if taps else ""))
         badvol = []
         for v in W:
-            pg.evaluate(f"location.hash = '#/albums/{v['id']}'"); pg.wait_for_selector(".slots", timeout=10000)
+            pg.evaluate(f"location.hash = '#/albums/{v['id']}'")
+            pg.wait_for_function("(id) => ((document.querySelector('.glass-head .eyebrow') || {}).textContent || '').endsWith(' · ' + id) && !!document.querySelector('.slots')", arg=v["id"], timeout=10000)
             n, f = pg.evaluate("[document.querySelectorAll('.slot').length, document.querySelectorAll('.slot.filled').length]")
             if n != len(v["have_named"]) + len(v["maybe_missing"]) + len(v["missing_named"]) or f != len(v["have_named"]): badvol.append(f"{v['id']} {n}/{f}")
         check(not badvol, "every volume opens to its holes, filled and open as in the data" + (f" ({badvol[:4]})" if badvol else ""))
