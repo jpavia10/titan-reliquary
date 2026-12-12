@@ -76,7 +76,7 @@ def main():
                 if path == "tap": cclick(c, f"[data-slot='{K[1]}']")
                 elif path == "undo": cclick(c, "[data-study-undo]")
                 elif path == "have-all": cclick(c, "[data-study-bulk='have']")
-                elif path == "add slot": c.fill("#study-add-label", "1999 probe"); cclick(c, "[data-study-add='one']")
+                elif path == "add slot": c.evaluate("document.getElementById('study-add-label').value = '1999 probe'"); cclick(c, "[data-study-add='one']")
                 elif path == "reset": c.once("dialog", lambda d: d.accept()); cclick(c, "[data-study-data='reset']")
                 elif path == "import":
                     c.once("dialog", lambda d: d.accept())
@@ -85,7 +85,7 @@ def main():
                 m1, m8 = marks(c), marks(c, "A008")
                 kept8 = m8.get(K8[0], {}).get("state") == "not_applicable"
                 kept1 = m1.get(K[0], {}).get("state") == "empty"
-                own = {"tap": m1.get(K[1], {}).get("state") == "filled", "undo": K[5] not in m1, "have-all": m1.get(K[2], {}).get("state") == "filled",
+                own = {"tap": m1.get(K[1], {}).get("state") == "filled", "undo": K[5] not in m1, "have-all": sum(1 for v in m1.values() if v.get("state") == "filled") > 10,
                        "add slot": any(a.get("label") == "1999 probe" for a in (store(c)["volumes"]["A001"].get("added") or [])),
                        "reset": "A001" not in store(c)["volumes"], "import": marks(c, "A026").get("1989", {}).get("state") == "not_applicable"}[path]
                 want1 = path == "reset" or kept1      # reset clears A001 on purpose
