@@ -31,7 +31,7 @@ The new front is a second page on the same published data and the same photograp
  16. export from the new front imports in the classic app on another phone, and the classic app's export imports here; a wrong file is
      turned down before anything is asked, and Cancel leaves the checks alone; a classic Study tab opened earlier keeps the new marks
  17. the shoot list shows data/reshoot.json in its order, every row opening its coin and the camera for that side; the other sides come 20
-     at a time; the full Lab is one tap away in the classic app
+     at a time; the full Lab is one tap away (since DUET-4b, the photo workspace here)
  18. Scan a coin gives the same photo checks and the same file name as the classic Scan page for the same photo and coin (_v2 included);
      Share hands over the original photo under that name, Ask an AI shares it with classic's reading prompt, Save downloads it; nothing is
      sent anywhere by the page
@@ -434,7 +434,7 @@ def duet4(b, base, idx):
     check(all(r[2] == f"#/coin/{r[0]}" and r[3] == f"#/scan/{r[0]}/{r[1]}" for r in rows), "each row opens its coin and the camera for that side")
     n_o = pg.evaluate("document.querySelectorAll('section:nth-of-type(2) .shoot').length"); pg.click(".shoot-more"); n_o2 = pg.evaluate("document.querySelectorAll('section:nth-of-type(2) .shoot').length")
     check(n_o == min(20, len(others)) and n_o2 == min(40, len(others)), f"the other sides come 20 at a time ({n_o}, {n_o2} of {len(others)})")
-    check(pg.evaluate("!!document.querySelector('a[href=\"index.html#lab\"]')"), "the full Lab is one tap away in the classic app")
+    check(pg.evaluate("!!document.querySelector('a.door[href=\"#/workspace\"]')"), "the full Lab is one tap away (the photo workspace, DUET-4b)")
     cls = pg.evaluate("window.__cls"); check(cls < 0.01, f"shoot list: no layout shift on load ({cls:.4f})")
     pg.click(f".shoot[data-id='{items[0]['id']}'] .shoot-coin"); pg.wait_for_selector(".facts dt", timeout=10000); check(pg.evaluate("location.hash") == f"#/coin/{items[0]['id']}", "a row opens the coin's page")
     check(not errs, "DUET-4 shoot list: no page errors" + (": " + "; ".join(errs[:3]) if errs else "")); ctx.close()

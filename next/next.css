@@ -206,3 +206,6 @@ button.slot { width: 100%; min-height: 52px; font: inherit; color: inherit; }
 .ws-back { margin-top: 12px; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; }
 .ws-say { margin-top: 10px; } .ws-say:empty { display: none; }
 #pane-lab input[type="range"] { min-height: 44px; }
+/* the classic badge draws its mark in the same colour as its dot; here the mark shows, dark on the dot */
+#pane-lab .lx-badge .lx-badge-i { color: #1d1305; } #pane-lab .lx-pass .lx-badge-i { background: var(--lx-pass); }
+#pane-lab .lx-warn .lx-badge-i { background: var(--lx-warn); } #pane-lab .lx-info .lx-badge-i { background: transparent; color: inherit; box-shadow: inset 0 0 0 1px currentColor; } #pane-lab .lx-fail .lx-badge-i { background: var(--lx-fail); }
