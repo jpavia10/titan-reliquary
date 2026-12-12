@@ -1,7 +1,8 @@
 /* Titan Reliquary: the new front (preview). A museum at night: the theme's photograph behind smoked glass, the coins lit like jewelry.
    It reads the same published data (data/index.json, data/detail/{ISO}.json) and stands on the photograph engine (wings/plate.js).
    Views: Hall (#/), the Wall (#/wall), a specimen (#/coin/C001), the Vault (#/vault), Worlds (#/worlds), the owner's questions (#/questions)
-   and the album shelves (#/albums, #/albums/A001). Nothing here writes data: answers wait on this phone in the classic app's own outbox
+   the album shelves (#/albums, #/albums/A001) with their checks, the shoot list (#/lab) and Scan a coin (#/scan): those three in next/workshop.js,
+   loaded when first opened (DUET-4). Nothing here writes data: answers wait on this phone in the classic app's own outbox
    (wings/questions.js) until Joseph sends them to Claude. */
 const $ = (s, r = document) => r.querySelector(s);
 const params = new URLSearchParams(location.search);
@@ -16,7 +17,7 @@ function h(tag, attrs, ...kids) {
 const svg = (d, size = 22) => { const el = document.createElementNS("http://www.w3.org/2000/svg", "svg"); el.setAttribute("viewBox", "0 0 24 24"); el.setAttribute("width", size); el.setAttribute("height", size); el.setAttribute("fill", "none"); el.setAttribute("stroke", "currentColor"); el.setAttribute("stroke-width", "1.5"); el.setAttribute("stroke-linecap", "round"); el.setAttribute("stroke-linejoin", "round"); el.setAttribute("aria-hidden", "true"); const p = document.createElementNS("http://www.w3.org/2000/svg", "path"); p.setAttribute("d", d); el.append(p); return el; };
 const IC = { hall: "M3 10.5L12 4l9 6.5M5.5 9.5V20h13V9.5M9.5 20v-5.5h5V20", wall: "M4 4h6.5v6.5H4zM13.5 4H20v6.5h-6.5zM4 13.5h6.5V20H4zM13.5 13.5H20V20h-6.5z", vault: "M4 5h16v14H4zM12 9.5a2.5 2.5 0 1 0 0 5a2.5 2.5 0 0 0 0-5M12 6.5v3M12 14.5v3M6.5 12h3M14.5 12h3",
   world: "M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.200 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.400 5.600 12 3", back: "M14.5 5l-7 7l7 7", next: "M9.500 5l7 7l-7 7", search: "M10.5 17a6.500 6.500 0 1 0 0-13a6.500 6.500 0 0 0 0 13M20 20l-4.500-4.500", x: "M6 6l12 12M18 6L6 18", flip: "M4 12a8 8 0 0 1 13.700-5.600L20 9M20 4v5h-5M20 12a8 8 0 0 1-13.700 5.600L4 15M4 20v-5h5", door: "M6 21V4h12v17M4 21h16M14.500 12.500h.010",
-  ask: "M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18M9.6 9.4a2.5 2.5 0 1 1 3.4 2.4c-.6.3-1 .9-1 1.6v.6M12 17.2h.01", album: "M5 4.5h11.5a2.500 2.500 0 0 1 2.500 2.500V20H7.500A2.500 2.500 0 0 1 5 17.500zM5 17.500A2.500 2.500 0 0 1 7.500 15H19M9 8.500h6" };
+  ask: "M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18M9.6 9.4a2.5 2.5 0 1 1 3.4 2.4c-.6.3-1 .9-1 1.6v.6M12 17.2h.01", cam: "M4 8.5h3l1.6-2.5h6.8L17 8.5h3V19H4zM12 10.5a3.5 3.5 0 1 0 0 7a3.5 3.5 0 0 0 0-7", shoot: "M4 6h10M4 12h10M4 18h7M17 5l3 3l-3 3M17 13l3 3l-3 3", album: "M5 4.5h11.5a2.500 2.500 0 0 1 2.500 2.500V20H7.500A2.500 2.500 0 0 1 5 17.500zM5 17.500A2.500 2.500 0 0 1 7.500 15H19M9 8.500h6" };
 const usd = (n, d = 2) => (n == null || isNaN(n) ? "—" : "$" + Number(n).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d }));
 const oz = (n, d = 2) => Number(n).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
 const cut = (u) => (u ? u.replace("photos/p1/", "photos/cut/") : null);
@@ -74,8 +75,10 @@ function hall(root) {
       qDoor,
       h("a.door", { href: "#/vault" }, svg(IC.vault), h("span", h("b", "The Vault"), h("small", `${D.counts.bullion} bullion lots · ${B.albums.folders} albums`)), svg(IC.next, 18)),
       h("a.door", { href: "#/albums" }, svg(IC.album), h("span", h("b", "The album shelves"), h("small", `${B.albums.folders} volumes, slot by slot`)), svg(IC.next, 18)),
+      h("a.door", { href: "#/lab" }, svg(IC.shoot), h("span", h("b", "The shoot list"), h("small", "The photos that settle the most, best first")), svg(IC.next, 18)),
+      h("a.door", { href: "#/scan" }, svg(IC.cam), h("span", h("b", "Scan a coin"), h("small", "Checked, named and shared from this phone")), svg(IC.next, 18)),
       h("a.door", { href: "#/worlds" }, svg(IC.world), h("span", h("b", "Worlds"), h("small", "50 rooms to stand in")), svg(IC.next, 18)),
-      h("a.door.quiet", { href: "index.html" }, svg(IC.door), h("span", h("b", "The classic app"), h("small", "Study, Lab and Scene Studio until they move here")), svg(IC.next, 18))),
+      h("a.door.quiet", { href: "index.html" }, svg(IC.door), h("span", h("b", "The classic app"), h("small", "The Lab workspace, Study charts and Scene Studio until they move here")), svg(IC.next, 18))),
     h("footer.foot", `Ledger ${D.generated_at_pt || ""} · metal at the recorded spot of ${M.as_of_local || M.as_of || ""}`));
 }
 
@@ -217,36 +220,89 @@ const mintRank = (m) => { const i = MINT.indexOf(m == null ? "" : String(m)); re
 const slotsOf = (v) => [...(v.have_named || []), ...(v.maybe_missing || []), ...(v.missing_named || [])].map((s, i) => Object.assign({ i }, s))
   .sort((a, b) => (a.year == null) - (b.year == null) || (a.year || 0) - (b.year || 0) || mintRank(a.mint) - mintRank(b.mint) || a.i - b.i);
 const ofTotal = (v) => `${v.slots_total_approx ? "≈" : ""}${v.slots_total == null ? "?" : v.slots_total}`;
+/* DUET-4: the workshop (album checks, shoot list, scan), loaded the first time one of them opens */
+let wsAsked = null; const workshop = () => wsAsked || (wsAsked = import("./workshop.js").catch((e) => { wsAsked = null; throw e; }));
+const WX = () => ({ h, svg, IC, S, coinImg, plural });
+const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
 async function albums(root, id) {
-  const W = await loadWants(); if (!root.isConnected) return;
+  const [W, Wk] = await Promise.all([loadWants(), workshop().catch(() => null)]); if (!root.isConnected) return;
   if (!W) { root.append(h("div.glass.q-fail", h("b", "The albums did not load"), h("p.q-note", "They need a connection the first time."), h("button.btn", { type: "button", onclick: () => { root.replaceChildren(); albums(root, id); } }, "Try again"))); return; }
   const vols = W.volumes || [];
-  if (id) return volume(root, vols, vols.find((v) => v.id === id));
+  if (id) return volume(root, vols, vols.find((v) => v.id === id), Wk);
+  const rs = Wk ? Wk.readStore() : null; const marked = (v) => { const vs = rs && rs.ok && rs.store.volumes[v.id]; return vs && vs.marks ? Object.keys(vs.marks).length : 0; };
   const fams = new Map(); for (const v of vols) { if (!fams.has(v.family)) fams.set(v.family, []); fams.get(v.family).push(v); }
   const sum = (vs, k) => vs.reduce((t, v) => t + (v[k] || 0), 0); const approx = (vs) => vs.some((v) => v.slots_total_approx);
   const volCard = (v) => h("a.vol", { href: `#/albums/${v.id}`, dataset: { id: v.id } },
-    h("span.vol-main", h("b", v.title || v.id), h("small", [v.id, v.year_start ? `${v.year_start}-${v.year_end || ""}` : v.denomination].filter(Boolean).join(" · "))),
+    h("span.vol-main", h("b", v.title || v.id), h("small", [v.id, v.year_start ? `${v.year_start}-${v.year_end || ""}` : v.denomination, marked(v) ? `${plural(marked(v), "hole")} checked by you` : ""].filter(Boolean).join(" · "))),
     h("span.vol-fill", h("b", String(v.filled || 0)), ` / ${ofTotal(v)}`), h("span.bar", h("i.au", { style: { width: (v.slots_total ? Math.min(100, Math.max(1.5, (100 * (v.filled || 0)) / v.slots_total)) : 0) + "%" } })));
   root.append(h("header.page-head.glass-head", h("p.eyebrow", "The Vault · albums"), h("h1", "The album shelves"), h("small.count", `${plural(vols.length, "volume")} in ${plural(fams.size, "family", "families")}`),
       h("p.lead", `${sum(vols, "filled")} of ${approx(vols) ? "about " : ""}${sum(vols, "slots_total")} slots filled, read hole by hole from the album photos. Album holes are counted, not catalogued one by one like the coins in flips.`)),
-    ...Array.from(fams, ([fam, vs]) => h("section.glass.album-shelf", h("header", h("h2", fam), h("small", `${sum(vs, "filled")} of ${approx(vs) ? "≈" : ""}${sum(vs, "slots_total")}`)), h("div.vols", vs.map(volCard)))));
+    ...Array.from(fams, ([fam, vs]) => h("section.glass.album-shelf", h("header", h("h2", fam), h("small", `${sum(vs, "filled")} of ${approx(vs) ? "≈" : ""}${sum(vs, "slots_total")}`)), h("div.vols", vs.map(volCard)))),
+    Wk ? checksPanel(W, Wk, vols.reduce((t, v) => t + marked(v), 0), rs) : null);
 }
-function volume(root, vols, v) {
+/* Export and import the checks in the classic file format, so a file from either app reads in the other. */
+function checksPanel(W, Wk, n, rs) {
+  const say = h("p.q-say", { role: "status" });
+  const pickFile = h("input.scan-file", { type: "file", accept: "application/json,.json", onchange: async (e) => { const f = e.target.files && e.target.files[0]; e.target.value = ""; if (!f) return;
+    try { const obj = JSON.parse(await f.text()); const inv = obj && obj.inventory ? obj.inventory : obj; const ids = Object.keys((inv && inv.volumes) || {}).filter((id) => (W.volumes || []).some((v) => v.id === id));
+      if (!ids.length) throw new Error("This file has no checks for these albums.");
+      if (!confirm(`Replace your checks for ${plural(ids.length, "album")} (${ids.join(", ")}) with the ones in this file?`)) return;
+      const done = Wk.importFile(obj, W); say.textContent = `Read the checks for ${plural(done.length, "album")}.`; setTimeout(() => { if (say.isConnected) render(); }, 900); }
+    catch (err) { say.textContent = (err && err.message) || "This file could not be read."; } } });
+  const exp = () => { const data = Wk.exportFile(W, slotsOf); if (!data) { say.textContent = "The checks on this phone can't be read, so there is nothing to export here. The classic app's Study may still open them."; return; }
+    const a = h("a", { href: URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: "application/json" })), download: `titan-album-checks-${today()}.json` }); document.body.append(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+    say.textContent = "Saved the checks file on this phone. It opens in either app."; };
+  return h("section.glass.checks", h("header", h("h2", "Your album checks"), h("small", rs && !rs.ok ? "can't be read here" : n ? `${plural(n, "hole")} marked on this phone` : "none yet")),
+    h("p.q-note", rs && !rs.ok ? "Something is saved under the album checks on this phone that this page can't read, so it won't write over it. The classic app's Study may still open it."
+      : "Open an album and tap Check this album to mark what you have. The marks stay on this phone and show in the classic app's Study too."),
+    h("div.scan-send", h("button.pill", { type: "button", onclick: exp, disabled: rs && !rs.ok ? true : null }, "Export the checks"), h("label.pill.file-pill", "Import a checks file", pickFile)), say);
+}
+/* A volume page. With the workshop loaded, "Check this album" turns the holes into buttons: pick what a tap means, then tap holes.
+   The marks are the owner's own (next/workshop.js, the classic Study's record); the ledger's view stays what the data says. */
+const STATE_TEXT = { filled: "in the album", empty: "open hole", not_applicable: "not in this album", unchecked: "not checked" };
+const BRUSHES = [["filled", "Have"], ["empty", "Missing"], ["not_applicable", "Not in album"], ["key", "Key date"], ["clear", "Clear"]];
+function volume(root, vols, v, Wk) {
   if (!v) { root.append(h("div.empty", h("b", "No such album"), h("a.btn", { href: "#/albums" }, "Back to the shelves"))); return; }
   const i = vols.indexOf(v), prev = vols[i - 1], next = vols[i + 1]; const slots = slotsOf(v); const unnamed = Math.max(0, (v.slots_total || 0) - slots.length);
-  const pages = new Map(); for (const s of slots) { const k = s.year ? `${Math.floor(s.year / 10) * 10}s` : "Without a year"; if (!pages.has(k)) pages.set(k, []); pages.get(k).push(s); }
-  const slotEl = (s) => { const occ = s.occupant || s.scan || s.specimen; const spec = occ ? S.byId.get(occ) : null; const filled = s.state === "filled";
-    const kids = [h("b", s.label || "?"), h("small", spec ? `${spec.scan} · open` : filled ? "in the album" : s.state === "empty" ? "open hole" : String(s.state || ""))];
-    return spec ? h("a.slot.filled.has-coin", { href: `#/coin/${spec.scan}`, "aria-label": `${s.label}: ${spec.label}`, dataset: { coin: spec.scan } }, ...kids) : h("span.slot" + (filled ? ".filled" : ".empty"), ...kids); };
+  let checking = false, brush = "filled"; const undo = [];
+  const say = h("p.q-say.check-say", { role: "status" }); const body = h("div.vol-body"); const mine = h("p.vol-mine");
+  const toggle = Wk ? h("button.pill.check-toggle", { type: "button", "aria-pressed": "false", onclick: () => { checking = !checking; say.textContent = ""; draw(); } }) : null;
+  const apply = (s) => {
+    const res = Wk.setMark(v, s, (m) => (brush === "clear" ? null : brush === "key" ? Object.assign(m, { key: !m.key }) : Object.assign(m, { state: brush })));
+    if (!res.ok) { say.textContent = res.why === "unreadable" ? "The checks already on this phone can't be read here, so nothing was saved over them." : "This phone would not save the mark (storage blocked)."; return; }
+    undo.push({ s, prev: res.prev }); say.textContent = `${s.label}: ${brush === "clear" ? "your mark cleared" : brush === "key" ? "key date changed" : STATE_TEXT[brush]}. Saved on this phone.`; draw(true);
+  };
+  function draw(keepScroll) {
+    const rs = Wk ? Wk.readStore() : null; const hs = Wk ? Wk.holes(v, slots, rs && rs.ok ? rs.store : null) : slots; const sm = Wk ? Wk.summary(v, hs) : null;
+    const pages = new Map(); for (const s of hs) { const k = s.year ? `${Math.floor(s.year / 10) * 10}s` : "Without a year"; if (!pages.has(k)) pages.set(k, []); pages.get(k).push(s); }
+    const slotEl = (s) => { const occ = s.occupant || s.scan || s.specimen; const spec = occ ? S.byId.get(occ) : null; const st = s.state; const cls = st === "filled" ? ".filled" : st === "empty" ? ".empty" : st === "not_applicable" ? ".na" : ".unchecked";
+      const tag = (s.keyDate ? "key date · " : "") + (s.mark ? "you: " : "");
+      const kids = [h("b", s.label || "?"), h("small", tag + (spec && !checking ? `${spec.scan} · open` : STATE_TEXT[st] || String(st || "")))];
+      if (checking) return h("button.slot" + cls + (s.mark ? ".mine" : "") + (s.keyDate ? ".key" : ""), { type: "button", "aria-label": `${s.label}: ${tag}${STATE_TEXT[st] || st}. Tap to mark ${({ filled: "have", empty: "missing", not_applicable: "not in this album", key: "key date", clear: "clear my mark" })[brush]}`, dataset: { slot: s.label }, onclick: () => apply(s) }, ...kids);
+      return spec ? h("a.slot.has-coin" + cls + (s.mark ? ".mine" : "") + (s.keyDate ? ".key" : ""), { href: `#/coin/${spec.scan}`, "aria-label": `${s.label}: ${spec.label}`, dataset: { coin: spec.scan, slot: s.label } }, ...kids)
+        : h("span.slot" + cls + (s.mark ? ".mine" : "") + (s.keyDate ? ".key" : ""), { dataset: { slot: s.label } }, ...kids); };
+    if (toggle) { toggle.textContent = checking ? "Done checking" : "Check this album"; toggle.setAttribute("aria-pressed", String(checking)); }
+    mine.textContent = !sm ? "" : rs && !rs.ok ? "Checks saved on this phone can't be read here; the classic app's Study may open them." : sm.counts.you ? `${plural(sm.counts.you, "hole")} checked by you on this phone.` : "";
+    const bar = checking ? h("div.check-bar.glass", { role: "group", "aria-label": "What a tap marks" },
+      h("div.chips.check-row", BRUSHES.map(([k, t]) => h("button" + (brush === k ? ".on" : ""), { type: "button", "aria-pressed": String(brush === k), dataset: { brush: k }, onclick: () => { brush = k; draw(true); } }, t)),
+        h("button.check-undo", { type: "button", disabled: undo.length ? null : true, onclick: () => { const u = undo.pop(); if (u && Wk.restoreMark(v, u.s, u.prev)) { say.textContent = `${u.s.label}: put back.`; draw(true); } } }, "Undo")), say) : null;
+    const open = sm ? h("section.glass.vol-open", h("header", h("h2", "Still open"), h("small", sm.open.length ? `${plural(sm.open.length, "hole")} · ${plural(sm.years.length, "year")}` : "none")),
+      sm.open.length ? h("p.vol-open-list", sm.open.slice().sort((a, b) => b.keyDate - a.keyDate).map((s, k) => [k ? ", " : "", s.keyDate ? h("b", s.label + " (key date)") : s.label])) : h("p.q-note", "Every named hole is filled or marked not in this album."),
+      sm.years.length ? h("p.q-note", "Years missing: ", sm.years.join(", ")) : null) : null;
+    const top = keepScroll ? stage.scrollTop : null;
+    body.replaceChildren(...[bar, open, ...Array.from(pages, ([k, ss]) => h("section.glass.album-page", h("header", h("h2", k), h("small", `${ss.filter((s) => s.state === "filled").length} of ${ss.length} filled`)), h("div.slots", ss.map(slotEl))))].filter(Boolean),
+      h("p.glass.q-note", unnamed ? `${plural(unnamed, "more slot")} ${unnamed === 1 ? "is" : "are"} counted in this album but not named in the record. ` : "",
+        checking ? "Your marks change what this phone shows, not the album record." : "A hole links to its coin's page once the record names the catalogued coin in it."));
+    if (top != null) stage.scrollTop = top;
+  }
   root.append(
     h("div.spec-top", h("a.round", { href: "#/albums", "aria-label": "Back to the album shelves" }, svg(IC.back)), h("span.spacer"),
       prev ? h("a.round", { href: `#/albums/${prev.id}`, "aria-label": "Previous album" }, svg(IC.back, 18)) : null, next ? h("a.round", { href: `#/albums/${next.id}`, "aria-label": "Next album" }, svg(IC.next, 18)) : null),
     h("header.page-head.glass-head", h("p.eyebrow", `${v.family} · ${v.id}`), h("h1", v.title || v.id), h("small.count", [v.binder, v.metal].filter(Boolean).join(" · ")),
       h("div.trio.vol-trio", h("span", h("b", String(v.filled || 0)), h("small", "filled")), h("span", h("b", v.missing == null ? "?" : String(v.missing)), h("small", "open")), h("span", h("b", ofTotal(v)), h("small", "slots"))),
-      v.note ? h("p.lead", v.note) : null),
-    ...Array.from(pages, ([k, ss]) => h("section.glass.album-page", h("header", h("h2", k), h("small", `${ss.filter((s) => s.state === "filled").length} of ${ss.length} filled`)), h("div.slots", ss.map(slotEl)))),
-    h("p.glass.q-note", unnamed ? `${plural(unnamed, "more slot")} ${unnamed === 1 ? "is" : "are"} counted in this album but not named in the record. ` : "",
-      "A hole links to its coin's page once the record names the catalogued coin in it."));
+      v.note ? h("p.lead", v.note) : null, toggle || mine.textContent ? h("div.vol-check", toggle, mine) : null),
+    body);
+  draw();
 }
 
 /* ------------------------------------------------------------------ Worlds ------------------------------------------------------------------ */
@@ -276,15 +332,23 @@ function enterRoom() {
   document.body.classList.add("in-room"); document.body.append(layer);
 }
 
+/* ------------------------------------------------------------------ the workshop doors (DUET-4) ------------------------------------------------------------------ */
+async function shop(root, view, p) {
+  let Wk = null; try { Wk = await workshop(); } catch (e) { /* offline before the first visit */ }
+  if (!root.isConnected) return;
+  if (!Wk) { root.append(h("div.glass.q-fail", h("b", view === "lab" ? "The shoot list did not load" : "Scan a coin did not load"), h("p.q-note", "It needs a connection the first time."), h("button.btn", { type: "button", onclick: () => { root.replaceChildren(); shop(root, view, p); } }, "Try again"))); return; }
+  return view === "lab" ? Wk.lab(root, WX()) : Wk.scan(root, WX(), p[1], p[2]);
+}
+
 /* ------------------------------------------------------------------ shell ------------------------------------------------------------------ */
 const NAV = [["", "Hall", IC.hall], ["wall", "Wall", IC.wall], ["vault", "Vault", IC.vault], ["worlds", "Worlds", IC.world]];
 let cleanup = null;
 function render() {
-  const p = location.hash.replace(/^#\/?/, "").split("/"); const view = p[0] || ""; const tab = view === "coin" ? "wall" : view === "albums" ? "vault" : view === "questions" ? "" : view;
+  const p = location.hash.replace(/^#\/?/, "").split("/"); const view = p[0] || ""; const tab = view === "coin" ? "wall" : view === "albums" ? "vault" : ["questions", "lab", "scan"].includes(view) ? "" : view;
   const swap = () => { if (cleanup) { cleanup(); cleanup = null; } const box = h("div.view", { dataset: { view: view || "hall" } }); stage.replaceChildren(box); stage.scrollTop = 0; document.body.dataset.view = view || "hall";
-    cleanup = (view === "wall" ? wall(box) : view === "coin" ? (coin(box, p[1]), null) : view === "vault" ? vault(box) : view === "worlds" ? (worlds(box), null) : view === "questions" ? (questions(box), null) : view === "albums" ? (albums(box, p[1]), null) : hall(box)) || null;
+    cleanup = (view === "wall" ? wall(box) : view === "coin" ? (coin(box, p[1]), null) : view === "vault" ? vault(box) : view === "worlds" ? (worlds(box), null) : view === "questions" ? (questions(box), null) : view === "albums" ? (albums(box, p[1]), null) : view === "lab" || view === "scan" ? (shop(box, view, p), null) : hall(box)) || null;
     $("#nav").replaceChildren(...NAV.map(([id, name, ic]) => h("a" + (id === tab ? ".on" : ""), { href: "#/" + id, "aria-current": id === tab ? "page" : null }, svg(ic), h("span", name))));
-    document.title = view === "coin" && S.byId.get(p[1]) ? `${S.byId.get(p[1]).label} · Titan Reliquary` : view === "questions" ? "Questions · Titan Reliquary" : view === "albums" ? `${p[1] || "The album shelves"} · Titan Reliquary` : "Titan Reliquary"; };
+    document.title = view === "coin" && S.byId.get(p[1]) ? `${S.byId.get(p[1]).label} · Titan Reliquary` : view === "questions" ? "Questions · Titan Reliquary" : view === "lab" ? "The shoot list · Titan Reliquary" : view === "scan" ? "Scan a coin · Titan Reliquary" : view === "albums" ? `${p[1] || "The album shelves"} · Titan Reliquary` : "Titan Reliquary"; };
   if (document.startViewTransition && !reduced() && stage.firstChild) { const vt = document.startViewTransition(swap); vt.ready.catch(() => {}); vt.finished.catch(() => {}); vt.updateCallbackDone.catch(() => {}); } else swap();   // a newer change may skip an older transition: that is fine
 }
 

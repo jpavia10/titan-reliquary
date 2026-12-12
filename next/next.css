@@ -159,3 +159,36 @@ h2 { font: 500 19px/1.2 var(--serif); } header small, .count { color: var(--ink-
 @media (min-width: 760px) { .view { max-width: 980px; } .grid { grid-template-columns: repeat(6, minmax(0, 1fr)); } .tile.big { flex-basis: 180px; } .world-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } .view[data-view="coin"], .view[data-view="vault"] { max-width: 640px; } .view[data-view="questions"] { max-width: 720px; } .vols { grid-template-columns: repeat(2, minmax(0, 1fr)); } .slots { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
 .round.sound[aria-pressed="true"] { color: var(--gold-2); border-color: var(--line-2); }   /* DUET-2: the sound switch when on */
 .hero-note { margin-top: 6px; font-size: 12.5px; color: var(--ink-2); text-wrap: balance; }   /* what "pieces" counts (Muse, 12 Dec 2026) */
+
+/* DUET-4 (12 Dec 2026): album checks, the shoot list (#/lab) and Scan a coin (#/scan). Same glass, same gold; every control 44px or more. */
+.vol-check { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 12px; } .vol-mine { color: var(--gold-2); font-size: 13px; } .vol-mine:empty { display: none; }
+.check-toggle[aria-pressed="true"] { color: #1d1305; background: var(--gold-2); border-color: transparent; font-weight: 600; }
+.check-toggle, .checks .pill, .shoot .pill, .scan-send .pill, .shoot-more { min-height: 44px; } .pill[disabled] { opacity: .45; cursor: default; }
+.check-bar { position: sticky; top: 4px; z-index: 6; display: grid; gap: 6px; padding: 8px; background: rgba(17, 13, 9, .9); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); border-color: var(--line-2); animation: none !important; }
+.check-row { display: flex; gap: 5px; overflow: visible; max-width: 620px; } .check-row button { flex: none; padding: 0 6px; font-size: 12px; line-height: 1.15; white-space: normal; text-align: center; } .check-row [data-brush="not_applicable"], .check-row [data-brush="key"] { flex: 1 1 0; min-width: 0; max-width: 104px; } .check-undo { margin-left: auto; color: var(--ink) !important; border-style: dashed !important; } .check-undo[disabled] { opacity: .45; cursor: default; } .check-say { font-size: 13px; } .check-say:empty { display: none; }
+button.slot { width: 100%; min-height: 52px; font: inherit; color: inherit; }
+.slot.na { border: 1px solid var(--line); color: var(--ink-3); background: rgba(255, 244, 214, .02); } .slot.na b { text-decoration: line-through; text-decoration-color: var(--ink-3); } .slot.na small { color: var(--ink-2); }
+.slot.unchecked { border: 1px dotted var(--line-2); color: var(--ink-2); }
+.slot.mine { box-shadow: inset 0 -2px 0 var(--gold); } .slot.key b::after { content: " ★"; color: var(--gold); }
+.vol-open { display: grid; gap: 8px; } .vol-open-list { color: var(--ink); font-size: 14.5px; line-height: 1.6; } .vol-open-list b { color: var(--gold-2); font-weight: 600; }
+.checks { display: grid; gap: 10px; }
+.file-pill { cursor: pointer; } .scan-file { display: none; }
+.shoot-list { display: grid; gap: 8px; }
+.shoot { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 6px 10px; padding: 10px 12px; border-radius: 14px; border: 1px solid var(--line); background: rgba(255, 244, 214, .04); }
+.shoot-coin { display: grid; grid-template-columns: 48px minmax(0, 1fr); align-items: center; gap: 12px; min-height: 48px; } .shoot-coin .disc, .scan-pick .disc { width: 48px; }
+.shoot-coin .blank b, .scan-pick .blank b { font-size: 13px; color: var(--gold-2); } .shoot-coin .blank small, .scan-pick .blank small { display: none; }
+.shoot-t { display: grid; min-width: 0; } .shoot-t b { font: 500 15px var(--serif); color: var(--gold-2); } .shoot-t small { font-size: 12.5px; color: var(--ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.shoot-why { grid-column: 1 / -1; grid-row: 2; color: var(--ink-2); font-size: 13.5px; } .shoot-go { grid-column: 2; grid-row: 1; white-space: nowrap; font-size: 13px; padding: 0 14px; }
+.shoot-more { justify-self: start; margin-top: 10px; }
+.scan-body { display: grid; gap: 14px; } .scan-step { display: grid; gap: 10px; }
+.scan-picks { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.scan-pick { display: grid; grid-template-columns: 48px minmax(0, 1fr); align-items: center; gap: 10px; min-height: 60px; padding: 6px 10px; border-radius: 14px; border: 1px solid var(--line); background: rgba(255, 244, 214, .04); text-align: left; }
+.scan-pick.on { border-color: var(--gold); box-shadow: inset 0 0 0 1px var(--gold); background: rgba(230, 189, 106, .12); }
+.scan-cam { position: relative; justify-self: start; cursor: pointer; }
+.scan-prev { position: relative; max-width: 420px; border-radius: 16px; overflow: hidden; border: 1px solid var(--line-2); } .scan-prev img { display: block; width: 100%; height: auto; }
+.scan-ring { position: absolute; transform: translate(-50%, -50%); border: 2px solid var(--gold-2); border-radius: 50%; box-shadow: 0 0 0 2000px rgba(0, 0, 0, .18); pointer-events: none; }
+.scan-checks { list-style: none; display: grid; gap: 6px; font-size: 14px; } .scan-checks li { display: flex; gap: 8px; } .scan-checks b { width: 18px; text-align: center; }
+.scan-checks .ok { color: #cfe8b8; } .scan-checks .warn { color: var(--gold-2); } .scan-checks .bad { color: #ffb4a6; }
+.scan-name { font: 500 13px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--gold-2); overflow-wrap: anywhere; }
+.scan-send { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+@media (min-width: 760px) { .shoot-list { grid-template-columns: 1fr 1fr; } }

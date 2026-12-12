@@ -24,6 +24,17 @@ The new front is a second page on the same published data and the same photograp
      another room changes it; it carries on in the room; turning it off stops it
  14. a new visit remembers it is on and fetches nothing for sound before the first tap; the opening film is muted and the theme's music
      starts after it
+ DUET-4 (album checks, the shoot list, Scan a coin), synthetic marks and synthetic photos:
+ 15. the Hall has doors to the shoot list and the camera; a mark made on a volume page is in the classic Study's own record, under the slot
+     key the classic Study uses (plain, -P grid, year-only), changes "Still open" and "Years missing", and Undo puts it back; the shelves'
+     counts stay the data's; a record this page can't read is never written over
+ 16. export from the new front imports in the classic app on another phone, and the classic app's export imports here
+ 17. the shoot list shows data/reshoot.json in its order, every row opening its coin and the camera for that side; the other sides come 20
+     at a time; the full Lab is one tap away in the classic app
+ 18. Scan a coin gives the same photo checks and the same file name as the classic Scan page for the same photo and coin (_v2 included);
+     Share hands over the original photo under that name, Save downloads it; nothing is sent anywhere by the page
+ 19. phone and desktop: nothing wider than the screen, controls at least 44 px (phone), no layout shift on load, AA contrast in a dark, a
+     bright and a mid theme with marks showing; the shoot list and the camera open offline after one visit (point 11)
   python3 tools/smoke/test_next_front.py      Exit code 0 = all pass.
 """
 import functools, http.server, json, os, socket, sys, threading
@@ -74,6 +85,7 @@ def main():
             check(not errs, "no page errors" + (": " + "; ".join(errs[:3]) if errs else "")); ctx.close()
         duet1(b, base, idx)
         duet2(b, base)
+        duet4(b, base, idx)
         print("opening"); ctx = b.new_context(viewport={"width": 390, "height": 844}); pg = ctx.new_page(); errs = []; pg.on("pageerror", lambda e: errs.append(str(e)[:200]))
         pg.goto(base + "#/", wait_until="load"); pg.wait_for_timeout(900)
         check(pg.evaluate("!!document.querySelector('.opening video') && !document.documentElement.classList.contains('ready')"), "the film layer comes first, the collection waits")
@@ -232,6 +244,10 @@ def duet1(b, base, idx):
             pg.evaluate("location.hash = '#/albums'"); pg.wait_for_selector(".vol, .q-fail", timeout=20000)
             check(pg.evaluate("document.querySelectorAll('.vol').length") == len(W), "offline: the album shelves open")
             pg.evaluate("location.hash = '#/albums/A001'"); pg.wait_for_selector(".slots", timeout=10000); check(True, "offline: a volume opens")
+            pg.evaluate("location.hash = '#/lab'"); pg.wait_for_selector(".shoot, .q-fail", timeout=10000)
+            check(pg.evaluate("document.querySelectorAll('.shoot').length") > 0, "offline: the shoot list opens (DUET-4)")
+            pg.evaluate("location.hash = '#/scan'"); pg.wait_for_selector(".scan-pick, .q-fail", timeout=10000)
+            check(pg.evaluate("document.querySelectorAll('.scan-pick').length") > 0, "offline: Scan a coin opens (DUET-4)")
         except Exception as e: check(False, f"offline: {str(e)[:160]}")
         finally: ctx.set_offline(False)
     print("  (page errors while offline, not gated: " + ("; ".join(errs[:2]) or "none") + ")"); ctx.close()
@@ -292,6 +308,149 @@ def duet2(b, base):
     except Exception: pass
     check(pg.evaluate("TitanNextSound.debug().playing"), "the theme's music starts after the film")
     check(not errs, "DUET-2: no page errors (opening)" + (": " + "; ".join(errs[:3]) if errs else "")); ctx.close()
+
+# ---------------------------------------------------------------- DUET-4: album checks, the shoot list, Scan a coin ----------------------------------------------------------------
+KEY = "tr_study_albums_v1"
+# synthetic photos drawn in the page: a sharp, big, glare-free coin, and a small soft one with a burnt-out patch
+PHOTO = r"""(good) => { const c = document.createElement('canvas'); const W = good ? 1600 : 640, H = good ? 1200 : 480; c.width = W; c.height = H; const g = c.getContext('2d');
+  g.fillStyle = '#1e1e1e'; g.fillRect(0, 0, W, H); let s = 7; const rnd = () => ((s = (s * 16807) % 2147483647) / 2147483647);
+  const r = good ? 520 : 70; const id = g.getImageData(0, 0, W, H); const d = id.data;
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const dx = x - W / 2, dy = y - H / 2; if (dx * dx + dy * dy > r * r) continue; const i = 4 * (y * W + x);
+    const v = good ? 120 + Math.floor(rnd() * 110) : (dx * dx + dy * dy < (r * .45) ** 2 ? 255 : 170 + Math.round(20 * Math.sin(x / 40))); d[i] = d[i + 1] = d[i + 2] = v; }
+  g.putImageData(id, 0, 0); return c.toDataURL('image/png').split(',')[1]; }"""
+
+def photo(pg, good):
+    import base64
+    return {"name": f"IMG_{'good' if good else 'soft'}.png", "mimeType": "image/png", "buffer": base64.b64decode(pg.evaluate(PHOTO, good))}
+
+def checks_texts(pg, sel):
+    return pg.evaluate(f"[...document.querySelectorAll('{sel} li')].map((e) => e.textContent.replace(/\\s+/g, ' ').trim())")
+
+def duet4(b, base, idx):
+    root = base.rsplit("/", 1)[0] + "/"
+    W = {v["id"]: v for v in json.load(open(os.path.join(ROOT, "data", "wants.json"), encoding="utf-8"))["volumes"]}
+    R = json.load(open(os.path.join(ROOT, "data", "reshoot.json"), encoding="utf-8")); items = R["items"]; others = R["other_side"]["items"]
+    print("DUET-4 album checks"); ctx = b.new_context(viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True, accept_downloads=True)
+    pg = ctx.new_page(); errs = []; pg.on("pageerror", lambda e: errs.append(str(e)[:200])); pg.on("dialog", lambda d: d.accept())
+    pg.goto(base + "?nosplash#/", wait_until="load"); pg.wait_for_selector(".grand", timeout=20000)
+    check(pg.evaluate("!!document.querySelector('.door[href=\"#/lab\"]') && !!document.querySelector('.door[href=\"#/scan\"]')"), "the Hall has doors to the shoot list and Scan a coin")
+    def vol(id):
+        pg.evaluate(f"location.hash = '#/albums/{id}'")
+        pg.wait_for_function("(id) => ((document.querySelector('.glass-head .eyebrow') || {}).textContent || '').endsWith(' · ' + id) && !!document.querySelector('.slots')", arg=id, timeout=10000)
+    def tap(label, brush):
+        if not pg.evaluate("document.querySelector('.check-toggle').getAttribute('aria-pressed') === 'true'"): pg.click(".check-toggle")
+        pg.click(f".check-bar [data-brush='{brush}']"); pg.click(f"button.slot[data-slot='{label}']"); pg.wait_for_timeout(150)
+    def store(): return pg.evaluate(f"JSON.parse(localStorage.getItem('{KEY}') || 'null')")
+    def open_n(): return pg.evaluate("(document.querySelector('.vol-open header small') || {}).textContent || ''")
+    a1 = W["A001"]; n_open = len(a1["missing_named"]) + len(a1["maybe_missing"])
+    vol("A001"); check(open_n().startswith(f"{n_open} holes"), f"Still open starts at the data's {n_open} ({open_n()})")
+    tap("1941", "empty"); st = store()
+    check(st and st.get("schema") == "titan-reliquary/album-inventory" and st.get("version") == 1 and st["volumes"]["A001"]["marks"].get("1941", {}).get("state") == "empty",
+          "a mark is saved in the classic Study's record, under the classic key (A001 1941)")
+    check(open_n().startswith(f"{n_open + 1} holes") and "1941" in pg.evaluate("document.querySelector('.vol-open').textContent"), f"Still open counts the mark ({open_n()})")
+    tap("1941-D", "key"); check(pg.evaluate("document.querySelector('.vol-open-list b') && document.querySelector('.vol-open-list b').textContent") == "1941-D (key date)", "a key date shows first in Still open")
+    tap("1942", "not_applicable"); check(pg.evaluate("!!document.querySelector('button.slot.na[data-slot=\"1942\"]')"), "not in this album shows on the hole")
+    pg.click(".check-undo"); pg.wait_for_timeout(150)
+    check("1942" not in store()["volumes"]["A001"]["marks"] and pg.evaluate("!document.querySelector('.slot.na')"), "Undo puts the hole back")
+    yrs = pg.evaluate("[...document.querySelectorAll('.vol-open .q-note')].map((e) => e.textContent).join(' ')")
+    want_years = sorted({s["year"] for s in a1["missing_named"] + a1["maybe_missing"] if s.get("year")} | {1941})
+    check(yrs.startswith("Years missing: ") and yrs.split(": ", 1)[1] == ", ".join(map(str, want_years)), f"Years missing is computed from the data and the marks ({yrs[:60]})")
+    vol("A008"); tap("1986-P", "empty"); vol("A026"); tap("1988", "filled")
+    st = store(); check(st["volumes"]["A008"]["marks"].get("1986-P", {}).get("state") == "empty" and st["volumes"]["A026"]["marks"].get("1988", {}).get("state") == "filled",
+                        "P/D grid and year-only albums use the classic keys (A008 1986-P, A026 1988)")
+    cl = ctx.new_page(); cl.on("pageerror", lambda e: errs.append("classic: " + str(e)[:200])); cl.goto(root + "?nosplash#study"); cl.wait_for_function("!!window.TitanStudy", timeout=30000)
+    got = cl.evaluate("""() => { const f = (id, k) => { const s = TitanStudy.buildVolume(id).slots.find((x) => x.key === k); return s ? [s.mark, s.keyDate] : null; };
+      return { a: f('A001', '1941'), d: f('A001', '1941-D'), p: f('A008', '1986-P'), y: f('A026', '1988') }; }""")
+    check(got == {"a": ["empty", False], "d": [None, True], "p": ["empty", False], "y": ["filled", False]}, f"the classic Study shows the new front's marks on the same holes ({got})")
+    cl.close()
+    pg.evaluate("location.hash = '#/albums'"); pg.wait_for_selector(".vol", timeout=10000); pg.wait_for_timeout(400)
+    fills = pg.evaluate("Object.fromEntries([...document.querySelectorAll('.vol')].map((e) => [e.dataset.id, e.querySelector('.vol-fill').textContent.trim()]))")
+    check(all(fills.get(i) == f"{v['filled']} / {'≈' if v['slots_total_approx'] else ''}{v['slots_total']}" for i, v in W.items()), "the shelves' counts stay the data's with marks on this phone")
+    check("2 holes checked by you" in pg.evaluate("document.querySelector('.vol[data-id=\"A001\"]').textContent"), "a volume with marks says so on its shelf")
+    # ---- export here, import in the classic app on another phone; the classic export imports here
+    with pg.expect_download() as dl: pg.click(".checks .pill >> text=Export the checks")
+    exp = json.load(open(dl.value.path(), encoding="utf-8"))
+    check(dl.value.suggested_filename.startswith("titan-album-checks-") and exp["schema"] == "titan-reliquary/album-inventory" and exp["inventory"]["volumes"]["A001"]["marks"]["1941"]["state"] == "empty"
+          and "1941" in next(v for v in exp["volumes"] if v["id"] == "A001")["missing"], "Export writes the classic checks file format, with the marks and what is still open")
+    c2 = b.new_context(viewport={"width": 390, "height": 844}); cp = c2.new_page(); cp.on("pageerror", lambda e: errs.append("classic 2: " + str(e)[:200]))
+    cp.goto(root + "?nosplash#study"); cp.wait_for_function("!!window.TitanStudy", timeout=30000)
+    n_imp = cp.evaluate("(o) => TitanStudy.importData(o)", exp)
+    check(n_imp == len(exp["inventory"]["volumes"]) and cp.evaluate("TitanStudy.buildVolume('A008').slots.find((s) => s.key === '1986-P').mark") == "empty", f"the classic app imports the new front's file ({n_imp} albums)")
+    cexp = cp.evaluate("""() => { const o = TitanStudy.exportData(); o.inventory.volumes.A026 = o.inventory.volumes.A026 || { marks: {}, added: [] };
+      o.inventory.volumes.A026.marks['1989'] = { state: 'not_applicable', at: new Date().toISOString() }; return o; }""")
+    c2.close()
+    c3 = b.new_context(viewport={"width": 390, "height": 844}); p3 = c3.new_page(); p3.on("pageerror", lambda e: errs.append("import: " + str(e)[:200])); p3.on("dialog", lambda d: d.accept())
+    p3.goto(base + "?nosplash#/albums", wait_until="load"); p3.wait_for_selector(".checks", timeout=20000)
+    p3.set_input_files(".checks input[type=file]", files=[{"name": "titan-album-checks.json", "mimeType": "application/json", "buffer": json.dumps(cexp).encode()}]); p3.wait_for_timeout(1600)
+    p3.evaluate("location.hash = '#/albums/A026'"); p3.wait_for_selector(".slots", timeout=10000)
+    check(p3.evaluate("!!document.querySelector('.slot.na[data-slot=\"1989\"]') && !!document.querySelector('.slot.filled.mine[data-slot=\"1988\"]')"), "the classic app's export imports here, marks on the right holes")
+    c3.close()
+    # ---- a record this page can't read is left alone
+    pg.evaluate(f"localStorage.setItem('{KEY}', '{{not json')"); vol("A001"); tap("1943", "empty")
+    check(pg.evaluate(f"localStorage.getItem('{KEY}')") == "{not json" and "can't be read" in pg.evaluate("document.querySelector('.check-say').textContent"), "a record this page can't read is not written over, and it says so")
+    pg.evaluate(f"localStorage.removeItem('{KEY}')")
+    check(not errs, "DUET-4 checks: no page errors" + (": " + "; ".join(errs[:3]) if errs else "")); ctx.close()
+
+    # ---- the shoot list
+    print("DUET-4 shoot list"); ctx = b.new_context(viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True); pg = ctx.new_page(); errs = []
+    pg.on("pageerror", lambda e: errs.append(str(e)[:200])); pg.add_init_script(CLS)
+    pg.goto(base + "?nosplash#/lab", wait_until="load"); pg.wait_for_selector(".shoot", timeout=20000); pg.wait_for_timeout(1200)
+    first = pg.evaluate("[...document.querySelectorAll('section:nth-of-type(1) .shoot')].map((e) => e.dataset.id)")
+    check(first == [x["id"] for x in items], f"the shoot list shows data/reshoot.json's {len(items)} coins in its order")
+    rows = pg.evaluate("[...document.querySelectorAll('.shoot')].map((e) => [e.dataset.id, e.dataset.side, e.querySelector('.shoot-coin').getAttribute('href'), e.querySelector('.shoot-go').getAttribute('href')])")
+    check(all(r[2] == f"#/coin/{r[0]}" and r[3] == f"#/scan/{r[0]}/{r[1]}" for r in rows), "each row opens its coin and the camera for that side")
+    n_o = pg.evaluate("document.querySelectorAll('section:nth-of-type(2) .shoot').length"); pg.click(".shoot-more"); n_o2 = pg.evaluate("document.querySelectorAll('section:nth-of-type(2) .shoot').length")
+    check(n_o == min(20, len(others)) and n_o2 == min(40, len(others)), f"the other sides come 20 at a time ({n_o}, {n_o2} of {len(others)})")
+    check(pg.evaluate("!!document.querySelector('a[href=\"index.html#lab\"]')"), "the full Lab is one tap away in the classic app")
+    cls = pg.evaluate("window.__cls"); check(cls < 0.01, f"shoot list: no layout shift on load ({cls:.4f})")
+    pg.click(f".shoot[data-id='{items[0]['id']}'] .shoot-coin"); pg.wait_for_selector(".facts dt", timeout=10000); check(pg.evaluate("location.hash") == f"#/coin/{items[0]['id']}", "a row opens the coin's page")
+    check(not errs, "DUET-4 shoot list: no page errors" + (": " + "; ".join(errs[:3]) if errs else "")); ctx.close()
+
+    # ---- Scan a coin, against the classic Scan page
+    print("DUET-4 scan"); ctx = b.new_context(viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True, accept_downloads=True); pg = ctx.new_page(); errs, reqs = [], []
+    pg.on("pageerror", lambda e: errs.append(str(e)[:200])); pg.on("request", lambda r: reqs.append((r.method, r.url)))
+    pg.add_init_script("navigator.canShare = () => true; navigator.share = (d) => { const f = d.files[0]; window.__shared = { name: f.name, size: f.size, type: f.type, n: d.files.length }; return Promise.resolve(); };")
+    cl = ctx.new_page(); cl.on("pageerror", lambda e: errs.append("classic: " + str(e)[:200]))
+    cl.goto(root + "?nosplash#scan"); cl.wait_for_selector(".sc-pick", timeout=40000)
+    for x, good in ((items[0], True), (next(i for i in items if i["reason"] == "unusable"), False), (others[0], True)):
+        side = x.get("side", "obv"); reqs.clear()
+        pg.goto(base + f"?nosplash#/scan/{x['id']}/{side}"); pg.wait_for_selector(".scan-file", state="attached", timeout=20000); pg.wait_for_function("!!window.TitanScan", timeout=10000)
+        ph = photo(pg, good); pg.set_input_files(".scan-file", files=[ph]); pg.wait_for_selector(".scan-checks li", timeout=10000)
+        mine, name = checks_texts(pg, ".scan-checks"), pg.evaluate("document.querySelector('.scan-name').textContent")
+        cl.evaluate("location.hash = '#hall'"); cl.wait_for_timeout(200); cl.evaluate("location.hash = '#scan'"); cl.wait_for_selector("[data-other]", timeout=10000)
+        cl.fill("[data-other]", x["id"]); cl.dispatch_event("[data-other]", "change"); cl.wait_for_timeout(700)
+        if side == "rev": cl.click("[data-side-set=rev]"); cl.wait_for_timeout(700)
+        cl.set_input_files("[data-cam]", files=[ph]); cl.wait_for_selector(".sc-checks li", timeout=10000); cl.wait_for_timeout(200)
+        theirs, cname = checks_texts(cl, ".sc-checks"), cl.evaluate("TitanScan.fileName()")
+        check(mine == theirs and len(mine) == 4, f"{x['id']} {side}: the same photo checks as the classic Scan page ({'good' if good else 'soft'} photo)" + ("" if mine == theirs else f": {mine} vs {theirs}"))
+        check(name == cname, f"{x['id']} {side}: the same file name as the classic Scan page ({name})")
+        pg.click("[data-send=share]"); pg.wait_for_timeout(300); sh = pg.evaluate("window.__shared")
+        check(sh and sh["name"] == name and sh["size"] == len(ph["buffer"]) and sh["n"] == 1, f"Share hands over the original photo under that name ({sh and sh['size']} bytes)")
+        with pg.expect_download() as dl: pg.click("[data-send=save]")
+        check(dl.value.suggested_filename == name, "Save downloads it under the same name")
+        sent = [r for r in reqs if not r[1].startswith(("blob:", "data:")) and (r[0] != "GET" or not r[1].startswith(root))]   # blob: is the photo on this phone
+        check(not sent, "the page sends nothing anywhere with the photo" + (f": {sent[:3]}" if sent else ""))
+    cl.close()
+    check(not errs, "DUET-4 scan: no page errors" + (": " + "; ".join(errs[:3]) if errs else "")); ctx.close()
+
+    # ---- layout, phone and desktop, and contrast with marks showing
+    for name, vp, touch in (("phone", {"width": 390, "height": 844}, True), ("desktop", {"width": 1440, "height": 900}, False)):
+        print(f"DUET-4 layout {name}"); ctx = b.new_context(viewport=vp, has_touch=touch, is_mobile=touch); pg = ctx.new_page(); errs = []; pg.on("pageerror", lambda e: errs.append(str(e)[:200]))
+        marks = {"schema": "titan-reliquary/album-inventory", "version": 1, "updated": None, "volumes": {"A001": {"marks": {"1941": {"state": "empty"}, "1942": {"state": "not_applicable"}, "1941-D": {"key": True}}, "added": [], "updated": None}}}
+        pg.add_init_script(f"localStorage.setItem('{KEY}', {json.dumps(json.dumps(marks))});")
+        views = (("#/lab", ".shoot"), ("#/scan", ".scan-pick"), ("#/albums/A001", ".slots"))
+        for theme in (("afterhours", "saltflat", "sahel") if touch else ("afterhours",)):
+            pg.add_init_script(f"localStorage.setItem('tr_atmo_v1', '{theme}')")
+            for view, sel in views:
+                pg.goto(base + "?nosplash" + view); pg.wait_for_selector(sel, timeout=20000)
+                if view.startswith("#/albums"): pg.click(".check-toggle")
+                if view == "#/scan": pg.click(".scan-pick"); pg.wait_for_selector(".scan-file", state="attached"); pg.set_input_files(".scan-file", files=[photo(pg, False)]); pg.wait_for_selector(".scan-checks li", timeout=10000)
+                pg.wait_for_timeout(900)
+                wide = pg.evaluate(WIDE); check(not wide and pg.evaluate("document.documentElement.scrollWidth") <= vp["width"], f"{name} {view}: nothing wider than the screen {wide}")
+                if touch:
+                    if theme == "afterhours": taps = pg.evaluate(TAPS); check(not taps, f"{view}: every control at least 44 px tall" + (f": {taps[:4]}" if taps else ""))
+                    low = pg.evaluate(CONTRAST); check(not low, f"AA contrast in {theme} on {view}" + (f": {low[:3]}" if low else ""))
+        check(not errs, f"DUET-4 layout {name}: no page errors" + (": " + "; ".join(errs[:3]) if errs else "")); ctx.close()
 
 if __name__ == "__main__":
     sys.exit(main())
