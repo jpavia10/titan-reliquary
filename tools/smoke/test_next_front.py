@@ -128,6 +128,7 @@ def duet1(b, base, idx):
         reqs.clear(); pg.evaluate("location.hash = '#/questions'"); pg.wait_for_selector(".q", timeout=15000); pg.wait_for_timeout(1200)
         ids = pg.evaluate("[...document.querySelectorAll('.q')].map((e) => e.dataset.q)")
         check(ids == [q["id"] for q in qs], f"the questions view lists every question in data/questions.json ({len(ids)} of {len(qs)})")
+        want = [q["id"] for q in qs if q.get("coin") in scans]
         linked = pg.evaluate("Object.fromEntries([...document.querySelectorAll('.q')].map((e) => [e.dataset.q, (e.querySelector('.q-coin') || {}).getAttribute ? e.querySelector('.q-coin').getAttribute('href') : null]))")
         check(all(linked.get(q["id"]) == f"#/coin/{q['coin']}" for q in qs if q.get("coin") in scans), f"each question shows its coin and links to its page ({len(want)} coins)")
         bad = [r for r in reqs if any(x in r for x in NOT_SHOWN["questions"])]; check(not bad, "the questions view asks for nothing it does not show" + (f": {bad[:3]}" if bad else ""))
