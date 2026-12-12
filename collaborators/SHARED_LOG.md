@@ -5,6 +5,11 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-12] Claude: design first, homework floors revoked (Joseph's directive)
+- Joseph's strategic redirection (prometheus-hub `docs/strategy/DESIGN-FIRST.md`): no homework floors, suspend rather than delete, effort 45% visual, 30% interaction, 15% cohesion, 10% essential engineering, 0% research without purpose.
+- `homework.py` MIN_OPEN 3 -> 0; `roles.json` Gemini capacity 400 -> 40, per_kind 40 -> 8 (old values kept); CLAUDE.md rule 10b superseded (no refill), rule 10's --check note updated; queue pages say no quota.
+- Hand-written projects: 1 suspended (the Gemini API model bake-off, state `suspended` with a record of why), 9 kept (photo reads, Album shelves, Photo-read facts, Spot-check, new front on a phone, Want list prices, v3 M1 later). The research loop keeps collection-integrity work at the lower Gemini capacity. Nothing deleted; collection data untouched; classic Titan untouched.
+
 ### [2026-12-12] Claude: tr298, the daily free Gemini API run
 - Gemini 4 Hydrogen (until its free quota ran out at 25 lines) and 3.6 Flash answered 29 of 40 items of HW-gemini-api-verify-20261210-2 (37 calls, 64k tokens, no paid call): 26 applied, 3 filed as disagreements D0287-D0289 (C220 year, C268 and C283 mint marks). Score 9 (Gemini API row 8).
 

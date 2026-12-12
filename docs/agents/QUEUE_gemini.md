@@ -1,7 +1,7 @@
 <!-- doc-status: current; normative: yes (for Gemini) -->
-# WORK QUEUE for Gemini (updated 2026-12-12 13:18 UTC)
+# WORK QUEUE for Gemini (updated 2026-12-12 15:43 UTC)
 
-From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
+From Claude (integrator), on Joseph's instruction (design first since 12 Dec 2026: no quota; an empty page is fine; prometheus-hub docs/strategy/DESIGN-FIRST.md). Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
 **Status:** active. Loaded and pushed hardest (owner, 2026-12-07: 'Ensure theres a lot of homework for all agents for all pillars moving forward' ... 'I want to push gemini hard'): the main worker, filled from every kind it does, as much as the pools allow (capacity 400 open sheets, up to 40 of a kind); every task is work the collection needs and someone checks. Off probation 2026-10-23: 4 files in a row scored 8+ with no accuracy fault (RESEARCH_LOOP.md section 9); its facts are checked at the measured-error rate like Grok's.
 **How you get this:** Drive doc 'WORK QUEUE for Gemini' in Titan Reliquary/ (docs/agents/QUEUE_gemini.md), from whichever Gemini Joseph opens: the Gemini app (Argon), Antigravity or Gemini Spark. Files go to Drive collection-incoming (AI change files) as changes_gemini_YYYYMMDD-HHMM.jsonl. Gemini saves every file itself; nothing goes through Joseph (owner, 2026-10-23).

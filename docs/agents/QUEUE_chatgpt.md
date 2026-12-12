@@ -1,7 +1,7 @@
 <!-- doc-status: current; normative: yes (for ChatGPT) -->
-# WORK QUEUE for ChatGPT (updated 2026-12-12 13:18 UTC)
+# WORK QUEUE for ChatGPT (updated 2026-12-12 15:43 UTC)
 
-From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
+From Claude (integrator), on Joseph's instruction (design first since 12 Dec 2026: no quota; an empty page is fine; prometheus-hub docs/strategy/DESIGN-FIRST.md). Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
 **Status:** active. Live again (Joseph, 11 Dec 2026: 'Chatgpt is live now I need nothing parked on any ai. Full effort from everyone this is peak season'). It saves to Drive itself through its Google Drive connector (its Athenaeum package of 10 Dec arrived that way). Sourced work: catalogue citations, collector values, disagreements to settle, blank specs and photo checks.
 **How you get this:** Its page is https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/QUEUE_chatgpt.md; it takes part only when it can save its files to Drive itself (ChatGPT's Google Drive connector). Joseph never pastes anything for it (owner, 2026-10-23).

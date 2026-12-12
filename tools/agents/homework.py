@@ -2,7 +2,7 @@
 """The research loop: homework for the other AIs, generated from the data (docs/agents/RESEARCH_LOOP.md).
 
     python3 tools/agents/homework.py                    refresh: close finished assignments, issue new ones, write every page
-    python3 tools/agents/homework.py --check            exit 1 when an active AI has fewer than 3 open tasks (owner rule 10)
+    python3 tools/agents/homework.py --check            exit 1 when an active AI has fewer than MIN_OPEN open tasks (0 since 12 Dec 2026: no floors)
     python3 tools/agents/homework.py --dry-run          say what would change; write nothing
     python3 tools/agents/homework.py --pool [KIND]      list the open work pool (all kinds, or one)
     options: --now 2026-10-09T09:00:00Z (tests) --root DIR (a copy of the repo; tests)
@@ -35,7 +35,8 @@ import canary as CAN  # noqa: E402
 
 PAGES = "https://jpavia10.github.io/titan-reliquary/"
 RAW = "https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/"
-MIN_OPEN = 3
+MIN_OPEN = 0   # was 3 (owner rule 10); 0 since Joseph's design-first directive of 12 Dec 2026 (prometheus-hub docs/strategy/DESIGN-FIRST.md):
+               # "I explicitly revoke the requirement to keep every agent loaded with assignments merely to satisfy a numerical floor."
 FILL = "FILL"                      # answer-sheet placeholder: a line whose source still starts with it is left out, never an error
 STATES_OPEN = ("now", "next", "later", "always")
 STORY_LINT = re.compile(r"·|\s\+\s|&|\(shown\)|\btypical\b|\bCu-?Ni\b|\bCu\s?\d|\.\d{3}\s?Ag\b|//|\b[A-Za-z]{3,}/[A-Za-z]{3,}\b|(?:[^.,;!?]+,){4,}")
@@ -989,7 +990,7 @@ def agent_page(agent, roles, queues, state, pool, metrics, now):
           f"PROBATION (Joseph, 2026-11-19: {ag.get('pace_note', 'one assignment at a time')}): do ONE assignment per session, and only when Joseph asks you to. "
           f"Save its one file, say what you saved, then STOP: do not start the next one, do not run in the background, do not re-read this page on your own. Rules that always apply:"
           if ag.get("pace") == "one" else
-          f"From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next "
+          f"From Claude (integrator), on Joseph's instruction (design first since 12 Dec 2026: no quota; an empty page is fine; prometheus-hub docs/strategy/DESIGN-FIRST.md). Work top to bottom; when one task is done, start the next "
           f"without waiting. Rules that always apply:")
          + f" data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on "
          f"every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.", "",
