@@ -23,8 +23,11 @@ jobs:
       - name: extra checks (headful, real tab hiding)
         run: xvfb-run -a python review/duet_review.py "$PWD"
         continue-on-error: true
-      - if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: review-out-2
-          path: review-out.json
+      - name: perf, main baseline
+        run: cd ../base && python tools/audit/perf.py --page next.html --label base3 --out /tmp/perf
+      - name: perf, fixed DUET-1+2
+        run: python tools/audit/perf.py --page next.html --label duet3 --out /tmp/perf
+      - name: perf, main baseline, again
+        run: cd ../base && python tools/audit/perf.py --page next.html --label base4 --out /tmp/perf
+      - name: perf, fixed DUET-1+2, again
+        run: python tools/audit/perf.py --page next.html --label duet4 --out /tmp/perf
