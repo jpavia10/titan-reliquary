@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Gemini) -->
-# WORK QUEUE for Gemini (updated 2026-12-12 02:49 UTC)
+# WORK QUEUE for Gemini (updated 2026-12-12 06:49 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -275,6 +275,23 @@ Answer sheet (the same as the link):
 {"ts": "2026-12-12T02:32:23Z", "by": "model:gemini", "entity": "specimen", "id": "C046", "op": "set", "field": "story", "old": "A 2011 German 2-euro-cent coin. Germany's side shows an oak twig, designed by Rolf Lederbogen, ringed by the 12 European stars. The other side, shared by every euro country, was designed by Luc Luycx. Struck in copper-plated steel.", "new": "A 2011 German 2-euro-cent coin. Germany's side shows an oak twig, designed by Rolf Lederbogen, ringed by the 12 European stars. The other side, shared by every euro country, was designed by Luc Luycx. Struck in copper-plated steel.", "source": "FILL (C046 · Germany · 2011 · 2 euro cent · EUR): checked against <exact entry URL>: all claims hold (or: what was wrong + the entry that shows it)", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-12", "workflow": "homework-story-check", "assignment": "HW-gemini-story-check-20261212-1", "run_id": "HW-gemini-story-check-20261212-1", "inputs": []}}
 ```
 
+### 12. HW-gemini-arbitrate-20261212-2 · Arbiter · Settle 1 disagreements between two AIs · due 2026-12-19  (fix list #18)
+
+Two contributors disagree; you are neither of them. Read both sources and find a third if you can. Send the field with the value your source supports (the record's, the other claim's, or a third value), with your exact source. Leave it out if the sources really disagree and say so in your note.
+
+**Done when:** One change file; unsettled items left out.
+
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-gemini-arbitrate-20261212-2.jsonl (save your edited copy as changes_gemini_YYYYMMDD-HHMM.jsonl)
+
+Items:
+- **D0285 C060 year**: record `null` (None: «null») vs claim `1971` (model:chatgpt: «Photo C060_rev.webp; Numista N#5 https://en.numista.com/5; 1971 beneath olive branch; issue row 1971 (36,080,000).»)
+
+Answer sheet (the same as the link):
+
+```jsonl
+{"ts": "2026-12-12T06:48:51Z", "by": "model:gemini", "entity": "specimen", "id": "C060", "op": "set", "field": "year", "old": null, "new": null, "source": "FILL (D0285 C060 year): exact entry URL + the table row you read", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-12", "workflow": "homework-arbitrate", "assignment": "HW-gemini-arbitrate-20261212-2", "run_id": "HW-gemini-arbitrate-20261212-2", "inputs": []}}
+```
+
 ## Projects (after the homework)
 
 ### Read new coin photos as a blind reader (with Muse)  [ALWAYS]  (fix list #55)
@@ -300,5 +317,5 @@ Parked (2026-10-29): Claude now builds the depth and 3D work in the app itself (
 ## Your numbers (measured, not self-reported)
 
 - Assignments answered: 83; expired: 14.
-- Your facts checked by another contributor: 1613 (1573 confirmed, 40 wrong; error rate 2.5 %, 95 % range 2-3 %). Checks you did for others: 693. Open disagreements you are part of: 7. Values planted wrong on purpose in your checks: you caught 22 of 22.
+- Your facts checked by another contributor: 1628 (1588 confirmed, 40 wrong; error rate 2.5 %, 95 % range 2-3 %). Checks you did for others: 693. Open disagreements you are part of: 6. Values planted wrong on purpose in your checks: you caught 22 of 22.
 - Share of your new facts that get checked first: 100 %.

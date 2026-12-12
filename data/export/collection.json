@@ -1,10 +1,10 @@
 {
  "about": "Titan Reliquary full export (fix list #104): the master record of collection/ in one file, plus certainty per piece.",
- "generated_at": "2026-12-12T02:49:17Z",
- "content_hash": "3490b2373c393b50",
+ "generated_at": "2026-12-12T06:49:33Z",
+ "content_hash": "f5e496f2c8d9a301",
  "schema": 2,
  "board": {
-  "ledger_version": "v3:3490b2373c393b50",
+  "ledger_version": "v3:f5e496f2c8d9a301",
   "vault": 1636,
   "next_soft_beat": 1700,
   "grand": 5404.72,
@@ -21544,8 +21544,8 @@
     "phase": 2,
     "phase1_at": "2026-10-14T18:10:00Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-12-07T05:00:00Z",
-    "phase2_by": "model:claude"
+    "phase2_at": "2026-12-12T03:34:22Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -24064,8 +24064,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T05:44:53Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-12-05T18:27:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-12T03:34:22Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -24154,8 +24154,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T05:44:53Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-12-08T02:01:19Z",
-    "phase2_by": "model:muse-spark"
+    "phase2_at": "2026-12-12T03:34:22Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -24337,8 +24337,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T06:20:29Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-12-05T18:27:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-12T03:34:22Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -33647,8 +33647,8 @@
     "phase": 2,
     "phase1_at": "2026-10-03T16:14:37Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-12-05T18:27:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-12T03:34:22Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -36143,8 +36143,8 @@
     "phase": 2,
     "phase1_at": "2026-10-03T16:14:37Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-12-05T18:27:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-12T03:34:22Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -39524,8 +39524,8 @@
     "phase": 2,
     "phase1_at": "2026-10-03T16:14:37Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-12-05T18:27:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-12T03:34:22Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -45555,8 +45555,8 @@
     "phase": 2,
     "phase1_at": "2026-10-03T16:14:37Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-12-05T18:27:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-12T03:34:22Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -48435,8 +48435,8 @@
     "phase": 2,
     "phase1_at": "2026-10-04T06:20:29Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-12-05T18:27:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-12T03:34:22Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -49337,8 +49337,8 @@
     "phase": 2,
     "phase1_at": "2026-10-03T16:14:37Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-12-08T02:01:19Z",
-    "phase2_by": "model:muse-spark"
+    "phase2_at": "2026-12-12T03:34:22Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -51323,8 +51323,8 @@
     "phase": 2,
     "phase1_at": "2026-10-03T16:14:37Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-12-05T18:27:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-12T03:34:22Z",
+    "phase2_by": "model:grok-bot"
    },
    "seller_type": null,
    "sentimental": null,
@@ -109517,18 +109517,25 @@
   },
   "C113": {
    "year": {
-    "level": "photo",
-    "by": "Gemini (3 Pro · Thinking)",
-    "ts": "2026-12-05",
-    "source": "C113_obv.webp: read '2007' along lower-right rim after 'ELIZABETH · II · D · G · REG · F · D'",
+    "level": "checked",
+    "by": "Gemini (3 Pro · Thinking) + Grok (Bot (executor subagent) · standard (photo read at 512px with zoomed crops; web lookup))",
+    "ts": "2026-12-12",
+    "source": "C113_obv.webp: ELIZABETH II D·G REG F·D 2007",
     "readers": [
      {
       "a": "gemini",
       "m": "Gemini 3 Pro",
       "e": "Thinking",
       "ts": "2026-12-05"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot (executor subagent)",
+      "e": "standard (photo read at 512px with zoomed crops; web lookup)",
+      "ts": "2026-12-12"
      }
-    ]
+    ],
+    "n": 2
    },
    "catalog": {
     "level": "checked",
@@ -109728,18 +109735,25 @@
   },
   "C114": {
    "year": {
-    "level": "photo",
-    "by": "Gemini (3 Pro · Thinking)",
-    "ts": "2026-12-05",
-    "source": "C114_rev.webp: read '1914' at bottom rim below 5¢ monogram ('EJERCITO CONSTITUCIONALISTA · 1914 ·')",
+    "level": "checked",
+    "by": "Gemini (3 Pro · Thinking) + Grok (Bot (executor subagent) · standard (photo read at 512px with zoomed crops; web lookup))",
+    "ts": "2026-12-12",
+    "source": "C114_rev.webp: legend EJERCITO CONSTITUCIONALISTA with date 1914 at lower right",
     "readers": [
      {
       "a": "gemini",
       "m": "Gemini 3 Pro",
       "e": "Thinking",
       "ts": "2026-12-05"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot (executor subagent)",
+      "e": "standard (photo read at 512px with zoomed crops; web lookup)",
+      "ts": "2026-12-12"
      }
-    ]
+    ],
+    "n": 2
    },
    "denomination": {
     "level": "checked",
@@ -109886,18 +109900,25 @@
   },
   "C115": {
    "year": {
-    "level": "photo",
-    "by": "Gemini (3 Pro · Thinking)",
-    "ts": "2026-12-05",
-    "source": "C115_rev.webp: read '1968' centered below '2 Fr.' inside wreath",
+    "level": "checked",
+    "by": "Gemini (3 Pro · Thinking) + Grok (Bot (executor subagent) · standard (photo read at 512px with zoomed crops; web lookup))",
+    "ts": "2026-12-12",
+    "source": "C115_rev.webp: \"2 Fr.\" over date 1968 inside wreath",
     "readers": [
      {
       "a": "gemini",
       "m": "Gemini 3 Pro",
       "e": "Thinking",
       "ts": "2026-12-05"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot (executor subagent)",
+      "e": "standard (photo read at 512px with zoomed crops; web lookup)",
+      "ts": "2026-12-12"
      }
-    ]
+    ],
+    "n": 2
    },
    "denomination": {
     "level": "checked",
@@ -110125,18 +110146,25 @@
   },
   "C116": {
    "year": {
-    "level": "photo",
-    "by": "Gemini (3 Pro · Thinking)",
-    "ts": "2026-12-05",
-    "source": "C116_rev.webp: read '1981' centered below '2 Fr.' inside wreath",
+    "level": "checked",
+    "by": "Gemini (3 Pro · Thinking) + Grok (Bot (executor subagent) · standard (photo read at 512px with zoomed crops; web lookup))",
+    "ts": "2026-12-12",
+    "source": "C116_rev.webp: \"2 Fr.\" over date 1981 inside wreath",
     "readers": [
      {
       "a": "gemini",
       "m": "Gemini 3 Pro",
       "e": "Thinking",
       "ts": "2026-12-05"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot (executor subagent)",
+      "e": "standard (photo read at 512px with zoomed crops; web lookup)",
+      "ts": "2026-12-12"
      }
-    ]
+    ],
+    "n": 2
    },
    "denomination": {
     "level": "checked",
@@ -110800,18 +110828,25 @@
   },
   "C119": {
    "year": {
-    "level": "photo",
-    "by": "Gemini (3 Pro · Thinking)",
-    "ts": "2026-12-05",
-    "source": "C119_rev.webp: read '1977' at bottom rim below olive branch ('LIBERTE · EGALITE · FRATERNITE / 1 FRANC')",
+    "level": "checked",
+    "by": "Gemini (3 Pro · Thinking) + Grok (Bot (executor subagent) · standard (photo read at 512px with zoomed crops; web lookup))",
+    "ts": "2026-12-12",
+    "source": "C119_rev.webp: \"1 FRANC\" sower reverse, date 1977 at bottom",
     "readers": [
      {
       "a": "gemini",
       "m": "Gemini 3 Pro",
       "e": "Thinking",
       "ts": "2026-12-05"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot (executor subagent)",
+      "e": "standard (photo read at 512px with zoomed crops; web lookup)",
+      "ts": "2026-12-12"
      }
-    ]
+    ],
+    "n": 2
    },
    "denomination": {
     "level": "checked",
@@ -136021,32 +136056,46 @@
   },
   "C231": {
    "year": {
-    "level": "photo",
-    "by": "Gemini (3 Pro · Thinking)",
-    "ts": "2026-12-05",
-    "source": "C231_rev.webp: read Eastern Arabic Hijri date '١٣٧٨' (AH 1378, spanning Jul 1958–Jul 1959; converted to 1958 per Titan convention)",
+    "level": "checked",
+    "by": "Gemini (3 Pro · Thinking) + Grok (Bot (executor subagent) · standard (photo read at 512px with zoomed crops; web lookup))",
+    "ts": "2026-12-12",
+    "source": "C231_rev.webp: Arabic date ١٣٧٨ = AH 1378, converted to 1958 (AH 1378 began July 1958)",
     "readers": [
      {
       "a": "gemini",
       "m": "Gemini 3 Pro",
       "e": "Thinking",
       "ts": "2026-12-05"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot (executor subagent)",
+      "e": "standard (photo read at 512px with zoomed crops; web lookup)",
+      "ts": "2026-12-12"
      }
-    ]
+    ],
+    "n": 2
    },
    "denomination": {
-    "level": "photo",
-    "by": "Gemini (3 Pro · Thinking)",
-    "ts": "2026-12-05",
-    "source": "C231_rev.webp: read Eastern Arabic numeral '١' (1) centered below 'قرش واحد' (one qirsh)",
+    "level": "checked",
+    "by": "Gemini (3 Pro · Thinking) + Grok (Bot (executor subagent) · standard (photo read at 512px with zoomed crops; web lookup))",
+    "ts": "2026-12-12",
+    "source": "C231_rev.webp: large Arabic numeral ١ with legend \"qirsh wahid\" (one qirsh)",
     "readers": [
      {
       "a": "gemini",
       "m": "Gemini 3 Pro",
       "e": "Thinking",
       "ts": "2026-12-05"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot (executor subagent)",
+      "e": "standard (photo read at 512px with zoomed crops; web lookup)",
+      "ts": "2026-12-12"
      }
-    ]
+    ],
+    "n": 2
    },
    "mint": {
     "level": "reference",
@@ -138334,18 +138383,25 @@
   },
   "C241": {
    "year": {
-    "level": "photo",
-    "by": "Gemini (3 Pro · Thinking)",
-    "ts": "2026-12-05",
-    "source": "C241_obv.webp: read '1997' along lower-right rim after 'ELIZABETH II D · G · REG · F · D'",
+    "level": "checked",
+    "by": "Gemini (3 Pro · Thinking) + Grok (Bot (executor subagent) · standard (photo read at 512px with zoomed crops; web lookup))",
+    "ts": "2026-12-12",
+    "source": "C241_obv.webp: D·G·REG·F·D 1997 at right of the bust (dark toning, readable)",
     "readers": [
      {
       "a": "gemini",
       "m": "Gemini 3 Pro",
       "e": "Thinking",
       "ts": "2026-12-05"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot (executor subagent)",
+      "e": "standard (photo read at 512px with zoomed crops; web lookup)",
+      "ts": "2026-12-12"
      }
-    ]
+    ],
+    "n": 2
    },
    "catalog": {
     "level": "checked",
@@ -139236,18 +139292,25 @@
   },
   "C245": {
    "denomination": {
-    "level": "photo",
-    "by": "Gemini (3 Pro · Thinking)",
-    "ts": "2026-12-05",
-    "source": "C245_rev.webp: read '2 ΔΡΑΧΜΑΙ' centered at bottom below royal coat of arms",
+    "level": "checked",
+    "by": "Gemini (3 Pro · Thinking) + Grok (Bot (executor subagent) · standard (photo read at 512px with zoomed crops; web lookup))",
+    "ts": "2026-12-12",
+    "source": "C245_rev.webp: large \"2\" with ΔΡΑΧΜΑΙ below the arms",
     "readers": [
      {
       "a": "gemini",
       "m": "Gemini 3 Pro",
       "e": "Thinking",
       "ts": "2026-12-05"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot (executor subagent)",
+      "e": "standard (photo read at 512px with zoomed crops; web lookup)",
+      "ts": "2026-12-12"
      }
-    ]
+    ],
+    "n": 2
    },
    "catalog": {
     "level": "checked",
@@ -141305,32 +141368,46 @@
   },
   "C254": {
    "year": {
-    "level": "photo",
-    "by": "Gemini (3 Pro · Thinking)",
-    "ts": "2026-12-05",
-    "source": "C254_rev.webp: read '1951' to the left of standing figure ('CITTA DEL VATICANO', 'PRVDENTIA')",
+    "level": "checked",
+    "by": "Gemini (3 Pro · Thinking) + Grok (Bot (executor subagent) · standard (photo read at 512px with zoomed crops; web lookup))",
+    "ts": "2026-12-12",
+    "source": "C254_rev.webp: date 1951 left of the standing figure, CITTA DEL VATICANO",
     "readers": [
      {
       "a": "gemini",
       "m": "Gemini 3 Pro",
       "e": "Thinking",
       "ts": "2026-12-05"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot (executor subagent)",
+      "e": "standard (photo read at 512px with zoomed crops; web lookup)",
+      "ts": "2026-12-12"
      }
-    ]
+    ],
+    "n": 2
    },
    "denomination": {
-    "level": "photo",
-    "by": "Gemini (3 Pro · Thinking)",
-    "ts": "2026-12-05",
-    "source": "C254_rev.webp: read 'L·10' to the right of standing figure",
+    "level": "checked",
+    "by": "Gemini (3 Pro · Thinking) + Grok (Bot (executor subagent) · standard (photo read at 512px with zoomed crops; web lookup))",
+    "ts": "2026-12-12",
+    "source": "C254_rev.webp: \"L.10\" right of the figure",
     "readers": [
      {
       "a": "gemini",
       "m": "Gemini 3 Pro",
       "e": "Thinking",
       "ts": "2026-12-05"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot (executor subagent)",
+      "e": "standard (photo read at 512px with zoomed crops; web lookup)",
+      "ts": "2026-12-12"
      }
-    ]
+    ],
+    "n": 2
    },
    "catalog": {
     "level": "checked",
@@ -141545,18 +141622,25 @@
   },
   "C255": {
    "year": {
-    "level": "photo",
-    "by": "Gemini (3 Pro · Thinking)",
-    "ts": "2026-12-05",
-    "source": "C255_obv.webp: read '1892' at bottom rim below crowned lion ('KONINGRIJK DER NEDERLANDEN 1892')",
+    "level": "checked",
+    "by": "Gemini (3 Pro · Thinking) + Grok (Bot (executor subagent) · standard (photo read at 512px with zoomed crops; web lookup))",
+    "ts": "2026-12-12",
+    "source": "C255_obv.webp: date below lion reads 1892 (worn, last digits soft)",
     "readers": [
      {
       "a": "gemini",
       "m": "Gemini 3 Pro",
       "e": "Thinking",
       "ts": "2026-12-05"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot (executor subagent)",
+      "e": "standard (photo read at 512px with zoomed crops; web lookup)",
+      "ts": "2026-12-12"
      }
-    ]
+    ],
+    "n": 2
    },
    "catalog": {
     "level": "checked",
@@ -141775,18 +141859,25 @@
   },
   "C256": {
    "year": {
-    "level": "photo",
-    "by": "Gemini (3 Pro · Thinking)",
-    "ts": "2026-12-05",
-    "source": "C256_obv.webp: read '1959' at bottom rim below Libertas head ('CONFOEDERATIO HELVETICA 1959')",
+    "level": "checked",
+    "by": "Gemini (3 Pro · Thinking) + Grok (Bot (executor subagent) · standard (photo read at 512px with zoomed crops; web lookup))",
+    "ts": "2026-12-12",
+    "source": "C256_obv.webp: date 1959 between stars below the Libertas head",
     "readers": [
      {
       "a": "gemini",
       "m": "Gemini 3 Pro",
       "e": "Thinking",
       "ts": "2026-12-05"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot (executor subagent)",
+      "e": "standard (photo read at 512px with zoomed crops; web lookup)",
+      "ts": "2026-12-12"
      }
-    ]
+    ],
+    "n": 2
    },
    "denomination": {
     "level": "checked",
@@ -152914,8 +153005,21 @@
     ]
    },
    "value": {
-    "level": "photo",
-    "like": "country"
+    "level": "reference",
+    "by": "Grok (Bot (executor subagent) · standard (photo read at 512px with zoomed crops; web lookup))",
+    "ts": "2026-12-12",
+    "source": "https://en.numista.com/catalogue/pieces9352.html , 1984 FM row has mintage 1 036 (Proof) and no price; value kept at face, so confidence sta",
+    "readers": [
+     {
+      "a": "grok",
+      "m": "Grok Bot (executor subagent)",
+      "e": "standard (photo read at 512px with zoomed crops; web lookup)",
+      "ts": "2026-12-12"
+     }
+    ],
+    "links": [
+     "https://en.numista.com/catalogue/pieces9352.html"
+    ]
    },
    "story": {
     "level": "checked",
@@ -154023,10 +154127,16 @@
    },
    "catalog": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark 1.3 · Thinking)",
-    "ts": "2026-12-08",
-    "source": "Verify read 2026-12-05: https://en.numista.com/catalogue/pieces33337.html (Numista N#33337) - References KM#A52, Berman#3409, N#33337; match",
+    "by": "ChatGPT + Gemini (model not recorded) + Muse (Spark 1.3 · Thinking)",
+    "ts": "2026-12-12",
+    "source": "Numista N#33337 https://en.numista.com/33337 Features: KM A52, Berman 3409, years 1957-1958; issue rows distinguish 1957 KM A52.1 (A XIX) an",
     "readers": [
+     {
+      "a": "chatgpt",
+      "m": null,
+      "e": null,
+      "ts": "2026-12-12"
+     },
      {
       "a": "gemini",
       "m": null,
@@ -154041,9 +154151,11 @@
      }
     ],
     "links": [
+     "https://en.numista.com/33337",
+     "https://en.ucoin.net/coin/vatican_city-20-lire-1957-1958/?tid=53223",
      "https://en.numista.com/catalogue/pieces33337.html"
     ],
-    "n": 2
+    "n": 3
    },
    "composition": {
     "level": "checked",
@@ -163608,21 +163720,29 @@
     "n": 2
    },
    "mintage": {
-    "level": "reference",
-    "by": "Gemini (model not recorded)",
-    "ts": "2026-11-19",
-    "source": "Numista N#5044 https://en.numista.com/catalogue/pieces5044.html, Mintage table row 1893 H (KM# 7)",
+    "level": "checked",
+    "by": "Gemini (model not recorded) + Grok (Bot (executor subagent) · standard (photo read at 512px with zoomed crops; web lookup))",
+    "ts": "2026-12-12",
+    "source": "https://www.silveragecoins.com/en/details?item=24161 , Issue table row \"1893 H | Heaton and Sons, Birmingham | Mintage: 118,000\" (also Value",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "grok",
+      "m": "Grok Bot (executor subagent)",
+      "e": "standard (photo read at 512px with zoomed crops; web lookup)",
+      "ts": "2026-12-12"
      }
     ],
     "links": [
+     "https://www.silveragecoins.com/en/details?item=24161",
      "https://en.numista.com/catalogue/pieces5044.html"
-    ]
+    ],
+    "n": 2
    },
    "value": {
     "level": "reference",

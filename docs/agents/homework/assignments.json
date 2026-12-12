@@ -1,7 +1,7 @@
 {
  "schema": "titan-homework/1",
  "about": "Assignment state of the research loop (tools/agents/homework.py; docs/agents/RESEARCH_LOOP.md). Generated: do not edit by hand. Assignments keep their items until answered or past the lease; `tried` remembers who could not do an item.",
- "updated": "2026-12-12T02:49:17Z",
+ "updated": "2026-12-12T06:49:33Z",
  "seq": {
   "grok-cite-20261009": 1,
   "grok-catno-20261009": 1,
@@ -253,9 +253,10 @@
   "gemini-verify-20261211": 1,
   "muse-story-check-20261211": 1,
   "chatgpt-verify-20261211": 1,
-  "gemini-arbitrate-20261212": 1,
+  "gemini-arbitrate-20261212": 2,
   "gemini-verify-20261212": 1,
-  "gemini-story-check-20261212": 1
+  "gemini-story-check-20261212": 1,
+  "chatgpt-arbitrate-20261212": 1
  },
  "assignments": [
   {
@@ -37897,9 +37898,13 @@
    "kind": "value",
    "issued": "2026-12-05T03:56:15Z",
    "lease_until": "2026-12-15T03:56:15Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-12T06:49:33Z",
+   "result": {
+    "items": 1,
+    "closed": 1,
+    "left": 0
+   },
    "items": [
     {
      "item": "value:C300",
@@ -39425,9 +39430,13 @@
    "kind": "verify",
    "issued": "2026-12-06T18:14:34Z",
    "lease_until": "2026-12-13T18:14:34Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-12T06:49:33Z",
+   "result": {
+    "items": 19,
+    "closed": 13,
+    "left": 6
+   },
    "items": [
     {
      "item": "verify:specimen:C114:issue.year",
@@ -39623,9 +39632,13 @@
    "kind": "verify",
    "issued": "2026-12-07T01:56:47Z",
    "lease_until": "2026-12-14T01:56:47Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-12T06:49:33Z",
+   "result": {
+    "items": 1,
+    "closed": 1,
+    "left": 0
+   },
    "items": [
     {
      "item": "verify:type:GG.X.8-doubles:issues.1.mintage",
@@ -41461,9 +41474,13 @@
    "kind": "arbitrate",
    "issued": "2026-12-11T21:48:27Z",
    "lease_until": "2026-12-18T21:48:27Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-12T06:48:51Z",
+   "result": {
+    "items": 1,
+    "closed": 1,
+    "left": 0
+   },
    "items": [
     {
      "item": "arb:D0264",
@@ -41602,6 +41619,54 @@
      "entity": "specimen",
      "id": "C046",
      "field": "story"
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-arbitrate-20261212-2",
+   "agent": "gemini",
+   "kind": "arbitrate",
+   "issued": "2026-12-12T06:48:51Z",
+   "lease_until": "2026-12-19T06:48:51Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "arb:D0285",
+     "entity": "specimen",
+     "id": "C060",
+     "field": "year"
+    }
+   ]
+  },
+  {
+   "id": "HW-chatgpt-arbitrate-20261212-1",
+   "agent": "chatgpt",
+   "kind": "arbitrate",
+   "issued": "2026-12-12T06:48:51Z",
+   "lease_until": "2026-12-19T06:48:51Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "arb:D0267",
+     "entity": "type",
+     "id": "FR.KM.929",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0271",
+     "entity": "type",
+     "id": "BS.X.25-cents",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0272",
+     "entity": "type",
+     "id": "IT.KM.213",
+     "field": "design.text"
     }
    ]
   }
@@ -49773,6 +49838,12 @@
     "assignment": "HW-gemini-verify-20261129-1",
     "outcome": "attempted",
     "ts": "2026-12-06T18:14:34Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261206-1",
+    "outcome": "attempted",
+    "ts": "2026-12-12T06:49:33Z"
    }
   ],
   "verify:specimen:C255:issue.year": [
@@ -49789,6 +49860,12 @@
     "assignment": "HW-gemini-verify-20261129-1",
     "outcome": "left out",
     "ts": "2026-12-06T18:14:34Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-12T06:49:33Z"
    }
   ],
   "verify:specimen:C254:issue.year": [
@@ -49837,6 +49914,12 @@
     "assignment": "HW-gemini-verify-20261129-1",
     "outcome": "attempted",
     "ts": "2026-12-06T18:14:34Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261206-1",
+    "outcome": "attempted",
+    "ts": "2026-12-12T06:49:33Z"
    }
   ],
   "verify:specimen:C119:issue.year": [
@@ -49853,6 +49936,12 @@
     "assignment": "HW-gemini-verify-20261129-1",
     "outcome": "left out",
     "ts": "2026-12-06T18:14:34Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-12T06:49:33Z"
    }
   ],
   "verify:type:GR.KM.90:denomination.value": [
@@ -49877,6 +49966,12 @@
     "assignment": "HW-gemini-verify-20261129-1",
     "outcome": "attempted",
     "ts": "2026-12-06T18:14:34Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-12T06:49:33Z"
    }
   ],
   "verify:specimen:C241:issue.year": [
@@ -49893,6 +49988,12 @@
     "assignment": "HW-gemini-verify-20261129-1",
     "outcome": "left out",
     "ts": "2026-12-06T18:14:34Z"
+   },
+   {
+    "agent": "grok",
+    "assignment": "HW-grok-verify-20261206-1",
+    "outcome": "left out",
+    "ts": "2026-12-12T06:49:33Z"
    }
   ],
   "arb:D0151": [
@@ -50481,11 +50582,12 @@
   "grok": {
    "seen": [
     "grok bot",
+    "grok bot (executor subagent)",
     "grok-bot"
    ],
-   "current": "grok bot",
-   "changed": "2026-12-06",
-   "from": "grok-bot"
+   "current": "grok bot (executor subagent)",
+   "changed": "2026-12-12",
+   "from": "grok bot"
   },
   "muse": {
    "seen": [

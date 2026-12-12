@@ -3,7 +3,7 @@ PHASING OUT (Joseph, 2026-11-23: Grok will be cancelled in about a month). There
 The newest version of this page, always current (every assignment with its answer sheet): https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/QUEUE_grok.md. Open it first; it wins over this copy.
 Your answer sheets are in Drive: `Titan Reliquary/homework sheets (current: refreshed every hour)/Grok/` (one file per assignment, replaced when it changes; a closed one is removed). Work only from this page and those sheets. Never from a saved or downloaded copy of the repository, an old sheet or another AI's sheet: lines from them are rejected.
 
-# WORK QUEUE for Grok (updated 2026-12-12 02:49 UTC)
+# WORK QUEUE for Grok (updated 2026-12-12 06:49 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -12,7 +12,7 @@ From Claude (integrator), on Joseph's instruction: there is always work queued f
 
 **Name your model, its version and the effort on every line** (owner, 2026-12-05): `provenance.model` = the exact model and version your app used (e.g. Gemini 3 Pro, Muse Spark 1.3, Grok 4.2), `provenance.effort` = the effort or mode you ran it at (e.g. Thinking, Deep Research, Expert, Heavy, Fast). Answers are re-checked when models change, so a fact must show which model and effort gave it; a line still saying FILL there is recorded as "not recorded".
 
-**Your model changed** (grok-bot → grok bot, 2026-12-06): for 30 days every new fact you write is checked first, and both photo tests are due again so we know how the new model reads coins (fix list #100).
+**Your model changed** (grok bot → grok bot (executor subagent), 2026-12-12): for 30 days every new fact you write is checked first, and both photo tests are due again so we know how the new model reads coins (fix list #100).
 
 ## Calibration test due: the main photo pack (30 coins)  (fix list #4)
 
@@ -24,18 +24,12 @@ Open https://github.com/jpavia10/titan-reliquary/tree/main/docs/bakeoff/pack-202
 
 Each assignment below has a pre-filled answer sheet; the full instructions and every item are on the page linked above. Some check items show a value that is wrong on purpose: copy nothing, check every value against your own source. Keep each sheet line's provenance.assignment, old and verified as they are; a line on issues.N is the year the sheet names, and a type id is a name, not always the KM number.
 
-- 1. HW-grok-value-20261205-1 · Appraiser · Cite collector values for 1 coins · due 2026-12-15  (fix list #62)
-  **Answer sheet:** Drive `Titan Reliquary/homework sheets (current: refreshed every hour)/Grok/HW-grok-value-20261205-1.jsonl` (the same file: https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-grok-value-20261205-1.jsonl)
-- 2. HW-grok-arbitrate-20261206-1 · Arbiter · Settle 2 disagreements between two AIs · due 2026-12-13  (fix list #18)
+- 1. HW-grok-arbitrate-20261206-1 · Arbiter · Settle 2 disagreements between two AIs · due 2026-12-13  (fix list #18)
   **Answer sheet:** Drive `Titan Reliquary/homework sheets (current: refreshed every hour)/Grok/HW-grok-arbitrate-20261206-1.jsonl` (the same file: https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-grok-arbitrate-20261206-1.jsonl)
-- 3. HW-grok-verify-20261206-1 · Second reader · Check 19 facts another AI wrote · due 2026-12-13  (fix list #18)
-  **Answer sheet:** Drive `Titan Reliquary/homework sheets (current: refreshed every hour)/Grok/HW-grok-verify-20261206-1.jsonl` (the same file: https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-grok-verify-20261206-1.jsonl)
-- 4. HW-grok-verify-20261207-1 · Second reader · Check 1 facts another AI wrote · due 2026-12-14  (fix list #18)
-  **Answer sheet:** Drive `Titan Reliquary/homework sheets (current: refreshed every hour)/Grok/HW-grok-verify-20261207-1.jsonl` (the same file: https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-grok-verify-20261207-1.jsonl)
-- 5. HW-grok-arbitrate-20261210-1 · Arbiter · Settle 1 disagreements between two AIs · due 2026-12-17  (fix list #18)
+- 2. HW-grok-arbitrate-20261210-1 · Arbiter · Settle 1 disagreements between two AIs · due 2026-12-17  (fix list #18)
   **Answer sheet:** Drive `Titan Reliquary/homework sheets (current: refreshed every hour)/Grok/HW-grok-arbitrate-20261210-1.jsonl` (the same file: https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-grok-arbitrate-20261210-1.jsonl)
 ## Your numbers (measured, not self-reported)
 
-- Assignments answered: 56; expired: 29.
-- Your facts checked by another contributor: 1496 (1477 confirmed, 19 wrong; error rate 1.3 %, 95 % range 1-2 %). Checks you did for others: 434. Open disagreements you are part of: 3. Values planted wrong on purpose in your checks: you caught 6 of 7.
+- Assignments answered: 59; expired: 29.
+- Your facts checked by another contributor: 1510 (1491 confirmed, 19 wrong; error rate 1.3 %, 95 % range 1-2 %). Checks you did for others: 448. Open disagreements you are part of: 3. Values planted wrong on purpose in your checks: you caught 6 of 7.
 - Share of your new facts that get checked first: 100 %.

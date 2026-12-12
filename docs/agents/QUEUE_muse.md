@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Muse) -->
-# WORK QUEUE for Muse (updated 2026-12-12 02:49 UTC)
+# WORK QUEUE for Muse (updated 2026-12-12 06:49 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -61,5 +61,5 @@ Whenever NOID photos appear in STAGING: Phase 1 change file per AI_START_HERE, w
 ## Your numbers (measured, not self-reported)
 
 - Assignments answered: 81; expired: 18.
-- Your facts checked by another contributor: 1162 (1135 confirmed, 27 wrong; error rate 2.3 %, 95 % range 2-3 %). Checks you did for others: 517. Open disagreements you are part of: 22. Values planted wrong on purpose in your checks: you caught 14 of 14.
+- Your facts checked by another contributor: 1163 (1135 confirmed, 28 wrong; error rate 2.4 %, 95 % range 2-4 %). Checks you did for others: 517. Open disagreements you are part of: 21. Values planted wrong on purpose in your checks: you caught 14 of 14.
 - Share of your new facts that get checked first: 15 %.

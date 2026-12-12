@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for ChatGPT) -->
-# WORK QUEUE for ChatGPT (updated 2026-12-12 02:49 UTC)
+# WORK QUEUE for ChatGPT (updated 2026-12-12 06:49 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -56,19 +56,21 @@ Items:
 - **C344 · Japan · Heisei 14 (2002) · 10 yen · JPY (JP.X.10-yen)**: blank: designers. Entry on record: https://en.numista.com/3047
 - **C346 · Mexico · 1975 · 1 peso · MXP (MX.X.1-peso)**: blank: designers. Entry on record: https://en.numista.com/1105
 
-### 2. HW-chatgpt-arbitrate-20261211-2 · Arbiter · Settle 1 disagreements between two AIs · due 2026-12-18  (fix list #18)
+### 2. HW-chatgpt-arbitrate-20261212-1 · Arbiter · Settle 3 disagreements between two AIs · due 2026-12-19  (fix list #18)
 
 Two contributors disagree; you are neither of them. Read both sources and find a third if you can. Send the field with the value your source supports (the record's, the other claim's, or a third value), with your exact source. Leave it out if the sources really disagree and say so in your note.
 
 **Done when:** One change file; unsettled items left out.
 
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-chatgpt-arbitrate-20261211-2.jsonl (save your edited copy as changes_chatgpt_YYYYMMDD-HHMM.jsonl)
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-chatgpt-arbitrate-20261212-1.jsonl (save your edited copy as changes_chatgpt_YYYYMMDD-HHMM.jsonl)
 
 Items:
-- **D0264 VA.X.20-lire catalogs**: record `[{"number": "A52", "system": "KM"}, {"number": "3409", "system": "Berman"}, {"number": "3…` (model:gemini: «https://en.numista.com/catalogue/pieces33337.html ("Number: N# 33337; References: KM# A52, Berman# 3409") [phase 2; con…») vs claim `[{"number": "A52.2", "system": "KM"}, {"number": "3409", "system": "Berman"}, {"number": …` (model:muse-spark: «Numista N#33337 https://en.numista.com/catalogue/pieces33337.html, Features References "KM# A52, Berman# 3409"; 1958 is…»)
+- **D0267 FR.KM.929 design.text**: record `obverse Marianne/Liberty left (Henri Lagriffoul) · reverse 10 CENTIMES · olive + wheat · …` (model:gemini: «https://en.numista.com/catalogue/pieces3.html ("Obverse: Bust of Marianne left wearing Phrygian cap, REPUBLIQUE FRANÇAI…») vs claim `Obverse: Marianne in profile facing left wearing the Phrygian cap of liberty, surrounded …` (model:muse-spark: «Spot-check AGREE — read 2026-12-08: Numista N#3 https://en.numista.com/catalogue/pieces3.html, Obverse and Reverse sect…»)
+- **D0271 BS.X.25-cents design.text**: record `obverse coat of arms of the Bahamas · COMMONWEALTH OF THE BAHAMAS · FORWARD, UPWARD, ONWA…` (model:gemini: «https://en.numista.com/catalogue/pieces9352.html ("Obverse: Coat of arms of the Bahamas, COMMONWEALTH OF THE BAHAMAS; R…») vs claim `Obverse: Coat of arms of the Commonwealth of the Bahamas with legend COMMONWEALTH OF THE …` (model:muse-spark: «Spot-check AGREE — read 2026-12-08: Numista N#9352 https://en.numista.com/catalogue/pieces9352.html, Obverse 'The Baham…»)
+- **D0272 IT.KM.213 design.text**: record `national Botticelli Birth of Venus detail (Claudia Momoni) + RI · date · R · 12 EU stars …` (model:gemini: «https://en.numista.com/catalogue/pieces132.html ("Obverse: Detail of Botticelli's Birth of Venus, RI, R, date, 12 stars…») vs claim `Obverse: Detail of the head of Venus from Sandro Botticelli's 'The Birth of Venus', with …` (model:muse-spark: «Spot-check AGREE — read 2026-12-08: Numista N#132 https://en.numista.com/catalogue/pieces132.html, Obverse 'A detail of…»)
 
 ## Your numbers (measured, not self-reported)
 
-- Assignments answered: 2; expired: 0.
-- Your facts checked by another contributor: 1 (1 confirmed, 0 wrong; error rate 0.0 %, 95 % range 0-79 %). Checks you did for others: 0. Open disagreements you are part of: 0.
+- Assignments answered: 3; expired: 0.
+- Your facts checked by another contributor: 2 (2 confirmed, 0 wrong; error rate 0.0 %, 95 % range 0-66 %). Checks you did for others: 0. Open disagreements you are part of: 5.
 - Share of your new facts that get checked first: 50 %.

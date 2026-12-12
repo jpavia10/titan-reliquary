@@ -203,10 +203,15 @@ class Loop(unittest.TestCase):
     def test_9_blind_second_read_makes_a_new_coin_checked(self):
         """#55: a second AI reading the photo blind and agreeing makes the first reading 'Checked'; disagreeing files a disagreement."""
         tmp = sandbox(); r = run_refresh(tmp, NOW)
-        it = next(v for v in r["pool"].values() if v["kind"] == "verify" and v["field"] == "denomination.value" and v["blind"] and not v["payload"].get("ledger"))
+        # the reader must be none of the item's authors (an author agreeing with itself is not a second read); the live data decides
+        # which items have such a reader, so pick one that does rather than the first in the pool (12 Dec 2026)
+        cx0 = HW.load_context(tmp)
+        own_photo = lambda c: (cx0["details"].get(c, {}).get("certainty", {}).get("denomination") or {}).get("level") == "photo" and "like" not in (cx0["details"][c]["certainty"].get("denomination") or {})
+        it = next(v for v in r["pool"].values() if v["kind"] == "verify" and v["field"] == "denomination.value" and v["blind"] and not v["payload"].get("ledger")
+                  and v.get("inputs") and v.get("coins") and own_photo(v["coins"][0])          # a first reading from the photo, its own (not the country's)
+                  and any(a not in v["authors"] for a in ("gemini", "muse", "grok")))
         self.assertIsNone(it["payload"]["value"], "a blind item must not show the first reading")
-        author = it["authors"][0]
-        reader = next(a for a in ("grok", "muse", "gemini") if a != author)
+        reader = next(a for a in ("gemini", "muse", "grok") if a not in it["authors"])   # Grok's new model (12 Dec) must pass its photo test before its reads count
         aid = "HW-%s-verify-20261009-9" % reader
         st = json.load(open(os.path.join(tmp, "docs", "agents", "homework", "assignments.json"), encoding="utf-8"))
         st["assignments"].append({"id": aid, "agent": reader, "kind": "verify", "issued": NOW, "lease_until": "2026-10-16T09:30:00Z", "status": "open",

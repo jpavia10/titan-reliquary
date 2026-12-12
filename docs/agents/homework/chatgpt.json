@@ -1,6 +1,6 @@
 {
  "agent": "chatgpt",
- "updated": "2026-12-12T02:49:17Z",
+ "updated": "2026-12-12T06:49:33Z",
  "assignments": [
   {
    "id": "HW-chatgpt-fill-20261211-1",
@@ -148,33 +148,49 @@
    ]
   },
   {
-   "id": "HW-chatgpt-arbitrate-20261211-2",
+   "id": "HW-chatgpt-arbitrate-20261212-1",
    "agent": "chatgpt",
    "kind": "arbitrate",
-   "issued": "2026-12-11T21:48:27Z",
-   "lease_until": "2026-12-18T21:48:27Z",
+   "issued": "2026-12-12T06:48:51Z",
+   "lease_until": "2026-12-19T06:48:51Z",
    "status": "open",
    "closed": null,
    "result": null,
    "items": [
     {
-     "item": "arb:D0264",
+     "item": "arb:D0267",
      "entity": "type",
-     "id": "VA.X.20-lire",
-     "field": "catalogs"
+     "id": "FR.KM.929",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0271",
+     "entity": "type",
+     "id": "BS.X.25-cents",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0272",
+     "entity": "type",
+     "id": "IT.KM.213",
+     "field": "design.text"
     }
    ],
    "items_full": [
     {
-     "item": "arb:D0264",
+     "item": "arb:D0267",
      "kind": "arbitrate",
      "entity": "type",
-     "id": "VA.X.20-lire",
-     "field": "catalogs",
+     "id": "FR.KM.929",
+     "field": "design.text",
      "coins": [
-      "C305"
+      "C007",
+      "C062",
+      "C063",
+      "C124",
+      "C125"
      ],
-     "label": "D0264 VA.X.20-lire catalogs",
+     "label": "D0267 FR.KM.929 design.text",
      "authors": [
       "gemini",
       "muse"
@@ -182,43 +198,77 @@
      "payload": {
       "record": {
        "by": "model:gemini",
-       "source": "https://en.numista.com/catalogue/pieces33337.html (\"Number: N# 33337; References: KM# A52, Berman# 3409\") [phase 2; confidence high]",
-       "ts": "2026-11-06T23:25:00Z",
-       "value": [
-        {
-         "number": "A52",
-         "system": "KM"
-        },
-        {
-         "number": "3409",
-         "system": "Berman"
-        },
-        {
-         "number": "33337",
-         "system": "Numista",
-         "url": "https://en.numista.com/catalogue/pieces33337.html"
-        }
-       ]
+       "source": "https://en.numista.com/catalogue/pieces3.html (\"Obverse: Bust of Marianne left wearing Phrygian cap, REPUBLIQUE FRANÇAISE (Henri Lagriffoul); Reverse: 10 CENTIMES with wheat and olive branch, LIBERTE EGALITE FRATERNITE (A. Dieudonné)\") [phase 2; confidence high]",
+       "ts": "2026-11-06T23:21:00Z",
+       "value": "obverse Marianne/Liberty left (Henri Lagriffoul) · reverse 10 CENTIMES · olive + wheat · LIBERTE · EGALITE · FRATERNITE · date (Adrien Dieudonné)"
       },
       "claim": {
-       "value": [
-        {
-         "number": "A52.2",
-         "system": "KM"
-        },
-        {
-         "number": "3409",
-         "system": "Berman"
-        },
-        {
-         "number": "33337",
-         "system": "Numista",
-         "url": "https://en.numista.com/catalogue/pieces33337.html"
-        }
-       ],
+       "value": "Obverse: Marianne in profile facing left wearing the Phrygian cap of liberty, surrounded by REPUBLIQUE FRANÇAISE, signed LAGRIFFOUL (Engraver: Henri Lagriffoul). Reverse: Face value 10 CENTIMES and date above an olive branch and ear of wheat, surrounded by motto LIBERTE · EGALITE · FRATERNITE, signed A. DIEUDONNE (Engraver: Adrien Dieudonné).",
        "by": "model:muse-spark",
-       "source": "Numista N#33337 https://en.numista.com/catalogue/pieces33337.html, Features References \"KM# A52, Berman# 3409\"; 1958 issue row references \"KM# A52.2\", so variety number A52.2 used for the 1958 coin (read 2026-12-11)",
-       "ts": "2026-12-11T18:12:43Z"
+       "source": "Spot-check AGREE — read 2026-12-08: Numista N#3 https://en.numista.com/catalogue/pieces3.html, Obverse and Reverse sections support every element of Gemini's design.text (GT-AIFACTS-p1 line 38): Marianne left profile in Phrygian cap, REPUBLIQUE FRANÇAISE, LAGRIFFOUL (Henri Lagriffoul); reverse face value with wheat ear and olive branch, motto, A. DIEUDONNE (Adrien Dieudonné). [phase 2; confidence high]",
+       "ts": "2026-12-08T02:01:19Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0271",
+     "kind": "arbitrate",
+     "entity": "type",
+     "id": "BS.X.25-cents",
+     "field": "design.text",
+     "coins": [
+      "C300"
+     ],
+     "label": "D0271 BS.X.25-cents design.text",
+     "authors": [
+      "gemini",
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:gemini",
+       "source": "https://en.numista.com/catalogue/pieces9352.html (\"Obverse: Coat of arms of the Bahamas, COMMONWEALTH OF THE BAHAMAS; Reverse: Native sloop under sail, TWENTYFIVE CENTS (Arnold Machin)\") [phase 2; confidence high]",
+       "ts": "2026-11-06T23:21:00Z",
+       "value": "obverse coat of arms of the Bahamas · COMMONWEALTH OF THE BAHAMAS · FORWARD, UPWARD, ONWARD TOGETHER · reverse Bahamian native sloop under sail · TWENTYFIVE CENTS · Arnold Machin"
+      },
+      "claim": {
+       "value": "Obverse: Coat of arms of the Commonwealth of the Bahamas with legend COMMONWEALTH OF THE BAHAMAS above and date below (Engraver: Arnold Machin). Reverse: Native Bahamian sloop sailing right with legend TWENTY-FIVE CENTS above (Engraver: Arnold Machin).",
+       "by": "model:muse-spark",
+       "source": "Spot-check AGREE — read 2026-12-08: Numista N#9352 https://en.numista.com/catalogue/pieces9352.html, Obverse 'The Bahamas National arms above date' (lettering COMMONWEALTH OF THE BAHAMAS / FORWARD, UPWARD, ONWARD TOGETHER / date), Reverse 'Bahamian sailboat, value at top' (TWENTYFIVE CENTS; Engraver: Arnold Machin). Gemini's design.text (GT-AIFACTS-p2 line 25) matches in substance; the page credits Machin on the reverse only. [phase 2; confidence high]",
+       "ts": "2026-12-08T02:01:19Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0272",
+     "kind": "arbitrate",
+     "entity": "type",
+     "id": "IT.KM.213",
+     "field": "design.text",
+     "coins": [
+      "C036"
+     ],
+     "label": "D0272 IT.KM.213 design.text",
+     "authors": [
+      "gemini",
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:gemini",
+       "source": "https://en.numista.com/catalogue/pieces132.html (\"Obverse: Detail of Botticelli's Birth of Venus, RI, R, date, 12 stars (Claudia Momoni); Reverse: 10 EURO CENT map of Europe (Luc Luycx)\") [phase 2; confidence high]",
+       "ts": "2026-11-06T23:22:00Z",
+       "value": "national Botticelli Birth of Venus detail (Claudia Momoni) + RI · date · R · 12 EU stars · common Europe map side (Luc Luycx)"
+      },
+      "claim": {
+       "value": "Obverse: Detail of the head of Venus from Sandro Botticelli's 'The Birth of Venus', with RI monogram and year at left, R mintmark at right, CM below, surrounded by 12 stars (Engraver: Claudia Momoni). Reverse: Value 10 EURO CENT at right of the map of Europe with six vertical lines and 12 stars (Engraver: Luc Luycx).",
+       "by": "model:muse-spark",
+       "source": "Spot-check AGREE — read 2026-12-08: Numista N#132 https://en.numista.com/catalogue/pieces132.html, Obverse 'A detail of the Birth of Venus … encircled by the twelve stars of Europe. On the left the date and the monogram of Italian Republic. The mint mark is at right … Author's initials are below Venus' (Engraver: Claudia Momoni), Reverse map of Europe next to the face value (Engraver: Luc Luycx). Gemini's design.text (GT-AIFACTS-p1 line 22) matches in substance. [phase 2; confidence high]",
+       "ts": "2026-12-08T02:01:19Z"
       }
      },
      "blind": false,

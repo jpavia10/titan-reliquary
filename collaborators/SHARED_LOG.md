@@ -5,6 +5,10 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-12] Claude: tr296, 03:46 intake: Grok's and ChatGPT's change files, Grok's photo test
+- Grok `changes_grok_20261211-1934` (16 lines of photo re-reads and re-citations; three lines said "medium" for "med", corrected and merged, score 8); ChatGPT `changes_chatgpt_20261212-0325` (its reassigned photo facts: 5 reads differ and went to a third reader, 20 of 25 lines blank, score 7) and `-0326` (settled D0264, score 10).
+- Grok's blind photo test: core 70.9 %, invented values 3 %, false confidence 9 % (MODEL_ACCURACY.md). A homework test that picked its sample from the live data now picks one with its own photo reading and an independent reader.
+
 ### [2026-12-12] Claude: tr295, homework check: Muse's missed 8 Dec change files merged, C046 is 2011, work reassigned
 - Five of Muse's change files from 8 Dec (133 lines) had never been merged: 98 events applied (79 type fields read on Numista, 7 stories, design texts), 3 disagreements filed (D0279-D0281), 18 blank lines left out; scored rows 58-62. Muse settled D0253: C046's date is 2011 (Claude confirmed at 8x and corrected its story, raw year and notes).
 - Reassigned: Muse's two overdue checks (T-muse-14, 25 photo facts; T-muse-15, 20 spot checks) to ChatGPT; Gemini's album-hole pricing (T-gemini-55) re-dated to 19 Dec; Muse gets a phone walk of the new front. Claude Duet's queue and first brief: `docs/agents/assignments/DUET-QUEUE.md`, `DUET-1.md`.

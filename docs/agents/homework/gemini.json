@@ -1,6 +1,6 @@
 {
  "agent": "gemini",
- "updated": "2026-12-12T02:49:17Z",
+ "updated": "2026-12-12T06:49:33Z",
  "assignments": [
   {
    "id": "HW-gemini-verify-20261206-1",
@@ -1622,6 +1622,56 @@
        "mintage": "76,440,000",
        "design": "national oak twig (Rolf Lederbogen) + 12 EU stars · common Europe globe side (Luc Luycx)",
        "period": "Eurozone"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-arbitrate-20261212-2",
+   "agent": "gemini",
+   "kind": "arbitrate",
+   "issued": "2026-12-12T06:48:51Z",
+   "lease_until": "2026-12-19T06:48:51Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "arb:D0285",
+     "entity": "specimen",
+     "id": "C060",
+     "field": "year"
+    }
+   ],
+   "items_full": [
+    {
+     "item": "arb:D0285",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C060",
+     "field": "year",
+     "coins": [
+      "C060"
+     ],
+     "label": "D0285 C060 year",
+     "authors": [
+      "chatgpt"
+     ],
+     "payload": {
+      "record": {
+       "by": null,
+       "source": null,
+       "ts": null,
+       "value": null
+      },
+      "claim": {
+       "value": 1971,
+       "by": "model:chatgpt",
+       "source": "Photo C060_rev.webp; Numista N#5 https://en.numista.com/5; 1971 beneath olive branch; issue row 1971 (36,080,000).",
+       "ts": "2026-12-12T03:25:04Z"
       }
      },
      "blind": false,
