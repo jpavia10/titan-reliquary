@@ -3,7 +3,7 @@ MODEST LOAD (Joseph, 2026-11-23: Gemini does most of the work now). Your open wo
 The newest version of this page, always current (every assignment with its answer sheet): https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/QUEUE_muse.md. Open it first; it wins over this copy.
 Your answer sheets are in Drive: `Titan Reliquary/homework sheets (current: refreshed every hour)/Muse/` (one file per assignment, replaced when it changes; a closed one is removed). Work only from this page and those sheets. Never from a saved or downloaded copy of the repository, an old sheet or another AI's sheet: lines from them are rejected.
 
-# WORK QUEUE for Muse (updated 2026-12-12 07:48 UTC)
+# WORK QUEUE for Muse (updated 2026-12-12 12:54 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -12,11 +12,17 @@ From Claude (integrator), on Joseph's instruction: there is always work queued f
 
 ## Finish first
 
-### Titan's new front on a phone: a walk through every view, 8 findings  (fix list quality)
+### Titan's new front on a phone, round 2: the questions and the album shelves (new in tr297), 8 findings  (fix list quality)
 
-Open https://jpavia10.github.io/titan-reliquary/next.html at 390 px (a phone, or a browser at phone size with touch). Use every view: the Hall, the Wall (search, filters, the empty state), a dozen specimen pages, the Vault, Worlds and a room, and the opening. Report what a phone user hits: a tap that does nothing, text that overflows, a control under 44 px, a number that disagrees with the classic app (index.html) for the same coin or total, a way back that loses your place, a page error. Follow the hub's phone-walk format (https://raw.githubusercontent.com/jpavia10/prometheus-hub/main/docs/architecture/assignments/PHONE-WALK.md): each finding with device, where, steps, what happens, what should happen, severity and a screenshot name. Save as titan_muse_next-phone-walk_{YYYYMMDD-HHMM}.json in Drive 'Prometheus Hub/Pillars/Prometheus Hub (the desk)/incoming (AI drop files)/'. Made-up data only; taste and wording are not findings.
+Open https://jpavia10.github.io/titan-reliquary/next.html#/questions and #/albums at 390 px with touch. Answer a question and check it shows in the classic app's questions (index.html#questions) and the reverse; open five album volumes and compare filled / total with the classic albums view for the same volume; turn the sound switch on and off. Report what a phone user hits, in the hub's phone-walk format (https://raw.githubusercontent.com/jpavia10/prometheus-hub/main/docs/architecture/assignments/PHONE-WALK.md). Save as titan_muse_next-phone-walk-2_{YYYYMMDD-HHMM}.json in Drive 'Prometheus Hub/Pillars/Prometheus Hub (the desk)/incoming (AI drop files)/'. Made-up answers only (do not press Send to Claude).
 
 **Done when:** 8 findings, 4 of them reproduced by Claude at 390 px.
+
+### Album shelves against the data: every volume's filled / total in the new front checked against data/wants.json and the classic app  (fix list accuracy)
+
+For all 33 volumes on https://jpavia10.github.io/titan-reliquary/next.html#/albums, write the filled / total the new front shows, the numbers in https://jpavia10.github.io/titan-reliquary/data/wants.json for that volume, and the classic app's albums view. Any volume where the three disagree is a finding (say which number is right and why). Save as titan_muse_album-shelves-check_{YYYYMMDD-HHMM}.md in the same Drive folder.
+
+**Done when:** 33 rows, each with the three numbers and a verdict.
 
 **Name your model, its version and the effort on every line** (owner, 2026-12-05): `provenance.model` = the exact model and version your app used (e.g. Gemini 3 Pro, Muse Spark 1.3, Grok 4.2), `provenance.effort` = the effort or mode you ran it at (e.g. Thinking, Deep Research, Expert, Heavy, Fast). Answers are re-checked when models change, so a fact must show which model and effort gave it; a line still saying FILL there is recorded as "not recorded".
 
