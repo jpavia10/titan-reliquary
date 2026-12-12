@@ -15,7 +15,8 @@ The new front is a second page on the same published data and the same photograp
      names a catalogued coin opens that coin (synthetic data: no hole names one yet)
  10. both views at 390x844 with touch: nothing wider than the screen, every control at least 44 px tall, no layout shift, AA contrast over a
      white room photograph (the worst case for any theme) in a dark, a bright and a mid theme, no request for anything the view does not show
- 11. offline: after one online visit (service worker + the app's "save the data" step), both views open with the network off
+ 11. offline: after one online visit (service worker + the app's own "save the data" step, run when the worker first takes the page),
+     a reload with the network off opens the Hall, and both views open
  DUET-2 (one sound switch):
  12. the switch is in the top bar, at least 44 px, and starts off; nothing for sound is requested while it is off, even after picking a room
  13. turning it on plays the theme's recordings with no page error and keeps the choice; hiding the tab pauses it, showing it plays again;
@@ -115,6 +116,8 @@ def issue_parts(url):
     head, js = body.split("```json\n", 1); j = json.loads(js.split("\n```", 1)[0]); made = j.pop("made")
     return title, head, j, made
 
+WARMED = "caches.keys().then((ks) => Promise.all(ks.map((k) => caches.open(k).then((c) => c.keys())))).then((ls) => ls.flat().some((r) => r.url.includes('/data/.warm-')))"
+
 def duet1(b, base, idx):
     root = base.rsplit("/", 1)[0] + "/"
     qs = json.load(open(os.path.join(ROOT, "data", "questions.json"), encoding="utf-8"))["questions"]
@@ -213,9 +216,16 @@ def duet1(b, base, idx):
         if pg.evaluate("!!(navigator.serviceWorker && navigator.serviceWorker.controller)"): ok = True; break
     check(ok, "the service worker installs and takes the page")
     if ok:
-        warm = pg.evaluate("window.TitanWarm ? window.TitanWarm(false) : null"); check(bool(warm and warm.get("ok")), f"the data is saved for offline ({warm})")
+        # the page saves the data itself when the worker first takes it (no TitanWarm call here): wait for the save's end mark
+        saved = False
+        for _ in range(90):
+            pg.wait_for_timeout(1000)
+            if pg.evaluate(WARMED): saved = True; break
+        check(saved, "the page saves the data for offline on the first visit by itself")
         ctx.set_offline(True)
         try:
+            pg.reload(); pg.wait_for_selector(".grand, .empty", timeout=20000)
+            check(pg.evaluate("!!document.querySelector('.grand')"), "offline: a reload after one visit opens the Hall")
             pg.goto(base + "?nosplash#/questions"); pg.wait_for_selector(".q, .q-fail", timeout=20000)
             check(pg.evaluate("document.querySelectorAll('.q').length") == len(qs), "offline: the questions open")
             pg.evaluate("location.hash = '#/albums'"); pg.wait_for_selector(".vol, .q-fail", timeout=20000)
