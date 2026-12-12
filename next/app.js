@@ -323,5 +323,7 @@ if ("serviceWorker" in navigator) {
     if (!reg.active) return res({ ok: false }); const ch = new MessageChannel(); ch.port1.onmessage = (ev) => res(ev.data || { ok: false });
     reg.active.postMessage({ type: withPhotos ? "titan:warm-photos" : "titan:warm" }, [ch.port2]); setTimeout(() => res({ ok: false, timeout: true }), 120000); })));
   addEventListener("load", () => (window.requestIdleCallback || ((f) => setTimeout(f, 4000)))(() => { if (navigator.onLine && navigator.serviceWorker.controller) window.TitanWarm(false).catch(() => {}); }), { once: true });
+  /* the first visit: the worker takes the page only after it installs, so save the data then, not on the next visit */
+  if (!navigator.serviceWorker.controller) navigator.serviceWorker.addEventListener("controllerchange", () => { if (navigator.onLine) window.TitanWarm(false).catch(() => {}); }, { once: true });
 }
 boot();
