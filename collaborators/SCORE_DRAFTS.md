@@ -3,15 +3,4 @@
 
 Drafted from the merge and the cross-checks since (rubric: top of `collaborators/CONTRIBUTOR_SCORES.md`). For each row: check it, adjust (a file you edited before merging is accepted 1, not 2), add what it did right and the initiative note, then move it into the scorecard and the AI's FEEDBACK doc. A file named in the scorecard drops off this page on the next publish.
 
-## ChatGPT
-
-| File | Draft | Place | Accepted | Accurate | Complete | Tier | Found by the pipeline |
-|---|---|---|---|---|---|---|---|
-| `changes_chatgpt_20261212-0325.jsonl` | **7 / 7** + accuracy ? | 2 | 2 | ? | 2 | 1 | 25 lines: 0 in the change log, 5 filed as disagreements, 20 left blank; nothing cross-checked yet |
-| `changes_chatgpt_20261212-0326.jsonl` | **10 / 10** | 2 | 2 | 3 | 2 | 1 | 1 lines: 1 in the change log, 0 filed as disagreements; answered 1 of 1 items of HW-chatgpt-arbitrate-20261211-2 (with its other files for the same sheet); cross-checked so far: 1 held, 0 wrong |
-
-## Grok
-
-| File | Draft | Place | Accepted | Accurate | Complete | Tier | Found by the pipeline |
-|---|---|---|---|---|---|---|---|
-| `changes_grok_20261211-1934.jsonl` | **9 / 10** | 2 | 2 | 3 | 1 | 1 | 16 lines: 16 in the change log, 0 filed as disagreements; answered 15 of 21 items of HW-grok-value-20261205-1, HW-grok-verify-20261206-1, HW-grok-verify-20261207-1 (with its other files for the same sheet); cross-checked so far: 16 held, 0 wrong |
+Nothing waiting: every outside AI's file is scored.
