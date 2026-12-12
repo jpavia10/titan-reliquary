@@ -96,12 +96,20 @@ export function exportFile(W, slotsOf) {
     inventory: JSON.parse(JSON.stringify(r.store)), volumes: vols };
 }
 /** Import an export file (either app's) or a raw record: replaces the checks for the albums in the file, as the classic app does. Returns the ids. */
-export function importFile(obj, W) {
+/** Checks a file before anything is asked or written: the right format, a record on this phone that can be read,
+    and at least one album this app knows. Returns those album ids, or throws the reason in plain words. */
+export function checkFile(obj, W) {
   const inv = obj && obj.inventory ? obj.inventory : obj;
-  if (!inv || inv.schema !== SCHEMA || !inv.volumes || typeof inv.volumes !== "object") throw new Error("This is not an album checks file.");
-  if (inv.version !== VERSION) throw new Error("This checks file is from a newer version.");
-  const r = readStore(); if (!r.ok) throw new Error("The checks already on this phone can't be read, so nothing was replaced.");
+  if (!inv || inv.schema !== SCHEMA || !inv.volumes || typeof inv.volumes !== "object") throw new Error("This is not an album checks file, so nothing was changed.");
+  if (inv.version !== VERSION) throw new Error("This checks file is from a newer version, so nothing was changed.");
+  if (!readStore().ok) throw new Error("The checks already on this phone can't be read, so nothing was replaced.");
   const known = new Set((W.volumes || []).map((v) => v.id)); const ids = Object.keys(inv.volumes).filter((id) => known.has(id));
+  if (!ids.length) throw new Error("This file has no checks for these albums, so nothing was changed.");
+  return ids;
+}
+export function importFile(obj, W) {
+  const ids = checkFile(obj, W); const inv = obj && obj.inventory ? obj.inventory : obj;
+  const r = readStore(); if (!r.ok) throw new Error("The checks already on this phone can't be read, so nothing was replaced.");
   for (const id of ids) { const v = inv.volumes[id] || {};
     r.store.volumes[id] = { marks: { ...(v.marks || {}) }, added: Array.isArray(v.added) ? v.added.filter((a) => a && a.label).map((a) => ({ label: String(a.label).slice(0, 80) })) : [], updated: v.updated || new Date().toISOString() }; }
   if (!writeStore(r.store)) throw new Error("This phone would not save the checks (storage blocked).");
@@ -158,6 +166,13 @@ export function fileName(pick, flip) {
   return `${pick.id}_${slugWord(f.country || pick.country)}_${String(f.year || pick.year || "ND").replace(/[^0-9A-Za-z-]/g, "")}_${slugWord(f.denom || pick.denom)}_${pick.side}${pick.hasSide ? "_v2" : ""}.jpeg`;
 }
 /* The classic verdicts (wings/scan.js verdicts), same thresholds. */
+// The reading prompt, word for word as wings/scan.js send() writes it, so either page asks the AI the same thing.
+export function readPrompt(pick, name) {
+  return `Titan Reliquary, Phase 1 photo read. Photo: ${name}. Read only what you can see: country, year (Western), denomination, mint mark (or none), `
+    + `and write a Phase 1 change file as https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/AI_START_HERE.md says ${pick.isNew ? "(a new coin: NEW-1)" : "(coin " + pick.id + " is already in the master: check it, do not create it)"}. `
+    + "Upload the photo to Drive STAGING under this exact name first. Say null for anything you are not sure of.";
+}
+
 export function verdicts(a) {
   return [
     { ok: a.found, text: a.found ? "Coin found in the middle" : "Could not find the coin: put it on a plain background that is darker or lighter than the coin" },
@@ -194,12 +209,19 @@ export async function scan(root, X, wantId, wantSide) {
   }
   async function send(how) {
     const name = fileName(pick, (S.D.flips || []).find((x) => x.scan === pick.id)); const out = new File([shot.file], name, { type: shot.file.type || "image/jpeg" });
-    if (how === "share" && navigator.canShare && navigator.canShare({ files: [out] })) {
-      try { await navigator.share({ files: [out], title: name, text: "Save to Drive: Titan Reliquary / STAGING (drop coin photos here)" }); say.textContent = "Shared. In Drive, pick the STAGING folder."; return; }
-      catch (e) { if (e && e.name === "AbortError") { say.textContent = "Not shared. The photo is still only on this phone."; return; } }
+    const prompt = readPrompt(pick, name);
+    if (how !== "save" && navigator.canShare && navigator.canShare({ files: [out] })) {
+      try {
+        await navigator.share(how === "ai" ? { files: [out], title: name, text: prompt } : { files: [out], title: name, text: "Save to Drive: Titan Reliquary / STAGING (drop coin photos here)" });
+        say.textContent = how === "ai" ? "Shared with the reading prompt. The AI's change file comes back through Drive." : "Shared. In Drive, pick the STAGING folder."; return;
+      } catch (e) { if (e && e.name === "AbortError") { say.textContent = "Not shared. The photo is still only on this phone."; return; } }
     }
+    let copied = false;
+    if (how === "ai") { try { await navigator.clipboard.writeText(prompt); copied = true; } catch (e) { /* no clipboard */ } }
     const a = document.createElement("a"); a.href = URL.createObjectURL(out); a.download = name; document.body.append(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
-    say.textContent = how === "share" ? `This browser can't share files, so ${name} was saved to this phone instead. Put it in Drive, folder STAGING.` : `Saved ${name} on this phone.`;
+    say.textContent = how === "ai" ? (copied ? `Saved ${name} and copied the reading prompt: paste both into the AI app.` : `Saved ${name}. The prompt couldn't be copied here; it is shown below the buttons.`)
+      : how === "share" ? `This browser can't share files, so ${name} was saved to this phone instead. Put it in Drive, folder STAGING.` : `Saved ${name} on this phone.`;
+    if (how === "ai" && !copied) { const pre = body.querySelector(".scan-prompt"); if (pre) pre.hidden = false; }
   }
   function draw() {
     const name = pick ? fileName(pick, (S.D.flips || []).find((x) => x.scan === pick.id)) : "";
@@ -222,8 +244,11 @@ export async function scan(root, X, wantId, wantSide) {
         : h("p.q-note", "The photo checks need a connection the first time; the photo itself is fine to send.")) : null) : null;
     const step4 = pick && shot ? h("section.glass.scan-step", h("header", h("h2", "4. Send it")),
       h("p.q-note", "File name: ", h("code.scan-name", name)),
-      h("div.scan-send", h("button.btn", { type: "button", dataset: { send: "share" }, onclick: () => send("share") }, "Share to Drive (STAGING)"), h("button.pill", { type: "button", dataset: { send: "save" }, onclick: () => send("save") }, "Save to this phone")),
-      h("p.q-how", "Share opens your phone's share sheet: choose Drive, then the folder Titan Reliquary / STAGING. Nothing leaves the phone until you do.")) : null;
+      h("div.scan-send", h("button.btn", { type: "button", dataset: { send: "share" }, onclick: () => send("share") }, "Share to Drive (STAGING)"),
+        h("button.pill", { type: "button", dataset: { send: "ai" }, onclick: () => send("ai") }, "Ask an AI to read it"),
+        h("button.pill", { type: "button", dataset: { send: "save" }, onclick: () => send("save") }, "Save to this phone")),
+      h("p.q-how", "Share opens your phone's share sheet: choose Drive, then the folder Titan Reliquary / STAGING. Ask an AI shares the photo with the reading prompt to the AI app you pick. Nothing leaves the phone until you choose."),
+      h("pre.scan-prompt.glass", { hidden: true }, readPrompt(pick, name))) : null;
     body.replaceChildren(...[step1, step2, step3, step4].filter(Boolean));
   }
   draw();
