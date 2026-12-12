@@ -1,0 +1,40 @@
+name: review-duet
+# Stand-in review of DUET-1/DUET-2 (12 Dec 2026). Lives only on the review/duet-checks branch; never merged to main.
+on:
+  push:
+    branches: ["review/duet-checks"]
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 8
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright pillow numpy && python -m playwright install --with-deps chromium && sudo apt-get install -y xvfb
+      - run: git clone --depth 1 https://github.com/jpavia10/titan-media titan-media
+      - name: baseline worktree at main 30e1add
+        run: git worktree add ../base 30e1add && ln -s "$PWD/titan-media" ../base/titan-media
+      - name: extra checks (headful, real tab hiding)
+        run: xvfb-run -a python review/duet_review.py "$PWD"
+        continue-on-error: true
+      - name: perf, main baseline, run 1
+        run: cd ../base && python tools/audit/perf.py --page next.html --label base1 --out /tmp/perf
+      - name: perf, DUET-1+2, run 1
+        run: python tools/audit/perf.py --page next.html --label duet1 --out /tmp/perf
+      - name: perf, main baseline, run 2
+        run: cd ../base && python tools/audit/perf.py --page next.html --label base2 --out /tmp/perf
+      - name: perf, DUET-1+2, run 2
+        run: python tools/audit/perf.py --page next.html --label duet2 --out /tmp/perf
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: review-out
+          path: |
+            review-out.json
+            /tmp/perf/*.json
