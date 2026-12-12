@@ -60,7 +60,7 @@ def main():
         ctx, errs = ctxp(); c = classic(ctx, errs, A); n = nxt(ctx, errs, A)
         ck = c.evaluate("TitanStudy.buildVolume('A001').slots.map((x) => x.key)"); nk = n.evaluate("[...document.querySelectorAll('[data-slot]')].map((b) => b.dataset.slot)")
         K = [k for k in ck if k in nk][:12]; print("shared A001 holes:", K, len(ck), len(nk), ck[:5], nk[:5])
-        n.goto(A + "next.html?nosplash#/albums/A008"); n.wait_for_selector(".slots"); n8 = n.evaluate("[...document.querySelectorAll('[data-slot]')].map((b) => b.dataset.slot)")
+        n.close(); n = nxt(ctx, errs, A, "A008"); n.wait_for_selector("[data-slot='1986-P']"); n8 = n.evaluate("[...document.querySelectorAll('[data-slot]')].map((b) => b.dataset.slot)")
         c8 = c.evaluate("TitanStudy.buildVolume('A008').slots.map((x) => x.key)"); K8 = [k for k in c8 if k in n8][:2]; print("shared A008 holes:", K8); ctx.close()
         assert len(K) >= 10 and K8
 
@@ -71,7 +71,7 @@ def main():
             for path in ("tap", "undo", "have-all", "add slot", "reset", "import"):
                 ctx, errs = ctxp(); c = classic(ctx, errs, root, init=NOLISTEN)
                 if path == "undo": cclick(c, f"[data-slot='{K[5]}']")            # a classic change to undo later
-                n = nxt(ctx, errs, root); ntap(n, K[0], "empty"); n.goto(root + f"next.html?nosplash#/albums/A008"); n.wait_for_selector(".slots"); ntap(n, K8[0], "not_applicable"); n.close()
+                n = nxt(ctx, errs, root); ntap(n, K[0], "empty"); n.close(); n = nxt(ctx, errs, root, "A008"); n.wait_for_selector(f"[data-slot='{K8[0]}']"); ntap(n, K8[0], "not_applicable"); n.close()
                 stale = cseen(c, K[0]) is None and c.evaluate("window.__droppedStorage || 0") > 0
                 if path == "tap": cclick(c, f"[data-slot='{K[1]}']")
                 elif path == "undo": cclick(c, "[data-study-undo]")
