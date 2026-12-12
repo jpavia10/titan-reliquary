@@ -145,7 +145,7 @@ export async function lab(root, X) {
       h("p.lead", "The photos that settle an open question come first, then the most valuable doubts, then the oldest. Each row opens the coin, or the camera for that side.")),
     h("section.glass", h("header", h("h2", "Photograph these first"), h("small", Object.entries(R.counts || {}).filter(([, n]) => n).map(([k, n]) => `${n} ${k.replace("_", " ")}`).join(" · "))), h("div.shoot-list", items.map(row))),
     h("section.glass", h("header", h("h2", "The other side"), h("small", `${others.length} coins have one side`)), otherList, more),
-    h("a.door", { href: "index.html#lab" }, svg(IC.door), h("span", h("b", "Open the full Lab in the classic app"), h("small", "Condition, photo tools and the conservation workspace until they move here")), svg(IC.next, 18)),
+    h("a.door", { href: "#/workspace" }, svg(IC.lab), h("span", h("b", "The photo workspace"), h("small", "Check, crop and pair your scans, then export the session")), svg(IC.next, 18)),
     h("p.glass.q-note", `Shoot list made ${String(R.generated_at || "").replace("T", " ").replace(/:\d\dZ$/, " UTC")} from the photo records.`));
   drawMore();
 }
@@ -255,3 +255,33 @@ export async function scan(root, X, wantId, wantSide) {
   if (wantId) { const id = String(wantId).toUpperCase(); if (S.byId.get(id)) choose({ id, side: wantSide === "rev" ? "rev" : "obv" }); }
   loadScanChecks();   // the checks are ready before the photo is
 }
+
+/* ------------------------------------------------------------------ the photo workspace (#/workspace) ------------------------------------------------------------------
+   DUET-4b. The classic Lab's workspace (wings/lab.js: quality checks, side pairing, masters, manifests, bench tools) mounted in the new front.
+   It is the same engine, loaded as is, so there is one set of checks and one session: the classic Lab and this page read and write the same
+   saved session (localStorage tr_lab_session_v1, IndexedDB titan-lab). styles/lab.css is scoped to #pane-lab and reads theme tokens only;
+   next.css maps those tokens to the new front's. Photos stay on this phone: the engine reads them with the File API and uploads nothing. */
+let labAsked = null;
+const addScript = (src) => new Promise((res) => { const sc = document.createElement("script"); sc.src = src; sc.onload = () => res(true); sc.onerror = () => { sc.remove(); res(false); }; document.head.append(sc); });
+export function loadLab() {
+  if (window.TitanLab) return Promise.resolve(window.TitanLab);
+  return labAsked || (labAsked = (async () => {
+    if (!document.querySelector("link[data-lab-css]")) { const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "styles/lab.css"; l.dataset.labCss = "1"; document.head.append(l); }
+    if (!window.fflate) await addScript("js/fflate.min.js");   // the ZIP export (crops + manifest); without it only the manifest download is offered
+    if (!(await addScript("wings/lab.js")) || !window.TitanLab) { labAsked = null; return null; }
+    return window.TitanLab;
+  })());
+}
+export async function workspace(root, X) {
+  const { h, svg, IC, S } = X;
+  if (!window.vault) window.vault = S.D;   // the engine reads the ledger as window.vault (classic's name for data/index.json); it never writes to it
+  root.append(h("header.page-head.glass-head", h("p.eyebrow", "The Lab · workspace"), h("h1", "The photo workspace"),
+    h("p.lead", "Drop front and back scans, see what each one needs, pair it with its coin and side, then export the session for the staging folder. It is the same workspace as the classic Lab, with one saved session between them."),
+    h("a.pill.ws-back", { href: "#/lab" }, svg(IC.shoot, 16), "The shoot list")));
+  const T = await loadLab(); if (!root.isConnected) return;
+  if (!T) { root.append(h("div.glass.q-fail", h("b", "The photo workspace did not load"), h("p.q-note", "It needs a connection the first time."), h("button.btn", { type: "button", onclick: () => { root.replaceChildren(); workspace(root, X); } }, "Try again"))); return; }
+  const say = h("p.q-say.ws-say", { role: "status", "aria-live": "polite" });
+  root.append(h("div.lab-pane", { id: "pane-lab" }, h("div", { id: "lab-ws" }), h("div", { id: "lab-bench" })), say);
+  T.mount({ openDrawer: (scan) => { location.hash = `#/coin/${encodeURIComponent(scan)}`; }, showToast: (m) => { say.textContent = m; }, playClick: () => {} });
+}
+

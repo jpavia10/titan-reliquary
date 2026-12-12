@@ -37,6 +37,12 @@ The new front is a second page on the same published data and the same photograp
      sent anywhere by the page
  19. phone and desktop: nothing wider than the screen, controls at least 44 px (phone), no layout shift on load, AA contrast in a dark, a
      bright and a mid theme with marks showing; the shoot list and the camera open offline after one visit (point 11)
+ DUET-4b (the photo workspace, #/workspace), synthetic scans:
+ 20. the shoot list opens the workspace in the new front with every section of the classic Lab; scans named after a coin pair themselves
+     front and back; the checks are the classic Lab's for the same scans; the inspector opens; the manifest downloads; the ZIP is offered;
+     the classic Lab opens the same session; "Open dossier" opens the coin here; nothing is sent anywhere with the scans
+ 21. phone and desktop: nothing wider than the screen (a strip that scrolls sideways counts as inside it), controls at least 44 px (a
+     box inside a 44 px label counts as the label), AA contrast in three themes; the workspace opens offline after one visit (point 11)
   python3 tools/smoke/test_next_front.py      Exit code 0 = all pass.
 """
 import functools, http.server, json, os, socket, sys, threading
@@ -88,6 +94,7 @@ def main():
         duet1(b, base, idx)
         duet2(b, base)
         duet4(b, base, idx)
+        duet4b(b, base, idx)
         print("opening"); ctx = b.new_context(viewport={"width": 390, "height": 844}); pg = ctx.new_page(); errs = []; pg.on("pageerror", lambda e: errs.append(str(e)[:200]))
         pg.goto(base + "#/", wait_until="load"); pg.wait_for_timeout(900)
         check(pg.evaluate("!!document.querySelector('.opening video') && !document.documentElement.classList.contains('ready')"), "the film layer comes first, the collection waits")
@@ -250,6 +257,8 @@ def duet1(b, base, idx):
             check(pg.evaluate("document.querySelectorAll('.shoot').length") > 0, "offline: the shoot list opens (DUET-4)")
             pg.evaluate("location.hash = '#/scan'"); pg.wait_for_selector(".scan-pick, .q-fail", timeout=10000)
             check(pg.evaluate("document.querySelectorAll('.scan-pick').length") > 0, "offline: Scan a coin opens (DUET-4)")
+            pg.evaluate("location.hash = '#/workspace'"); pg.wait_for_selector("#lab-ws .lx-nav, .q-fail", timeout=15000)
+            check(pg.evaluate("!!document.querySelector('#lab-ws .lx-nav') && !!document.querySelector('#lx-drop')"), "offline: the photo workspace opens (DUET-4b)")
         except Exception as e: check(False, f"offline: {str(e)[:160]}")
         finally: ctx.set_offline(False)
     print("  (page errors while offline, not gated: " + ("; ".join(errs[:2]) or "none") + ")"); ctx.close()
@@ -480,6 +489,73 @@ def duet4(b, base, idx):
                     if theme == "afterhours": taps = pg.evaluate(TAPS); check(not taps, f"{view}: every control at least 44 px tall" + (f": {taps[:4]}" if taps else ""))
                     low = pg.evaluate(CONTRAST); check(not low, f"AA contrast in {theme} on {view}" + (f": {low[:3]}" if low else ""))
         check(not errs, f"DUET-4 layout {name}: no page errors" + (": " + "; ".join(errs[:3]) if errs else "")); ctx.close()
+
+# ---------------------------------------------------------------- DUET-4b: the photo workspace ----------------------------------------------------------------
+WIDE_WS = r"""(() => { const inStrip = (e) => { for (let p = e.parentElement; p && p !== document.body; p = p.parentElement) { const o = getComputedStyle(p).overflowX; if (o === "auto" || o === "scroll" || o === "hidden") { const r = p.getBoundingClientRect(); return r.right <= innerWidth + 1 && r.left >= -1; } } return false; };
+  return [...document.querySelectorAll("#stage .view *")].filter((e) => { const r = e.getBoundingClientRect(); return r.width && (r.right > innerWidth + 1 || r.left < -1) && !inStrip(e); })
+    .map((e) => `${e.tagName.toLowerCase()}.${e.className}${e.id ? "#" + e.id : ""}`).slice(0, 5); })()"""
+TAPS_WS = r"""(() => [...document.querySelectorAll("#stage .view a, #stage .view button, #stage .view input, #stage .view select, #stage .view summary")]
+  .filter((e) => { const r = e.getBoundingClientRect(); if (!r.width || r.height >= 43.5) return false; const l = e.closest("label"); return !(l && l.getBoundingClientRect().height >= 43.5); })
+  .map((e) => `${e.tagName.toLowerCase()}.${e.className}${e.id ? "#" + e.id : ""} "${(e.textContent || e.getAttribute("aria-label") || "").trim().slice(0, 24)}" ${Math.round(e.getBoundingClientRect().height)}px`))()"""
+B64BLOB = "async ([b64, name]) => { const bin = atob(b64); const u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); const r = await TitanLab._analyzeBlob(new Blob([u], { type: 'image/png' }), name); return { overall: r.overall, checks: (r.checks || []).map((c) => [c.id || c.key || c.label, c.level]) }; }"
+
+def duet4b(b, base, idx):
+    import base64
+    root = base.rsplit("/", 1)[0] + "/"
+    scan = next(f["scan"] for f in idx["flips"] if f.get("status") != "Removed" and len(f["scan"]) == 4 and f["scan"][0] in "CT")
+    print("DUET-4b photo workspace"); ctx = b.new_context(viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True, accept_downloads=True)
+    pg = ctx.new_page(); errs, reqs = [], []; pg.on("pageerror", lambda e: errs.append(str(e)[:200])); pg.on("request", lambda r: reqs.append((r.method, r.url))); pg.on("dialog", lambda d: d.dismiss())
+    pg.goto(base + "?nosplash#/lab", wait_until="load"); pg.wait_for_selector(".shoot", timeout=20000)
+    check(pg.evaluate("!!document.querySelector('a.door[href=\"#/workspace\"]') && !document.querySelector('a[href=\"index.html#lab\"]')"), "the shoot list opens the photo workspace here, not in the classic app")
+    pg.click("a.door[href='#/workspace']"); pg.wait_for_selector("#lab-ws .lx-nav", timeout=20000)
+    secs = pg.evaluate("['lx-board', 'lx-intake', 'lx-inspect', 'lx-export'].filter((id) => !!document.getElementById(id))")
+    check(pg.evaluate("location.hash") == "#/workspace" and len(secs) == 4 and pg.evaluate("document.querySelector('#lab-bench').children.length") > 0,
+          f"the workspace opens in the new front with every section of the classic Lab (board, scans, inspect and pair, export, bench tools) ({secs})")
+    n = len([f for f in idx["flips"] if f.get("status") != "Removed"])
+    check(f"of {n} flips" in pg.evaluate("document.querySelector('#lx-board-body').textContent"), f"the status board reads the ledger ({n} flips)")
+    good, soft = photo(pg, True), photo(pg, False)
+    reqs.clear()
+    pg.set_input_files("#lx-file", files=[dict(good, name=f"{scan}_front.png"), dict(soft, name=f"{scan}_back.png")])
+    pg.wait_for_function("() => { const s = TitanLab._state(); return s.order.length === 2 && s.order.every((id) => s.images[id].overall); }", timeout=40000); pg.wait_for_timeout(400)
+    st = pg.evaluate("TitanLab._state()"); ims = [st["images"][i] for i in st["order"]]
+    check([(i["scan"], i["side"]) for i in ims] == [(scan, "front"), (scan, "back")], f"scans named after a coin pair themselves, front and back ({[(i['scan'], i['side']) for i in ims]})")
+    check(pg.evaluate("document.querySelectorAll('#lx-tray [data-sel]').length") == 2, "both scans show on the bench with their checks")
+    cl = ctx.new_page(); cl.on("pageerror", lambda e: errs.append("classic: " + str(e)[:200])); cl.goto(root + "?nosplash#lab"); cl.wait_for_function("!!window.TitanLab", timeout=40000)
+    cst = cl.evaluate("TitanLab._state()")
+    check(cst["order"] == st["order"] and all(cst["images"][i]["scan"] == scan for i in cst["order"]), f"the classic Lab opens the same session ({len(cst['order'])} scans, same pairings)")
+    theirs = [cl.evaluate(B64BLOB, [base64.b64encode(p["buffer"]).decode(), "x"]) for p in (good, soft)]
+    mine = [pg.evaluate(B64BLOB, [base64.b64encode(p["buffer"]).decode(), "x"]) for p in (good, soft)]
+    check(mine == theirs and [i["overall"] for i in ims] == [t["overall"] for t in theirs], f"the checks are the classic Lab's for the same scans ({[t['overall'] for t in theirs]})")
+    cl.close()
+    pg.click(f"#lx-tray [data-sel='{st['order'][0]}']"); pg.wait_for_selector("#lx-canvas", timeout=10000)
+    check(pg.evaluate("!!document.querySelector('#lx-inspect-body #lx-canvas')"), "the inspector opens the scan to check, crop and pair")
+    with pg.expect_download() as dl: pg.click("#lx-exp-json")
+    man = json.load(open(dl.value.path(), encoding="utf-8"))
+    check(dl.value.suggested_filename.startswith("titan-lab-session_") and man["summary"]["scans"] == 2 and any(c.get("scan") == scan for c in man["coins"]), "the manifest downloads with both scans and the coin")
+    check(pg.evaluate("!!window.fflate && !document.querySelector('#lx-exp-zip').disabled"), "the crops + manifest ZIP is offered")
+    sent = [r for r in reqs if not r[1].startswith(("blob:", "data:")) and (r[0] != "GET" or not r[1].startswith(root))]
+    check(not sent, "nothing is sent anywhere with the scans" + (f": {sent[:3]}" if sent else ""))
+    dos = pg.evaluate("(() => { const d = document.querySelector('#lab-ws [data-dossier]'); return d ? d.dataset.dossier : null; })()")
+    if dos: pg.click(f"#lab-ws [data-dossier='{dos}']"); pg.wait_for_selector(".facts dt", timeout=10000)
+    check(dos and pg.evaluate("location.hash") == f"#/coin/{dos}", f"Open dossier opens the coin in the new front ({dos})")
+    pg.evaluate("location.hash = '#/workspace'"); pg.wait_for_selector("#lab-ws .lx-nav", timeout=10000); pg.wait_for_timeout(300)
+    check(pg.evaluate("document.querySelectorAll('#lx-tray [data-sel]').length") == 2, "coming back to the workspace keeps the session")
+    check(not errs, "DUET-4b workspace: no page errors" + (": " + "; ".join(errs[:3]) if errs else "")); ctx.close()
+    for name, vp, touch in (("phone", {"width": 390, "height": 844}, True), ("desktop", {"width": 1440, "height": 900}, False)):
+        print(f"DUET-4b layout {name}"); ctx = b.new_context(viewport=vp, has_touch=touch, is_mobile=touch); pg = ctx.new_page(); errs = []; pg.on("pageerror", lambda e: errs.append(str(e)[:200]))
+        for theme in (("afterhours", "saltflat", "sahel") if touch else ("afterhours",)):
+            pg.add_init_script(f"localStorage.setItem('tr_atmo_v1', '{theme}')")
+            pg.goto(base + "?nosplash#/workspace"); pg.wait_for_selector("#lab-ws .lx-nav", timeout=20000)
+            if not pg.evaluate("TitanLab._state().order.length"):
+                pg.set_input_files("#lx-file", files=[dict(photo(pg, True), name=f"{scan}_front.png")])
+                pg.wait_for_function("() => { const s = TitanLab._state(); return s.order.length && s.order.every((id) => s.images[id].overall); }", timeout=40000)
+            if not pg.evaluate("!!document.querySelector('#lx-canvas')"): pg.click("#lx-tray [data-sel]"); pg.wait_for_selector("#lx-canvas", timeout=10000)
+            pg.wait_for_timeout(900)
+            wide = pg.evaluate(WIDE_WS); check(not wide and pg.evaluate("document.documentElement.scrollWidth") <= vp["width"], f"{name} #/workspace: nothing wider than the screen {wide}")
+            if touch:
+                if theme == "afterhours": taps = pg.evaluate(TAPS_WS); check(not taps, "#/workspace: every control at least 44 px tall" + (f": {taps[:4]}" if taps else ""))
+                low = pg.evaluate(CONTRAST); check(not low, f"AA contrast in {theme} on #/workspace" + (f": {low[:3]}" if low else ""))
+        check(not errs, f"DUET-4b layout {name}: no page errors" + (": " + "; ".join(errs[:3]) if errs else "")); ctx.close()
 
 if __name__ == "__main__":
     sys.exit(main())

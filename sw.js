@@ -15,7 +15,7 @@ const SHELL_URLS = ["./", "index.html", "atlas.js?v=" + BUILD, "js/app-motion.js
   "js/three.min.js", "js/OrbitControls.js", "js/fflate.min.js", "js/USDZExporter.js", "js/qrcode.min.js", "js/openseadragon.min.js",
   "js/playlist.js?v=" + BUILD, "audio.js?v=" + BUILD, "ambient.js?v=" + BUILD, "audio/scape/bridge.js?v=" + BUILD];
 const WING_URLS = [
-  "next.html", "next/app.js", "next/next.css", "wings/plate.js", "wings/questions.js", "next/sound.js", "next/workshop.js", "wings/scan.js",   // the new front loads these unversioned (DUET-1, DUET-2, DUET-4)
+  "next.html", "next/app.js", "next/next.css", "wings/plate.js", "wings/questions.js", "next/sound.js", "next/workshop.js", "wings/scan.js", "wings/lab.js", "styles/lab.css",   // the new front loads these unversioned (DUET-1, DUET-2, DUET-4, DUET-4b)
   "audio/scape/engine.js?v=" + BUILD,
   "audio/scape/presets.js?v=" + BUILD,
   "styles/atmo/abyss.css?v=" + BUILD,

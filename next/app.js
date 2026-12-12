@@ -15,7 +15,7 @@ function h(tag, attrs, ...kids) {
   return el;
 }
 const svg = (d, size = 22) => { const el = document.createElementNS("http://www.w3.org/2000/svg", "svg"); el.setAttribute("viewBox", "0 0 24 24"); el.setAttribute("width", size); el.setAttribute("height", size); el.setAttribute("fill", "none"); el.setAttribute("stroke", "currentColor"); el.setAttribute("stroke-width", "1.5"); el.setAttribute("stroke-linecap", "round"); el.setAttribute("stroke-linejoin", "round"); el.setAttribute("aria-hidden", "true"); const p = document.createElementNS("http://www.w3.org/2000/svg", "path"); p.setAttribute("d", d); el.append(p); return el; };
-const IC = { hall: "M3 10.5L12 4l9 6.5M5.5 9.5V20h13V9.5M9.5 20v-5.5h5V20", wall: "M4 4h6.5v6.5H4zM13.5 4H20v6.5h-6.5zM4 13.5h6.5V20H4zM13.5 13.5H20V20h-6.5z", vault: "M4 5h16v14H4zM12 9.5a2.5 2.5 0 1 0 0 5a2.5 2.5 0 0 0 0-5M12 6.5v3M12 14.5v3M6.5 12h3M14.5 12h3",
+const IC = { lab: "M10.5 4a6.5 6.5 0 1 0 0 13a6.5 6.5 0 0 0 0-13M15.2 15.2L20 20M8 10.5h5M10.5 8v5", hall: "M3 10.5L12 4l9 6.5M5.5 9.5V20h13V9.5M9.5 20v-5.5h5V20", wall: "M4 4h6.5v6.5H4zM13.5 4H20v6.5h-6.5zM4 13.5h6.5V20H4zM13.5 13.5H20V20h-6.5z", vault: "M4 5h16v14H4zM12 9.5a2.5 2.5 0 1 0 0 5a2.5 2.5 0 0 0 0-5M12 6.5v3M12 14.5v3M6.5 12h3M14.5 12h3",
   world: "M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.200 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.400 5.600 12 3", back: "M14.5 5l-7 7l7 7", next: "M9.500 5l7 7l-7 7", search: "M10.5 17a6.500 6.500 0 1 0 0-13a6.500 6.500 0 0 0 0 13M20 20l-4.500-4.500", x: "M6 6l12 12M18 6L6 18", flip: "M4 12a8 8 0 0 1 13.700-5.600L20 9M20 4v5h-5M20 12a8 8 0 0 1-13.700 5.600L4 15M4 20v-5h5", door: "M6 21V4h12v17M4 21h16M14.500 12.500h.010",
   ask: "M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18M9.6 9.4a2.5 2.5 0 1 1 3.4 2.4c-.6.3-1 .9-1 1.6v.6M12 17.2h.01", cam: "M4 8.5h3l1.6-2.5h6.8L17 8.5h3V19H4zM12 10.5a3.5 3.5 0 1 0 0 7a3.5 3.5 0 0 0 0-7", shoot: "M4 6h10M4 12h10M4 18h7M17 5l3 3l-3 3M17 13l3 3l-3 3", album: "M5 4.5h11.5a2.500 2.500 0 0 1 2.500 2.500V20H7.500A2.500 2.500 0 0 1 5 17.500zM5 17.500A2.500 2.500 0 0 1 7.500 15H19M9 8.500h6" };
 const usd = (n, d = 2) => (n == null || isNaN(n) ? "—" : "$" + Number(n).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d }));
@@ -78,7 +78,7 @@ function hall(root) {
       h("a.door", { href: "#/lab" }, svg(IC.shoot), h("span", h("b", "The shoot list"), h("small", "The photos that settle the most, best first")), svg(IC.next, 18)),
       h("a.door", { href: "#/scan" }, svg(IC.cam), h("span", h("b", "Scan a coin"), h("small", "Checked, named and shared from this phone")), svg(IC.next, 18)),
       h("a.door", { href: "#/worlds" }, svg(IC.world), h("span", h("b", "Worlds"), h("small", "50 rooms to stand in")), svg(IC.next, 18)),
-      h("a.door.quiet", { href: "index.html" }, svg(IC.door), h("span", h("b", "The classic app"), h("small", "The Lab workspace, Study charts and Scene Studio until they move here")), svg(IC.next, 18))),
+      h("a.door.quiet", { href: "index.html" }, svg(IC.door), h("span", h("b", "The classic app"), h("small", "Study charts and Scene Studio until they move here")), svg(IC.next, 18))),
     h("footer.foot", `Ledger ${D.generated_at_pt || ""} · metal at the recorded spot of ${M.as_of_local || M.as_of || ""}`));
 }
 
@@ -337,19 +337,19 @@ function enterRoom() {
 async function shop(root, view, p) {
   let Wk = null; try { Wk = await workshop(); } catch (e) { /* offline before the first visit */ }
   if (!root.isConnected) return;
-  if (!Wk) { root.append(h("div.glass.q-fail", h("b", view === "lab" ? "The shoot list did not load" : "Scan a coin did not load"), h("p.q-note", "It needs a connection the first time."), h("button.btn", { type: "button", onclick: () => { root.replaceChildren(); shop(root, view, p); } }, "Try again"))); return; }
-  return view === "lab" ? Wk.lab(root, WX()) : Wk.scan(root, WX(), p[1], p[2]);
+  if (!Wk) { root.append(h("div.glass.q-fail", h("b", view === "lab" ? "The shoot list did not load" : view === "workspace" ? "The photo workspace did not load" : "Scan a coin did not load"), h("p.q-note", "It needs a connection the first time."), h("button.btn", { type: "button", onclick: () => { root.replaceChildren(); shop(root, view, p); } }, "Try again"))); return; }
+  return view === "lab" ? Wk.lab(root, WX()) : view === "workspace" ? Wk.workspace(root, WX()) : Wk.scan(root, WX(), p[1], p[2]);
 }
 
 /* ------------------------------------------------------------------ shell ------------------------------------------------------------------ */
 const NAV = [["", "Hall", IC.hall], ["wall", "Wall", IC.wall], ["vault", "Vault", IC.vault], ["worlds", "Worlds", IC.world]];
 let cleanup = null;
 function render() {
-  const p = location.hash.replace(/^#\/?/, "").split("/"); const view = p[0] || ""; const tab = view === "coin" ? "wall" : view === "albums" ? "vault" : ["questions", "lab", "scan"].includes(view) ? "" : view;
+  const p = location.hash.replace(/^#\/?/, "").split("/"); const view = p[0] || ""; const tab = view === "coin" ? "wall" : view === "albums" ? "vault" : ["questions", "lab", "scan", "workspace"].includes(view) ? "" : view;
   const swap = () => { if (cleanup) { cleanup(); cleanup = null; } const box = h("div.view", { dataset: { view: view || "hall" } }); stage.replaceChildren(box); stage.scrollTop = 0; document.body.dataset.view = view || "hall";
-    cleanup = (view === "wall" ? wall(box) : view === "coin" ? (coin(box, p[1]), null) : view === "vault" ? vault(box) : view === "worlds" ? (worlds(box), null) : view === "questions" ? (questions(box), null) : view === "albums" ? (albums(box, p[1]), null) : view === "lab" || view === "scan" ? (shop(box, view, p), null) : hall(box)) || null;
+    cleanup = (view === "wall" ? wall(box) : view === "coin" ? (coin(box, p[1]), null) : view === "vault" ? vault(box) : view === "worlds" ? (worlds(box), null) : view === "questions" ? (questions(box), null) : view === "albums" ? (albums(box, p[1]), null) : view === "lab" || view === "scan" || view === "workspace" ? (shop(box, view, p), null) : hall(box)) || null;
     $("#nav").replaceChildren(...NAV.map(([id, name, ic]) => h("a" + (id === tab ? ".on" : ""), { href: "#/" + id, "aria-current": id === tab ? "page" : null }, svg(ic), h("span", name))));
-    document.title = view === "coin" && S.byId.get(p[1]) ? `${S.byId.get(p[1]).label} · Titan Reliquary` : view === "questions" ? "Questions · Titan Reliquary" : view === "lab" ? "The shoot list · Titan Reliquary" : view === "scan" ? "Scan a coin · Titan Reliquary" : view === "albums" ? `${p[1] || "The album shelves"} · Titan Reliquary` : "Titan Reliquary"; };
+    document.title = view === "coin" && S.byId.get(p[1]) ? `${S.byId.get(p[1]).label} · Titan Reliquary` : view === "questions" ? "Questions · Titan Reliquary" : view === "lab" ? "The shoot list · Titan Reliquary" : view === "scan" ? "Scan a coin · Titan Reliquary" : view === "workspace" ? "The photo workspace · Titan Reliquary" : view === "albums" ? `${p[1] || "The album shelves"} · Titan Reliquary` : "Titan Reliquary"; };
   if (document.startViewTransition && !reduced() && stage.firstChild) { const vt = document.startViewTransition(swap); vt.ready.catch(() => {}); vt.finished.catch(() => {}); vt.updateCallbackDone.catch(() => {}); } else swap();   // a newer change may skip an older transition: that is fine
 }
 
