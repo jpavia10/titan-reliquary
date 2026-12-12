@@ -3,6 +3,7 @@
    Views: Hall (#/), the Wall (#/wall), a specimen (#/coin/C001), the Vault (#/vault), Worlds (#/worlds), the owner's questions (#/questions)
    and the album shelves (#/albums, #/albums/A001). Nothing here writes data: answers wait on this phone in the classic app's own outbox
    (wings/questions.js) until Joseph sends them to Claude. */
+import { mount as soundSwitch, afterFilm } from "./sound.js";   // DUET-2: the one sound switch
 const $ = (s, r = document) => r.querySelector(s);
 const params = new URLSearchParams(location.search);
 const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -294,7 +295,7 @@ function opening() {
     const title = h("div.open-title", h("p.eyebrow", "Titan Reliquary"), h("h1", ""));
     const layer = h("div.opening", { onclick: () => stepTwo() }, v, h("small.skip", "Tap to continue")); document.body.append(layer); let two = false, over = false; loadPlate();
     const end = () => { if (over) return; over = true; layer.classList.add("out"); setTimeout(() => layer.remove(), 700); done(); };
-    async function stepTwo() { if (two) return end(); two = true; v.pause(); v.classList.add("out"); await loadPlate(); const P = window.TitanPlate;
+    async function stepTwo() { if (two) return end(); two = true; v.pause(); v.classList.add("out"); afterFilm(); await loadPlate(); const P = window.TitanPlate;
       if (!P || !P.has(theme())) return end(); title.lastChild.textContent = P.cfg(theme()).name; layer.append(title); setTimeout(end, 8500);
       P.whenReady(theme(), 3000).then(() => { layer.classList.add("theme"); P.opening({ dur: 4.6, onTitle: () => title.classList.add("in"), onEnd: end }); }); }
     v.addEventListener("ended", stepTwo); v.addEventListener("error", stepTwo); setTimeout(() => { if (!two) stepTwo(); }, 14000);
@@ -310,7 +311,7 @@ function loadPlate() {
 async function boot() {
   try { S.D = await (await fetch("data/index.json")).json(); } catch (e) { stage.replaceChildren(h("div.empty", h("b", "The ledger did not load"), h("small", "Check the connection and open the page again."), h("button.btn", { type: "button", onclick: () => location.reload() }, "Try again"))); document.documentElement.classList.add("ready"); return; }
   S.coins = (S.D.flips || []).slice().sort((a, b) => a.country.localeCompare(b.country) || String(a.year).localeCompare(String(b.year)) || a.scan.localeCompare(b.scan)); for (const c of S.coins) S.byId.set(c.scan, c);
-  render(); addEventListener("hashchange", render);
+  render(); addEventListener("hashchange", render); soundSwitch();
   const lead = Array.from(document.querySelectorAll('img[fetchpriority="high"]')).slice(0, 2);
   Promise.race([Promise.all(lead.map((im) => (im.complete ? 1 : new Promise((ok) => { im.addEventListener("load", ok, { once: true }); im.addEventListener("error", ok, { once: true }); })))), new Promise((ok) => setTimeout(ok, 1500))]).then(() => { loadPlate(); firstUp(); });
   await opening(); document.documentElement.classList.add("ready");

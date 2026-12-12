@@ -16,6 +16,12 @@ The new front is a second page on the same published data and the same photograp
  10. both views at 390x844 with touch: nothing wider than the screen, every control at least 44 px tall, no layout shift, AA contrast over a
      white room photograph (the worst case for any theme) in a dark, a bright and a mid theme, no request for anything the view does not show
  11. offline: after one online visit (service worker + the app's "save the data" step), both views open with the network off
+ DUET-2 (one sound switch):
+ 12. the switch is in the top bar, at least 44 px, and starts off; nothing for sound is requested while it is off, even after picking a room
+ 13. turning it on plays the theme's recordings with no page error and keeps the choice; hiding the tab pauses it, showing it plays again;
+     another room changes it; it carries on in the room; turning it off stops it
+ 14. a new visit remembers it is on and fetches nothing for sound before the first tap; the opening film is muted and the theme's music
+     starts after it
   python3 tools/smoke/test_next_front.py      Exit code 0 = all pass.
 """
 import functools, http.server, json, os, socket, sys, threading
@@ -65,6 +71,7 @@ def main():
             pg.keyboard.press("Escape"); pg.wait_for_timeout(400); check(pg.evaluate("TitanPlate.debug().mode") == "backdrop" and not pg.evaluate("document.body.classList.contains('in-room')"), "Escape leaves the room")
             check(not errs, "no page errors" + (": " + "; ".join(errs[:3]) if errs else "")); ctx.close()
         duet1(b, base, idx)
+        duet2(b, base)
         print("opening"); ctx = b.new_context(viewport={"width": 390, "height": 844}); pg = ctx.new_page(); errs = []; pg.on("pageerror", lambda e: errs.append(str(e)[:200]))
         pg.goto(base + "#/", wait_until="load"); pg.wait_for_timeout(900)
         check(pg.evaluate("!!document.querySelector('.opening video') && !document.documentElement.classList.contains('ready')"), "the film layer comes first, the collection waits")
@@ -217,6 +224,58 @@ def duet1(b, base, idx):
         except Exception as e: check(False, f"offline: {str(e)[:160]}")
         finally: ctx.set_offline(False)
     print("  (page errors while offline, not gated: " + ("; ".join(errs[:2]) or "none") + ")"); ctx.close()
+
+# ---------------------------------------------------------------- DUET-2: one sound switch ----------------------------------------------------------------
+SOUND_FILES = ("/audio/", "scene-engine.js", "wings/score.js", "music-recorded.js", "themes/manifest.js", "titan-media/audio")
+HIDE = "(h) => { Object.defineProperty(document, 'hidden', { configurable: true, get: () => h }); Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => (h ? 'hidden' : 'visible') }); document.dispatchEvent(new Event('visibilitychange')); }"
+
+def duet2(b, base):
+    print("DUET-2 sound"); ctx = b.new_context(viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True); pg = ctx.new_page(); errs, reqs = [], []
+    pg.on("pageerror", lambda e: errs.append(str(e)[:200])); pg.on("request", lambda r: reqs.append(r.url))
+    pg.goto(base + "?nosplash#/", wait_until="load"); pg.wait_for_selector(".grand", timeout=20000); pg.wait_for_timeout(2500)
+    check(pg.evaluate("(document.getElementById('sound') || {}).getAttribute && document.getElementById('sound').getAttribute('aria-pressed')") == "false", "the sound switch is in the top bar and starts off")
+    check(pg.evaluate("document.getElementById('sound').getBoundingClientRect().height") >= 44, "the sound switch is at least 44 px")
+    pg.goto(base + "?nosplash#/worlds"); pg.wait_for_selector(".world", timeout=15000); pg.click(".world:nth-child(3)"); pg.wait_for_timeout(1500)
+    bad = [r for r in reqs if any(x in r for x in SOUND_FILES)]; check(not bad, "no sound file or sound script is requested while sound is off" + (f": {bad[:3]}" if bad else ""))
+    atmo = pg.evaluate("document.documentElement.dataset.atmo")
+    pg.click("#sound")
+    try: pg.wait_for_function("window.TitanNextSound && TitanNextSound.debug().playing", timeout=20000)
+    except Exception: pass
+    d = pg.evaluate("TitanNextSound.debug()"); check(d["playing"] and pg.evaluate("document.getElementById('sound').getAttribute('aria-pressed')") == "true", f"turning it on starts the theme's sound ({atmo}: {d['current']})")
+    pg.wait_for_timeout(4000)
+    check(any("/audio/ambience/" in r for r in reqs), "the theme's recordings are requested once it is on")
+    check(pg.evaluate("localStorage.getItem('titan.next.sound.v1')") == "on", "the choice is kept on the phone")
+    pg.evaluate(HIDE, True); pg.wait_for_timeout(600); check(pg.evaluate("TitanGen.isPaused()"), "hiding the tab pauses it")
+    pg.evaluate(HIDE, False); pg.wait_for_timeout(600); check(pg.evaluate("TitanGen.isPlaying()"), "showing the tab again plays it again")
+    before = d["current"]; pg.click(".world:nth-child(5)"); pg.wait_for_timeout(2500); d2 = pg.evaluate("TitanNextSound.debug()")
+    check(d2["playing"] and d2["current"] and (d2["current"] != before or pg.evaluate("document.documentElement.dataset.atmo") == atmo), f"picking another room changes the sound ({before} -> {d2['current']})")
+    check(pg.evaluate("!!document.querySelector('.page-head .btn')"), "the room's door is there"); pg.click(".page-head .btn"); pg.wait_for_timeout(800)
+    check(pg.evaluate("TitanNextSound.debug().playing"), "the sound carries on in the room"); pg.keyboard.press("Escape"); pg.wait_for_timeout(400)
+    pg.click("#sound"); pg.wait_for_timeout(1500)
+    check(not pg.evaluate("TitanGen.isPlaying()") and pg.evaluate("document.getElementById('sound').getAttribute('aria-pressed')") == "false", "turning it off stops it")
+    check(not errs, "DUET-2: no page errors" + (": " + "; ".join(errs[:3]) if errs else "")); ctx.close()
+    # remembered on: a new visit plays nothing and asks for nothing before a tap, then the first tap starts it
+    ctx = b.new_context(viewport={"width": 390, "height": 844}); pg = ctx.new_page(); errs, reqs = [], []
+    pg.on("pageerror", lambda e: errs.append(str(e)[:200])); pg.on("request", lambda r: reqs.append(r.url)); pg.add_init_script("try { localStorage.setItem('titan.next.sound.v1', 'on'); } catch (e) {}")
+    pg.goto(base + "?nosplash#/", wait_until="load"); pg.wait_for_selector(".grand", timeout=20000); pg.wait_for_timeout(2000)
+    check(pg.evaluate("document.getElementById('sound').getAttribute('aria-pressed')") == "true", "a new visit remembers the switch is on")
+    check(not [r for r in reqs if any(x in r for x in SOUND_FILES)], "nothing is fetched for sound before the first tap")
+    pg.evaluate("document.body.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true }))")
+    try: pg.wait_for_function("window.TitanNextSound && TitanNextSound.debug().playing", timeout=20000)
+    except Exception: pass
+    check(pg.evaluate("TitanNextSound.debug().playing"), "the first tap starts the theme's sound")
+    check(not errs, "DUET-2: no page errors (remembered on)" + (": " + "; ".join(errs[:3]) if errs else "")); ctx.close()
+    # the opening: the film plays muted, then the theme's music starts after it
+    ctx = b.new_context(viewport={"width": 390, "height": 844}); pg = ctx.new_page(); errs = []; pg.on("pageerror", lambda e: errs.append(str(e)[:200]))
+    pg.add_init_script("try { localStorage.setItem('titan.next.sound.v1', 'on'); } catch (e) {}")
+    pg.route("**/*.mp4*", lambda r: None)   # the film is still loading: nothing may play under it
+    pg.goto(base + "#/", wait_until="load"); pg.wait_for_selector(".opening video", timeout=15000); pg.wait_for_timeout(1500)
+    check(pg.evaluate("document.querySelector('.opening video').muted") and not pg.evaluate("TitanNextSound.debug().playing"), "the film plays muted, no music under it")
+    pg.click(".opening")
+    try: pg.wait_for_function("TitanNextSound.debug().playing", timeout=20000)
+    except Exception: pass
+    check(pg.evaluate("TitanNextSound.debug().playing"), "the theme's music starts after the film")
+    check(not errs, "DUET-2: no page errors (opening)" + (": " + "; ".join(errs[:3]) if errs else "")); ctx.close()
 
 if __name__ == "__main__":
     sys.exit(main())

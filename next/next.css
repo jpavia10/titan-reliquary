@@ -157,3 +157,4 @@ h2 { font: 500 19px/1.2 var(--serif); } header small, .count { color: var(--ink-
 @keyframes fade-out { to { opacity: 0; } } @keyframes fade-in { from { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 @media (min-width: 760px) { .view { max-width: 980px; } .grid { grid-template-columns: repeat(6, minmax(0, 1fr)); } .tile.big { flex-basis: 180px; } .world-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } .view[data-view="coin"], .view[data-view="vault"] { max-width: 640px; } .view[data-view="questions"] { max-width: 720px; } .vols { grid-template-columns: repeat(2, minmax(0, 1fr)); } .slots { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.round.sound[aria-pressed="true"] { color: var(--gold-2); border-color: var(--line-2); }   /* DUET-2: the sound switch when on */
