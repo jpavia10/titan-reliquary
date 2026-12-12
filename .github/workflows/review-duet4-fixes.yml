@@ -1,0 +1,23 @@
+name: review-duet4-fixes
+# Stand-in reviewer's independent check of the DUET-4 review fixes (lives only on review/duet-4-fixes-check; never merged).
+on:
+  push:
+    branches: [review/duet-4-fixes-check]
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: main next to the branch, and the media both serve
+        run: |
+          git fetch --depth 1 origin main && git worktree add ../main FETCH_HEAD
+          git clone --depth 1 https://github.com/jpavia10/titan-media titan-media && ln -s "$PWD/titan-media" ../main/titan-media
+      - name: probes
+        run: python review/probe_fixes.py ../main
