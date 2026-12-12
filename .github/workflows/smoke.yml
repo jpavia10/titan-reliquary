@@ -65,7 +65,7 @@ jobs:
       - name: DUET-4 before and after screenshots (design first; pictures only, never fails the run)
         if: always()
         continue-on-error: true
-        run: git fetch --depth 1 origin main && python tools/smoke/shots_duet4.py --out next-shots --before FETCH_HEAD
+        run: git fetch --depth 1 origin main && SHOTS_TO_LOG=1 python tools/smoke/shots_duet4.py --out next-shots --before FETCH_HEAD
       - if: always()
         uses: actions/upload-artifact@v4
         with:

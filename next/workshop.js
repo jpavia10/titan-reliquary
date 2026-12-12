@@ -137,8 +137,8 @@ export async function lab(root, X) {
       h("p.lead", "The photos that settle an open question come first, then the most valuable doubts, then the oldest. Each row opens the coin, or the camera for that side.")),
     h("section.glass", h("header", h("h2", "Photograph these first"), h("small", Object.entries(R.counts || {}).filter(([, n]) => n).map(([k, n]) => `${n} ${k.replace("_", " ")}`).join(" · "))), h("div.shoot-list", items.map(row))),
     h("section.glass", h("header", h("h2", "The other side"), h("small", `${others.length} coins have one side`)), otherList, more),
-    h("a.door.quiet", { href: "index.html#lab" }, svg(IC.door), h("span", h("b", "Open the full Lab in the classic app"), h("small", "Condition, photo tools and the conservation workspace until they move here")), svg(IC.next, 18)),
-    h("footer.foot", `Shoot list ${R.generated_at || ""} · ${R.source || ""}`));
+    h("a.door", { href: "index.html#lab" }, svg(IC.door), h("span", h("b", "Open the full Lab in the classic app"), h("small", "Condition, photo tools and the conservation workspace until they move here")), svg(IC.next, 18)),
+    h("p.glass.q-note", `Shoot list made ${String(R.generated_at || "").replace("T", " ").replace(/:\d\dZ$/, " UTC")} from the photo records.`));
   drawMore();
 }
 

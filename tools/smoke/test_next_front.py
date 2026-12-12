@@ -428,7 +428,7 @@ def duet4(b, base, idx):
         check(sh and sh["name"] == name and sh["size"] == len(ph["buffer"]) and sh["n"] == 1, f"Share hands over the original photo under that name ({sh and sh['size']} bytes)")
         with pg.expect_download() as dl: pg.click("[data-send=save]")
         check(dl.value.suggested_filename == name, "Save downloads it under the same name")
-        sent = [r for r in reqs if r[0] != "GET" or not r[1].startswith(root)]
+        sent = [r for r in reqs if not r[1].startswith(("blob:", "data:")) and (r[0] != "GET" or not r[1].startswith(root))]   # blob: is the photo on this phone
         check(not sent, "the page sends nothing anywhere with the photo" + (f": {sent[:3]}" if sent else ""))
     cl.close()
     check(not errs, "DUET-4 scan: no page errors" + (": " + "; ".join(errs[:3]) if errs else "")); ctx.close()

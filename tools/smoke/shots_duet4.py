@@ -37,8 +37,14 @@ def before_files(ref):
         except Exception: return None
     return out
 
+LOG = os.environ.get("SHOTS_TO_LOG") == "1"   # also print each picture into the job log (base64 JPEG in 4000-character lines), for reviewers without artifact access
 def shoot(pg, out, name):
-    pg.screenshot(path=os.path.join(out, name + ".png")); print("  " + name)
+    path = os.path.join(out, name + ".jpg"); pg.screenshot(path=path, type="jpeg", quality=78); print("  " + name, flush=True)
+    if LOG:
+        import base64
+        b = base64.b64encode(open(path, "rb").read()).decode()
+        for i in range(0, len(b), 4000): print(f"SHOT {name} {i // 4000} {b[i:i + 4000]}")
+        print(f"SHOTEND {name}", flush=True)
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--out", default="next-shots"); ap.add_argument("--before", default="origin/main"); a = ap.parse_args()
@@ -67,10 +73,13 @@ def main():
             if before:
                 go(before, "#/", ".doors"); pg.evaluate("document.querySelector('.doors').scrollIntoView({ block: 'center' })"); pg.wait_for_timeout(600); shoot(pg, a.out, f"before_{dev}_hall-doors")
                 go(before, "#/albums/A001", ".slots"); shoot(pg, a.out, f"before_{dev}_volume")
-            for h, sel, nm in (("#study", "#study-inventory, .study-card, [data-study-vol], #wing-study", "classic-study"), ("#lab", "#wing-lab, .lab", "classic-lab"), ("#scan", ".sc-pick", "classic-scan")):
+            for h, ready, nm in (("#study", "!!document.querySelector('#study-body') && document.querySelector('#study-body').children.length > 0", "classic-study"),
+                                 ("#study", "!!window.TitanStudy", "classic-study-checks"),
+                                 ("#lab", "!!document.querySelector('#lab-body') && document.querySelector('#lab-body').children.length > 0", "classic-lab"),
+                                 ("#scan", "!!document.querySelector('.sc-pick')", "classic-scan")):
                 try:
-                    pg.goto(after + "index.html?nosplash" + h); pg.wait_for_selector(sel, timeout=40000); pg.wait_for_timeout(2500)
-                    if h == "#study": pg.evaluate("window.TitanStudy && TitanStudy.openInventory && TitanStudy.openInventory('A001')"); pg.wait_for_timeout(1200)
+                    pg.goto(after + "index.html?nosplash" + h); pg.wait_for_function(ready, timeout=40000); pg.wait_for_timeout(2500)
+                    if nm == "classic-study-checks": pg.evaluate("TitanStudy.openInventory('A001')"); pg.wait_for_timeout(1500)
                     shoot(pg, a.out, f"before_{dev}_{nm}")
                 except Exception as e: print(f"  ({nm}: {str(e)[:120]})")
             ctx.close()
