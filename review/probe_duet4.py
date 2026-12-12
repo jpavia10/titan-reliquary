@@ -40,7 +40,7 @@ def main():
     with sync_playwright() as pw:
         br = pw.chromium.launch(args=GL)
         # ---------------- screenshots: before (main) and after (branch), phone and desktop, clicking through
-        for dev, vp, touch in (("phone", {"width": 390, "height": 844}, True), ("desktop", {"width": 1440, "height": 900}, False)):
+        for dev, vp, touch in (() if os.environ.get('PROBES_ONLY') else (("phone", {"width": 390, "height": 844}, True), ("desktop", {"width": 1440, "height": 900}, False))):
             for tag, base in (("before", B), ("after", A)):
                 ctx = br.new_context(viewport=vp, has_touch=touch, is_mobile=touch, device_scale_factor=2 if touch else 1, accept_downloads=True); pg = ctx.new_page(); errs = []
                 pg.on("pageerror", lambda e: errs.append(str(e)[:200])); pg.on("dialog", lambda d: d.accept())
@@ -133,12 +133,21 @@ def main():
         check(json.loads(pg.evaluate(f"localStorage.getItem('{KEY}')"))["volumes"]["A008"]["marks"] == {"1986-P": {"state": "empty"}} and "would not save" in said, f"quota full: nothing changed and it says so ({said})"); ctx.close()
         print("probe: bad import files")
         ctx, pg, errs = fresh(seed(GOOD)); pg.goto(A + "next.html?nosplash#/albums"); pg.wait_for_selector(".checks", timeout=15000)
-        for label, buf, dlg in (("not JSON", b"hello", True), ("wrong schema", json.dumps({"schema": "x", "volumes": {"A008": {}}}).encode(), True), ("unknown albums only", json.dumps({"schema": "titan-reliquary/album-inventory", "version": 1, "volumes": {"Z999": {"marks": {}}}}).encode(), True),
+        mode = {"accept": True, "seen": 0}
+        def on_dialog(d):
+            mode["seen"] += 1
+            (d.accept if mode["accept"] else d.dismiss)()
+        pg.on("dialog", on_dialog)
+        for label, buf, acc in (("not JSON", b"hello", True), ("wrong schema", json.dumps({"schema": "x", "volumes": {"A008": {}}}).encode(), True), ("unknown albums only", json.dumps({"schema": "titan-reliquary/album-inventory", "version": 1, "volumes": {"Z999": {"marks": {}}}}).encode(), True),
                                 ("good file, cancelled", json.dumps({"schema": "titan-reliquary/album-inventory", "version": 1, "volumes": {"A008": {"marks": {}}}}).encode(), False)):
-            h = (lambda d: d.accept()) if dlg else (lambda d: d.dismiss()); pg.once("dialog", h)
+            mode["accept"] = acc; n0 = mode["seen"]
             before = pg.evaluate(f"localStorage.getItem('{KEY}')")
             pg.set_input_files(".checks input[type=file]", files=[{"name": "c.json", "mimeType": "application/json", "buffer": buf}]); pg.wait_for_timeout(800)
-            check(pg.evaluate(f"localStorage.getItem('{KEY}')") == before, f"import {label}: record unchanged ({pg.evaluate('document.querySelector(\".checks .q-say\").textContent')})")
+            check(pg.evaluate(f"localStorage.getItem('{KEY}')") == before, f"import {label}: record unchanged, {mode['seen'] - n0} confirm asked ({pg.evaluate('document.querySelector(\".checks .q-say\").textContent')})")
+        mode["accept"] = True
+        pg.set_input_files(".checks input[type=file]", files=[{"name": "c.json", "mimeType": "application/json", "buffer": json.dumps({"schema": "titan-reliquary/album-inventory", "version": 1, "volumes": {"A008": {"marks": {"1990-P": {"state": "filled"}}, "added": []}}}).encode()}]); pg.wait_for_timeout(800)
+        st = json.loads(pg.evaluate(f"localStorage.getItem('{KEY}')"))
+        check(st["volumes"]["A008"]["marks"] == {"1990-P": {"state": "filled"}} and st["volumes"]["A003"]["marks"] == {"2005-P": {"state": "filled"}}, "import accepted: replaces only the albums in the file, others untouched")
         ctx.close()
         print("probe: classic keeps the new front's marks")
         ctx, pg, errs = fresh(seed(GOOD)); vol(pg, "A003"); tap(pg, "2006-D", "empty")
@@ -151,13 +160,15 @@ def main():
         check(st["volumes"]["A003"]["marks"].get("2006-D", {}).get("state") == "empty" and st["volumes"]["A003"]["marks"].get("2005-P") and st["volumes"]["A009"]["marks"].get("1999-P"), "a classic save keeps the new front's marks on holes classic doesn't list")
         cl.close(); ctx.close()
         print("probe: classic open in another tab while marking in the new front")
-        ctx, pg, errs = fresh(seed(GOOD)); cl = ctx.new_page(); cl.goto(A + "index.html?nosplash#study"); cl.wait_for_function("!!window.TitanStudy", timeout=40000); cl.wait_for_timeout(1000)
-        vol(pg, "A008"); tap(pg, "1990-P", "empty")
-        cl.evaluate("(() => { const o = { schema: 'titan-reliquary/album-inventory', version: 1, volumes: { A030: { marks: {}, added: [] } } }; return TitanStudy.importData(o); })()"); cl.wait_for_timeout(300)
-        st = json.loads(pg.evaluate(f"localStorage.getItem('{KEY}')"))
-        kept = st["volumes"]["A008"]["marks"].get("1990-P")
-        (check if False else (lambda ok, w: note(w + (" (kept)" if ok else " (LOST: classic saved its older copy)"))))(bool(kept), "a classic save in a tab opened before the new front's mark")
-        cl.close(); ctx.close()
+        ctx = br.new_context(viewport={"width": 390, "height": 844}); setup = ctx.new_page(); setup.goto(A + "robots.txt"); setup.evaluate(f"localStorage.setItem('{KEY}', {json.dumps(GOOD)})"); setup.close()
+        cl = ctx.new_page(); cl.goto(A + "index.html?nosplash#study"); cl.wait_for_function("!!window.TitanStudy", timeout=40000); cl.wait_for_timeout(1000)
+        pg = ctx.new_page(); pg.goto(A + "next.html?nosplash#/albums/A008"); pg.wait_for_selector(".slots", timeout=20000); pg.wait_for_timeout(500)
+        pg.click(".check-toggle"); pg.click(".check-bar [data-brush='empty']"); pg.click("button.slot[data-slot='1990-P']"); pg.wait_for_timeout(200)
+        mid = json.loads(pg.evaluate(f"localStorage.getItem('{KEY}')")); print("    after the new front's mark:", mid["volumes"]["A008"]["marks"].get("1990-P"))
+        cl.evaluate("TitanStudy.importData({ schema: 'titan-reliquary/album-inventory', version: 1, volumes: { A030: { marks: {}, added: [] } } })"); cl.wait_for_timeout(300)
+        st = json.loads(pg.evaluate(f"localStorage.getItem('{KEY}')")); kept = (st["volumes"].get("A008") or {}).get("marks", {}).get("1990-P")
+        note("a classic save in a tab opened before the new front's mark: " + ("the mark was kept" if kept else "the new front's mark was LOST (classic saved its older copy)"))
+        ctx.close()
         br.close()
     print(f"\nREVIEW PROBES: {len(fails)} FAIL, {len(notes)} notes"); [print("  FAIL", f) for f in fails]; [print("  NOTE", n) for n in notes]
     return 1 if fails else 0
