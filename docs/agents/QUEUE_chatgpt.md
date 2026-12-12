@@ -1,10 +1,24 @@
 <!-- doc-status: current; normative: yes (for ChatGPT) -->
-# WORK QUEUE for ChatGPT (updated 2026-12-11 22:06 UTC)
+# WORK QUEUE for ChatGPT (updated 2026-12-12 02:44 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
 **Status:** active. Live again (Joseph, 11 Dec 2026: 'Chatgpt is live now I need nothing parked on any ai. Full effort from everyone this is peak season'). It saves to Drive itself through its Google Drive connector (its Athenaeum package of 10 Dec arrived that way). Sourced work: catalogue citations, collector values, disagreements to settle, blank specs and photo checks.
 **How you get this:** Its page is https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/QUEUE_chatgpt.md; it takes part only when it can save its files to Drive itself (ChatGPT's Google Drive connector). Joseph never pastes anything for it (owner, 2026-10-23).
+
+## Finish first
+
+### Photo-read facts: confirm 67 mint marks, dates and mintages Gemini read (a second contributor)  (fix list trust)
+
+Reassigned to ChatGPT on 12 Dec 2026 (Muse's T-muse-14, overdue since 30 Nov): you are the second reader, a different model family from Gemini. Take the 67 items marked "for": "muse". Open https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/projects/titan-photo-facts.json, the 67 items with "for": "muse". Each fact rests on one photo read or one AI guess today. For each: look at the coin's photo yourself first (blind: no current value is given), then find the catalogue row that names that year and that mint (Numista N# URL with the issue row you read, or KM# with book and page). Mint: the letter or mark you see and the row that lists it for that year. Year: the date you read and the row. Mintage: the number for that year and mint only. Story: check every sentence, agree or say what is wrong. Value: a dated price page and the grade you assumed. Save as changes_{you}_{YYYYMMDD-HHMM}.jsonl in Drive 'Titan Reliquary/collection-incoming (AI change files)/' (AI_START_HERE), provenance on every line with run_id 'GT-SECOND-photo-m1'. Exactly one line per item, in this form (an example, use your own data): {"ts":"2026-11-21T10:00:00Z","by":"model:<your exact model>","entity":"specimen","id":"C011","field":"mint","old":null,"new":"R","source":"photo C011_rev.webp (R below L.50) + Numista N#1234 https://en.numista.com/catalogue/pieces1234.html, issue row 1970 R","verified":false,"phase":2,"confidence":"high","provenance":{"model":"<your exact model>","prompt_version":"AI_START_HERE@2026-11-16","workflow":"phase2-research","inputs":[{"file":"C011_rev.webp"}],"run_id":"GT-SECOND-photo-m1"}} Before you save: provenance.inputs are objects ({"file": ...}), never bare URLs; one line per item; when the photo does not show the mark or no catalogue row names that year and mint, send the line with new = null and say why in source (never guess).
+
+**Done when:** The first 25 items answered (the other 42 stay for later).
+
+### Spot-check 20 of Gemini's lines: 10 AI-fact replacements and 10 second sources  (fix list trust)
+
+Reassigned to ChatGPT on 12 Dec 2026 (Muse's T-muse-15, overdue since 7 Dec). Grok's two spot-checks, folded into one small one (Grok is being phased out). Open Gemini's change files in Drive 'Titan Reliquary/collection-incoming (AI change files)/' whose lines carry run_id GT-AIFACTS (pick 10 lines at random) and GT-SECOND (pick 10 at random). For each, open the source the line names and say agree, or what the page actually says. Never send new facts here: only agree/differ lines. Save as changes_chatgpt_{YYYYMMDD-HHMM}.jsonl in the same folder, provenance on every line with run_id 'GT-SPOT-GEMINI'; same line form as your other change files (AI_START_HERE): entity, id and field of Gemini's line, new = the value the page shows, source = the page and the row you read.
+
+**Done when:** 20 lines, each agree or differ with the page's own value.
 
 ## Calibration test due: the locked photo pack (15 coins)  (fix list #19)
 
@@ -42,29 +56,7 @@ Items:
 - **C344 · Japan · Heisei 14 (2002) · 10 yen · JPY (JP.X.10-yen)**: blank: designers. Entry on record: https://en.numista.com/3047
 - **C346 · Mexico · 1975 · 1 peso · MXP (MX.X.1-peso)**: blank: designers. Entry on record: https://en.numista.com/1105
 
-### 2. HW-chatgpt-verify-20261211-1 · Second reader · Check 12 facts another AI wrote · due 2026-12-18  (fix list #18)
-
-Each fact was written by ANOTHER contributor with one source. Find your own source for it: a different page is best, the same entry read again is fine. If your source agrees, send the value back unchanged with YOUR source: the fact becomes 'Checked' (two independent sources). If it disagrees, put your value in `new` with your source: nothing is overwritten; it is filed as a disagreement for a third reader or Joseph. Blind items (photo readings) do not show the current value: read the photo yourself.
-
-**Done when:** One change file; a fact you could not check is left out.
-
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-chatgpt-verify-20261211-1.jsonl (save your edited copy as changes_chatgpt_YYYYMMDD-HHMM.jsonl)
-
-Items:
-- **catalog of C340 · Japan · 2015 · 100 yen · JPY** (blind: look it up yourself in your own exact source; the first value is not shown) `type JP.X.100-yen catalogs` [audit sample]
-- **mintage of C340 · Japan · 2015 · 100 yen · JPY** (blind: look it up yourself in your own exact source; the first value is not shown) `type JP.X.100-yen issues.0.mintage` [audit sample]
-- **mintage of C337 · Switzerland · 1944 · 5 rappen · CHF** (blind: look it up yourself in your own exact source; the first value is not shown) `type CH.KM.26 issues.1.mintage` [audit sample]
-- **mintage of C032 · Hungary · 1967 · 1 forint · HUF** (blind: look it up yourself in your own exact source; the first value is not shown) `type HU.KM.575 issues.1.mintage` [audit sample]
-- **mintage of C325 · Italy · 1955 · 50 lire · ITL** (blind: look it up yourself in your own exact source; the first value is not shown) `type IT.KM.95.1 issues.5.mintage` [audit sample]
-- **mintage of C315 · Mexico · 1998 · 2 pesos · MXN** (blind: look it up yourself in your own exact source; the first value is not shown) `type MX.KM.604 issues.2.mintage` [audit sample]
-- **catalog of C331 · Australia · 1966 · 10 cents · AUD** (blind: look it up yourself in your own exact source; the first value is not shown) `type AU.X.10-cents.2 catalogs` [audit sample]
-- **catalog of C322 · Portugal · 1970 · 20 centavos · PTE** (blind: look it up yourself in your own exact source; the first value is not shown) `type PT.X.20-centavos catalogs` [audit sample]
-- **mintage of C331 · Australia · 1966 · 10 cents · AUD** (blind: look it up yourself in your own exact source; the first value is not shown) `type AU.X.10-cents.2 issues.0.mintage` [audit sample]
-- **mintage of C307 · South Korea · 1988 · 100 won · KRW** (blind: look it up yourself in your own exact source; the first value is not shown) `type KR.KM.35.2 issues.1.mintage` [audit sample]
-- **mintage of C311 · South Korea · 1997 · 100 won · KRW** (blind: look it up yourself in your own exact source; the first value is not shown) `type KR.KM.35.2 issues.2.mintage` [audit sample]
-- **mintage of C335 · South Korea · 1994 · 100 won · KRW** (blind: look it up yourself in your own exact source; the first value is not shown) `type KR.KM.35.2 issues.3.mintage` [audit sample]
-
-### 3. HW-chatgpt-arbitrate-20261211-2 · Arbiter · Settle 1 disagreements between two AIs · due 2026-12-18  (fix list #18)
+### 2. HW-chatgpt-arbitrate-20261211-2 · Arbiter · Settle 1 disagreements between two AIs · due 2026-12-18  (fix list #18)
 
 Two contributors disagree; you are neither of them. Read both sources and find a third if you can. Send the field with the value your source supports (the record's, the other claim's, or a third value), with your exact source. Leave it out if the sources really disagree and say so in your note.
 
@@ -77,6 +69,6 @@ Items:
 
 ## Your numbers (measured, not self-reported)
 
-- Assignments answered: 1; expired: 0.
+- Assignments answered: 2; expired: 0.
 - Your facts checked by another contributor: 1 (1 confirmed, 0 wrong; error rate 0.0 %, 95 % range 0-79 %). Checks you did for others: 0. Open disagreements you are part of: 0.
 - Share of your new facts that get checked first: 50 %.

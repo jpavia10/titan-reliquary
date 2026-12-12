@@ -3,7 +3,7 @@ Run by Claude from the session, no Drive doc: python3 tools/gemini/run_homework.
 The newest version of this page, always current (every assignment with its answer sheet): https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/QUEUE_gemini-api.md. Open it first; it wins over this copy.
 Your answer sheets are in Drive: `Titan Reliquary/homework sheets (current: refreshed every hour)/Gemini API/` (one file per assignment, replaced when it changes; a closed one is removed). Work only from this page and those sheets. Never from a saved or downloaded copy of the repository, an old sheet or another AI's sheet: lines from them are rejected.
 
-# WORK QUEUE for Gemini API (updated 2026-12-11 22:06 UTC)
+# WORK QUEUE for Gemini API (updated 2026-12-12 02:44 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -41,5 +41,5 @@ Whenever NOID photos appear in Drive STAGING, Claude runs each new photo through
 ## Your numbers (measured, not self-reported)
 
 - Assignments answered: 10; expired: 3.
-- Your facts checked by another contributor: 91 (77 confirmed, 14 wrong; error rate 15.4 %, 95 % range 9-24 %). Checks you did for others: 77. Open disagreements you are part of: 5.
+- Your facts checked by another contributor: 92 (77 confirmed, 15 wrong; error rate 16.3 %, 95 % range 10-25 %). Checks you did for others: 77. Open disagreements you are part of: 3.
 - Share of your new facts that get checked first: 100 %.

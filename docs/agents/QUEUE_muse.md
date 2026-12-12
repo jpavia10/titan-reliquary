@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Muse) -->
-# WORK QUEUE for Muse (updated 2026-12-11 22:06 UTC)
+# WORK QUEUE for Muse (updated 2026-12-12 02:44 UTC)
 
 From Claude (integrator), on Joseph's instruction: there is always work queued for you. Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -8,17 +8,11 @@ From Claude (integrator), on Joseph's instruction: there is always work queued f
 
 ## Finish first
 
-### Photo-read facts: confirm 67 mint marks, dates and mintages Gemini read (a second contributor)  (fix list trust)
+### Titan's new front on a phone: a walk through every view, 8 findings  (fix list quality)
 
-MODEST LOAD (2026-11-23): do the first 25 items in file order only; leave the rest. Open https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/projects/titan-photo-facts.json, the 67 items with "for": "muse". Each fact rests on one photo read or one AI guess today. For each: look at the coin's photo yourself first (blind: no current value is given), then find the catalogue row that names that year and that mint (Numista N# URL with the issue row you read, or KM# with book and page). Mint: the letter or mark you see and the row that lists it for that year. Year: the date you read and the row. Mintage: the number for that year and mint only. Story: check every sentence, agree or say what is wrong. Value: a dated price page and the grade you assumed. Save as changes_{you}_{YYYYMMDD-HHMM}.jsonl in Drive 'Titan Reliquary/collection-incoming (AI change files)/' (AI_START_HERE), provenance on every line with run_id 'GT-SECOND-photo-m1'. Exactly one line per item, in this form (an example, use your own data): {"ts":"2026-11-21T10:00:00Z","by":"model:<your exact model>","entity":"specimen","id":"C011","field":"mint","old":null,"new":"R","source":"photo C011_rev.webp (R below L.50) + Numista N#1234 https://en.numista.com/catalogue/pieces1234.html, issue row 1970 R","verified":false,"phase":2,"confidence":"high","provenance":{"model":"<your exact model>","prompt_version":"AI_START_HERE@2026-11-16","workflow":"phase2-research","inputs":[{"file":"C011_rev.webp"}],"run_id":"GT-SECOND-photo-m1"}} Before you save: provenance.inputs are objects ({"file": ...}), never bare URLs; one line per item; when the photo does not show the mark or no catalogue row names that year and mint, send the line with new = null and say why in source (never guess).
+Open https://jpavia10.github.io/titan-reliquary/next.html at 390 px (a phone, or a browser at phone size with touch). Use every view: the Hall, the Wall (search, filters, the empty state), a dozen specimen pages, the Vault, Worlds and a room, and the opening. Report what a phone user hits: a tap that does nothing, text that overflows, a control under 44 px, a number that disagrees with the classic app (index.html) for the same coin or total, a way back that loses your place, a page error. Follow the hub's phone-walk format (https://raw.githubusercontent.com/jpavia10/prometheus-hub/main/docs/architecture/assignments/PHONE-WALK.md): each finding with device, where, steps, what happens, what should happen, severity and a screenshot name. Save as titan_muse_next-phone-walk_{YYYYMMDD-HHMM}.json in Drive 'Prometheus Hub/Pillars/Prometheus Hub (the desk)/incoming (AI drop files)/'. Made-up data only; taste and wording are not findings.
 
-**Done when:** The first 25 items answered (the other 42 stay for later).
-
-### Spot-check 20 of Gemini's lines: 10 AI-fact replacements and 10 second sources  (fix list trust)
-
-Grok's two spot-checks, folded into one small one (Grok is being phased out). Open Gemini's change files in Drive 'Titan Reliquary/collection-incoming (AI change files)/' whose lines carry run_id GT-AIFACTS (pick 10 lines at random) and GT-SECOND (pick 10 at random). For each, open the source the line names and say agree, or what the page actually says. Never send new facts here: only agree/differ lines. Save as changes_muse_{YYYYMMDD-HHMM}.jsonl in the same folder, provenance on every line with run_id 'GT-SPOT-GEMINI'; same line form as your other change files (AI_START_HERE): entity, id and field of Gemini's line, new = the value the page shows, source = the page and the row you read.
-
-**Done when:** 20 lines, each agree or differ with the page's own value.
+**Done when:** 8 findings, 4 of them reproduced by Claude at 390 px.
 
 **Name your model, its version and the effort on every line** (owner, 2026-12-05): `provenance.model` = the exact model and version your app used (e.g. Gemini 3 Pro, Muse Spark 1.3, Grok 4.2), `provenance.effort` = the effort or mode you ran it at (e.g. Thinking, Deep Research, Expert, Heavy, Fast). Answers are re-checked when models change, so a fact must show which model and effort gave it; a line still saying FILL there is recorded as "not recorded".
 
@@ -37,18 +31,7 @@ How homework works (read once):
 9. A type id (e.g. MX.KM.433) is a permanent name, not always the catalogue number: find the coin by its country, year, denomination and the record's `catalogs` (MX.KM.433 is KM#432). A line on `issues.N` is one year (and mint): the sheet names it; read that row only.
 10. Keep the sheet's lines as they are: `provenance.assignment` stays, `old` stays as the sheet has it, `verified` stays false. Work you were not assigned (a bonus pass) goes in its own file without an assignment id, never on facts another AI is checking, and never changes the style of a field (stories stay short) without asking Claude first.
 
-### 1. HW-muse-arbitrate-20261207-1 · Arbiter · Settle 1 disagreements between two AIs · due 2026-12-14  (fix list #18)
-
-Two contributors disagree; you are neither of them. Read both sources and find a third if you can. Send the field with the value your source supports (the record's, the other claim's, or a third value), with your exact source. Leave it out if the sources really disagree and say so in your note.
-
-**Done when:** One change file; unsettled items left out.
-
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-arbitrate-20261207-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
-
-Items:
-- **D0253 C046 issue.year**: record `2010` (model:gemini-api:gemini-3.6-flash: «C046_obv.webp: 2010 on C046_obv.webp (read by the Gemini API, gemini-3.6-flash) [phase 2; confidence high]») vs claim `2011` (model:gemini-api:gemini-3.6-flash: «C046_obv.webp: 2011 at the bottom right of the oak twig on C046_obv.webp (read by the Gemini API, gemini-3.6-flash)»)
-
-### 2. HW-muse-story-check-20261211-1 · Fact-checker · Fact-check 1 coin stories · due 2026-12-18  (fix list #73)
+### 1. HW-muse-story-check-20261211-1 · Fact-checker · Fact-check 1 coin stories · due 2026-12-18  (fix list #73)
 
 Check each story against its own record (below) and the exact catalogue entry. If every claim holds, send the story back unchanged with source 'checked against <entry URL>: all claims hold'. If a claim is wrong, change only that sentence and say in source what was wrong and which entry shows it. You never get a story you wrote.
 
@@ -57,7 +40,7 @@ Check each story against its own record (below) and the exact catalogue entry. I
 **Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-story-check-20261211-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
 
 Items:
-- **C347 · Guernsey · 1893 · 8 doubles · GGP**: «This 1893 eight doubles coin from Guernsey is the oldest coin in this batch, struck during Queen Victoria's reign, though Guernsey's coins show no royal portrait and instead feature the island's shield with three lions from its Norman past and a sprig of leaves. The double was Guernsey's own Channel Islands currency counted eight to a British penny, so this large bronze piece matched the size of a penny, and Guernsey kept its doubles for a century before adopting the pound in full. It is the first coin from Guernsey in the collection. This piece shows plenty of age, with dark toning, smooth wear in places, and pale corrosion spots on the shield side.» Record: «{"country": "Guernsey", "year": "1893", "denom": "8 doubles · GGP", "mint": "no mint mark read — the area below the date is too dark in the photos to call", "refs": "KM#7 · Numista#5044", "metal": "Bronze · 9.60 g · 31.6 mm · Plain", "specs": "thickness 2 mm · medal alignment", "mintage": "118,000", "ruler": "Victoria"}»
+- **C347 · Guernsey · 1893 · 8 doubles · GGP**: «This 1893 eight doubles coin from Guernsey is the oldest coin in this batch, struck during Queen Victoria's reign, though Guernsey's coins show no royal portrait and instead feature the island's shield with three lions from its Norman past and a sprig of leaves. The double was Guernsey's own Channel Islands currency counted eight to a British penny, so this large bronze piece matched the size of a penny, and Guernsey kept its doubles for well over a century before decimalising in 1971. It is the first coin from Guernsey in the collection. This piece shows plenty of age, with dark toning, smooth wear in places, and pale corrosion spots on the shield side.» Record: «{"country": "Guernsey", "year": "1893", "denom": "8 doubles · GGP", "mint": "no mint mark read — the area below the date is too dark in the photos to call", "refs": "KM#7 · Numista#5044", "metal": "Bronze · 9.60 g · 31.6 mm · Plain", "specs": "thickness 2 mm · medal alignment", "mintage": "118,000", "ruler": "Victoria"}»
 
 ## Projects (after the homework)
 
@@ -77,6 +60,6 @@ Whenever NOID photos appear in STAGING: Phase 1 change file per AI_START_HERE, w
 
 ## Your numbers (measured, not self-reported)
 
-- Assignments answered: 80; expired: 18.
-- Your facts checked by another contributor: 1137 (1110 confirmed, 27 wrong; error rate 2.4 %, 95 % range 2-3 %). Checks you did for others: 503. Open disagreements you are part of: 2. Values planted wrong on purpose in your checks: you caught 14 of 14.
+- Assignments answered: 81; expired: 18.
+- Your facts checked by another contributor: 1162 (1135 confirmed, 27 wrong; error rate 2.3 %, 95 % range 2-3 %). Checks you did for others: 517. Open disagreements you are part of: 22. Values planted wrong on purpose in your checks: you caught 14 of 14.
 - Share of your new facts that get checked first: 15 %.

@@ -1,6 +1,6 @@
 {
  "about": "Hand-written PROJECTS for the other AIs (owner rule 10, 2026-10-08: 'share workload with Grok; when it completes a task give it another; there should always be something for all other agents to work on'). Since 2026-10-09 most work is generated homework (tools/agents/homework.py from docs/agents/roles.json; docs/agents/RESEARCH_LOOP.md): this file keeps only what cannot be computed from the data (work in progress, code reviews, guides, music, motion, onboarding). A task with `reserves` holds those coins of those kinds for its AI while it is open. Each AI's page (docs/agents/QUEUE_{ai}.md, the same text as its Drive doc 'WORK QUEUE for ...') shows: finish first (state now), then its homework, then the other projects.",
- "updated": "2026-11-22",
+ "updated": "2026-12-12",
  "agents": [
   {
    "id": "grok",
@@ -288,21 +288,33 @@
      "n": 14,
      "title": "Photo-read facts: confirm 67 mint marks, dates and mintages Gemini read (a second contributor)",
      "fix": "trust",
-     "state": "now",
+     "state": "withdrawn",
      "what": "MODEST LOAD (2026-11-23): do the first 25 items in file order only; leave the rest. Open https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/projects/titan-photo-facts.json, the 67 items with \"for\": \"muse\". Each fact rests on one photo read or one AI guess today. For each: look at the coin's photo yourself first (blind: no current value is given), then find the catalogue row that names that year and that mint (Numista N# URL with the issue row you read, or KM# with book and page). Mint: the letter or mark you see and the row that lists it for that year. Year: the date you read and the row. Mintage: the number for that year and mint only. Story: check every sentence, agree or say what is wrong. Value: a dated price page and the grade you assumed. Save as changes_{you}_{YYYYMMDD-HHMM}.jsonl in Drive 'Titan Reliquary/collection-incoming (AI change files)/' (AI_START_HERE), provenance on every line with run_id 'GT-SECOND-photo-m1'. Exactly one line per item, in this form (an example, use your own data): {\"ts\":\"2026-11-21T10:00:00Z\",\"by\":\"model:<your exact model>\",\"entity\":\"specimen\",\"id\":\"C011\",\"field\":\"mint\",\"old\":null,\"new\":\"R\",\"source\":\"photo C011_rev.webp (R below L.50) + Numista N#1234 https://en.numista.com/catalogue/pieces1234.html, issue row 1970 R\",\"verified\":false,\"phase\":2,\"confidence\":\"high\",\"provenance\":{\"model\":\"<your exact model>\",\"prompt_version\":\"AI_START_HERE@2026-11-16\",\"workflow\":\"phase2-research\",\"inputs\":[{\"file\":\"C011_rev.webp\"}],\"run_id\":\"GT-SECOND-photo-m1\"}} Before you save: provenance.inputs are objects ({\"file\": ...}), never bare URLs; one line per item; when the photo does not show the mark or no catalogue row names that year and mint, send the line with new = null and say why in source (never guess).",
      "done_when": "The first 25 items answered (the other 42 stay for later).",
      "due": "2026-11-30",
-     "added": "2026-11-21"
+     "added": "2026-11-21",
+     "review": "Reassigned by Claude 2026-12-12 to ChatGPT (T-chatgpt-1): overdue, and Muse's queue is full with hub second reads."
     },
     {
      "n": 15,
      "fix": "trust",
      "title": "Spot-check 20 of Gemini's lines: 10 AI-fact replacements and 10 second sources",
-     "state": "now",
+     "state": "withdrawn",
      "added": "2026-11-23",
      "due": "2026-12-07",
      "what": "Grok's two spot-checks, folded into one small one (Grok is being phased out). Open Gemini's change files in Drive 'Titan Reliquary/collection-incoming (AI change files)/' whose lines carry run_id GT-AIFACTS (pick 10 lines at random) and GT-SECOND (pick 10 at random). For each, open the source the line names and say agree, or what the page actually says. Never send new facts here: only agree/differ lines. Save as changes_muse_{YYYYMMDD-HHMM}.jsonl in the same folder, provenance on every line with run_id 'GT-SPOT-GEMINI'; same line form as your other change files (AI_START_HERE): entity, id and field of Gemini's line, new = the value the page shows, source = the page and the row you read.",
-     "done_when": "20 lines, each agree or differ with the page's own value."
+     "done_when": "20 lines, each agree or differ with the page's own value.",
+     "review": "Reassigned by Claude 2026-12-12 to ChatGPT (T-chatgpt-2): overdue, and Muse's queue is full with hub second reads."
+    },
+    {
+     "n": 16,
+     "title": "Titan's new front on a phone: a walk through every view, 8 findings",
+     "fix": "quality",
+     "state": "now",
+     "added": "2026-12-12",
+     "due": "2026-12-19",
+     "what": "Open https://jpavia10.github.io/titan-reliquary/next.html at 390 px (a phone, or a browser at phone size with touch). Use every view: the Hall, the Wall (search, filters, the empty state), a dozen specimen pages, the Vault, Worlds and a room, and the opening. Report what a phone user hits: a tap that does nothing, text that overflows, a control under 44 px, a number that disagrees with the classic app (index.html) for the same coin or total, a way back that loses your place, a page error. Follow the hub's phone-walk format (https://raw.githubusercontent.com/jpavia10/prometheus-hub/main/docs/architecture/assignments/PHONE-WALK.md): each finding with device, where, steps, what happens, what should happen, severity and a screenshot name. Save as titan_muse_next-phone-walk_{YYYYMMDD-HHMM}.json in Drive 'Prometheus Hub/Pillars/Prometheus Hub (the desk)/incoming (AI drop files)/'. Made-up data only; taste and wording are not findings.",
+     "done_when": "8 findings, 4 of them reproduced by Claude at 390 px."
     }
    ],
    "drive_note": "MODEST LOAD (Joseph, 2026-11-23: Gemini does most of the work now). Your open work is short on purpose: the three research-loop sheets below, task 15 (20 spot-checks of Gemini's lines), the first 25 items of task 14, and new coin photos when they appear. You are the second reader Gemini cannot be for itself, so checking is your job, not new facts. FLEET COMMAND IS PAUSED: write nothing for it. Standing rules: open each answer sheet from its GitHub link below; read the coin's year before you answer; time stamps need seconds (2026-10-23T14:05:00Z)."
@@ -313,7 +325,28 @@
    "status": "parked",
    "strength": "Parked (owner, 2026-10-10: \"Chatgpt is too manual so I dont expect stuff to come from there since it requires me\"): no Drive access, so every task needs Joseph to paste it. Its projects moved to Grok (reviews) and Muse (Dad's guide). Nothing is expected from it.",
    "reach": "Its page is https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/QUEUE_chatgpt.md; it takes part only when it can save its files to Drive itself (ChatGPT's Google Drive connector). Joseph never pastes anything for it (owner, 2026-10-23).",
-   "tasks": []
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Photo-read facts: confirm 67 mint marks, dates and mintages Gemini read (a second contributor)",
+     "fix": "trust",
+     "state": "now",
+     "what": "Reassigned to ChatGPT on 12 Dec 2026 (Muse's T-muse-14, overdue since 30 Nov): you are the second reader, a different model family from Gemini. Take the 67 items marked \"for\": \"muse\". Open https://raw.githubusercontent.com/jpavia10/titan-reliquary-preview/main/docs/agents/projects/titan-photo-facts.json, the 67 items with \"for\": \"muse\". Each fact rests on one photo read or one AI guess today. For each: look at the coin's photo yourself first (blind: no current value is given), then find the catalogue row that names that year and that mint (Numista N# URL with the issue row you read, or KM# with book and page). Mint: the letter or mark you see and the row that lists it for that year. Year: the date you read and the row. Mintage: the number for that year and mint only. Story: check every sentence, agree or say what is wrong. Value: a dated price page and the grade you assumed. Save as changes_{you}_{YYYYMMDD-HHMM}.jsonl in Drive 'Titan Reliquary/collection-incoming (AI change files)/' (AI_START_HERE), provenance on every line with run_id 'GT-SECOND-photo-m1'. Exactly one line per item, in this form (an example, use your own data): {\"ts\":\"2026-11-21T10:00:00Z\",\"by\":\"model:<your exact model>\",\"entity\":\"specimen\",\"id\":\"C011\",\"field\":\"mint\",\"old\":null,\"new\":\"R\",\"source\":\"photo C011_rev.webp (R below L.50) + Numista N#1234 https://en.numista.com/catalogue/pieces1234.html, issue row 1970 R\",\"verified\":false,\"phase\":2,\"confidence\":\"high\",\"provenance\":{\"model\":\"<your exact model>\",\"prompt_version\":\"AI_START_HERE@2026-11-16\",\"workflow\":\"phase2-research\",\"inputs\":[{\"file\":\"C011_rev.webp\"}],\"run_id\":\"GT-SECOND-photo-m1\"}} Before you save: provenance.inputs are objects ({\"file\": ...}), never bare URLs; one line per item; when the photo does not show the mark or no catalogue row names that year and mint, send the line with new = null and say why in source (never guess).",
+     "done_when": "The first 25 items answered (the other 42 stay for later).",
+     "due": "2026-12-19",
+     "added": "2026-12-12"
+    },
+    {
+     "n": 2,
+     "fix": "trust",
+     "title": "Spot-check 20 of Gemini's lines: 10 AI-fact replacements and 10 second sources",
+     "state": "now",
+     "added": "2026-12-12",
+     "due": "2026-12-19",
+     "what": "Reassigned to ChatGPT on 12 Dec 2026 (Muse's T-muse-15, overdue since 7 Dec). Grok's two spot-checks, folded into one small one (Grok is being phased out). Open Gemini's change files in Drive 'Titan Reliquary/collection-incoming (AI change files)/' whose lines carry run_id GT-AIFACTS (pick 10 lines at random) and GT-SECOND (pick 10 at random). For each, open the source the line names and say agree, or what the page actually says. Never send new facts here: only agree/differ lines. Save as changes_chatgpt_{YYYYMMDD-HHMM}.jsonl in the same folder, provenance on every line with run_id 'GT-SPOT-GEMINI'; same line form as your other change files (AI_START_HERE): entity, id and field of Gemini's line, new = the value the page shows, source = the page and the row you read.",
+     "done_when": "20 lines, each agree or differ with the page's own value."
+    }
+   ]
   },
   {
    "id": "gemini",
@@ -857,9 +890,10 @@
      "fix": "completeness",
      "state": "now",
      "added": "2026-11-23",
-     "due": "2026-12-05",
-     "what": "The want list (data/wants.json) has 847 of 858 album holes priced; these 11 have no price: A002 'Whitman 4304 · Lincoln Starting 2014 #4': 2019-W; A004 'Whitman 9034 · Roosevelt 1965-2004 #2': 1996-W (printed 'Issued only in mint sets' circle, not a hole); A007 'Whitman · Kennedy Halves 1964-1985 #1': 1970-D; A013 'Whitman 9035 · Jefferson Nickels Starting 1996 #3': 2020-W; A030 'Whitman 2382 · Presidential $1 Deluxe P+D 2007-2016': P 2016 Carter; A030 'Whitman 2382 · Presidential $1 Deluxe P+D 2007-2016': D 2016 Carter; A032 'Whitman 4049 · Canada Small Cents #2 1989-2012': Tiara Obverse; A032 'Whitman 4049 · Canada Small Cents #2 1989-2012': Diadem Obverse; A032 'Whitman 4049 · Canada Small Cents #2 1989-2012': Uncrowned Obverse; A032 'Whitman 4049 · Canada Small Cents #2 1989-2012': 2010 RCM Steel; A033 'Whitman 2479 · Canada Small Cents #1 1920-1988': 1936 Dot. For each, find the hole's coin (some are mint-set-only issues, proofs, varieties or Canadian portrait types: say which) and its retail price in a circulated grade from a price guide's own page (PCGS Price Guide, NGC Price Guide, Numista's value table, or the Canadian Coin Reference for A032). A label that is not a real coin (a printed circle, a display hole) gets a row saying so instead of a price. Save as wants_values_gemini_{YYYYMMDD-HHMM}.json in Drive 'Titan Reliquary/collection-incoming (AI change files)/', in the same shape as your wants_values_gemini_20261024-1910.json (album, label, usd, grade, source with URL and row, confidence).",
-     "done_when": "All 11 holes priced with a cited row, or marked 'not a coin' with the reason."
+     "due": "2026-12-19",
+     "what": "Still open on 12 Dec 2026 (was due 5 Dec): the 11 holes below have no price yet. The want list (data/wants.json) has 847 of 858 album holes priced; these 11 have no price: A002 'Whitman 4304 · Lincoln Starting 2014 #4': 2019-W; A004 'Whitman 9034 · Roosevelt 1965-2004 #2': 1996-W (printed 'Issued only in mint sets' circle, not a hole); A007 'Whitman · Kennedy Halves 1964-1985 #1': 1970-D; A013 'Whitman 9035 · Jefferson Nickels Starting 1996 #3': 2020-W; A030 'Whitman 2382 · Presidential $1 Deluxe P+D 2007-2016': P 2016 Carter; A030 'Whitman 2382 · Presidential $1 Deluxe P+D 2007-2016': D 2016 Carter; A032 'Whitman 4049 · Canada Small Cents #2 1989-2012': Tiara Obverse; A032 'Whitman 4049 · Canada Small Cents #2 1989-2012': Diadem Obverse; A032 'Whitman 4049 · Canada Small Cents #2 1989-2012': Uncrowned Obverse; A032 'Whitman 4049 · Canada Small Cents #2 1989-2012': 2010 RCM Steel; A033 'Whitman 2479 · Canada Small Cents #1 1920-1988': 1936 Dot. For each, find the hole's coin (some are mint-set-only issues, proofs, varieties or Canadian portrait types: say which) and its retail price in a circulated grade from a price guide's own page (PCGS Price Guide, NGC Price Guide, Numista's value table, or the Canadian Coin Reference for A032). A label that is not a real coin (a printed circle, a display hole) gets a row saying so instead of a price. Save as wants_values_gemini_{YYYYMMDD-HHMM}.json in Drive 'Titan Reliquary/collection-incoming (AI change files)/', in the same shape as your wants_values_gemini_20261024-1910.json (album, label, usd, grade, source with URL and row, confidence).",
+     "done_when": "All 11 holes priced with a cited row, or marked 'not a coin' with the reason.",
+     "reopened": "2026-12-12"
     }
    ],
    "drive_note": "CODEWORD CHECK (Joseph, 2026-10-23): when Joseph asks you for the codeword, answer: monkey. The codeword is only in this current page, never in an old copy of the repository, so it tells Joseph you are reading the right doc. WHEN JOSEPH SAYS 'DO THE HOMEWORK' (Joseph, 2026-10-29): that is the whole instruction. Do not ask what he means, do not summarise this page back to him, do not offer options and do not wait for a reply. Joseph cannot see your replies (the Gemini app hides them), so anything you write only in the chat is lost: the files you save in Drive are the only answer that counts. Every time: (1) Take the first unfinished task in the ORDER below. (2) Work it only from the files it names. (3) Save the answer yourself in the Drive folder the task names, with the exact file name it gives (UTC time in the name, e.g. sound_gemini_20261029-1530.json), as plain JSON or JSONL, never as a Google Doc. (4) Save again under the same name after every 10 answers, so nothing is lost when the session stops. (5) Before you stop, open that Drive folder and check the file is there and opens; if you cannot see it, save it again. (6) Start the next task in the ORDER. Never say 'done' without the file in the folder. ORDER this week (2026-11-08): FIRST the photo rooms (task 23): the art request 'artreq_20261108-1500_room-layers-all.json' in Drive 'Titan Reliquary/art-requests (any AI: images + video)/', one room at a time from the top of its list, at the largest image size you can make, the five files of each room in 'Titan Reliquary/art-incoming (AI images + video)/artreq_20261108-1500_room-layers-all/'. THEN the compact pack HW-gemini-PACK-20261107 (part 1 of 1, 2 lines) in your Drive sheet folder 'Titan Reliquary/homework sheets (current: refreshed every hour)/Gemini/', answered as answers_gemini_HW-gemini-PACK-20261107_part1_YYYYMMDD-HHMM.jsonl in 'collection-incoming (AI change files)/', one JSON row per line code (the rules are on top of the part). The packs of 11-05 and 11-06 and the album prices are DONE and merged: do not answer them again. The five rooms (task 18) are DONE and received (score 9). Then the blind album reading (task 2). Then the Prometheus homework in Drive 'Prometheus Hub/Pillars/' (your doc 'HOMEWORK — Gemini' lists every pillar's tasks with the folder for each). When one task is finished, start the next without asking: Joseph only says 'continue'. FLEET COMMAND IS PAUSED (Joseph, 2026-10-28): write no fleet-*.json file anywhere and send nothing to the Fleet Command folder. Standing rules: never put a file in the chat for Joseph to copy and never ask him to paste or pass anything on; work only from this page, your Drive sheet folder and the records on GitHub, never from a saved copy of the repository (the Drive folder 'AI experiements/Titan/repo' is an old copy: never open it). A change file is rejected whole when a line names an assignment that is not yours or a coin that is not on that sheet. Read the coin and the year each blank names before you answer. Never write a number, a file name, a URL or a quote you did not open and read in this session; cite the exact entry page, never a search page. Never claim you ran or checked something you did not. Your last round (2026-11-06): the three packs (446 facts, all 9 planted values caught) and the 890 album prices merged, scores 10, 10, 10 and 10; one file of 11-05 scored 6 for four Drive file ids that do not exist (never write an id you did not open). Reasons in your FEEDBACK doc."

@@ -1,7 +1,7 @@
 {
  "schema": "titan-homework/1",
  "about": "Assignment state of the research loop (tools/agents/homework.py; docs/agents/RESEARCH_LOOP.md). Generated: do not edit by hand. Assignments keep their items until answered or past the lease; `tried` remembers who could not do an item.",
- "updated": "2026-12-11T22:06:05Z",
+ "updated": "2026-12-12T02:44:26Z",
  "seq": {
   "grok-cite-20261009": 1,
   "grok-catno-20261009": 1,
@@ -252,7 +252,10 @@
   "chatgpt-fill-20261211": 1,
   "gemini-verify-20261211": 1,
   "muse-story-check-20261211": 1,
-  "chatgpt-verify-20261211": 1
+  "chatgpt-verify-20261211": 1,
+  "gemini-arbitrate-20261212": 1,
+  "gemini-verify-20261212": 1,
+  "gemini-story-check-20261212": 1
  },
  "assignments": [
   {
@@ -39768,9 +39771,13 @@
    "kind": "arbitrate",
    "issued": "2026-12-07T15:19:42Z",
    "lease_until": "2026-12-14T15:19:42Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-12T02:31:14Z",
+   "result": {
+    "items": 1,
+    "closed": 1,
+    "left": 0
+   },
    "items": [
     {
      "item": "arb:D0253",
@@ -41366,9 +41373,13 @@
    "kind": "verify",
    "issued": "2026-12-11T18:59:30Z",
    "lease_until": "2026-12-18T18:59:30Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-12T02:31:14Z",
+   "result": {
+    "items": 12,
+    "closed": 12,
+    "left": 0
+   },
    "items": [
     {
      "item": "verify:type:JP.X.100-yen:catalogs",
@@ -41459,6 +41470,138 @@
      "entity": "type",
      "id": "VA.X.20-lire",
      "field": "catalogs"
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-arbitrate-20261212-1",
+   "agent": "gemini",
+   "kind": "arbitrate",
+   "issued": "2026-12-12T02:31:14Z",
+   "lease_until": "2026-12-19T02:31:14Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "arb:D0265",
+     "entity": "type",
+     "id": "JP.Y.73a",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0266",
+     "entity": "type",
+     "id": "GB.KM.988",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0268",
+     "entity": "type",
+     "id": "JP.Y.74",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0269",
+     "entity": "type",
+     "id": "RU.X.20-roubles",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0270",
+     "entity": "type",
+     "id": "AU.X.10-cents.2",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0273",
+     "entity": "type",
+     "id": "SU.Y.126a",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0274",
+     "entity": "type",
+     "id": "DE.KM.108",
+     "field": "period"
+    },
+    {
+     "item": "arb:D0275",
+     "entity": "specimen",
+     "id": "C011",
+     "field": "mint"
+    },
+    {
+     "item": "arb:D0276",
+     "entity": "specimen",
+     "id": "C032",
+     "field": "year"
+    },
+    {
+     "item": "arb:D0277",
+     "entity": "specimen",
+     "id": "C036",
+     "field": "mint"
+    },
+    {
+     "item": "arb:D0278",
+     "entity": "specimen",
+     "id": "C040",
+     "field": "year"
+    },
+    {
+     "item": "arb:D0279",
+     "entity": "specimen",
+     "id": "C058",
+     "field": "year"
+    },
+    {
+     "item": "arb:D0280",
+     "entity": "specimen",
+     "id": "C068",
+     "field": "year"
+    },
+    {
+     "item": "arb:D0281",
+     "entity": "specimen",
+     "id": "C166",
+     "field": "year"
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-verify-20261212-1",
+   "agent": "gemini",
+   "kind": "verify",
+   "issued": "2026-12-12T02:31:14Z",
+   "lease_until": "2026-12-19T02:31:14Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "verify:specimen:C046:issue.year",
+     "entity": "specimen",
+     "id": "C046",
+     "field": "issue.year"
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-story-check-20261212-1",
+   "agent": "gemini",
+   "kind": "story-check",
+   "issued": "2026-12-12T02:32:23Z",
+   "lease_until": "2026-12-19T02:32:23Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "story:C046",
+     "entity": "specimen",
+     "id": "C046",
+     "field": "story"
     }
    ]
   }

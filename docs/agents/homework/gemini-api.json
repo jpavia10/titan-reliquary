@@ -1,6 +1,6 @@
 {
  "agent": "gemini-api",
- "updated": "2026-12-11T22:06:05Z",
+ "updated": "2026-12-12T02:44:26Z",
  "assignments": [
   {
    "id": "HW-gemini-api-verify-20261210-2",
@@ -1268,7 +1268,7 @@
      "coins": [
       "C046"
      ],
-     "label": "mint of C046 · Germany · 2010 · 2 euro cent · EUR (model rotation: read before by not recorded)",
+     "label": "mint of C046 · Germany · 2011 · 2 euro cent · EUR (model rotation: read before by not recorded)",
      "authors": [
       "muse"
      ],

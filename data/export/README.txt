@@ -1,5 +1,5 @@
 Titan Reliquary: plain export of the whole collection
-Made 2026-12-11 from the master record (collection hash 800922709521a524). Rebuilt on every publish, so this folder is always the current state.
+Made 2026-12-12 from the master record (collection hash 3490b2373c393b50). Rebuilt on every publish, so this folder is always the current state.
 
 coins.csv          every piece in a 2x2 flip (356 rows: coins C### and tokens T###). Opens in Excel, Numbers or Google Sheets.
                    For the key facts (year, mint, face value, catalogue number, mintage, metal, design, value, story) there is a

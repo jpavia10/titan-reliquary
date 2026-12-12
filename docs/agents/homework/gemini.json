@@ -1,6 +1,6 @@
 {
  "agent": "gemini",
- "updated": "2026-12-11T22:06:05Z",
+ "updated": "2026-12-12T02:44:26Z",
  "assignments": [
   {
    "id": "HW-gemini-verify-20261206-1",
@@ -974,6 +974,658 @@
       "C031_obv.webp",
       "C031_rev.webp"
      ]
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-arbitrate-20261212-1",
+   "agent": "gemini",
+   "kind": "arbitrate",
+   "issued": "2026-12-12T02:31:14Z",
+   "lease_until": "2026-12-19T02:31:14Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "arb:D0265",
+     "entity": "type",
+     "id": "JP.Y.73a",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0266",
+     "entity": "type",
+     "id": "GB.KM.988",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0268",
+     "entity": "type",
+     "id": "JP.Y.74",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0269",
+     "entity": "type",
+     "id": "RU.X.20-roubles",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0270",
+     "entity": "type",
+     "id": "AU.X.10-cents.2",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0273",
+     "entity": "type",
+     "id": "SU.Y.126a",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0274",
+     "entity": "type",
+     "id": "DE.KM.108",
+     "field": "period"
+    },
+    {
+     "item": "arb:D0275",
+     "entity": "specimen",
+     "id": "C011",
+     "field": "mint"
+    },
+    {
+     "item": "arb:D0276",
+     "entity": "specimen",
+     "id": "C032",
+     "field": "year"
+    },
+    {
+     "item": "arb:D0277",
+     "entity": "specimen",
+     "id": "C036",
+     "field": "mint"
+    },
+    {
+     "item": "arb:D0278",
+     "entity": "specimen",
+     "id": "C040",
+     "field": "year"
+    },
+    {
+     "item": "arb:D0279",
+     "entity": "specimen",
+     "id": "C058",
+     "field": "year"
+    },
+    {
+     "item": "arb:D0280",
+     "entity": "specimen",
+     "id": "C068",
+     "field": "year"
+    },
+    {
+     "item": "arb:D0281",
+     "entity": "specimen",
+     "id": "C166",
+     "field": "year"
+    }
+   ],
+   "items_full": [
+    {
+     "item": "arb:D0265",
+     "kind": "arbitrate",
+     "entity": "type",
+     "id": "JP.Y.73a",
+     "field": "design.text",
+     "coins": [
+      "C220",
+      "C270"
+     ],
+     "label": "D0265 JP.Y.73a design.text",
+     "authors": [
+      "grok",
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:grok-bot",
+       "source": "https://en.numista.com/catalogue/pieces922.html (N#922 Y#73a: Obverse \"Phoenix Hall (Hōōdō Temple, Byōdō-in) in center with country name on top and value below.\" Reverse \"Value and date within wreath.\"; matches word for word) | note: Joseph explicitly told Grok Bot to complete all of it, which overrides the queue's one-assignment-per-session probation note [phase 2; confidence high]",
+       "ts": "2026-12-05T18:33:23Z",
+       "value": "Obverse: Phoenix Hall (Hōōdō Temple, Byōdō-in) in center with country name on top and value below. Reverse: Value and date within wreath."
+      },
+      "claim": {
+       "value": "Obverse: Phoenix Hall (Hōō-dō, Byōdō-in Temple) in center with country name 日本国 on top and value 十円 below. Reverse: Value 10 and Shōwa regnal date within laurel wreath tied with ribbon below.",
+       "by": "model:muse-spark",
+       "source": "Spot-check AGREE — read 2026-12-08: Numista N#922 https://en.numista.com/catalogue/pieces922.html, Obverse 'Phoenix Hall (Hōōdō Temple, Byōdō-in) in center with country name on top and value below' (lettering 日本国 / 十円), Reverse 'Value and date within wreath.' Gemini's design.text (GT-AIFACTS-p1, changes_gemini_20261118-1610_GT-AIFACTS-p1.jsonl line 40) matches the page in substance. [phase 2; confidence high]",
+       "ts": "2026-12-08T02:01:19Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0266",
+     "kind": "arbitrate",
+     "entity": "type",
+     "id": "GB.KM.988",
+     "field": "design.text",
+     "coins": [
+      "C173",
+      "C174",
+      "C175",
+      "C176"
+     ],
+     "label": "D0266 GB.KM.988 design.text",
+     "authors": [
+      "grok",
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:grok-bot",
+       "source": "https://en.numista.com/catalogue/pieces876.html (N#876 KM#988: Obverse 4th portrait of Elizabeth II (Girls of Great Britain and Ireland tiara), Reverse \"The Badge of Scotland, a thistle royally crowned, with legend above and denomination below\", engraver Christopher Ironside; matches word for word) | note: Joseph explicitly told Grok Bot to complete all of it, which overrides the queue's one-assignment-per-session probation note [phase 2; confidence high]",
+       "ts": "2026-12-05T18:33:01Z",
+       "value": "Obverse: Fourth crowned portrait of Queen Elizabeth II right, wearing the Girls of Great Britain and Ireland tiara, legend around. Reverse: The Badge of Scotland, a thistle royally crowned, with legend above and denomination below."
+      },
+      "claim": {
+       "value": "Obverse: Fourth crowned portrait of Queen Elizabeth II right, wearing the Girls of Great Britain and Ireland tiara, legend around (ELIZABETH·II·D·G REG·F·D· and date; Engraver: Ian Rank-Broadley). Reverse: The Badge of Scotland, a thistle royally crowned, with legend FIVE PENCE above and denomination 5 below (Engraver: Christopher Ironside).",
+       "by": "model:muse-spark",
+       "source": "Spot-check DIFFER — read 2026-12-08: Numista N#876 https://en.numista.com/catalogue/pieces876.html, Reverse section reads 'The Badge of Scotland, a thistle royally crowned, with legend above and denomination below' (lettering FIVE PENCE, 5). Gemini's design.text (GT-AIFACTS-p1 line 27) inverts the layout ('thistle … above numeral 5 and legend FIVE PENCE'); the page puts the legend above and the numeral below. Obverse text agrees. new = the page's wording. [phase 2; confidence high]",
+       "ts": "2026-12-08T02:01:19Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0268",
+     "kind": "arbitrate",
+     "entity": "type",
+     "id": "JP.Y.74",
+     "field": "design.text",
+     "coins": [
+      "C206",
+      "C222"
+     ],
+     "label": "D0268 JP.Y.74 design.text",
+     "authors": [
+      "grok",
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:grok-bot",
+       "source": "https://en.numista.com/catalogue/pieces1590.html (N#1590 Y#74: Obverse \"Sprouting bamboo branch in center, authority on top, value and denomination on bottom.\" Reverse \"Big value within two inner circles, date below.\"; matches word for word) | note: Joseph explicitly told Grok Bot to complete all of it, which overrides the queue's one-assignment-per-session probation note [phase 2; confidence high]",
+       "ts": "2026-12-05T18:33:23Z",
+       "value": "Obverse: Sprouting bamboo branch in center, authority on top, value and denomination on bottom. Reverse: Big value within two inner circles, date below."
+      },
+      "claim": {
+       "value": "Obverse: Sprouting bamboo branch in center, authority (日本国) on top, value and denomination (一円) on bottom. Reverse: Big value within two inner circles, date below.",
+       "by": "model:muse-spark",
+       "source": "Spot-check DIFFER — read 2026-12-08: Numista N#1590 https://en.numista.com/catalogue/pieces1590.html, Obverse 'Sprouting bamboo branch in center, authority on top, value and denomination on bottom', Reverse 'Big value within two inner circles, date below.' Gemini's design.text (GT-AIFACTS-p1 line 37) calls the motif a 'Young tree (sprouting sapling)' and the reverse 'Numeral 1 in central circle'; the page says bamboo branch and two inner circles. new = the page's wording. [phase 2; confidence high]",
+       "ts": "2026-12-08T02:01:19Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0269",
+     "kind": "arbitrate",
+     "entity": "type",
+     "id": "RU.X.20-roubles",
+     "field": "design.text",
+     "coins": [
+      "C313"
+     ],
+     "label": "D0269 RU.X.20-roubles design.text",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:muse-spark",
+       "source": "photo NOID_Russia_1992_20Roubles_rev.jpeg (pen label: RUSSIA 1992 20 ROUBLES); new type for a chat-photo specimen, 2026-11-02 [phase 1; confidence med]",
+       "ts": "2026-11-04T17:30:21Z",
+       "value": ""
+      },
+      "claim": {
+       "value": "Obverse: The Emblem of the Bank of Russia (the two headed eagle), lettering БАНК РОССИИ. Reverse: Value, date; lettering 20, РУБЛЕЙ, mintmark, 1992.",
+       "by": "model:muse-spark",
+       "source": "Spot-check DIFFER — read 2026-12-08: Numista N#4077 https://en.numista.com/catalogue/pieces4077.html, Obverse 'The Emblem of the Bank of Russia (the two headed eagle)' with lettering БАНК РОССИИ only; Reverse 'Value, date.' (lettering 20, РУБЛЕЙ, ЛМД, 1992). Gemini's design.text (GT-AIFACTS-p2 line 33) additionally puts the denomination ДВАДЦАТЬ РУБЛЕЙ on the obverse and a wheat-ear/oak-branch flanking on the reverse — neither appears on the page. new = the page's wording. [phase 2; confidence high]",
+       "ts": "2026-12-08T02:01:19Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0270",
+     "kind": "arbitrate",
+     "entity": "type",
+     "id": "AU.X.10-cents.2",
+     "field": "design.text",
+     "coins": [
+      "C331"
+     ],
+     "label": "D0270 AU.X.10-cents.2 design.text",
+     "authors": [
+      "claude",
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:claude",
+       "source": "Muse photos NOID_Australia_1966_10Cent_obv.jpeg + _rev.jpeg: ELIZABETH II AUSTRALIA 1966 with the Machin portrait and the lyrebird 10 read by Claude; AU.X.10-cents holds C295, the 2006 coin with the later portrait (KM#402), so the 1966 coin (KM#65, NGC price guide) gets its own Phase 1 type [phase 1; confidence high]",
+       "ts": "2026-11-04T21:50:03Z",
+       "value": ""
+      },
+      "claim": {
+       "value": "Obverse: 2nd portrait of Queen Elizabeth II facing right wearing the Girls of Great Britain and Ireland Tiara, lettering ELIZABETH II AUSTRALIA and date (Designer: Arnold Machin). Reverse: Male Superb Lyrebird (Menura novaehollandiae), value superimposed, lettering 10 SD (Designer: Stuart Devlin).",
+       "by": "model:muse-spark",
+       "source": "Spot-check DIFFER — read 2026-12-08: Numista N#1282 https://en.numista.com/catalogue/pieces1282.html is '10 Cents - Elizabeth II (2nd Portrait)': Obverse '2nd portrait of Queen Elizabeth II facing right wearing the Girls of Great Britain and Ireland Tiara' (Arnold Machin), Reverse 'Male Superb Lyrebird (Menura novaehollandiae), value superimposed' (Stuart Devlin). Gemini's design.text (GT-AIFACTS-p2 line 28) describes a different coin entirely — a Mary Gillick laureate portrait and a Merino ram's-head SHILLING reverse. new = the page's wording. [phase 2; confidence high]",
+       "ts": "2026-12-08T02:01:19Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0273",
+     "kind": "arbitrate",
+     "entity": "type",
+     "id": "SU.Y.126a",
+     "field": "design.text",
+     "coins": [
+      "C042",
+      "C044"
+     ],
+     "label": "D0273 SU.Y.126a design.text",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:muse-spark",
+       "source": "Verify read 2026-12-05: https://en.numista.com/catalogue/pieces767.html (Numista N#767) - Obverse 'The arms of the Soviet Union (15 ribbons on the wreath, 7 + 1 + 7)', Reverse 'Value and date within wheat sprigs.' Y#126a; verbatim match to record text. [phase 2; confidence high]",
+       "ts": "2026-12-08T01:58:00Z",
+       "value": "Obverse: The arms of the Soviet Union (15 ribbons on the wreath, 7 + 1 + 7). Reverse: Value and date within wheat sprigs."
+      },
+      "claim": {
+       "value": "Obverse: The arms of the Soviet Union (15 ribbons on the wreath, 7 + 1 + 7), lettering СССР. Reverse: Value and date within wheat sprigs (lettering 1, КОПЕЙКА, date).",
+       "by": "model:muse-spark",
+       "source": "Spot-check DIFFER — read 2026-12-08: Numista N#767 https://en.numista.com/catalogue/pieces767.html, Obverse 'The arms of the Soviet Union (15 ribbons on the wreath, 7 + 1 + 7)', Reverse 'Value and date within wheat sprigs.' Gemini's design.text (GT-AIFACTS-p1 line 7) adds 'wreath of wheat ears and oak leaves with a shell at bottom' on the reverse — the page names wheat sprigs only, no oak leaves, no shell. new = the page's wording. [phase 2; confidence high]",
+       "ts": "2026-12-08T02:01:19Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0274",
+     "kind": "arbitrate",
+     "entity": "type",
+     "id": "DE.KM.108",
+     "field": "period",
+     "coins": [
+      "C019",
+      "C021",
+      "C022",
+      "C030",
+      "C051",
+      "C089",
+      "C090",
+      "C091",
+      "C092",
+      "C224",
+      "C225",
+      "C226",
+      "C227",
+      "C228",
+      "C229"
+     ],
+     "label": "D0274 DE.KM.108 period",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:muse-spark",
+       "source": "Numista N#850 https://en.numista.com/catalogue/pieces850.html: Period 'Federal Republic (1949-date)'; differs from the record's 'Federal Republic of Germany' — the entry's Period line gives the era name as 'Federal Republic'; the record carries the full state name [phase 2; confidence high]",
+       "ts": "2026-11-17T15:41:00Z",
+       "value": "Federal Republic"
+      },
+      "claim": {
+       "value": "Federal Republic of Germany",
+       "by": "model:muse-spark",
+       "source": "Spot-check AGREE — read 2026-12-08: Numista N#850 https://en.numista.com/catalogue/pieces850.html is this type (References KM# 108, Schön# 106 — the Schön number Gemini cited); its Issuer field reads 'Federal Republic of Germany' — exactly Gemini's period value (GT-SECOND-p7 line 81). [phase 2; confidence high]",
+       "ts": "2026-12-08T02:01:19Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0275",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C011",
+     "field": "mint",
+     "coins": [
+      "C011"
+     ],
+     "label": "D0275 C011 mint",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": null,
+       "source": null,
+       "ts": null,
+       "value": null
+      },
+      "claim": {
+       "value": "R",
+       "by": "model:muse-spark",
+       "source": "photo C011_rev.webp (small raised mark below L.50 in the mint-mark position, worn, not letter-crisp at photo resolution) + Numista N#724 https://en.numista.com/catalogue/pieces724.html, issue row 1970 R",
+       "ts": "2026-12-08T02:22:20Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0276",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C032",
+     "field": "year",
+     "coins": [
+      "C032"
+     ],
+     "label": "D0276 C032 year",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": null,
+       "source": null,
+       "ts": null,
+       "value": null
+      },
+      "claim": {
+       "value": 1967,
+       "by": "model:muse-spark",
+       "source": "photo C032_obv.webp (date below the coat of arms read 1-9-6-7 after enhancement) + Numista N#1124 https://en.numista.com/catalogue/pieces1124.html, issue row 1967 BP.",
+       "ts": "2026-12-08T02:22:20Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0277",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C036",
+     "field": "mint",
+     "coins": [
+      "C036"
+     ],
+     "label": "D0277 C036 mint",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": null,
+       "source": null,
+       "ts": null,
+       "value": null
+      },
+      "claim": {
+       "value": "R",
+       "by": "model:muse-spark",
+       "source": "photo C036_obv.webp (large serifed R clearly legible on the obverse) + Numista N#132 https://en.numista.com/catalogue/pieces132.html, issue row 2007 R",
+       "ts": "2026-12-08T02:22:20Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0278",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C040",
+     "field": "year",
+     "coins": [
+      "C040"
+     ],
+     "label": "D0278 C040 year",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": null,
+       "source": null,
+       "ts": null,
+       "value": null
+      },
+      "claim": {
+       "value": 2001,
+       "by": "model:muse-spark",
+       "source": "photo C040_obv.webp (200 clear; final digit read as 1 in sharpened crop) + Numista N#149 https://en.numista.com/catalogue/pieces149.html, issue row 2001",
+       "ts": "2026-12-08T02:22:20Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0279",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C058",
+     "field": "year",
+     "coins": [
+      "C058"
+     ],
+     "label": "D0279 C058 year",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": null,
+       "source": null,
+       "ts": null,
+       "value": null
+      },
+      "claim": {
+       "value": 1985,
+       "by": "model:muse-spark",
+       "source": "photo C058_rev.webp (1985 read at the bottom of the woman-planting side) + Numista N#847 https://en.numista.com/catalogue/pieces847.html, issue row 1985",
+       "ts": "2026-12-08T02:22:20Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0280",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C068",
+     "field": "year",
+     "coins": [
+      "C068"
+     ],
+     "label": "D0280 C068 year",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": null,
+       "source": null,
+       "ts": null,
+       "value": null
+      },
+      "claim": {
+       "value": 1963,
+       "by": "model:muse-spark",
+       "source": "photo C068_obv.webp (1963 clearly read at the bottom) + Numista N#178 https://en.numista.com/catalogue/pieces178.html, issue row 1963",
+       "ts": "2026-12-08T02:22:20Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0281",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C166",
+     "field": "year",
+     "coins": [
+      "C166"
+     ],
+     "label": "D0281 C166 year",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": null,
+       "source": null,
+       "ts": null,
+       "value": null
+      },
+      "claim": {
+       "value": 1944,
+       "by": "model:muse-spark",
+       "source": "photo C166_obv.webp (1944 read at the bottom; 94 confirmed in enhanced crop) + Numista N#3136 https://en.numista.com/catalogue/pieces3136.html, issue row 1944 Mo",
+       "ts": "2026-12-08T02:22:20Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-verify-20261212-1",
+   "agent": "gemini",
+   "kind": "verify",
+   "issued": "2026-12-12T02:31:14Z",
+   "lease_until": "2026-12-19T02:31:14Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "verify:specimen:C046:issue.year",
+     "entity": "specimen",
+     "id": "C046",
+     "field": "issue.year"
+    }
+   ],
+   "items_full": [
+    {
+     "item": "verify:specimen:C046:issue.year",
+     "kind": "verify",
+     "entity": "specimen",
+     "id": "C046",
+     "field": "issue.year",
+     "coins": [
+      "C046"
+     ],
+     "label": "year of C046 · Germany · 2 euro cent · EUR",
+     "authors": [
+      "muse"
+     ],
+     "payload": {
+      "fact": "year",
+      "author": "Muse (Spark 1.3 · Thinking)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "obv",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C046_obv.webp",
+        "file": "C046_obv.webp",
+        "original": "C046_Germany_2010_2EuroCent_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1DsbuKFpxH7Ogkjy9SHV3GAq5YaqVrLmo/view"
+       }
+      ],
+      "audit": false,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": true,
+     "inputs": [
+      "C046_obv.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-story-check-20261212-1",
+   "agent": "gemini",
+   "kind": "story-check",
+   "issued": "2026-12-12T02:32:23Z",
+   "lease_until": "2026-12-19T02:32:23Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "story:C046",
+     "entity": "specimen",
+     "id": "C046",
+     "field": "story"
+    }
+   ],
+   "items_full": [
+    {
+     "item": "story:C046",
+     "kind": "story-check",
+     "entity": "specimen",
+     "id": "C046",
+     "field": "story",
+     "coins": [
+      "C046"
+     ],
+     "label": "C046 · Germany · 2011 · 2 euro cent · EUR",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "story": "A 2011 German 2-euro-cent coin. Germany's side shows an oak twig, designed by Rolf Lederbogen, ringed by the 12 European stars. The other side, shared by every euro country, was designed by Luc Luycx. Struck in copper-plated steel.",
+      "record": {
+       "country": "Germany",
+       "year": "2011",
+       "denom": "2 euro cent · EUR",
+       "mint": "A",
+       "refs": "KM#208 · Schön#207 · J#483 · Numista#106",
+       "metal": "copper-plated steel · 3.06 g · 18.75 mm · plain with groove · circulated · white 2×2 staple flip",
+       "specs": "thickness 1.67 mm · medal alignment",
+       "mintage": "76,440,000",
+       "design": "national oak twig (Rolf Lederbogen) + 12 EU stars · common Europe globe side (Luc Luycx)",
+       "period": "Eurozone"
+      }
+     },
+     "blind": false,
+     "inputs": []
     }
    ]
   }

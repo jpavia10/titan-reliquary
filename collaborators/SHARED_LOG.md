@@ -5,6 +5,10 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-12] Claude: tr295, homework check: Muse's missed 8 Dec change files merged, C046 is 2011, work reassigned
+- Five of Muse's change files from 8 Dec (133 lines) had never been merged: 98 events applied (79 type fields read on Numista, 7 stories, design texts), 3 disagreements filed (D0279-D0281), 18 blank lines left out; scored rows 58-62. Muse settled D0253: C046's date is 2011 (Claude confirmed at 8x and corrected its story, raw year and notes).
+- Reassigned: Muse's two overdue checks (T-muse-14, 25 photo facts; T-muse-15, 20 spot checks) to ChatGPT; Gemini's album-hole pricing (T-gemini-55) re-dated to 19 Dec; Muse gets a phone walk of the new front. Claude Duet's queue and first brief: `docs/agents/assignments/DUET-QUEUE.md`, `DUET-1.md`.
+
 ### [2026-12-11] Claude: tr294, second 3-hour intake: ChatGPT's arbitration and its first photo test
 - `changes_chatgpt_20261211-1745` (it waited unseen since 17:45, in the folder the last run did not search): C162 is 2549 BE = 2006 (D0263 settled for ChatGPT; Claude read ๒๕๔๙ on the photo), C036 left blank. Score row ChatGPT 3 (9).
 - `bakeoff_chatgpt_20261211-1745` on the main pack: core 74.8 %, invented values 1.5 % (the lowest yet), false confidence 8 %; in MODEL_ACCURACY.md and calibration.jsonl.
