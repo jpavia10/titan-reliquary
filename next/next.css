@@ -163,9 +163,9 @@ h2 { font: 500 19px/1.2 var(--serif); } header small, .count { color: var(--ink-
 /* DUET-4 (12 Dec 2026): album checks, the shoot list (#/lab) and Scan a coin (#/scan). Same glass, same gold; every control 44px or more. */
 .vol-check { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 12px; } .vol-mine { color: var(--gold-2); font-size: 13px; } .vol-mine:empty { display: none; }
 .check-toggle[aria-pressed="true"] { color: #1d1305; background: var(--gold-2); border-color: transparent; font-weight: 600; }
-.check-toggle, .check-bar .pill, .checks .pill, .shoot .pill, .scan-send .pill, .shoot-more { min-height: 44px; } .pill[disabled] { opacity: .45; cursor: default; }
-.check-bar { position: sticky; top: 4px; z-index: 6; display: grid; gap: 8px; padding: 10px; background: rgba(17, 13, 9, .9); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); border-color: var(--line-2); animation: none !important; }
-.check-bar .chips { display: flex; flex-wrap: wrap; gap: 6px; } .check-acts { display: flex; align-items: center; gap: 12px; min-height: 44px; } .check-say { font-size: 13px; }
+.check-toggle, .checks .pill, .shoot .pill, .scan-send .pill, .shoot-more { min-height: 44px; } .pill[disabled] { opacity: .45; cursor: default; }
+.check-bar { position: sticky; top: 4px; z-index: 6; display: grid; gap: 6px; padding: 8px; background: rgba(17, 13, 9, .9); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); border-color: var(--line-2); animation: none !important; }
+.check-undo { margin-left: auto; color: var(--ink) !important; border-style: dashed !important; } .check-undo[disabled] { opacity: .45; cursor: default; } .check-say { font-size: 13px; } .check-say:empty { display: none; }
 button.slot { width: 100%; min-height: 52px; font: inherit; color: inherit; }
 .slot.na { border: 1px solid var(--line); color: var(--ink-3); background: rgba(255, 244, 214, .02); } .slot.na b { text-decoration: line-through; text-decoration-color: var(--ink-3); } .slot.na small { color: var(--ink-2); }
 .slot.unchecked { border: 1px dotted var(--line-2); color: var(--ink-2); }
@@ -178,7 +178,7 @@ button.slot { width: 100%; min-height: 52px; font: inherit; color: inherit; }
 .shoot-coin { display: grid; grid-template-columns: 48px minmax(0, 1fr); align-items: center; gap: 12px; min-height: 48px; } .shoot-coin .disc, .scan-pick .disc { width: 48px; }
 .shoot-coin .blank b, .scan-pick .blank b { font-size: 13px; color: var(--gold-2); } .shoot-coin .blank small, .scan-pick .blank small { display: none; }
 .shoot-t { display: grid; min-width: 0; } .shoot-t b { font: 500 15px var(--serif); color: var(--gold-2); } .shoot-t small { font-size: 12.5px; color: var(--ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.shoot-why { grid-column: 1 / -1; grid-row: 2; color: var(--ink-2); font-size: 13.5px; } .shoot-go { grid-column: 2; grid-row: 1; white-space: nowrap; font-size: 12.5px; padding: 0 12px; }
+.shoot-why { grid-column: 1 / -1; grid-row: 2; color: var(--ink-2); font-size: 13.5px; } .shoot-go { grid-column: 2; grid-row: 1; white-space: nowrap; font-size: 13px; padding: 0 14px; }
 .shoot-more { justify-self: start; margin-top: 10px; }
 .scan-body { display: grid; gap: 14px; } .scan-step { display: grid; gap: 10px; }
 .scan-picks { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }

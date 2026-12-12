@@ -350,7 +350,7 @@ def duet4(b, base, idx):
     check(open_n().startswith(f"{n_open + 1} holes") and "1941" in pg.evaluate("document.querySelector('.vol-open').textContent"), f"Still open counts the mark ({open_n()})")
     tap("1941-D", "key"); check(pg.evaluate("document.querySelector('.vol-open-list b') && document.querySelector('.vol-open-list b').textContent") == "1941-D (key date)", "a key date shows first in Still open")
     tap("1942", "not_applicable"); check(pg.evaluate("!!document.querySelector('button.slot.na[data-slot=\"1942\"]')"), "not in this album shows on the hole")
-    pg.click(".check-acts .pill"); pg.wait_for_timeout(150)
+    pg.click(".check-undo"); pg.wait_for_timeout(150)
     check("1942" not in store()["volumes"]["A001"]["marks"] and pg.evaluate("!document.querySelector('.slot.na')"), "Undo puts the hole back")
     yrs = pg.evaluate("[...document.querySelectorAll('.vol-open .q-note')].map((e) => e.textContent).join(' ')")
     want_years = sorted({s["year"] for s in a1["missing_named"] + a1["maybe_missing"] if s.get("year")} | {1941})

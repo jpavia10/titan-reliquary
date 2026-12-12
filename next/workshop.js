@@ -128,7 +128,7 @@ export async function lab(root, X) {
       h("a.shoot-coin", { href: `#/coin/${x.id}`, "aria-label": `Open ${x.id}, ${x.country} ${x.year || ""} ${short(x.denom)}` }, h("span.disc", c ? coinImg(c) : h("span.blank", h("b", x.id))),
         h("span.shoot-t", h("b", `${x.rank ? x.rank + ". " : ""}${x.id}`), h("small", `${x.country} · ${x.year || "n.d."} · ${short(x.denom)}`))),
       h("p.shoot-why", x.other ? `The ${x.side === "rev" ? "back" : "front"}: ${first ? first.text : "the other side has no photo yet"}` : [why(x), first ? " " + first.text : ""].join("")),
-      h("a.pill.shoot-go", { href: `#/scan/${x.id}/${x.side}` }, svg(IC.cam, 16), "Scan this side")); };
+      h("a.pill.shoot-go", { href: `#/scan/${x.id}/${x.side}`, "aria-label": `Scan the ${x.side === "rev" ? "back" : "front"} of ${x.id}` }, svg(IC.cam, 16), "Scan")); };
   const items = (R.items || []).map((x) => Object.assign({ side: "obv" }, x)); const others = ((R.other_side || {}).items || []).map((x) => Object.assign({ other: true, side: x.side || "rev" }, x));
   const otherList = h("div.shoot-list"); let shown = 0;
   const more = h("button.pill.shoot-more", { type: "button", onclick: () => drawMore() });

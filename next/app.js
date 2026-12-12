@@ -260,7 +260,7 @@ function checksPanel(W, Wk, n, rs) {
 /* A volume page. With the workshop loaded, "Check this album" turns the holes into buttons: pick what a tap means, then tap holes.
    The marks are the owner's own (next/workshop.js, the classic Study's record); the ledger's view stays what the data says. */
 const STATE_TEXT = { filled: "in the album", empty: "open hole", not_applicable: "not in this album", unchecked: "not checked" };
-const BRUSHES = [["filled", "Have it"], ["empty", "Missing"], ["not_applicable", "Not in this album"], ["key", "Key date"], ["clear", "Clear my mark"]];
+const BRUSHES = [["filled", "Have"], ["empty", "Missing"], ["not_applicable", "Not in album"], ["key", "Key date"], ["clear", "Clear"]];
 function volume(root, vols, v, Wk) {
   if (!v) { root.append(h("div.empty", h("b", "No such album"), h("a.btn", { href: "#/albums" }, "Back to the shelves"))); return; }
   const i = vols.indexOf(v), prev = vols[i - 1], next = vols[i + 1]; const slots = slotsOf(v); const unnamed = Math.max(0, (v.slots_total || 0) - slots.length);
@@ -278,14 +278,14 @@ function volume(root, vols, v, Wk) {
     const slotEl = (s) => { const occ = s.occupant || s.scan || s.specimen; const spec = occ ? S.byId.get(occ) : null; const st = s.state; const cls = st === "filled" ? ".filled" : st === "empty" ? ".empty" : st === "not_applicable" ? ".na" : ".unchecked";
       const tag = (s.keyDate ? "key date · " : "") + (s.mark ? "you: " : "");
       const kids = [h("b", s.label || "?"), h("small", tag + (spec && !checking ? `${spec.scan} · open` : STATE_TEXT[st] || String(st || "")))];
-      if (checking) return h("button.slot" + cls + (s.mark ? ".mine" : "") + (s.keyDate ? ".key" : ""), { type: "button", "aria-label": `${s.label}: ${tag}${STATE_TEXT[st] || st}. Tap to mark ${BRUSHES.find((x) => x[0] === brush)[1].toLowerCase()}`, dataset: { slot: s.label }, onclick: () => apply(s) }, ...kids);
+      if (checking) return h("button.slot" + cls + (s.mark ? ".mine" : "") + (s.keyDate ? ".key" : ""), { type: "button", "aria-label": `${s.label}: ${tag}${STATE_TEXT[st] || st}. Tap to mark ${({ filled: "have", empty: "missing", not_applicable: "not in this album", key: "key date", clear: "clear my mark" })[brush]}`, dataset: { slot: s.label }, onclick: () => apply(s) }, ...kids);
       return spec ? h("a.slot.has-coin" + cls + (s.mark ? ".mine" : "") + (s.keyDate ? ".key" : ""), { href: `#/coin/${spec.scan}`, "aria-label": `${s.label}: ${spec.label}`, dataset: { coin: spec.scan, slot: s.label } }, ...kids)
         : h("span.slot" + cls + (s.mark ? ".mine" : "") + (s.keyDate ? ".key" : ""), { dataset: { slot: s.label } }, ...kids); };
     if (toggle) { toggle.textContent = checking ? "Done checking" : "Check this album"; toggle.setAttribute("aria-pressed", String(checking)); }
     mine.textContent = !sm ? "" : rs && !rs.ok ? "Checks saved on this phone can't be read here; the classic app's Study may open them." : sm.counts.you ? `${plural(sm.counts.you, "hole")} checked by you on this phone.` : "";
     const bar = checking ? h("div.check-bar.glass", { role: "group", "aria-label": "What a tap marks" },
-      h("div.chips", BRUSHES.map(([k, t]) => h("button" + (brush === k ? ".on" : ""), { type: "button", "aria-pressed": String(brush === k), dataset: { brush: k }, onclick: () => { brush = k; draw(true); } }, t))),
-      h("div.check-acts", h("button.pill", { type: "button", disabled: undo.length ? null : true, onclick: () => { const u = undo.pop(); if (u && Wk.restoreMark(v, u.s, u.prev)) { say.textContent = `${u.s.label}: put back.`; draw(true); } } }, "Undo"), say)) : null;
+      h("div.chips.check-row", BRUSHES.map(([k, t]) => h("button" + (brush === k ? ".on" : ""), { type: "button", "aria-pressed": String(brush === k), dataset: { brush: k }, onclick: () => { brush = k; draw(true); } }, t)),
+        h("button.check-undo", { type: "button", disabled: undo.length ? null : true, onclick: () => { const u = undo.pop(); if (u && Wk.restoreMark(v, u.s, u.prev)) { say.textContent = `${u.s.label}: put back.`; draw(true); } } }, "Undo")), say) : null;
     const open = sm ? h("section.glass.vol-open", h("header", h("h2", "Still open"), h("small", sm.open.length ? `${plural(sm.open.length, "hole")} · ${plural(sm.years.length, "year")}` : "none")),
       sm.open.length ? h("p.vol-open-list", sm.open.slice().sort((a, b) => b.keyDate - a.keyDate).map((s, k) => [k ? ", " : "", s.keyDate ? h("b", s.label + " (key date)") : s.label])) : h("p.q-note", "Every named hole is filled or marked not in this album."),
       sm.years.length ? h("p.q-note", "Years missing: ", sm.years.join(", ")) : null) : null;
