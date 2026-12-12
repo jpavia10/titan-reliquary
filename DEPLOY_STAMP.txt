@@ -1,1 +1,1 @@
-tr297 2026-12-12 tr297: Duet's questions, album shelves and sound in the new front (190ae14c)
+tr298 2026-12-12 tr298: daily Gemini API run (bb63385b)

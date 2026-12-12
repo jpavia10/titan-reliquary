@@ -3,8 +3,4 @@
 
 Drafted from the merge and the cross-checks since (rubric: top of `collaborators/CONTRIBUTOR_SCORES.md`). For each row: check it, adjust (a file you edited before merging is accepted 1, not 2), add what it did right and the initiative note, then move it into the scorecard and the AI's FEEDBACK doc. A file named in the scorecard drops off this page on the next publish.
 
-## Gemini API
-
-| File | Draft | Place | Accepted | Accurate | Complete | Tier | Found by the pipeline |
-|---|---|---|---|---|---|---|---|
-| `changes_gemini-api_20261212-1312.jsonl` | **9 / 10** | 2 | 2 | 3 | 1 | 1 | 29 lines: 26 in the change log, 3 filed as disagreements; answered 30 of 40 items of HW-gemini-api-verify-20261210-2 (with its other files for the same sheet); cross-checked so far: 26 held, 0 wrong |
+Nothing waiting: every outside AI's file is scored.
