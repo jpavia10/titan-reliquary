@@ -322,7 +322,12 @@
   window.addEventListener("online", () => { checkReceipts(); if (!data) load().then((d) => { if (root && !root.hidden) render(d && d.error); badge(); }); });
   document.addEventListener("visibilitychange", () => { if (!document.hidden && waiting().length) checkReceipts(); });
   window.addEventListener("titan:atmo", applyTone);
-  window.TitanQuestions = { open, close, queueConfirm, isQueuedConfirm, status, queueNote, pending: () => queue().length, waiting: () => waiting().length, count: () => load().then((d) => (d && d.error ? null : openCount())) };
+  window.TitanQuestions = { open, close, queueConfirm, isQueuedConfirm, status, queueNote, pending: () => queue().length, waiting: () => waiting().length, count: () => load().then((d) => (d && d.error ? null : openCount())),
+    /* shared with the new front (next/app.js, DUET-1, 2026-12-12): the same outbox, the same answers file and the same "Send to Claude"
+       issue, so owner-answers.yml merges answers from either front. Additions only: nothing above behaves differently in this app. */
+    load, answers: () => queue().slice(), answer: (q, choice, text) => setAnswer(q, choice, text), sent: () => sent().slice(), checkReceipts,
+    githubIssue: (items) => { const list = items || queue(); if (!list.length) return null; const { name, body } = payload(list); return { url: issueUrl(name, body, list), name, made: body.made, items: list }; },
+    markSent: (items, made, name, via) => markSent(items, made, name, via || "github", true) };
   const boot = () => { route(); load().then(badge); if (waiting().length) checkReceipts(); };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot); else boot();
 })();

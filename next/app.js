@@ -1,6 +1,8 @@
 /* Titan Reliquary: the new front (preview). A museum at night: the theme's photograph behind smoked glass, the coins lit like jewelry.
    It reads the same published data (data/index.json, data/detail/{ISO}.json) and stands on the photograph engine (wings/plate.js).
-   Views: Hall (#/), the Wall (#/wall), a specimen (#/coin/C001), the Vault (#/vault), Worlds (#/worlds). Nothing here writes data. */
+   Views: Hall (#/), the Wall (#/wall), a specimen (#/coin/C001), the Vault (#/vault), Worlds (#/worlds), the owner's questions (#/questions)
+   and the album shelves (#/albums, #/albums/A001). Nothing here writes data: answers wait on this phone in the classic app's own outbox
+   (wings/questions.js) until Joseph sends them to Claude. */
 const $ = (s, r = document) => r.querySelector(s);
 const params = new URLSearchParams(location.search);
 const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -13,7 +15,8 @@ function h(tag, attrs, ...kids) {
 }
 const svg = (d, size = 22) => { const el = document.createElementNS("http://www.w3.org/2000/svg", "svg"); el.setAttribute("viewBox", "0 0 24 24"); el.setAttribute("width", size); el.setAttribute("height", size); el.setAttribute("fill", "none"); el.setAttribute("stroke", "currentColor"); el.setAttribute("stroke-width", "1.5"); el.setAttribute("stroke-linecap", "round"); el.setAttribute("stroke-linejoin", "round"); el.setAttribute("aria-hidden", "true"); const p = document.createElementNS("http://www.w3.org/2000/svg", "path"); p.setAttribute("d", d); el.append(p); return el; };
 const IC = { hall: "M3 10.5L12 4l9 6.5M5.5 9.5V20h13V9.5M9.5 20v-5.5h5V20", wall: "M4 4h6.5v6.5H4zM13.5 4H20v6.5h-6.5zM4 13.5h6.5V20H4zM13.5 13.5H20V20h-6.5z", vault: "M4 5h16v14H4zM12 9.5a2.5 2.5 0 1 0 0 5a2.5 2.5 0 0 0 0-5M12 6.5v3M12 14.5v3M6.5 12h3M14.5 12h3",
-  world: "M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.200 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.400 5.600 12 3", back: "M14.5 5l-7 7l7 7", next: "M9.500 5l7 7l-7 7", search: "M10.5 17a6.500 6.500 0 1 0 0-13a6.500 6.500 0 0 0 0 13M20 20l-4.500-4.500", x: "M6 6l12 12M18 6L6 18", flip: "M4 12a8 8 0 0 1 13.700-5.600L20 9M20 4v5h-5M20 12a8 8 0 0 1-13.700 5.600L4 15M4 20v-5h5", door: "M6 21V4h12v17M4 21h16M14.500 12.500h.010" };
+  world: "M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.200 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.400 5.600 12 3", back: "M14.5 5l-7 7l7 7", next: "M9.500 5l7 7l-7 7", search: "M10.5 17a6.500 6.500 0 1 0 0-13a6.500 6.500 0 0 0 0 13M20 20l-4.500-4.500", x: "M6 6l12 12M18 6L6 18", flip: "M4 12a8 8 0 0 1 13.700-5.600L20 9M20 4v5h-5M20 12a8 8 0 0 1-13.700 5.600L4 15M4 20v-5h5", door: "M6 21V4h12v17M4 21h16M14.500 12.500h.010",
+  ask: "M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18M9.6 9.4a2.5 2.5 0 1 1 3.4 2.4c-.6.3-1 .9-1 1.6v.6M12 17.2h.01", album: "M5 4.5h11.5a2.500 2.500 0 0 1 2.500 2.500V20H7.500A2.500 2.500 0 0 1 5 17.500zM5 17.500A2.500 2.500 0 0 1 7.500 15H19M9 8.500h6" };
 const usd = (n, d = 2) => (n == null || isNaN(n) ? "—" : "$" + Number(n).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d }));
 const oz = (n, d = 2) => Number(n).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
 const cut = (u) => (u ? u.replace("photos/p1/", "photos/cut/") : null);
@@ -45,6 +48,9 @@ function hall(root) {
   const best = S.coins.filter((c) => c.thumb).sort((a, b) => (b.est || 0) - (a.est || 0)).slice(0, 14);
   const newest = S.coins.filter((c) => c.thumb).sort((a, b) => String(b.added).localeCompare(String(a.added)) || b.scan.localeCompare(a.scan)).slice(0, 14);
   const yr = yearOf; const oldest = S.coins.slice().sort((x, y) => yr(x) - yr(y))[0]; const deep = (D.world || []).slice().sort((x, y) => y.count - x.count)[0];
+  const qNote = h("small.one", "Things only you can settle"); const qDoor = h("a.door", { href: "#/questions" }, svg(IC.ask), h("span", h("b", "Questions for you"), qNote), svg(IC.next, 18));
+  afterFirst.then(loadQuestions).then((Q) => Q && Q.count()).then((n) => { if (n == null || !qNote.isConnected) return; const p = window.TitanQuestions.answers().filter((a) => a.q).length;
+    qNote.textContent = (n ? `${n} open` : "None open right now") + (p ? ` · ${p} saved here, not sent` : ""); });
   const shelf = (title, list, note, lead) => h("section.shelf", h("header", h("h2", title), h("small", note)), h("div.shelf-row", list.map((c, i) => { const a = tile(c); a.classList.add("big"); if (lead && i < 2) { const im = $("img", a); if (im) { im.loading = "eager"; im.setAttribute("fetchpriority", "high"); } } return a; })));
   root.append(
     h("section.hero",
@@ -64,9 +70,11 @@ function hall(root) {
       h("a", { href: "#/vault" }, h("small", "In metal"), h("b", `${Math.round((melt / total) * 100)}%`), h("span", "of the estimate is silver and gold")))),
     h("section.doors",
       h("a.door", { href: "#/wall" }, svg(IC.wall), h("span", h("b", "The Wall"), h("small", `${D.counts.flips} specimens, ${D.photos.coins_with_photos} photographed`)), svg(IC.next, 18)),
+      qDoor,
       h("a.door", { href: "#/vault" }, svg(IC.vault), h("span", h("b", "The Vault"), h("small", `${D.counts.bullion} bullion lots · ${B.albums.folders} albums`)), svg(IC.next, 18)),
+      h("a.door", { href: "#/albums" }, svg(IC.album), h("span", h("b", "The album shelves"), h("small", `${B.albums.folders} volumes, slot by slot`)), svg(IC.next, 18)),
       h("a.door", { href: "#/worlds" }, svg(IC.world), h("span", h("b", "Worlds"), h("small", "50 rooms to stand in")), svg(IC.next, 18)),
-      h("a.door.quiet", { href: "index.html" }, svg(IC.door), h("span", h("b", "The classic app"), h("small", "Study, Lab, questions and Scene Studio until they move here")), svg(IC.next, 18))),
+      h("a.door.quiet", { href: "index.html" }, svg(IC.door), h("span", h("b", "The classic app"), h("small", "Study, Lab and Scene Studio until they move here")), svg(IC.next, 18))),
     h("footer.foot", `Ledger ${D.generated_at_pt || ""} · metal at the recorded spot of ${M.as_of_local || M.as_of || ""}`));
 }
 
@@ -136,8 +144,105 @@ function vault(root) {
     h("section.glass", h("header", h("h2", "Where the value sits")),
       bar("Bullion", B.bullion.usd, B.grand, "ag"), bar("Albums", B.albums.usd, B.grand, "au"), bar("Flips", B.flips.usd, B.grand, "cu"), bar("Housing", B.housing.usd, B.grand, "st"), bar("Sets", B.sets.usd, B.grand, "st")),
     h("section.glass", h("header", h("h2", "Bullion lots"), h("small", String(lots.length))), h("div.rows", lots.map((l) => h("div.row", h("span.mark" + (l.is_gold ? ".au" : ".ag"), l.is_gold ? "Au" : "Ag"), h("span.row-main", h("b", l.label || l.denom), h("small", [l.asw_oz ? l.asw_oz + " oz" : "", l.melt_raw || "", l.scan].filter(Boolean).join(" · "))), h("b.num", usd(l.est, 0)))))),
-    h("section.glass", h("header", h("h2", "Albums"), h("small", `${B.albums.folders} volumes · about ${B.albums.coins} coins`)), h("div.rows", [...(D.albums_glance || [])].sort((a, b) => (b.total || 0) - (a.total || 0)).slice(0, 14).map((a) => h("div.row", h("span.row-main", h("b", a.family), h("small", `${a.coins} coins · ${a.pulse || a.ids || ""}`)), h("b.num", usd(a.total, 0)))))),
+    h("section.glass", h("header", h("h2", "Albums"), h("small", `${B.albums.folders} volumes · about ${B.albums.coins} coins`)), h("div.rows", [...(D.albums_glance || [])].sort((a, b) => (b.total || 0) - (a.total || 0)).slice(0, 14).map((a) => h("div.row", h("span.row-main", h("b", a.family), h("small", `${a.coins} coins · ${a.pulse || a.ids || ""}`)), h("b.num", usd(a.total, 0))))), h("a.more", { href: "#/albums" }, "Open the album shelves", svg(IC.next, 16))),
     h("footer.foot", "Totals are the ledger's own (collection/board.json). Estimates, not appraisals."));
+}
+
+/* ------------------------------------------------------------------ owner questions ------------------------------------------------------------------ */
+/* The classic app's own questions code (wings/questions.js) keeps the outbox ("titan.answers"), the answers file and the "Send to Claude" issue,
+   so an answer saved here shows there and the reverse, and .github/workflows/owner-answers.yml merges either. It loads after the first coins. */
+let qsAsked = null;
+function loadQuestions() { return qsAsked || (qsAsked = import("../wings/questions.js").then(() => window.TitanQuestions || null, () => { qsAsked = null; return null; })); }
+const when = (iso) => { try { return new Date(iso).toLocaleString(undefined, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }); } catch (e) { return iso; } };
+const plural = (n, one, many) => `${n} ${n === 1 ? one : many || one + "s"}`;
+async function questions(root) {
+  const count = h("small.count", "Loading the questions"); const list = h("div.q-list"); const out = h("section.glass.q-send"); const say = h("p.q-say", { role: "status" });
+  root.append(h("header.page-head.glass-head", h("p.eyebrow", "Only you can settle these"), h("h1", "Questions for you"), count,
+    h("p.lead", "Each one needs a look at the coin in your hand. Tap an answer and it waits on this phone; send them all to Claude at the end.")), list, out);
+  const Q = await loadQuestions(); const d = Q ? await Q.load() : { questions: [], error: true }; if (!root.isConnected) return;
+  if (!Q || d.error) {   // a failed load is never "no questions" (Grok's review GRK-3-02, same rule as the classic app)
+    count.textContent = "Not loaded"; list.replaceChildren(h("div.glass.q-fail", h("b", "Can't load the questions right now"), h("p.q-note", "No connection, and they aren't saved on this phone yet."),
+      h("button.btn", { type: "button", onclick: () => { root.replaceChildren(); questions(root); } }, "Try again"))); out.remove(); return; }
+  const qs = d.questions || [];
+  const mine = () => new Map(Q.answers().filter((a) => a.q).map((a) => [a.q, a]));
+  const waiting = () => { const m = new Map(); for (const b of Q.sent()) if (!b.received) for (const a of b.items || []) if (a.q) m.set(a.q, a.choice); return m; };
+  const card = (x, focus) => {
+    const got = mine().get(x.id), sentAs = waiting().get(x.id), c = S.byId.get(x.coin); const chosen = got && x.options.find((o) => o.label === got.choice);
+    const input = chosen && chosen.free ? h("input", { type: "text", maxlength: 200, value: got.text || "", autocomplete: "off", oninput: (e) => { Q.answer(x.id, got.choice, e.target.value.trim()); drawSend(); } }) : null;
+    const el = h("article.glass.q" + (got ? ".answered" : ""), { dataset: { q: x.id } },
+      c ? h("a.q-coin", { href: `#/coin/${c.scan}`, "aria-label": `Open ${c.label}` }, h("span.disc", coinImg(c)), h("span.q-coin-t", h("b", c.scan), h("small", `${c.country} · ${c.year || "n.d."} · ${c.denom}`)), svg(IC.next, 18))
+        : x.coin ? h("p.q-note", x.coin) : null,
+      h("p.q-ask", x.ask), x.why ? h("p.q-why", x.why) : null,
+      h("div.q-opts", { role: "group", "aria-label": "Your answer" }, x.options.map((o) => h("button.q-opt" + (got && got.choice === o.label ? ".on" : ""), { type: "button", "aria-pressed": String(!!got && got.choice === o.label),
+        onclick: () => { Q.answer(x.id, o.label, ""); const n = card(x, true); el.replaceWith(n); drawHead(); drawSend(); } }, o.label))),
+      input ? h("label.q-free", h("span", chosen.free), input) : null,
+      got ? h("p.q-saved", "Saved on this phone: ", h("b", got.choice + (got.text ? ` (${got.text})` : "")), ". Not sent yet.")
+        : sentAs ? h("p.q-saved", "Sent to Claude: ", h("b", sentAs), ". Waiting for it to arrive.") : null);
+    if (focus && input) requestAnimationFrame(() => input.focus({ preventScroll: true }));
+    return el;
+  };
+  const drawHead = () => { const m = mine(); const open = qs.filter((x) => !m.has(x.id)).length; count.textContent = qs.length ? `${open} open of ${qs.length}` : "None open"; };
+  const drawCards = () => list.replaceChildren(...(qs.length ? qs.map((x) => card(x)) : [h("div.glass.q-fail", h("b", "No open questions right now"), h("p.q-note", "Thank you."))]));
+  function drawSend(msg) {
+    const items = Q.answers(); const iss = items.length ? Q.githubIssue(items) : null; const extra = items.filter((a) => !a.q).length;
+    const sentList = Q.sent().slice().reverse();
+    out.replaceChildren(h("header", h("h2", "Send your answers"), h("small", items.length ? "not sent yet" : "")),
+      h("p.q-note", items.length ? h("b", `${plural(items.length, "answer")} saved on this phone only.`) : "Nothing new to send. Tap an answer above.",
+        items.length && extra ? ` That includes ${plural(extra, "fact confirmation or note", "fact confirmations and notes")} from the classic app.` : ""),
+      iss && iss.url.length <= 7800 ? h("a.btn.q-go", { href: iss.url, target: "_blank", rel: "noopener", dataset: { made: iss.made },
+        onclick: (e) => { if (navigator.onLine === false) { e.preventDefault(); return drawSend("You're offline. Your answers stay saved on this phone; send them when you're back online."); }
+          setTimeout(() => { Q.markSent(iss.items, iss.made, iss.name, "github"); drawHead(); drawCards(); drawSend("GitHub opened with your answers: press Submit there. This page says Received once they are in."); }, 0); } }, "Send to Claude")
+        : iss ? h("p.q-note", "Too many answers for one GitHub page: use Copy for chat or Save answers file in the classic app.") : null,
+      items.length ? h("p.q-how", "Send to Claude opens GitHub with your answers filled in: press Submit. A robot merges them within minutes.") : null,
+      msg ? h("p.q-say", { role: "status" }, msg) : null,
+      sentList.length ? h("ul.q-sent", sentList.map((b) => h("li", b.received ? [h("b", `Received ${when(b.received.at)}:`), ` ${plural(b.n || 0, "answer")} sent ${when(b.at)}.`]
+        : [h("b", `Sent ${when(b.at)}:`), ` ${plural(b.n || 0, "answer")}, not received yet. ${b.via === "github" ? "If you did not press Submit on GitHub, send it again from the classic app." : "Claude merges it at the next session."}`]))) : null,
+      h("a.more", { href: "index.html#questions" }, "Copy for chat, a file, or where coins came from: the classic app", svg(IC.next, 16)));
+  }
+  drawHead(); drawCards(); drawSend();
+  if (Q.sent().some((b) => !b.received)) Q.checkReceipts().then(() => { if (root.isConnected) { drawCards(); drawSend(); } });   // receipts only when a batch waits
+}
+
+/* ------------------------------------------------------------------ the album shelves ------------------------------------------------------------------ */
+/* data/wants.json (tools/pipeline/build_wants.py): every volume with its slot counts and its named slots, filled and empty. Counts come from
+   the data, never typed. A slot links to a specimen's page when the record names the catalogued coin in it (slot "occupant", a Phase 2 field). */
+let wantsAsked = null;
+function loadWants() { return wantsAsked || (wantsAsked = fetch("data/wants.json").then((r) => { if (!r.ok) throw new Error("http " + r.status); return r.json(); }).catch(() => { wantsAsked = null; return null; })); }
+const MINT = ["P", "", "D", "S", "W", "O", "CC"];
+const mintRank = (m) => { const i = MINT.indexOf(m == null ? "" : String(m)); return i < 0 ? MINT.length : i; };
+const slotsOf = (v) => [...(v.have_named || []), ...(v.maybe_missing || []), ...(v.missing_named || [])].map((s, i) => Object.assign({ i }, s))
+  .sort((a, b) => (a.year == null) - (b.year == null) || (a.year || 0) - (b.year || 0) || mintRank(a.mint) - mintRank(b.mint) || a.i - b.i);
+const ofTotal = (v) => `${v.slots_total_approx ? "≈" : ""}${v.slots_total == null ? "?" : v.slots_total}`;
+async function albums(root, id) {
+  const W = await loadWants(); if (!root.isConnected) return;
+  if (!W) { root.append(h("div.glass.q-fail", h("b", "The albums did not load"), h("p.q-note", "They need a connection the first time."), h("button.btn", { type: "button", onclick: () => { root.replaceChildren(); albums(root, id); } }, "Try again"))); return; }
+  const vols = W.volumes || [];
+  if (id) return volume(root, vols, vols.find((v) => v.id === id));
+  const fams = new Map(); for (const v of vols) { if (!fams.has(v.family)) fams.set(v.family, []); fams.get(v.family).push(v); }
+  const sum = (vs, k) => vs.reduce((t, v) => t + (v[k] || 0), 0); const approx = (vs) => vs.some((v) => v.slots_total_approx);
+  const volCard = (v) => h("a.vol", { href: `#/albums/${v.id}`, dataset: { id: v.id } },
+    h("span.vol-main", h("b", v.title || v.id), h("small", [v.id, v.year_start ? `${v.year_start}-${v.year_end || ""}` : v.denomination].filter(Boolean).join(" · "))),
+    h("span.vol-fill", h("b", String(v.filled || 0)), ` / ${ofTotal(v)}`), h("span.bar", h("i.au", { style: { width: (v.slots_total ? Math.min(100, Math.max(1.5, (100 * (v.filled || 0)) / v.slots_total)) : 0) + "%" } })));
+  root.append(h("header.page-head.glass-head", h("p.eyebrow", "The Vault · albums"), h("h1", "The album shelves"), h("small.count", `${plural(vols.length, "volume")} in ${plural(fams.size, "family", "families")}`),
+      h("p.lead", `${sum(vols, "filled")} of ${approx(vols) ? "about " : ""}${sum(vols, "slots_total")} slots filled, read hole by hole from the album photos. Album holes are counted, not catalogued one by one like the coins in flips.`)),
+    ...Array.from(fams, ([fam, vs]) => h("section.glass.album-shelf", h("header", h("h2", fam), h("small", `${sum(vs, "filled")} of ${approx(vs) ? "≈" : ""}${sum(vs, "slots_total")}`)), h("div.vols", vs.map(volCard)))));
+}
+function volume(root, vols, v) {
+  if (!v) { root.append(h("div.empty", h("b", "No such album"), h("a.btn", { href: "#/albums" }, "Back to the shelves"))); return; }
+  const i = vols.indexOf(v), prev = vols[i - 1], next = vols[i + 1]; const slots = slotsOf(v); const unnamed = Math.max(0, (v.slots_total || 0) - slots.length);
+  const pages = new Map(); for (const s of slots) { const k = s.year ? `${Math.floor(s.year / 10) * 10}s` : "Without a year"; if (!pages.has(k)) pages.set(k, []); pages.get(k).push(s); }
+  const slotEl = (s) => { const occ = s.occupant || s.scan || s.specimen; const spec = occ ? S.byId.get(occ) : null; const filled = s.state === "filled";
+    const kids = [h("b", s.label || "?"), h("small", spec ? `${spec.scan} · open` : filled ? "in the album" : s.state === "empty" ? "open hole" : String(s.state || ""))];
+    return spec ? h("a.slot.filled.has-coin", { href: `#/coin/${spec.scan}`, "aria-label": `${s.label}: ${spec.label}`, dataset: { coin: spec.scan } }, ...kids) : h("span.slot" + (filled ? ".filled" : ".empty"), ...kids); };
+  root.append(
+    h("div.spec-top", h("a.round", { href: "#/albums", "aria-label": "Back to the album shelves" }, svg(IC.back)), h("span.spacer"),
+      prev ? h("a.round", { href: `#/albums/${prev.id}`, "aria-label": "Previous album" }, svg(IC.back, 18)) : null, next ? h("a.round", { href: `#/albums/${next.id}`, "aria-label": "Next album" }, svg(IC.next, 18)) : null),
+    h("header.page-head.glass-head", h("p.eyebrow", `${v.family} · ${v.id}`), h("h1", v.title || v.id), h("small.count", [v.binder, v.metal].filter(Boolean).join(" · ")),
+      h("div.trio.vol-trio", h("span", h("b", String(v.filled || 0)), h("small", "filled")), h("span", h("b", v.missing == null ? "?" : String(v.missing)), h("small", "open")), h("span", h("b", ofTotal(v)), h("small", "slots"))),
+      v.note ? h("p.lead", v.note) : null),
+    ...Array.from(pages, ([k, ss]) => h("section.glass.album-page", h("header", h("h2", k), h("small", `${ss.filter((s) => s.state === "filled").length} of ${ss.length} filled`)), h("div.slots", ss.map(slotEl)))),
+    h("p.glass.q-note", unnamed ? `${plural(unnamed, "more slot")} ${unnamed === 1 ? "is" : "are"} counted in this album but not named in the record. ` : "",
+      "A hole links to its coin's page once the record names the catalogued coin in it."));
 }
 
 /* ------------------------------------------------------------------ Worlds ------------------------------------------------------------------ */
@@ -171,11 +276,11 @@ function enterRoom() {
 const NAV = [["", "Hall", IC.hall], ["wall", "Wall", IC.wall], ["vault", "Vault", IC.vault], ["worlds", "Worlds", IC.world]];
 let cleanup = null;
 function render() {
-  const p = location.hash.replace(/^#\/?/, "").split("/"); const view = p[0] || ""; const tab = view === "coin" ? "wall" : view;
+  const p = location.hash.replace(/^#\/?/, "").split("/"); const view = p[0] || ""; const tab = view === "coin" ? "wall" : view === "albums" ? "vault" : view === "questions" ? "" : view;
   const swap = () => { if (cleanup) { cleanup(); cleanup = null; } const box = h("div.view", { dataset: { view: view || "hall" } }); stage.replaceChildren(box); stage.scrollTop = 0; document.body.dataset.view = view || "hall";
-    cleanup = (view === "wall" ? wall(box) : view === "coin" ? (coin(box, p[1]), null) : view === "vault" ? vault(box) : view === "worlds" ? (worlds(box), null) : hall(box)) || null;
+    cleanup = (view === "wall" ? wall(box) : view === "coin" ? (coin(box, p[1]), null) : view === "vault" ? vault(box) : view === "worlds" ? (worlds(box), null) : view === "questions" ? (questions(box), null) : view === "albums" ? (albums(box, p[1]), null) : hall(box)) || null;
     $("#nav").replaceChildren(...NAV.map(([id, name, ic]) => h("a" + (id === tab ? ".on" : ""), { href: "#/" + id, "aria-current": id === tab ? "page" : null }, svg(ic), h("span", name))));
-    document.title = view === "coin" && S.byId.get(p[1]) ? `${S.byId.get(p[1]).label} · Titan Reliquary` : "Titan Reliquary"; };
+    document.title = view === "coin" && S.byId.get(p[1]) ? `${S.byId.get(p[1]).label} · Titan Reliquary` : view === "questions" ? "Questions · Titan Reliquary" : view === "albums" ? `${p[1] || "The album shelves"} · Titan Reliquary` : "Titan Reliquary"; };
   if (document.startViewTransition && !reduced() && stage.firstChild) { const vt = document.startViewTransition(swap); vt.ready.catch(() => {}); vt.finished.catch(() => {}); vt.updateCallbackDone.catch(() => {}); } else swap();   // a newer change may skip an older transition: that is fine
 }
 
@@ -189,7 +294,7 @@ function opening() {
     const title = h("div.open-title", h("p.eyebrow", "Titan Reliquary"), h("h1", ""));
     const layer = h("div.opening", { onclick: () => stepTwo() }, v, h("small.skip", "Tap to continue")); document.body.append(layer); let two = false, over = false; loadPlate();
     const end = () => { if (over) return; over = true; layer.classList.add("out"); setTimeout(() => layer.remove(), 700); done(); };
-    async function stepTwo() { if (two) return end(); two = true; v.pause(); v.classList.add("out"); await loadPlate(); const P = window.TitanPlate;
+    async function stepTwo() { if (two) return end(); two = true; v.pause(); v.classList.add("out"); sound().then((m) => m.afterFilm()).catch(() => {}); await loadPlate(); const P = window.TitanPlate;
       if (!P || !P.has(theme())) return end(); title.lastChild.textContent = P.cfg(theme()).name; layer.append(title); setTimeout(end, 8500);
       P.whenReady(theme(), 3000).then(() => { layer.classList.add("theme"); P.opening({ dur: 4.6, onTitle: () => title.classList.add("in"), onEnd: end }); }); }
     v.addEventListener("ended", stepTwo); v.addEventListener("error", stepTwo); setTimeout(() => { if (!two) stepTwo(); }, 14000);
@@ -198,7 +303,9 @@ function opening() {
 }
 
 /* The room's photograph loads after the first coins are on screen (it is the backdrop, not the content). */
-let plateAsked = null;
+/* DUET-2: the one sound switch (next/sound.js), loaded on its own after the first render so it never holds up the page */
+let soundAsked = null; const sound = () => soundAsked || (soundAsked = import("./sound.js"));
+let plateAsked = null; let firstUp; const afterFirst = new Promise((ok) => { firstUp = ok; });
 function loadPlate() {
   return plateAsked || (plateAsked = new Promise((ok) => { if (window.TitanPlate) return ok(true); const s = document.createElement("script"); s.src = "wings/plate.js"; s.onload = () => ok(true); s.onerror = () => ok(false); document.head.append(s); }));
 }
@@ -206,8 +313,20 @@ async function boot() {
   try { S.D = await (await fetch("data/index.json")).json(); } catch (e) { stage.replaceChildren(h("div.empty", h("b", "The ledger did not load"), h("small", "Check the connection and open the page again."), h("button.btn", { type: "button", onclick: () => location.reload() }, "Try again"))); document.documentElement.classList.add("ready"); return; }
   S.coins = (S.D.flips || []).slice().sort((a, b) => a.country.localeCompare(b.country) || String(a.year).localeCompare(String(b.year)) || a.scan.localeCompare(b.scan)); for (const c of S.coins) S.byId.set(c.scan, c);
   render(); addEventListener("hashchange", render);
+  afterFirst.then(() => (window.requestIdleCallback ? (f) => requestIdleCallback(f, { timeout: 2000 }) : (f) => setTimeout(f, 200))(() => sound().then((m) => m.mount()).catch(() => {})));   // DUET-2: the sound switch loads after the first coins, never before
   const lead = Array.from(document.querySelectorAll('img[fetchpriority="high"]')).slice(0, 2);
-  Promise.race([Promise.all(lead.map((im) => (im.complete ? 1 : new Promise((ok) => { im.addEventListener("load", ok, { once: true }); im.addEventListener("error", ok, { once: true }); })))), new Promise((ok) => setTimeout(ok, 1500))]).then(loadPlate);
+  Promise.race([Promise.all(lead.map((im) => (im.complete ? 1 : new Promise((ok) => { im.addEventListener("load", ok, { once: true }); im.addEventListener("error", ok, { once: true }); })))), new Promise((ok) => setTimeout(ok, 1500))]).then(() => { loadPlate(); firstUp(); });
   await opening(); document.documentElement.classList.add("ready");
+}
+/* Offline (DUET-1): the classic app's own service worker and its "save the data" step, so the new front opens with the network off after one
+   online visit. Registered on https only, like the classic app (app.js); local tests register sw.js themselves (tools/smoke/smoke.py). */
+if ("serviceWorker" in navigator) {
+  if (location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => { /* no offline copy this visit */ });
+  window.TitanWarm = window.TitanWarm || ((withPhotos) => navigator.serviceWorker.ready.then((reg) => new Promise((res) => {
+    if (!reg.active) return res({ ok: false }); const ch = new MessageChannel(); ch.port1.onmessage = (ev) => res(ev.data || { ok: false });
+    reg.active.postMessage({ type: withPhotos ? "titan:warm-photos" : "titan:warm" }, [ch.port2]); setTimeout(() => res({ ok: false, timeout: true }), 120000); })));
+  addEventListener("load", () => (window.requestIdleCallback || ((f) => setTimeout(f, 4000)))(() => { if (navigator.onLine && navigator.serviceWorker.controller) window.TitanWarm(false).catch(() => {}); }), { once: true });
+  /* the first visit: the worker takes the page only after it installs, so save the data then, not on the next visit */
+  if (!navigator.serviceWorker.controller) navigator.serviceWorker.addEventListener("controllerchange", () => { if (navigator.onLine) window.TitanWarm(false).catch(() => {}); }, { once: true });
 }
 boot();
