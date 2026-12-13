@@ -45,31 +45,46 @@
 
   /* ─────────────── storage (owner marks) ─────────────── */
   function emptyStore() { return { schema: SCHEMA, version: VERSION, updated: null, volumes: {} }; }
+  /* held: the saved record is there but this page can't read it (damaged, another app's, or a newer version).
+     While held, nothing is saved, so the record is never written over by this page's copy.
+     unsaved: the last save failed, so the marks on screen exist only in memory. */
+  let held = false, unsaved = false;
+  const HELD_SAY = "Your saved checks on this device can't be read by this page, so nothing was changed and they are left as they are.";
+  function readSaved() {
+    let raw;
+    try { raw = localStorage.getItem(STORE_KEY); } catch (e) { return { blocked: true }; }
+    if (!raw) return { rec: null };
+    try {
+      const o = JSON.parse(raw);
+      if (o && o.schema === SCHEMA && o.version === VERSION && o.volumes && typeof o.volumes === "object" && !Array.isArray(o.volumes)) return { rec: o };
+    } catch (e) { /* unreadable */ }
+    return { unreadable: true };
+  }
   let store = loadStore();
   function loadStore() {
-    try {
-      const raw = localStorage.getItem(STORE_KEY);
-      if (!raw) return emptyStore();
-      const o = JSON.parse(raw);
-      if (!o || o.schema !== SCHEMA || o.version !== VERSION || typeof o.volumes !== "object") return emptyStore();
-      return o;
-    } catch (e) { return emptyStore(); }
+    const r = readSaved();
+    held = !!r.unreadable;
+    return r.rec || emptyStore();
   }
   function saveStore() {
+    if (held) { toast(HELD_SAY); return false; }
     store.updated = new Date().toISOString();
-    try { localStorage.setItem(STORE_KEY, JSON.stringify(store)); return true; } catch (e) { toast("Could not save on this device (storage blocked). Use Export to keep your marks."); return false; }
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(store)); unsaved = false; return true; } catch (e) { unsaved = true; toast("Could not save on this device (storage blocked). Use Export to keep your marks."); return false; }
   }
   /* Re-read the saved marks before every change, so marks saved since this page loaded
-     (another tab, or the new front) are kept instead of written over. A record this page
-     can't read is left as it is in memory, never replaced by an empty one. */
+     (another tab, or the new front) are kept instead of written over. Returns false, and says so,
+     when the saved record can't be read here: the change is then not made and the record is left
+     as it is. A record removed elsewhere stays removed (this page's older copy is not put back),
+     unless this page's own marks were never saved. */
   function syncStore() {
-    try {
-      const raw = localStorage.getItem(STORE_KEY);
-      if (!raw) return;
-      const o = JSON.parse(raw);
-      if (o && o.schema === SCHEMA && o.version === VERSION && o.volumes && typeof o.volumes === "object") store = o;
-    } catch (e) { /* keep the copy in memory */ }
+    const r = readSaved();
+    if (r.blocked) return true;                       // storage itself refused; saveStore says so if it fails
+    if (r.unreadable) { held = true; return false; }
+    held = false;
+    if (r.rec) store = r.rec; else if (!unsaved) store = emptyStore();
+    return true;
   }
+  function guard() { if (syncStore()) return true; toast(HELD_SAY); renderInventory(); return false; }
   function volStore(id, create) {
     let v = store.volumes[id];
     if (!v && create) { v = store.volumes[id] = { marks: {}, added: [], updated: null }; }
@@ -743,7 +758,7 @@
     const br = t.closest("[data-study-brush]");
     if (br) { invState.brush = br.dataset.studyBrush; renderInventory(); return; }
     if (t.closest("[data-study-undo]")) {
-      syncStore();
+      if (!guard()) return;
       const u = invState.undo.pop();
       if (u) {
         const vs = volStore(u.id, true);
@@ -766,7 +781,7 @@
       if (a === "export") exportFile();
       else if (a === "import") { const f = document.getElementById("study-import-file"); if (f) { f.value = ""; f.click(); } }
       else if (a === "reset") {
-        if (confirm(`Clear every check you made in ${invState.id}? The ledger data stays.`)) { syncStore(); delete store.volumes[invState.id]; saveStore(); invState.undo = []; renderInventory(); }
+        if (confirm(`Clear every check you made in ${invState.id}? The ledger data stays.`)) { if (!guard()) return; delete store.volumes[invState.id]; saveStore(); invState.undo = []; renderInventory(); }
       }
     }
   }
@@ -784,7 +799,7 @@
   }
 
   function tapSlot(key) {
-    syncStore();
+    if (!guard()) return;
     const id = invState.id;
     const b = buildVolume(id);
     const s = b && b.slots.find((x) => x.key === key);
@@ -816,7 +831,7 @@
   }
 
   function doBulk(kind) {
-    syncStore();
+    if (!guard()) return;
     const id = invState.id;
     const b = buildVolume(id);
     const vs = volStore(id, true);
@@ -834,7 +849,7 @@
   }
 
   function doAdd(kind) {
-    syncStore();
+    if (!guard()) return;
     const id = invState.id;
     const b = buildVolume(id);
     const have = new Set(b.slots.map((s) => normLabel(s.label)));
@@ -901,7 +916,7 @@
     if (inv.version !== VERSION) throw new Error("unsupported version");
     const ids = Object.keys(inv.volumes).filter((id) => ledger()[id]);
     if (ask && !confirm(`Replace your checks for ${plural(ids.length, "binder")} (${ids.join(", ")}) with the ones in this file?`)) return null;
-    syncStore();
+    if (!syncStore()) { toast(HELD_SAY); return null; }
     for (const id of ids) {
       const v = inv.volumes[id] || {};
       store.volumes[id] = { marks: { ...(v.marks || {}) }, added: Array.isArray(v.added) ? v.added.filter((a) => a && a.label).map((a) => ({ label: String(a.label).slice(0, 80) })) : [], updated: v.updated || new Date().toISOString() };
