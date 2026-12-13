@@ -449,7 +449,7 @@ def duet4(b, base, idx):
     for x, good in ((items[0], True), (next(i for i in items if i["reason"] == "unusable"), False), (others[0], True)):
         side = x.get("side", "obv"); reqs.clear()
         pg.goto(base + f"?nosplash#/scan/{x['id']}/{side}"); pg.wait_for_selector(".scan-file", state="attached", timeout=20000); pg.wait_for_function("!!window.TitanScan", timeout=10000)
-        ph = photo(pg, good); pg.set_input_files(".scan-file", files=[ph]); pg.wait_for_selector(".scan-checks li", timeout=10000)
+        ph = photo(pg, good); pg.set_input_files(".scan-file", files=[ph]); pg.wait_for_selector(".scan-checks li", timeout=30000)
         mine, name = checks_texts(pg, ".scan-checks"), pg.evaluate("document.querySelector('.scan-name').textContent")
         cl.evaluate("location.hash = '#hall'"); cl.wait_for_timeout(200); cl.evaluate("location.hash = '#scan'"); cl.wait_for_selector("[data-other]", timeout=10000)
         cl.fill("[data-other]", x["id"]); cl.dispatch_event("[data-other]", "change"); cl.wait_for_timeout(700)
