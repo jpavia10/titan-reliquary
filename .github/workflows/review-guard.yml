@@ -1,0 +1,26 @@
+name: review-study-guard
+# Stand-in reviewer's independent check of the classic Study guard (lives only on review/study-guard-check; never merged).
+on:
+  push:
+    branches: [review/study-guard-check]
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: main next to the branch, and the media both serve
+        run: |
+          git fetch --depth 1 origin main && git worktree add ../main FETCH_HEAD
+          git clone --depth 1 https://github.com/jpavia10/titan-media titan-media && ln -s "$PWD/titan-media" ../main/titan-media
+      - name: guard probes
+        run: python review/probe_guard.py ../main
+      - name: earlier cross-tab probes, still holding
+        if: always()
+        run: python review/probe_fixes.py ../main
