@@ -31,7 +31,10 @@ The new front is a second page on the same published data and the same photograp
  16. export from the new front imports in the classic app on another phone, and the classic app's export imports here; a wrong file is
      turned down before anything is asked, and Cancel leaves the checks alone; a classic Study tab opened earlier keeps the new marks;
      classic Study never writes its copy over a saved record it can't read (damaged or a newer version), whether it was so when the
-     page opened or became so after, and a record removed elsewhere is not brought back by an open classic tab
+     page opened or became so after, and a record removed elsewhere is not brought back by an open classic tab; a read that throws
+     never leads to a write (the saved bytes stay exactly as they were) and the page says so, the next change after storage recovers
+     is saved on top of what was saved meanwhile, an empty record counts as damaged while a truly absent one starts afresh, and a
+     change whose save failed is saved later or, if the checks changed elsewhere first, kept for download as an importable file
  17. the shoot list shows data/reshoot.json in its order, every row opening its coin and the camera for that side; the other sides come 20
      at a time; the full Lab is one tap away (since DUET-4b, the photo workspace here)
  18. Scan a coin gives the same photo checks and the same file name as the classic Scan page for the same photo and coin (_v2 included);
@@ -445,6 +448,41 @@ def duet4(b, base, idx):
     m = (store() or {}).get("volumes", {}).get("A001", {}).get("marks", {})
     check(sorted(m) == ["1947"], f"after the checks were removed elsewhere, the open classic Study saves only its new mark, not its old copy ({sorted(m)})")
     c6.close(); pg.evaluate(f"localStorage.removeItem('{KEY}')")
+    # ---- a failed read never lets classic Study write; an empty record is damaged, not absent; unsaved changes are kept or downloadable
+    FAULTS = """(() => { const k = 'tr_study_albums_v1', g = Storage.prototype.getItem, st = Storage.prototype.setItem; window.__failRead = false; window.__failWrite = false;
+      Storage.prototype.getItem = function (x) { if (window.__failRead && x === k) throw new Error('read refused'); return g.call(this, x); };
+      Storage.prototype.setItem = function (x, v) { if (window.__failWrite && x === k) throw new Error('write refused'); return st.call(this, x, v); }; })()"""
+    raw = lambda: pg.evaluate(f"localStorage.getItem('{KEY}')")
+    put = lambda v: pg.evaluate("([k, v]) => localStorage.setItem(k, v)", [KEY, v])
+    marks = lambda: sorted(((store() or {}).get("volumes", {}).get("A001", {}) or {}).get("marks", {}))
+    tap7 = lambda slot: (c7.click(f"#study-inv-modal [data-slot='{slot}']"), c7.wait_for_timeout(300))
+    orig = json.dumps({"schema": "titan-reliquary/album-inventory", "version": 1, "updated": "2026-12-01T00:00:00Z",
+                       "volumes": {"A001": {"marks": {"1950": {"state": "filled", "note": "M\u00fcnze \u2116 7"}}, "added": [], "updated": None}}}, indent=1, ensure_ascii=False)
+    put(orig); c7 = classic_tab(); c7.evaluate(FAULTS)
+    c7.evaluate("window.__failRead = true"); tap7("1945")
+    check(raw() == orig, "a read that throws while writes still work changes nothing: the saved bytes are exactly as they were")
+    check("couldn't be read just now" in toast(c7), f"and the page says the checks couldn't be read just now ({toast(c7)[:70]})")
+    newer = json.loads(orig); newer["volumes"]["A001"]["marks"]["1951"] = {"state": "empty"}; newer = json.dumps(newer); put(newer); c7.wait_for_timeout(300)
+    tap7("1946")
+    check(raw() == newer, "a mark saved elsewhere during the failed read is not written over")
+    c7.evaluate("window.__failRead = false"); tap7("1946")
+    check(marks() == ["1946", "1950", "1951"], f"once storage reads again, the next change is saved on top of everything saved ({marks()})")
+    put(""); c7.wait_for_timeout(300); tap7("1947")
+    check(raw() == "" and "can't be read" in toast(c7), "an empty saved record counts as damaged: left as it is, and the page says so")
+    pg.evaluate(f"localStorage.removeItem('{KEY}')"); c7.wait_for_timeout(300); tap7("1947")
+    check(marks() == ["1947"], f"a record that is truly absent is started afresh ({marks()})")
+    c7.evaluate("window.__failWrite = true"); tap7("1948"); c7.evaluate("window.__failWrite = false"); tap7("1949")
+    check(marks() == ["1947", "1948", "1949"], f"a change whose save failed is kept and saved with the next one when nothing changed elsewhere ({marks()})")
+    c7.evaluate("window.__failWrite = true"); tap7("1945"); c7.evaluate("window.__failWrite = false")
+    elsewhere = json.dumps({"schema": "titan-reliquary/album-inventory", "version": 1, "updated": "2026-12-02T00:00:00Z", "volumes": {"A001": {"marks": {"1960": {"state": "filled"}}, "added": [], "updated": None}}})
+    put(elsewhere); c7.wait_for_timeout(400)
+    rb = c7.query_selector("#study-inv-modal [data-study-data='recovery']")
+    check(raw() == elsewhere and rb is not None, "when checks change elsewhere before an unsaved change could be saved, the saved record wins and Download unsaved checks appears")
+    if rb:
+        with c7.expect_download() as dl: rb.click()
+        rec = json.load(open(dl.value.path(), encoding="utf-8")); rm = sorted(rec["inventory"]["volumes"]["A001"]["marks"])
+        check(dl.value.suggested_filename.startswith("titan-album-checks-unsaved-") and "1945" in rm and "1960" not in rm, f"the download holds the unsaved checks as an importable file ({rm})")
+    c7.close(); pg.evaluate(f"localStorage.removeItem('{KEY}')")
     check(not errs, "DUET-4 checks: no page errors" + (": " + "; ".join(errs[:3]) if errs else "")); ctx.close()
 
     # ---- the shoot list
