@@ -1,1 +1,1 @@
-tr301 2026-12-13 tr301: Duet's DUET-4b live (293c336)
+tr302 2026-12-13 tr302 classic Study guard (57764a8)
