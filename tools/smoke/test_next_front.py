@@ -29,7 +29,9 @@ The new front is a second page on the same published data and the same photograp
      key the classic Study uses (plain, -P grid, year-only), changes "Still open" and "Years missing", and Undo puts it back; the shelves'
      counts stay the data's; a record this page can't read is never written over
  16. export from the new front imports in the classic app on another phone, and the classic app's export imports here; a wrong file is
-     turned down before anything is asked, and Cancel leaves the checks alone; a classic Study tab opened earlier keeps the new marks
+     turned down before anything is asked, and Cancel leaves the checks alone; a classic Study tab opened earlier keeps the new marks;
+     classic Study never writes its copy over a saved record it can't read (damaged or a newer version), whether it was so when the
+     page opened or became so after, and a record removed elsewhere is not brought back by an open classic tab
  17. the shoot list shows data/reshoot.json in its order, every row opening its coin and the camera for that side; the other sides come 20
      at a time; the full Lab is one tap away (since DUET-4b, the photo workspace here)
  18. Scan a coin gives the same photo checks and the same file name as the classic Scan page for the same photo and coin (_v2 included);
@@ -422,6 +424,27 @@ def duet4(b, base, idx):
     check(m.get("1944", {}).get("state") == "empty" and "1945" in m, f"an open classic Study keeps a mark the new front saved after it opened ({sorted(m)})")
     check(seen == "empty", f"the open classic Study shows that mark without a reload ({seen})")
     c4.close(); pg.evaluate(f"localStorage.removeItem('{KEY}')")
+    # ---- classic Study never writes its copy over a saved record it can't read, or back over one removed elsewhere
+    def classic_tab():
+        c = ctx.new_page(); c.on("pageerror", lambda e: errs.append("classic tab: " + str(e)[:200])); c.goto(root + "?nosplash#study"); c.wait_for_function("!!window.TitanStudy", timeout=30000)
+        c.evaluate("TitanStudy.openInventory('A001')"); c.wait_for_selector("#study-inv-modal [data-slot='1945']", timeout=10000); return c
+    toast = lambda c: c.evaluate("(document.querySelector('#toast') || {}).textContent || ''")
+    pg.evaluate(f"localStorage.setItem('{KEY}', '{{not json')"); c5 = classic_tab()
+    c5.click("#study-inv-modal [data-slot='1945']"); c5.wait_for_timeout(300)
+    check(pg.evaluate(f"localStorage.getItem('{KEY}')") == "{not json" and "can't be read" in toast(c5), f"classic Study leaves a saved record it can't read as it is when it opens on one, and says so ({toast(c5)[:60]})")
+    c5.close(); pg.evaluate(f"localStorage.removeItem('{KEY}')")
+    c6 = classic_tab(); c6.click("#study-inv-modal [data-slot='1945']"); c6.wait_for_timeout(300)
+    newer = json.dumps({"schema": "titan-reliquary/album-inventory", "version": 2, "volumes": {"A001": {"marks": {"1950": {"state": "filled"}}}}})
+    pg.evaluate("([k, v]) => localStorage.setItem(k, v)", [KEY, newer]); c6.wait_for_timeout(300)
+    c6.click("#study-inv-modal [data-slot='1946']"); c6.wait_for_timeout(300)
+    check(pg.evaluate(f"localStorage.getItem('{KEY}')") == newer, "an open classic Study does not write its older copy over a newer-version record saved after it opened")
+    pg.evaluate(f"localStorage.setItem('{KEY}', '{{not json')"); c6.click("#study-inv-modal [data-study-undo]"); c6.wait_for_timeout(300)
+    check(pg.evaluate(f"localStorage.getItem('{KEY}')") == "{not json", "nor over a record damaged after it opened (Undo)")
+    pg.evaluate(f"localStorage.removeItem('{KEY}')"); c6.wait_for_timeout(300)
+    c6.click("#study-inv-modal [data-slot='1947']"); c6.wait_for_timeout(300)
+    m = (store() or {}).get("volumes", {}).get("A001", {}).get("marks", {})
+    check(sorted(m) == ["1947"], f"after the checks were removed elsewhere, the open classic Study saves only its new mark, not its old copy ({sorted(m)})")
+    c6.close(); pg.evaluate(f"localStorage.removeItem('{KEY}')")
     check(not errs, "DUET-4 checks: no page errors" + (": " + "; ".join(errs[:3]) if errs else "")); ctx.close()
 
     # ---- the shoot list
