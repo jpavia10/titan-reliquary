@@ -193,3 +193,24 @@ button.slot { width: 100%; min-height: 52px; font: inherit; color: inherit; }
 .scan-send { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 @media (min-width: 760px) { .shoot-list { grid-template-columns: 1fr 1fr; } }
 .scan-prompt { white-space: pre-wrap; word-break: break-word; font: 12.5px/1.45 ui-monospace, SFMono-Regular, Menlo, monospace; padding: 12px; margin: 10px 0 0; color: var(--ink); }
+
+/* DUET-4b: the photo workspace (#/workspace). styles/lab.css is the classic Lab's own sheet, scoped to #pane-lab and written in theme
+   tokens; here those tokens take the new front's values, so the same workspace reads as part of this museum. */
+#pane-lab { --bg: var(--night); --surface: rgba(17, 13, 9, .84); --surface2: rgba(38, 29, 19, .8); --muted: var(--ink-2); --gold-soft: var(--gold-2);
+  --gold-deep: var(--bronze); --line-strong: var(--line-2); --ok: #9fd8a8; --warn: #f0c96a; --bad: #f29a88; --font: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; --ease-out: var(--ease); --radius: 22px; --shadow: 0 24px 44px -30px #000; }
+#pane-lab .lx-sec, #pane-lab .lx-proto { box-shadow: inset 0 1px 0 rgba(255, 240, 200, .08), 0 24px 44px -30px #000; }
+#pane-lab h3 { margin: 4px 0 0; font: 500 22px/1.2 var(--serif); color: var(--ink); text-wrap: balance; }
+#pane-lab .lx-nav { position: sticky; top: 4px; z-index: 5; padding: 6px; border-radius: 999px; background: rgba(17, 13, 9, .9); -webkit-mask-image: none; mask-image: none; }
+#pane-lab .lx-btn-gold, #pane-lab .lx-seg button[aria-pressed="true"] { color: #1d1305; }
+.ws-back { margin-top: 12px; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; }
+/* the workspace's messages sit on a dark panel that stays at the foot of the screen, so they are read wherever you are in the page */
+.ws-say { position: sticky; bottom: 12px; z-index: 6; margin-top: 10px; padding: 10px 14px; border-radius: 14px; background: rgba(17, 13, 9, .94);
+  border: 1px solid var(--line-2); box-shadow: 0 18px 36px -20px #000; } .ws-say:empty { display: none; }
+#pane-lab input[type="range"] { min-height: 44px; }
+/* the classic badge paints its mark with text-fill over a dot of its own colour; here the dot takes the level's colour outright and the
+   mark is dark on it, in colour and fill alike, so what is measured is what is seen (selectors outrank styles/lab.css, which loads later) */
+#pane-lab .lx-badge.lx-pass .lx-badge-i, #pane-lab .lx-badge.lx-warn .lx-badge-i, #pane-lab .lx-badge.lx-fail .lx-badge-i { color: #1d1305; -webkit-text-fill-color: #1d1305; }
+#pane-lab .lx-badge.lx-pass .lx-badge-i { background: var(--lx-pass); } #pane-lab .lx-badge.lx-warn .lx-badge-i { background: var(--lx-warn); }
+#pane-lab .lx-badge.lx-fail .lx-badge-i { background: var(--lx-fail); }
+#pane-lab .lx-badge.lx-info .lx-badge-i { background: transparent; color: inherit; -webkit-text-fill-color: currentColor; box-shadow: inset 0 0 0 1px currentColor; }
