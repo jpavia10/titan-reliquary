@@ -1,0 +1,29 @@
+name: review-duet4b
+# Stand-in reviewer's independent check of DUET-4b (lives only on review/duet-4b-check; never merged).
+on:
+  push:
+    branches: [review/duet-4b-check]
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright pillow numpy && python -m playwright install --with-deps chromium
+      - name: main next to the branch, and the media both serve
+        run: |
+          git fetch --depth 1 origin main && git worktree add ../main FETCH_HEAD
+          git clone --depth 1 https://github.com/jpavia10/titan-media titan-media && ln -s "$PWD/titan-media" ../main/titan-media
+      - name: screenshots and probes
+        run: python review/probe_4b.py ../main
+      - name: perf next.html, main
+        if: always()
+        run: cd ../main && python tools/audit/perf.py --page next.html --label main --out "$GITHUB_WORKSPACE/perf" && python -c "import json;d=json.load(open('$GITHUB_WORKSPACE/perf/main.json'));print(json.dumps(d,indent=1)[:5000])"
+      - name: perf next.html, branch
+        if: always()
+        run: python tools/audit/perf.py --page next.html --label branch --out perf && python -c "import json;d=json.load(open('perf/branch.json'));print(json.dumps(d,indent=1)[:5000])"
