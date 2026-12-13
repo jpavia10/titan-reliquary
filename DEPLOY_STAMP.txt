@@ -1,1 +1,1 @@
-tr300 2026-12-13 tr300: Duet's DUET-4 review fixes live (e312e87)
+tr301 2026-12-13 tr301: Duet's DUET-4b live (293c336)
