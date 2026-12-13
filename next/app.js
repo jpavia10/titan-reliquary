@@ -244,9 +244,10 @@ async function albums(root, id) {
 function checksPanel(W, Wk, n, rs) {
   const say = h("p.q-say", { role: "status" });
   const pickFile = h("input.scan-file", { type: "file", accept: "application/json,.json", onchange: async (e) => { const f = e.target.files && e.target.files[0]; e.target.value = ""; if (!f) return;
-    try { const obj = JSON.parse(await f.text()); const inv = obj && obj.inventory ? obj.inventory : obj; const ids = Object.keys((inv && inv.volumes) || {}).filter((id) => (W.volumes || []).some((v) => v.id === id));
-      if (!ids.length) throw new Error("This file has no checks for these albums.");
-      if (!confirm(`Replace your checks for ${plural(ids.length, "album")} (${ids.join(", ")}) with the ones in this file?`)) return;
+    say.textContent = "";
+    try { let obj; try { obj = JSON.parse(await f.text()); } catch (x) { throw new Error("This is not an album checks file, so nothing was changed."); }
+      const ids = Wk.checkFile(obj, W);
+      if (!confirm(`Replace your checks for ${plural(ids.length, "album")} (${ids.join(", ")}) with the ones in this file?`)) { say.textContent = "Not imported. Your checks are as they were."; return; }
       const done = Wk.importFile(obj, W); say.textContent = `Read the checks for ${plural(done.length, "album")}.`; setTimeout(() => { if (say.isConnected) render(); }, 900); }
     catch (err) { say.textContent = (err && err.message) || "This file could not be read."; } } });
   const exp = () => { const data = Wk.exportFile(W, slotsOf); if (!data) { say.textContent = "The checks on this phone can't be read, so there is nothing to export here. The classic app's Study may still open them."; return; }

@@ -59,6 +59,17 @@
     store.updated = new Date().toISOString();
     try { localStorage.setItem(STORE_KEY, JSON.stringify(store)); return true; } catch (e) { toast("Could not save on this device (storage blocked). Use Export to keep your marks."); return false; }
   }
+  /* Re-read the saved marks before every change, so marks saved since this page loaded
+     (another tab, or the new front) are kept instead of written over. A record this page
+     can't read is left as it is in memory, never replaced by an empty one. */
+  function syncStore() {
+    try {
+      const raw = localStorage.getItem(STORE_KEY);
+      if (!raw) return;
+      const o = JSON.parse(raw);
+      if (o && o.schema === SCHEMA && o.version === VERSION && o.volumes && typeof o.volumes === "object") store = o;
+    } catch (e) { /* keep the copy in memory */ }
+  }
   function volStore(id, create) {
     let v = store.volumes[id];
     if (!v && create) { v = store.volumes[id] = { marks: {}, added: [], updated: null }; }
@@ -732,6 +743,7 @@
     const br = t.closest("[data-study-brush]");
     if (br) { invState.brush = br.dataset.studyBrush; renderInventory(); return; }
     if (t.closest("[data-study-undo]")) {
+      syncStore();
       const u = invState.undo.pop();
       if (u) {
         const vs = volStore(u.id, true);
@@ -754,7 +766,7 @@
       if (a === "export") exportFile();
       else if (a === "import") { const f = document.getElementById("study-import-file"); if (f) { f.value = ""; f.click(); } }
       else if (a === "reset") {
-        if (confirm(`Clear every check you made in ${invState.id}? The ledger data stays.`)) { delete store.volumes[invState.id]; saveStore(); invState.undo = []; renderInventory(); }
+        if (confirm(`Clear every check you made in ${invState.id}? The ledger data stays.`)) { syncStore(); delete store.volumes[invState.id]; saveStore(); invState.undo = []; renderInventory(); }
       }
     }
   }
@@ -772,6 +784,7 @@
   }
 
   function tapSlot(key) {
+    syncStore();
     const id = invState.id;
     const b = buildVolume(id);
     const s = b && b.slots.find((x) => x.key === key);
@@ -803,6 +816,7 @@
   }
 
   function doBulk(kind) {
+    syncStore();
     const id = invState.id;
     const b = buildVolume(id);
     const vs = volStore(id, true);
@@ -820,6 +834,7 @@
   }
 
   function doAdd(kind) {
+    syncStore();
     const id = invState.id;
     const b = buildVolume(id);
     const have = new Set(b.slots.map((s) => normLabel(s.label)));
@@ -886,6 +901,7 @@
     if (inv.version !== VERSION) throw new Error("unsupported version");
     const ids = Object.keys(inv.volumes).filter((id) => ledger()[id]);
     if (ask && !confirm(`Replace your checks for ${plural(ids.length, "binder")} (${ids.join(", ")}) with the ones in this file?`)) return null;
+    syncStore();
     for (const id of ids) {
       const v = inv.volumes[id] || {};
       store.volumes[id] = { marks: { ...(v.marks || {}) }, added: Array.isArray(v.added) ? v.added.filter((a) => a && a.label).map((a) => ({ label: String(a.label).slice(0, 80) })) : [], updated: v.updated || new Date().toISOString() };
@@ -957,6 +973,13 @@
   }, true);
 
   /* ─────────────── wiring ─────────────── */
+  window.addEventListener("storage", (e) => {
+    if (e.key !== STORE_KEY) return;
+    syncStore();
+    refreshAll();
+    const m = document.getElementById("study-inv-modal");
+    if (m && !m.hidden && invState.id) renderInventory();
+  });
   function refreshAll() {
     refreshHero();
     const body = document.getElementById("study-body");

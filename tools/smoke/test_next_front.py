@@ -28,11 +28,13 @@ The new front is a second page on the same published data and the same photograp
  15. the Hall has doors to the shoot list and the camera; a mark made on a volume page is in the classic Study's own record, under the slot
      key the classic Study uses (plain, -P grid, year-only), changes "Still open" and "Years missing", and Undo puts it back; the shelves'
      counts stay the data's; a record this page can't read is never written over
- 16. export from the new front imports in the classic app on another phone, and the classic app's export imports here
+ 16. export from the new front imports in the classic app on another phone, and the classic app's export imports here; a wrong file is
+     turned down before anything is asked, and Cancel leaves the checks alone; a classic Study tab opened earlier keeps the new marks
  17. the shoot list shows data/reshoot.json in its order, every row opening its coin and the camera for that side; the other sides come 20
      at a time; the full Lab is one tap away in the classic app
  18. Scan a coin gives the same photo checks and the same file name as the classic Scan page for the same photo and coin (_v2 included);
-     Share hands over the original photo under that name, Save downloads it; nothing is sent anywhere by the page
+     Share hands over the original photo under that name, Ask an AI shares it with classic's reading prompt, Save downloads it; nothing is
+     sent anywhere by the page
  19. phone and desktop: nothing wider than the screen, controls at least 44 px (phone), no layout shift on load, AA contrast in a dark, a
      bright and a mid theme with marks showing; the shoot list and the camera open offline after one visit (point 11)
   python3 tools/smoke/test_next_front.py      Exit code 0 = all pass.
@@ -379,8 +381,20 @@ def duet4(b, base, idx):
     cexp = cp.evaluate("""() => { const o = TitanStudy.exportData(); o.inventory.volumes.A026 = o.inventory.volumes.A026 || { marks: {}, added: [] };
       o.inventory.volumes.A026.marks['1989'] = { state: 'not_applicable', at: new Date().toISOString() }; return o; }""")
     c2.close()
-    c3 = b.new_context(viewport={"width": 390, "height": 844}); p3 = c3.new_page(); p3.on("pageerror", lambda e: errs.append("import: " + str(e)[:200])); p3.on("dialog", lambda d: d.accept())
+    c3 = b.new_context(viewport={"width": 390, "height": 844}); p3 = c3.new_page(); p3.on("pageerror", lambda e: errs.append("import: " + str(e)[:200]))
+    asked = {"n": 0, "accept": True}
+    def on_dialog(d):
+        asked["n"] += 1; d.accept() if asked["accept"] else d.dismiss()
+    p3.on("dialog", on_dialog)
     p3.goto(base + "?nosplash#/albums", wait_until="load"); p3.wait_for_selector(".checks", timeout=20000)
+    def imp_say(): return p3.evaluate("document.querySelector('.checks .q-say').textContent")
+    p3.set_input_files(".checks input[type=file]", files=[{"name": "notes.json", "mimeType": "application/json", "buffer": b'{"hello": 1}'}]); p3.wait_for_timeout(600)
+    check(asked["n"] == 0 and "not an album checks file" in imp_say(), f"a wrong file is turned down before anything is asked ({imp_say()})")
+    asked["accept"] = False
+    p3.set_input_files(".checks input[type=file]", files=[{"name": "titan-album-checks.json", "mimeType": "application/json", "buffer": json.dumps(cexp).encode()}]); p3.wait_for_timeout(600)
+    check(asked["n"] == 1 and imp_say() == "Not imported. Your checks are as they were." and not p3.evaluate(f"localStorage.getItem('{KEY}')"),
+          "Cancel on Replace leaves the checks alone and says so, with the earlier message gone")
+    asked["accept"] = True
     p3.set_input_files(".checks input[type=file]", files=[{"name": "titan-album-checks.json", "mimeType": "application/json", "buffer": json.dumps(cexp).encode()}]); p3.wait_for_timeout(1600)
     p3.evaluate("location.hash = '#/albums/A026'"); p3.wait_for_selector(".slots", timeout=10000)
     check(p3.evaluate("!!document.querySelector('.slot.na[data-slot=\"1989\"]') && !!document.querySelector('.slot.filled.mine[data-slot=\"1988\"]')"), "the classic app's export imports here, marks on the right holes")
@@ -389,6 +403,16 @@ def duet4(b, base, idx):
     pg.evaluate(f"localStorage.setItem('{KEY}', '{{not json')"); vol("A001"); tap("1943", "empty")
     check(pg.evaluate(f"localStorage.getItem('{KEY}')") == "{not json" and "can't be read" in pg.evaluate("document.querySelector('.check-say').textContent"), "a record this page can't read is not written over, and it says so")
     pg.evaluate(f"localStorage.removeItem('{KEY}')")
+    # ---- a classic Study tab opened before a new-front mark keeps that mark when it saves its own
+    c4 = ctx.new_page(); c4.on("pageerror", lambda e: errs.append("classic tab: " + str(e)[:200])); c4.goto(root + "?nosplash#study"); c4.wait_for_function("!!window.TitanStudy", timeout=30000)
+    c4.evaluate("TitanStudy.openInventory('A001')"); c4.wait_for_selector("#study-inv-modal [data-slot='1945']", timeout=10000)
+    vol("A001"); tap("1944", "empty"); c4.wait_for_timeout(300)
+    seen = c4.evaluate("TitanStudy.buildVolume('A001').slots.find((x) => x.key === '1944').mark")
+    c4.click("#study-inv-modal [data-slot='1945']"); c4.wait_for_timeout(300)
+    m = (store() or {}).get("volumes", {}).get("A001", {}).get("marks", {})
+    check(m.get("1944", {}).get("state") == "empty" and "1945" in m, f"an open classic Study keeps a mark the new front saved after it opened ({sorted(m)})")
+    check(seen == "empty", f"the open classic Study shows that mark without a reload ({seen})")
+    c4.close(); pg.evaluate(f"localStorage.removeItem('{KEY}')")
     check(not errs, "DUET-4 checks: no page errors" + (": " + "; ".join(errs[:3]) if errs else "")); ctx.close()
 
     # ---- the shoot list
@@ -409,8 +433,9 @@ def duet4(b, base, idx):
     # ---- Scan a coin, against the classic Scan page
     print("DUET-4 scan"); ctx = b.new_context(viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True, accept_downloads=True); pg = ctx.new_page(); errs, reqs = [], []
     pg.on("pageerror", lambda e: errs.append(str(e)[:200])); pg.on("request", lambda r: reqs.append((r.method, r.url)))
-    pg.add_init_script("navigator.canShare = () => true; navigator.share = (d) => { const f = d.files[0]; window.__shared = { name: f.name, size: f.size, type: f.type, n: d.files.length }; return Promise.resolve(); };")
-    cl = ctx.new_page(); cl.on("pageerror", lambda e: errs.append("classic: " + str(e)[:200]))
+    SHARE = "navigator.canShare = () => true; navigator.share = (d) => { const f = d.files[0]; window.__shared = { name: f.name, size: f.size, type: f.type, n: d.files.length, text: d.text || '' }; return Promise.resolve(); };"
+    pg.add_init_script(SHARE)
+    cl = ctx.new_page(); cl.on("pageerror", lambda e: errs.append("classic: " + str(e)[:200])); cl.add_init_script(SHARE)
     cl.goto(root + "?nosplash#scan"); cl.wait_for_selector(".sc-pick", timeout=40000)
     for x, good in ((items[0], True), (next(i for i in items if i["reason"] == "unusable"), False), (others[0], True)):
         side = x.get("side", "obv"); reqs.clear()
@@ -426,6 +451,10 @@ def duet4(b, base, idx):
         check(name == cname, f"{x['id']} {side}: the same file name as the classic Scan page ({name})")
         pg.click("[data-send=share]"); pg.wait_for_timeout(300); sh = pg.evaluate("window.__shared")
         check(sh and sh["name"] == name and sh["size"] == len(ph["buffer"]) and sh["n"] == 1, f"Share hands over the original photo under that name ({sh and sh['size']} bytes)")
+        pg.click("[data-send=ai]"); pg.wait_for_timeout(300); mine_ai = pg.evaluate("window.__shared")
+        cl.click("[data-send=ai]"); cl.wait_for_timeout(300); their_ai = cl.evaluate("window.__shared")
+        check(mine_ai and their_ai and mine_ai["text"] and mine_ai["text"] == their_ai["text"] and mine_ai["name"] == name and mine_ai["size"] == len(ph["buffer"]),
+              f"Ask an AI shares the photo with the same reading prompt as the classic Scan page ({len((mine_ai or {}).get('text', ''))} characters)")
         with pg.expect_download() as dl: pg.click("[data-send=save]")
         check(dl.value.suggested_filename == name, "Save downloads it under the same name")
         sent = [r for r in reqs if not r[1].startswith(("blob:", "data:")) and (r[0] != "GET" or not r[1].startswith(root))]   # blob: is the photo on this phone
