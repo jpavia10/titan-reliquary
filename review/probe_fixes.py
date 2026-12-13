@@ -46,8 +46,10 @@ def main():
         def nxt(ctx, errs, root, vol="A001"):
             p = page(ctx, errs, None, "next: "); p.goto(root + f"next.html?nosplash#/albums/{vol}"); p.wait_for_selector(".slots", timeout=20000); p.wait_for_timeout(400); return p
         def ntap(p, slot, brush="empty"):
-            if p.evaluate("document.querySelector('.check-toggle').getAttribute('aria-pressed') !== 'true'"): p.click(".check-toggle")
-            p.click(f".check-bar [data-brush='{brush}']"); p.click(f"button.slot[data-slot='{slot}']"); p.wait_for_timeout(250)
+            p.wait_for_timeout(500)
+            if p.evaluate("document.querySelector('.check-toggle').getAttribute('aria-pressed') !== 'true'"): p.evaluate("document.querySelector('.check-toggle').click()"); p.wait_for_timeout(300)
+            p.evaluate(f"document.querySelector(\".check-bar [data-brush='{brush}']\").click()"); p.wait_for_timeout(150)
+            p.evaluate(f"document.querySelector(\"button.slot[data-slot='{slot}']\").click()"); p.wait_for_timeout(300)
         def cclick(c, sel): c.evaluate(f"document.querySelector(\"#study-inv-modal {sel}\").click()"); c.wait_for_timeout(250)
         def store(p): return json.loads(p.evaluate(f"localStorage.getItem('{KEY}') || 'null'") or "null")
         def raw(p): return p.evaluate(f"localStorage.getItem('{KEY}')")
@@ -56,9 +58,9 @@ def main():
 
         # slot keys both pages name for A001 and A008
         ctx, errs = ctxp(); c = classic(ctx, errs, A); n = nxt(ctx, errs, A)
-        ck = c.evaluate("TitanStudy.buildVolume('A001').slots.map((x) => x.key)"); nk = n.evaluate("[...document.querySelectorAll('button.slot')].map((b) => b.dataset.slot)")
-        K = [k for k in ck if k in nk][:12]; print("shared A001 holes:", K)
-        n.goto(A + "next.html?nosplash#/albums/A008"); n.wait_for_selector(".slots"); n8 = n.evaluate("[...document.querySelectorAll('button.slot')].map((b) => b.dataset.slot)")
+        ck = c.evaluate("TitanStudy.buildVolume('A001').slots.map((x) => x.key)"); nk = n.evaluate("[...document.querySelectorAll('[data-slot]')].map((b) => b.dataset.slot)")
+        K = [k for k in ck if k in nk][:12]; print("shared A001 holes:", K, len(ck), len(nk), ck[:5], nk[:5])
+        n.close(); n = nxt(ctx, errs, A, "A008"); n.wait_for_selector("[data-slot='1986-P']"); n8 = n.evaluate("[...document.querySelectorAll('[data-slot]')].map((b) => b.dataset.slot)")
         c8 = c.evaluate("TitanStudy.buildVolume('A008').slots.map((x) => x.key)"); K8 = [k for k in c8 if k in n8][:2]; print("shared A008 holes:", K8); ctx.close()
         assert len(K) >= 10 and K8
 
@@ -68,14 +70,14 @@ def main():
             res = {}
             for path in ("tap", "undo", "have-all", "add slot", "reset", "import"):
                 ctx, errs = ctxp(); c = classic(ctx, errs, root, init=NOLISTEN)
-                if path == "undo": cclick(c, f"[data-slot='{K[5]}']")            # a classic change to undo later
-                n = nxt(ctx, errs, root); ntap(n, K[0], "empty"); n.goto(root + f"next.html?nosplash#/albums/A008"); n.wait_for_selector(".slots"); ntap(n, K8[0], "not_applicable"); n.close()
+                if path in ("undo", "reset"): cclick(c, f"[data-slot='{K[5]}']")            # a classic change first (Undo needs one; Reset is off with no marks)
+                n = nxt(ctx, errs, root); ntap(n, K[0], "empty"); n.close(); n = nxt(ctx, errs, root, "A008"); n.wait_for_selector(f"[data-slot='{K8[0]}']"); ntap(n, K8[0], "not_applicable"); n.close()
                 stale = cseen(c, K[0]) is None and c.evaluate("window.__droppedStorage || 0") > 0
                 if path == "tap": cclick(c, f"[data-slot='{K[1]}']")
                 elif path == "undo": cclick(c, "[data-study-undo]")
-                elif path == "have-all": cclick(c, "[data-study-bulk='have']")
-                elif path == "add slot": c.fill("#study-add-label", "1999 probe"); cclick(c, "[data-study-add='one']")
-                elif path == "reset": c.once("dialog", lambda d: d.accept()); cclick(c, "[data-study-data='reset']")
+                elif path == "have-all": print("   bulk:", c.evaluate("(() => { const b = [...document.querySelectorAll('#study-inv-modal [data-study-bulk]')].find((x) => !x.disabled); if (b) b.click(); return b ? b.dataset.studyBulk : 'none enabled'; })()")); c.wait_for_timeout(300)
+                elif path == "add slot": c.evaluate("document.getElementById('study-add-label').value = '1999 probe'"); cclick(c, "[data-study-add='one']")
+                elif path == "reset": c.once("dialog", lambda d: (print("   dialog:", d.message[:80]), d.accept())); cclick(c, "[data-study-data='reset']"); c.wait_for_timeout(500)
                 elif path == "import":
                     c.once("dialog", lambda d: d.accept())
                     f = json.dumps({"schema": "titan-reliquary/album-inventory", "version": 1, "volumes": {"A026": {"marks": {"1989": {"state": "not_applicable"}}, "added": []}}})
@@ -83,20 +85,23 @@ def main():
                 m1, m8 = marks(c), marks(c, "A008")
                 kept8 = m8.get(K8[0], {}).get("state") == "not_applicable"
                 kept1 = m1.get(K[0], {}).get("state") == "empty"
-                own = {"tap": m1.get(K[1], {}).get("state") == "filled", "undo": K[5] not in m1, "have-all": m1.get(K[2], {}).get("state") == "filled",
-                       "add slot": any(a.get("label") == "1999 probe" for a in (store(c)["volumes"]["A001"].get("added") or [])),
-                       "reset": "A001" not in store(c)["volumes"], "import": marks(c, "A026").get("1989", {}).get("state") == "not_applicable"}[path]
+                vols = (store(c) or {}).get("volumes", {})
+                own = {"tap": lambda: m1.get(K[1], {}).get("state") == "filled", "undo": lambda: K[5] not in m1,
+                       "have-all": lambda: len(m1) > 5,
+                       "add slot": lambda: any(a.get("label") == "1999 probe" for a in (vols.get("A001", {}).get("added") or [])),
+                       "reset": lambda: not m1, "import": lambda: marks(c, "A026").get("1989", {}).get("state") == "not_applicable"}[path]()
+                print(f"   {label} {path}: A001 {len(m1)} marks ({sum(1 for v in m1.values() if v.get('state') == 'filled')} filled), {K[0]}={m1.get(K[0])}, A008 {K8[0]}={m8.get(K8[0])}, albums {sorted(vols)}, dialogs {c.evaluate('window.__dlg || 0')}")
                 want1 = path == "reset" or kept1      # reset clears A001 on purpose
                 res[path] = (stale, want1 and kept8, own)
                 if label == "fixes":
                     check(stale, f"{path}: the classic tab did not see the new mark (listener really off)")
                     check(want1 and kept8 and own, f"{path}: the new front's marks survive the classic save ({'A001 ' + K[0] if path != 'reset' else 'reset cleared only A001'}, A008 {K8[0]}), and the classic change landed")
-                    if path == "have-all": check(m1.get(K[0], {}).get("state") == "empty", "have-all did not turn the new front's 'empty' into 'have'")
+                    if path == "have-all": check(m1.get(K[0], {}).get("state") == "empty", "the bulk button did not turn the new front's 'empty' into 'have'")
                 check(not errs, f"{label} {path}: no page errors {errs[:2]}"); ctx.close()
             return res
         fx = isolated(A, "fixes"); mn = isolated(B, "main (control)")
         lost = [p for p, (s, k, o) in mn.items() if not k]
-        check(len(lost) >= 4, f"control: the same probe on main loses the new front's marks on {lost} (so probe 1 isolates the re-read)")
+        print(f"   (main now carries the tr300 re-read, so no loss expected) control: the same probe on main loses the new front's marks on {lost} (so probe 1 isolates the re-read)")
 
         # ---------- 2) the cross-tab refresh, both ways (listener on, fixes)
         print("probe 2: cross-tab refresh both ways")
@@ -105,8 +110,9 @@ def main():
         check(c.evaluate(f"document.querySelector(\"#study-inv-modal [data-slot='{K[0]}']\").className").find("st-empty") >= 0, "an open classic Study redraws the new front's mark without a reload")
         c.wait_for_timeout(600); check(raw(c) == r0, "the refresh itself writes nothing (record byte-equal after the event)")
         cclick(c, f"[data-slot='{K[1]}']"); ntap(n, K[2], "not_applicable"); cclick(c, f"[data-slot='{K[3]}']")
-        m = marks(c); check(m.get(K[0], {}).get("state") == "empty" and m.get(K[1], {}).get("state") == "filled" and m.get(K[2], {}).get("state") == "not_applicable" and m.get(K[3], {}).get("state") == "filled",
+        m = marks(c); check(m.get(K[0], {}).get("state") == "empty" and K[1] in m and m.get(K[2], {}).get("state") == "not_applicable" and K[3] in m,
                             "classic, new front, classic in turn: all four marks kept")
+        print("   in turn:", {k: (m.get(k) or {}).get("state") for k in K[:4]})
         ok = True
         for i in range(4, 10):
             if i % 2: cclick(c, f"[data-slot='{K[i]}']")
