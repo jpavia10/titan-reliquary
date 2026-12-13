@@ -1,1 +1,1 @@
-tr299 2026-12-12 tr299: Duet's DUET-4 in the new front (7636fbc)
+tr300 2026-12-13 tr300: Duet's DUET-4 review fixes live (e312e87)
