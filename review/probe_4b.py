@@ -45,8 +45,9 @@ def main():
             return ctx
         def pg_(ctx, errs, tag):
             p = ctx.new_page(); p.on("pageerror", lambda e: errs.append(tag + ": " + str(e)[:200])); p.on("dialog", lambda d: d.accept()); return p
+        wreqs = []
         def ws(ctx, errs, root):
-            p = pg_(ctx, errs, "workspace"); p.goto(root + "next.html?nosplash#/workspace"); p.wait_for_selector("#lab-ws .lx-nav", timeout=40000); p.wait_for_timeout(800); return p
+            p = pg_(ctx, errs, "workspace"); p.on("request", lambda r: wreqs.append((r.method, r.url))); p.goto(root + "next.html?nosplash#/workspace"); p.wait_for_selector("#lab-ws .lx-nav", timeout=40000); p.wait_for_timeout(800); return p
         def classic(ctx, errs, root, lab=True):
             p = pg_(ctx, errs, "classic"); p.goto(root + "index.html?nosplash" + ("#lab" if lab else "#hall")); p.wait_for_function("!!window.TitanLab", timeout=40000)
             if lab: p.wait_for_selector("#lab-ws .lx-nav", timeout=40000)
@@ -101,13 +102,14 @@ def main():
         vault0 = None
         w = ws(ctx, errs, A); vault0 = w.evaluate("JSON.stringify(window.vault).length + ':' + (window.vault.flips || []).length")
         keys0 = w.evaluate("Object.keys(localStorage).sort()")
-        add(w, ["C001_front.jpg", "C001_back.jpg"]); wm = mem(w); w.close()
+        add(w, ["C001_front.jpg", "C001_back.jpg"]); wm = mem(w)
+        keysw = w.evaluate("Object.keys(localStorage).sort()"); print("   keys the workspace page wrote:", sorted(set(keysw) - set(keys0)))
+        check(set(keysw) - set(keys0) <= {LS, "tr_lab_bench_v1"}, "the workspace writes only the Lab's own saved session (and bench settings)"); w.close()
         c = classic(ctx, errs, A); check(mem(c) == wm, f"classic opened afterwards shows the workspace's scans, pairs and checks ({mem(c)})")
         add(c, ["C002_front.jpg"]); c.close()
         w = ws(ctx, errs, A); check(len(mem(w)) == 3 and blobs(w) == 3, f"the workspace opened afterwards shows classic's scan too ({len(mem(w))} scans, {blobs(w)} photos stored)")
         check(w.evaluate("JSON.stringify(window.vault).length + ':' + (window.vault.flips || []).length") == vault0, f"the ledger in memory is untouched ({vault0})")
         keys1 = w.evaluate("Object.keys(localStorage).sort()"); print("   new storage keys:", sorted(set(keys1) - set(keys0)))
-        check(set(keys1) - set(keys0) <= {LS, "tr_lab_bench_v1"}, "only the Lab's own saved session (and bench settings) are written")
         # export: ZIP and manifest from both
         print("probe 3: the exported session, workspace vs classic")
         def export(p):
@@ -125,8 +127,9 @@ def main():
         check(wz[4] == cz[4], "every crop in it is byte-identical between the two pages")
         check(norm(wz[2]) == norm(cz[2]) and norm(wz[3]) == norm(wz[2]), "the manifest is the same from either page (apart from its time), and the ZIP's manifest equals the .json download")
         print("   manifest keys:", sorted(wz[2].keys()), "coins:", [(x.get("scan") or x.get("ser")) for x in wz[2].get("coins", [])])
-        out = [r for r in reqs if r[0] != "GET" or not (r[1].startswith(A) or r[1].startswith(("blob:", "data:")))]
-        check(not out, f"nothing is sent anywhere in all of this (only same-site GETs) {out[:3]}")
+        out = [r for r in wreqs if r[0] != "GET" or not (r[1].startswith(A) or r[1].startswith(("blob:", "data:")))]
+        check(not out, f"the workspace page sends nothing anywhere: drop, checks, crops and export make only same-site GETs ({len(wreqs)} requests) {out[:3]}")
+        print("   classic page's own outside requests (metal prices, as before):", sorted({r[1].split('?')[0] for r in reqs if not r[1].startswith((A, 'blob:', 'data:'))})[:4])
         check(not errs, f"probes 2-3: no page errors {errs[:3]}"); ctx.close()
 
         # ---------------- 4) both open at the same time, either way

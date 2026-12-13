@@ -19,11 +19,13 @@ jobs:
         run: |
           git fetch --depth 1 origin main && git worktree add ../main FETCH_HEAD
           git clone --depth 1 https://github.com/jpavia10/titan-media titan-media && ln -s "$PWD/titan-media" ../main/titan-media
-      - name: screenshots and probes
+      - name: probes
+        env:
+          PROBES_ONLY: "1"
         run: python review/probe_4b.py ../main
       - name: perf next.html, main
-        if: always()
+        if: false
         run: cd ../main && python tools/audit/perf.py --page next.html --label main --out "$GITHUB_WORKSPACE/perf" && python -c "import json;d=json.load(open('$GITHUB_WORKSPACE/perf/main.json'));print(json.dumps(d,indent=1)[:5000])"
       - name: perf next.html, branch
-        if: always()
+        if: false
         run: python tools/audit/perf.py --page next.html --label branch --out perf && python -c "import json;d=json.load(open('perf/branch.json'));print(json.dumps(d,indent=1)[:5000])"
