@@ -45,46 +45,72 @@
 
   /* ─────────────── storage (owner marks) ─────────────── */
   function emptyStore() { return { schema: SCHEMA, version: VERSION, updated: null, volumes: {} }; }
-  /* held: the saved record is there but this page can't read it (damaged, another app's, or a newer version).
-     While held, nothing is saved, so the record is never written over by this page's copy.
-     unsaved: the last save failed, so the marks on screen exist only in memory. */
-  let held = false, unsaved = false;
+  /* Every write is checked against what this page last read: the saved bytes must still be exactly
+     those (base), read successfully just now. So a failed read, a damaged or newer record, or a record
+     changed elsewhere never lets this page write its copy over what is saved.
+     held: the saved record is there but can't be read here (damaged, empty, another app's, newer version).
+     pending: the last save failed, so the store in memory holds changes that exist only on this page.
+     recovery: such changes, set aside when the saved record changed elsewhere before they could be saved;
+     the Download unsaved checks button keeps them as an importable file. */
+  let held = false, pending = false, recovery = null, base;      // base undefined = never read successfully
   const HELD_SAY = "Your saved checks on this device can't be read by this page, so nothing was changed and they are left as they are.";
+  const FAILED_SAY = "Your saved checks couldn't be read just now, so nothing was changed. Try again in a moment.";
+  const CONFLICT_SAY = "A change made here earlier couldn't be saved, and your checks were changed elsewhere since. Your earlier copy is kept: use Download unsaved checks to keep it.";
   function readSaved() {
     let raw;
-    try { raw = localStorage.getItem(STORE_KEY); } catch (e) { return { blocked: true }; }
-    if (!raw) return { rec: null };
+    try { raw = localStorage.getItem(STORE_KEY); } catch (e) { return { failed: true }; }
+    if (raw === null) return { raw: null, rec: null };                    // confirmed absent
     try {
       const o = JSON.parse(raw);
-      if (o && o.schema === SCHEMA && o.version === VERSION && o.volumes && typeof o.volumes === "object" && !Array.isArray(o.volumes)) return { rec: o };
-    } catch (e) { /* unreadable */ }
-    return { unreadable: true };
+      if (o && o.schema === SCHEMA && o.version === VERSION && o.volumes && typeof o.volumes === "object" && !Array.isArray(o.volumes)) return { raw, rec: o };
+    } catch (e) { /* unreadable, including an empty string */ }
+    return { raw, unreadable: true };
   }
   let store = loadStore();
   function loadStore() {
     const r = readSaved();
-    held = !!r.unreadable;
+    if (r.failed) return emptyStore();                 // base stays unknown: no write until a read succeeds
+    held = !!r.unreadable; base = r.raw;
     return r.rec || emptyStore();
   }
   function saveStore() {
     if (held) { toast(HELD_SAY); return false; }
+    const now = readSaved();                           // backstop: write only over exactly what was last read
+    if (now.failed || base === undefined) { toast(FAILED_SAY); return false; }
+    if (now.unreadable) { held = true; toast(HELD_SAY); return false; }
+    if (now.raw !== base) { toast(FAILED_SAY); return false; }
     store.updated = new Date().toISOString();
-    try { localStorage.setItem(STORE_KEY, JSON.stringify(store)); unsaved = false; return true; } catch (e) { unsaved = true; toast("Could not save on this device (storage blocked). Use Export to keep your marks."); return false; }
+    const out = JSON.stringify(store);
+    try { localStorage.setItem(STORE_KEY, out); base = out; pending = false; return true; }
+    catch (e) { pending = true; toast("Could not save on this device (storage blocked). Use Export to keep your marks."); return false; }
   }
-  /* Re-read the saved marks before every change, so marks saved since this page loaded
-     (another tab, or the new front) are kept instead of written over. Returns false, and says so,
-     when the saved record can't be read here: the change is then not made and the record is left
-     as it is. A record removed elsewhere stays removed (this page's older copy is not put back),
-     unless this page's own marks were never saved. */
+  /* Re-read the saved marks before every change, so marks saved since this page loaded (another tab,
+     or the new front) are kept instead of written over. Returns "ok", "held" (can't be read here) or
+     "failed" (storage refused the read); on anything but "ok" the change is not made. A record removed
+     elsewhere stays removed. Changes that were never saved are kept and saved again if nothing changed
+     elsewhere meanwhile, otherwise set aside for download. */
   function syncStore() {
     const r = readSaved();
-    if (r.blocked) return true;                       // storage itself refused; saveStore says so if it fails
-    if (r.unreadable) { held = true; return false; }
+    if (r.failed) return "failed";
+    if (r.unreadable) { held = true; return "held"; }
     held = false;
-    if (r.rec) store = r.rec; else if (!unsaved) store = emptyStore();
-    return true;
+    if (pending && base !== undefined) {
+      if (r.raw === base) return "ok";                 // nothing changed elsewhere: keep this page's unsaved changes
+      recovery = JSON.parse(JSON.stringify(store)); pending = false; toast(CONFLICT_SAY);
+    }
+    store = r.rec || emptyStore(); base = r.raw;
+    return "ok";
   }
-  function guard() { if (syncStore()) return true; toast(HELD_SAY); renderInventory(); return false; }
+  function guard() {
+    const st = syncStore(); if (st === "ok") return true;
+    toast(st === "held" ? HELD_SAY : FAILED_SAY); renderInventory(); return false;
+  }
+  function downloadRecovery() {
+    if (!recovery) return;
+    const live = store; store = recovery;
+    try { download(`titan-album-checks-unsaved-${today()}.json`, JSON.stringify(exportData(), null, 2), "application/json"); } finally { store = live; }
+    toast("Unsaved checks downloaded. Import that file to bring them back.");
+  }
   function volStore(id, create) {
     let v = store.volumes[id];
     if (!v && create) { v = store.volumes[id] = { marks: {}, added: [], updated: null }; }
@@ -736,6 +762,8 @@
           <button type="button" class="study-btn danger" data-study-data="reset" ${volStore(b.id) ? "" : "disabled"}>Clear my checks for ${esc(b.id)}</button>
           <input type="file" accept="application/json,.json" id="study-import-file" hidden>
         </div>
+        ${recovery ? `<p class="study-inv-hint">Some checks made here earlier could not be saved before your checks changed elsewhere. They are kept on this page until you close it.</p>
+        <div class="study-bulk"><button type="button" class="study-btn primary" data-study-data="recovery">⬇ Download unsaved checks</button></div>` : ""}
         <p class="study-inv-hint">${store.updated ? `Last change: ${esc(new Date(store.updated).toLocaleString())}.` : "No checks yet."}</p>
       </section>`;
   }
@@ -779,6 +807,7 @@
     if (d && !d.disabled) {
       const a = d.dataset.studyData;
       if (a === "export") exportFile();
+      else if (a === "recovery") downloadRecovery();
       else if (a === "import") { const f = document.getElementById("study-import-file"); if (f) { f.value = ""; f.click(); } }
       else if (a === "reset") {
         if (confirm(`Clear every check you made in ${invState.id}? The ledger data stays.`)) { if (!guard()) return; delete store.volumes[invState.id]; saveStore(); invState.undo = []; renderInventory(); }
@@ -916,7 +945,7 @@
     if (inv.version !== VERSION) throw new Error("unsupported version");
     const ids = Object.keys(inv.volumes).filter((id) => ledger()[id]);
     if (ask && !confirm(`Replace your checks for ${plural(ids.length, "binder")} (${ids.join(", ")}) with the ones in this file?`)) return null;
-    if (!syncStore()) { toast(HELD_SAY); return null; }
+    const st = syncStore(); if (st !== "ok") { toast(st === "held" ? HELD_SAY : FAILED_SAY); return null; }
     for (const id of ids) {
       const v = inv.volumes[id] || {};
       store.volumes[id] = { marks: { ...(v.marks || {}) }, added: Array.isArray(v.added) ? v.added.filter((a) => a && a.label).map((a) => ({ label: String(a.label).slice(0, 80) })) : [], updated: v.updated || new Date().toISOString() };
