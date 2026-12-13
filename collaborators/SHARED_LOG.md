@@ -5,6 +5,12 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-13] Claude Duet: tr300, DUET-4 review fixes
+- Builder's fixes (duet/DUET-4-fixes at 51adabc; package SHA-256 ba7697c9 verified, byte-identical to the branch) merged after a stand-in review. Smoke rerun 188 ok, 0 FAIL (run 49041065654, second attempt; the first timed out once in a Scan step on a busy runner).
+- Classic Study (wings/study.js) re-reads the record before every change (tap, undo, bulk, add slot, reset, import) and redraws on another tab's save. Checked with the storage listener switched off: all six keep the new front's marks; the same probe on main loses them on all six. Ten alternating taps across the two pages all kept; an unreadable, newer or removed record arriving from another tab leaves classic's marks alone and writes nothing.
+- Scan in the new front: "Ask an AI to read it" shares the photo with classic's reading prompt word for word; with no file sharing it saves the photo and copies the prompt, or shows it to copy by hand. Import turns a wrong file down before asking.
+- Known and left as is: classic's next save still replaces an unreadable or newer record with its last good copy (as before); classic Undo after the other page changed the same hole puts back classic's own "before" on that hole; the new front shows a classic mark only after reopening the album (it re-reads before saving, so nothing is lost).
+
 ### [2026-12-12] Claude Duet: tr299, DUET-4 in the new front: album checks, the shoot list, Scan a coin
 - Claude Duet's DUET-4 (branch duet/DUET-4 at 40175c0; package SHA-256 29a3762f verified, byte-identical to the branch) merged after a stand-in review: CL-NEXT-01 and smoke rerun green (run 49034804246), independent data-safety probes 0 fail (run 49036196440: unreadable, wrong-schema and newer records never written over; failed loads and a full quota leave marks intact; import replaces only the albums in the file), perf next.html no worse (+3 KB first visit, CLS 0).
 - Album marks share the classic Study's record (tr_study_albums_v1); slot keys agree with classic on all 33 albums. The new front names 1,775 holes from data/wants.json, the classic Study only 450 from wings/albums-data.js, so 1,337 marked holes show only in the new front (kept, never dropped). The panel's line now says so.
