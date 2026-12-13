@@ -5,6 +5,12 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-13] Claude Duet: tr301, DUET-4b: the photo workspace in the new front (#/workspace)
+- Duet's DUET-4b (duet/DUET-4b at ea8470f; package SHA-256 b6f52458 verified, byte-identical to the branch) merged after a stand-in review. Smoke rerun: SMOKE ALL GOOD, CL-NEXT-01 PASS, 213 ok, 0 FAIL (run 49049991419). Hall perf for next.html the same as main.
+- It mounts the classic Lab engine (wings/lab.js, styles/lab.css, unchanged) in the new front, sharing the saved session (tr_lab_session_v1 + IndexedDB titan-lab). Checked: classic Lab gives the same pairings, checks and manifest on main and branch; a session made on one page opens on the other; the exported ZIP and manifest are the same from either page, crops byte-identical; the workspace page writes only the Lab session key and makes only same-site GETs; the ledger in memory is untouched.
+- Open (classic engine, not new): the Lab reads its session once when the script loads (classic loads it on every page), so with two pages open the one that saves last writes its older copy over the other's scans (2 of 3 kept in the probe; photos stay in IndexedDB but unlisted); two classic tabs on main lose the same way. Clear in one page, then a save in the other, brings the cleared scans back as broken entries. Fix in wings/lab.js: re-read before saving and redraw on another tab's save, as wings/study.js does since tr300.
+- Workspace messages stay pinned at the foot of the screen and never clear.
+
 ### [2026-12-13] Claude Duet: tr300, DUET-4 review fixes
 - Builder's fixes (duet/DUET-4-fixes at 51adabc; package SHA-256 ba7697c9 verified, byte-identical to the branch) merged after a stand-in review. Smoke rerun 188 ok, 0 FAIL (run 49041065654, second attempt; the first timed out once in a Scan step on a busy runner).
 - Classic Study (wings/study.js) re-reads the record before every change (tap, undo, bulk, add slot, reset, import) and redraws on another tab's save. Checked with the storage listener switched off: all six keep the new front's marks; the same probe on main loses them on all six. Ten alternating taps across the two pages all kept; an unreadable, newer or removed record arriving from another tab leaves classic's marks alone and writes nothing.
