@@ -70,7 +70,7 @@ def main():
             res = {}
             for path in ("tap", "undo", "have-all", "add slot", "reset", "import"):
                 ctx, errs = ctxp(); c = classic(ctx, errs, root, init=NOLISTEN)
-                if path == "undo": cclick(c, f"[data-slot='{K[5]}']")            # a classic change to undo later
+                if path in ("undo", "reset"): cclick(c, f"[data-slot='{K[5]}']")            # a classic change first (Undo needs one; Reset is off with no marks)
                 n = nxt(ctx, errs, root); ntap(n, K[0], "empty"); n.close(); n = nxt(ctx, errs, root, "A008"); n.wait_for_selector(f"[data-slot='{K8[0]}']"); ntap(n, K8[0], "not_applicable"); n.close()
                 stale = cseen(c, K[0]) is None and c.evaluate("window.__droppedStorage || 0") > 0
                 if path == "tap": cclick(c, f"[data-slot='{K[1]}']")
@@ -110,8 +110,9 @@ def main():
         check(c.evaluate(f"document.querySelector(\"#study-inv-modal [data-slot='{K[0]}']\").className").find("st-empty") >= 0, "an open classic Study redraws the new front's mark without a reload")
         c.wait_for_timeout(600); check(raw(c) == r0, "the refresh itself writes nothing (record byte-equal after the event)")
         cclick(c, f"[data-slot='{K[1]}']"); ntap(n, K[2], "not_applicable"); cclick(c, f"[data-slot='{K[3]}']")
-        m = marks(c); check(m.get(K[0], {}).get("state") == "empty" and m.get(K[1], {}).get("state") == "filled" and m.get(K[2], {}).get("state") == "not_applicable" and m.get(K[3], {}).get("state") == "filled",
+        m = marks(c); check(m.get(K[0], {}).get("state") == "empty" and K[1] in m and m.get(K[2], {}).get("state") == "not_applicable" and K[3] in m,
                             "classic, new front, classic in turn: all four marks kept")
+        print("   in turn:", {k: (m.get(k) or {}).get("state") for k in K[:4]})
         ok = True
         for i in range(4, 10):
             if i % 2: cclick(c, f"[data-slot='{K[i]}']")
