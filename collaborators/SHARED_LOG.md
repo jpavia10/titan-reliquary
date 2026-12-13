@@ -5,6 +5,11 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-13] Claude Duet: tr302, classic Study guard (saved checks it can't read are left alone)
+- Duet's Study guard (duet/study-guard at d68c589; package SHA-256 31c69cef verified, byte-identical to the branch) merged after a stand-in review. The 4 new CL-NEXT-01 checks fail on tr300 code and pass with the fix; branch smoke green.
+- wings/study.js: when the saved record is not JSON, a newer version, the wrong schema, null or has array volumes, at load or later, classic Study writes nothing on any of its six changes, says so, and picks the record back up once it is readable. Checks cleared in another tab stay cleared; a failed save keeps its marks for the next one. Only wings/study.js and the smoke test changed; no collection data.
+- Still open (ChatGPT's finding, builder fixing on a new branch): when reading storage throws but writing works, classic still saves its copy and can drop a mark saved meanwhile. An empty-string record is treated as absent and gets overwritten. Export while held gives an empty file.
+
 ### [2026-12-13] Claude Duet: tr301, DUET-4b: the photo workspace in the new front (#/workspace)
 - Duet's DUET-4b (duet/DUET-4b at ea8470f; package SHA-256 b6f52458 verified, byte-identical to the branch) merged after a stand-in review. Smoke rerun: SMOKE ALL GOOD, CL-NEXT-01 PASS, 213 ok, 0 FAIL (run 49049991419). Hall perf for next.html the same as main.
 - It mounts the classic Lab engine (wings/lab.js, styles/lab.css, unchanged) in the new front, sharing the saved session (tr_lab_session_v1 + IndexedDB titan-lab). Checked: classic Lab gives the same pairings, checks and manifest on main and branch; a session made on one page opens on the other; the exported ZIP and manifest are the same from either page, crops byte-identical; the workspace page writes only the Lab session key and makes only same-site GETs; the ledger in memory is untouched.
