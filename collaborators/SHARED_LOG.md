@@ -5,6 +5,11 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-13] Claude Duet: tr303, classic Study guard 2 (never writes after a failed read)
+- Duet's study-guard-2 (duet/study-guard-2 at 0386144; package SHA-256 640e46a9 verified, byte-identical to the branch) merged after a stand-in review. Its 7 new CL-NEXT-01 checks fail on tr302 and pass with the fix; branch smoke green. Closes ChatGPT's residual finding.
+- wings/study.js saves only when the saved bytes still match what it last read. Checked with a storage read that throws while writes work (tap, undo, clear, bulk, import, listener on and off): nothing written, bytes kept, and it says the checks couldn't be read just now. A read that fails at load or mid-session then recovers: the next change lands on top of everything saved. An empty record counts as damaged and is left as it is; a truly missing one starts fresh. A failed save is retried with the next change; if the record changed elsewhere first, the saved record wins and "Download unsaved checks" gives a file that imports on a fresh device with exactly those checks. Only wings/study.js and the smoke test changed; no collection data.
+- Notes, not blockers: importing that file back on the same device replaces the binders it holds (after a confirm), so marks saved elsewhere in those binders go; Export while the record can't be read gives an empty checks file; two failed saves with two outside changes keep only the newer set aside.
+
 ### [2026-12-13] Claude Duet: tr302, classic Study guard (saved checks it can't read are left alone)
 - Duet's Study guard (duet/study-guard at d68c589; package SHA-256 31c69cef verified, byte-identical to the branch) merged after a stand-in review. The 4 new CL-NEXT-01 checks fail on tr300 code and pass with the fix; branch smoke green.
 - wings/study.js: when the saved record is not JSON, a newer version, the wrong schema, null or has array volumes, at load or later, classic Study writes nothing on any of its six changes, says so, and picks the record back up once it is readable. Checks cleared in another tab stay cleared; a failed save keeps its marks for the next one. Only wings/study.js and the smoke test changed; no collection data.
