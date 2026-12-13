@@ -204,7 +204,9 @@ button.slot { width: 100%; min-height: 52px; font: inherit; color: inherit; }
 #pane-lab .lx-nav { position: sticky; top: 4px; z-index: 5; padding: 6px; border-radius: 999px; background: rgba(17, 13, 9, .9); -webkit-mask-image: none; mask-image: none; }
 #pane-lab .lx-btn-gold, #pane-lab .lx-seg button[aria-pressed="true"] { color: #1d1305; }
 .ws-back { margin-top: 12px; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; }
-.ws-say { margin-top: 10px; } .ws-say:empty { display: none; }
+/* the workspace's messages sit on a dark panel that stays at the foot of the screen, so they are read wherever you are in the page */
+.ws-say { position: sticky; bottom: 12px; z-index: 6; margin-top: 10px; padding: 10px 14px; border-radius: 14px; background: rgba(17, 13, 9, .94);
+  border: 1px solid var(--line-2); box-shadow: 0 18px 36px -20px #000; } .ws-say:empty { display: none; }
 #pane-lab input[type="range"] { min-height: 44px; }
 /* the classic badge paints its mark with text-fill over a dot of its own colour; here the dot takes the level's colour outright and the
    mark is dark on it, in colour and fill alike, so what is measured is what is seen (selectors outrank styles/lab.css, which loads later) */
