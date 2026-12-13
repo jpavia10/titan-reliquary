@@ -206,6 +206,9 @@ button.slot { width: 100%; min-height: 52px; font: inherit; color: inherit; }
 .ws-back { margin-top: 12px; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; }
 .ws-say { margin-top: 10px; } .ws-say:empty { display: none; }
 #pane-lab input[type="range"] { min-height: 44px; }
-/* the classic badge draws its mark in the same colour as its dot; here the mark shows, dark on the dot */
-#pane-lab .lx-badge .lx-badge-i { color: #1d1305; } #pane-lab .lx-pass .lx-badge-i { background: var(--lx-pass); }
-#pane-lab .lx-warn .lx-badge-i { background: var(--lx-warn); } #pane-lab .lx-info .lx-badge-i { background: transparent; color: inherit; box-shadow: inset 0 0 0 1px currentColor; } #pane-lab .lx-fail .lx-badge-i { background: var(--lx-fail); }
+/* the classic badge paints its mark with text-fill over a dot of its own colour; here the dot takes the level's colour outright and the
+   mark is dark on it, in colour and fill alike, so what is measured is what is seen (selectors outrank styles/lab.css, which loads later) */
+#pane-lab .lx-badge.lx-pass .lx-badge-i, #pane-lab .lx-badge.lx-warn .lx-badge-i, #pane-lab .lx-badge.lx-fail .lx-badge-i { color: #1d1305; -webkit-text-fill-color: #1d1305; }
+#pane-lab .lx-badge.lx-pass .lx-badge-i { background: var(--lx-pass); } #pane-lab .lx-badge.lx-warn .lx-badge-i { background: var(--lx-warn); }
+#pane-lab .lx-badge.lx-fail .lx-badge-i { background: var(--lx-fail); }
+#pane-lab .lx-badge.lx-info .lx-badge-i { background: transparent; color: inherit; -webkit-text-fill-color: currentColor; box-shadow: inset 0 0 0 1px currentColor; }
