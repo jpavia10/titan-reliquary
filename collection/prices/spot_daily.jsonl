@@ -92,3 +92,4 @@
 {"date":"2026-12-11","xag_usd":43.292,"xau_usd":3743.7,"source":"yahoo finance daily close SI=F+GC=F (futures, not spot)","fetched_at":"2026-12-12T11:51:35Z"}
 {"date":"2026-12-12","xag_usd":43.8455,"xau_usd":3731.4199,"source":"gold-api.com quote (api.gold-api.com XAG + XAU) (provisional until the daily close is available)","fetched_at":"2026-12-12T11:51:26Z","provisional":true}
 {"date":"2026-12-13","xag_usd":43.8455,"xau_usd":3731.4199,"source":"gold-api.com quote (api.gold-api.com XAG + XAU) (provisional until the daily close is available)","fetched_at":"2026-12-13T09:40:28Z","provisional":true}
+{"date":"2026-12-14","xag_usd":42.906,"xau_usd":3690.45,"source":"gold-api.com quote (api.gold-api.com XAG + XAU) (provisional until the daily close is available)","fetched_at":"2026-12-14T09:59:00Z","provisional":true}
