@@ -1,7 +1,7 @@
 {
  "schema": "titan-homework/1",
  "about": "Assignment state of the research loop (tools/agents/homework.py; docs/agents/RESEARCH_LOOP.md). Generated: do not edit by hand. Assignments keep their items until answered or past the lease; `tried` remembers who could not do an item.",
- "updated": "2026-12-14T09:59:29Z",
+ "updated": "2026-12-15T16:01:51Z",
  "seq": {
   "grok-cite-20261009": 1,
   "grok-catno-20261009": 1,
@@ -262,7 +262,8 @@
   "gemini-read-mint-20261214": 1,
   "gemini-verify-20261214": 1,
   "gemini-cite-20261214": 1,
-  "grok-arbitrate-20261214": 1
+  "grok-arbitrate-20261214": 1,
+  "gemini-verify-20261215": 1
  },
  "assignments": [
   {
@@ -40114,9 +40115,13 @@
    "kind": "verify",
    "issued": "2026-12-07T15:20:52Z",
    "lease_until": "2026-12-14T15:20:52Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "expired",
+   "closed": "2026-12-15T16:01:51Z",
+   "result": {
+    "items": 1,
+    "closed": 0,
+    "left": 1
+   },
    "items": [
     {
      "item": "verify:type:EC.X.10-cents:composition.text",
@@ -42137,6 +42142,24 @@
      "entity": "specimen",
      "id": "C112",
      "field": "issue.year"
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-verify-20261215-1",
+   "agent": "gemini",
+   "kind": "verify",
+   "issued": "2026-12-15T16:01:51Z",
+   "lease_until": "2026-12-22T16:01:51Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "verify:type:EC.X.10-cents:composition.text",
+     "entity": "type",
+     "id": "EC.X.10-cents",
+     "field": "composition.text"
     }
    ]
   }

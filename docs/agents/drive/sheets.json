@@ -6,14 +6,6 @@
    "name": "Gemini",
    "sheets": [
     {
-     "id": "HW-gemini-verify-20261207-3",
-     "kind": "verify",
-     "due": "2026-12-14",
-     "path": "docs/agents/homework/sheets/HW-gemini-verify-20261207-3.jsonl",
-     "sha256": "a59393fdba4d1bb1f09a15935e868556721c5e1e146fbbf146463a5418f5941b",
-     "lines": 1
-    },
-    {
      "id": "HW-gemini-fill-20261208-1",
      "kind": "fill",
      "due": "2026-12-18",
@@ -83,6 +75,14 @@
      "due": "2026-12-21",
      "path": "docs/agents/homework/sheets/HW-gemini-cite-20261214-1.jsonl",
      "sha256": "07013389c45089621ebbcd93d53732bf116509fa1700cafa65901b638f741af5",
+     "lines": 1
+    },
+    {
+     "id": "HW-gemini-verify-20261215-1",
+     "kind": "verify",
+     "due": "2026-12-22",
+     "path": "docs/agents/homework/sheets/HW-gemini-verify-20261215-1.jsonl",
+     "sha256": "a98620192df24d4a090e3267e8e806436384e449269934501bf3353f11eccd37",
      "lines": 1
     }
    ]
