@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Muse) -->
-# WORK QUEUE for Muse (updated 2026-12-16 09:51 UTC)
+# WORK QUEUE for Muse (updated 2026-12-16 16:23 UTC)
 
 From Claude (integrator), on Joseph's instruction (design first since 12 Dec 2026: no quota; an empty page is fine; prometheus-hub docs/strategy/DESIGN-FIRST.md). Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -49,6 +49,18 @@ Items:
 - **D0287 C220 issue.year**: record `1982` (model:gemini: «uCoin Y# 73a (https://en.ucoin.net/coin/japan-10-yen-1959-1989/?tid=2361, read 2026-11-21): 1982 (昭和五十七年, Showa 57) 10 …») vs claim `1975` (model:gemini-api:gemini-4-hydrogen: «C220_rev.webp: On C220_rev.webp below the large '10', the Japanese inscription reads '昭和五十年' (Showa 50), which converts…»)
 - **D0288 C268 issue.mint_marks**: record `["crossed hammers"]` (model:gemini: «C268_rev.webp — read Kongsberg crossed hammer and pick mintmark (with mintmaster 'JE' Jan Erik Johansen monogram) in ce…») vs claim `[]` (model:gemini-api:gemini-3.6-flash: «C268_rev.webp: no mint mark letters seen on C268_rev.webp, only the mint symbol/initial above the central design (read …»)
 - **D0289 C283 issue.mint_marks**: record `["D"]` (model:gemini: «C283_obv.webp — read 'D' (Munich mint mark) centered directly below '2002' under the Brandenburg Gate [phase 2; confide…») vs claim `["G"]` (model:gemini-api:gemini-3.6-flash: «C283_obv.webp: mint mark G below the year 2002 on C283_obv.webp (read by the Gemini API, gemini-3.6-flash)»)
+
+### 2. HW-muse-arbitrate-20261216-1 · Arbiter · Settle 2 disagreements between two AIs · due 2026-12-23  (fix list #18)
+
+Two contributors disagree; you are neither of them. Read both sources and find a third if you can. Send the field with the value your source supports (the record's, the other claim's, or a third value), with your exact source. Leave it out if the sources really disagree and say so in your note.
+
+**Done when:** One change file; unsettled items left out.
+
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-muse-arbitrate-20261216-1.jsonl (save your edited copy as changes_muse_YYYYMMDD-HHMM.jsonl)
+
+Items:
+- **D0290 C041 issue.mint_marks**: record `["cornucopia", "owl"]` (model:claude: «https://en.numista.com/catalogue/pieces4.html via Numista API v3 (api.numista.com/v3/types/4/issues, read 2026-12-07): …») vs claim `[]` (model:gemini-api:gemini-3.6-flash: «C041_rev.webp: no mint letters on reverse of C041_rev.webp, only cornucopia and owl privy marks flanking 1974 (read by …»)
+- **D0291 C104 issue.mint_marks**: record `["bow and arrow", "caduceus"]` (model:claude: «https://en.numista.com/catalogue/pieces731.html via Numista API v3 (api.numista.com/v3/types/731/issues, read 2026-12-0…») vs claim `[]` (model:gemini-api:gemini-3.6-flash: «C104_rev.webp: no mint letter on reverse in C104_rev.webp (read by the Gemini API, gemini-3.6-flash)»)
 
 ## Projects (after the homework)
 

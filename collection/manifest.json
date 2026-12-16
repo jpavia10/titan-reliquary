@@ -19,7 +19,7 @@
   "photos": 327,
   "valuations": 750,
   "spot_days": 97,
-  "changes": 11695,
+  "changes": 11707,
   "lots_by_kind": {
    "bullion": 21,
    "housing": 4,
@@ -45,7 +45,7 @@
    "total": 0.1322
   }
  },
- "content_hash": "76ff9f57fd50a1cec67515451160dac6646787935f6d9d68b8bb78129f8a9ad8",
+ "content_hash": "0a57de810e292a51332637e91a36f9fee8c6659d90eaf85c835d48fc7c8e6104",
  "files": [
   {
    "path": "CURATION_OPEN.md",
@@ -79,18 +79,18 @@
   },
   {
    "path": "changes.chain",
-   "sha256": "19840d9ab9423bf4d850409dda45cef05f5139177631d41f9bf627250f688388",
-   "bytes": 462262
+   "sha256": "f5fc76b216f886e12a24c2717be47029720e1746873ad0e434f730da064c9983",
+   "bytes": 462790
   },
   {
    "path": "changes.jsonl",
-   "sha256": "a73e0e00bafcc62cddf0906f88844dcea5d8f467e44f23e69b31db1a6906c5f6",
-   "bytes": 8705328
+   "sha256": "162b387c2d43ed1affee1eaaeb8139a20d6e229f1cf16f74368e85375b3b2c84",
+   "bytes": 8712831
   },
   {
    "path": "disagreements.jsonl",
-   "sha256": "17d97d60b8c20ee6bb3b3b0bf0a039a536a9155d0436622cf5ae0b7a23bf47a1",
-   "bytes": 448346
+   "sha256": "c8647433b79acc24e355201957ba0287be6350202942eb80475621e45349a4f5",
+   "bytes": 450730
   },
   {
    "path": "lots.json",
@@ -194,8 +194,8 @@
   },
   {
    "path": "specimens/AT.json",
-   "sha256": "addea21807a72aa7da2e0022937c922470973378822717a6234427464b20756a",
-   "bytes": 3867
+   "sha256": "d020e6ca99c3c4677d1f1e085b2371a39260464b555ba60e4c61012363db0c5d",
+   "bytes": 3884
   },
   {
    "path": "specimens/AU.json",
@@ -229,8 +229,8 @@
   },
   {
    "path": "specimens/CH.json",
-   "sha256": "60142117e4c4095c6554574159cc220de9749f94296012bfbd88b6fc98c7c0b4",
-   "bytes": 57416
+   "sha256": "1ad4373f8090df12be9aae1aa8005b40dbc99a84f42590e966c4ab1a2237ad7d",
+   "bytes": 57475
   },
   {
    "path": "specimens/CL.json",
@@ -264,8 +264,8 @@
   },
   {
    "path": "specimens/DE.json",
-   "sha256": "d278d29858038caf600410aa66e78eb8051bc64135991da99db9277ff8225ff2",
-   "bytes": 126326
+   "sha256": "5bd7b92837f48a9874e1501e8ba7fea88abb3971a6bf8222fc587458aa63dadc",
+   "bytes": 126327
   },
   {
    "path": "specimens/EC.json",
@@ -284,13 +284,13 @@
   },
   {
    "path": "specimens/FR.json",
-   "sha256": "1157c0d5a5f5c8836f9ec11060c848150e5d99765c8c3c6f51721c0716479082",
-   "bytes": 81478
+   "sha256": "1e2d46b7ac358de3b46fafdefe3d7cba2b5b52651481a82194a3cbfd54970168",
+   "bytes": 81498
   },
   {
    "path": "specimens/GB.json",
-   "sha256": "8202d3435909c4b01c10cdbf829695161c4c9db51ba0b9d68e6a8c336ae81f17",
-   "bytes": 128667
+   "sha256": "bd731fef9b28dc71f55b30effea8d18776c90f525c006008ec8bc071f6763b2c",
+   "bytes": 128706
   },
   {
    "path": "specimens/GG.json",
@@ -364,8 +364,8 @@
   },
   {
    "path": "specimens/MX.json",
-   "sha256": "bf77e7161ee95dab5839428063960c48b30f0a4fd173dacab8121ae6c296369b",
-   "bytes": 45482
+   "sha256": "2eb2bf8ee5f34682d9c2714589d7b0118b60d904bd9fe41e68f47fd5f7dd8a9b",
+   "bytes": 45502
   },
   {
    "path": "specimens/NG.json",
@@ -374,8 +374,8 @@
   },
   {
    "path": "specimens/NL.json",
-   "sha256": "3e51e39c04c64b0ce8cb497cc6174663ec8649ff32cfb82119337c8dae16214b",
-   "bytes": 20958
+   "sha256": "52c052d5ba9483f7f9c5d3587ef0d3753acefbcc2ce4588dccce0765944bcdfb",
+   "bytes": 20977
   },
   {
    "path": "specimens/NO.json",
@@ -399,8 +399,8 @@
   },
   {
    "path": "specimens/SA.json",
-   "sha256": "004919905ea8a381a1bcaf5f52f3ba8adc3f2879a4f217c65c7519ac57750599",
-   "bytes": 2215
+   "sha256": "102ef1b3b6b255d98261d913ae7df51a80964eda0a05081d52d81e43ed13c9af",
+   "bytes": 2234
   },
   {
    "path": "specimens/SE.json",
@@ -449,8 +449,8 @@
   },
   {
    "path": "specimens/VA.json",
-   "sha256": "bda1ae331b5ebc992beb813774208195b977e7cb8be24c52d5e2020b604d5ff3",
-   "bytes": 3882
+   "sha256": "c7248cbb51f3c23140cf2d80aff021e3960a51050b6d041b516339b67076552d",
+   "bytes": 3901
   },
   {
    "path": "specimens/VN.json",

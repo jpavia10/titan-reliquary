@@ -139,6 +139,14 @@
      "path": "docs/agents/homework/sheets/HW-muse-arbitrate-20261212-1.jsonl",
      "sha256": "bbf72f13778fc6526996aa297f7620f37fa8d20aa427c523d1564b015b3b04c2",
      "lines": 3
+    },
+    {
+     "id": "HW-muse-arbitrate-20261216-1",
+     "kind": "arbitrate",
+     "due": "2026-12-23",
+     "path": "docs/agents/homework/sheets/HW-muse-arbitrate-20261216-1.jsonl",
+     "sha256": "211de5b8e2d319f8a6ab72a458a551e14aea6c17cd042c3fea8cf2642a3fe15f",
+     "lines": 2
     }
    ]
   },
@@ -146,11 +154,11 @@
    "name": "Gemini API",
    "sheets": [
     {
-     "id": "HW-gemini-api-verify-20261212-1",
+     "id": "HW-gemini-api-verify-20261216-1",
      "kind": "verify",
-     "due": "2026-12-19",
-     "path": "docs/agents/homework/sheets/HW-gemini-api-verify-20261212-1.jsonl",
-     "sha256": "3b989442d9c7f6ee30312b898148b03477bdb12b2c992e362413136e2d649f86",
+     "due": "2026-12-23",
+     "path": "docs/agents/homework/sheets/HW-gemini-api-verify-20261216-1.jsonl",
+     "sha256": "f3b313c6f29d1489a725081ecadaae8176aece8655a8b631fbb71112e61b82bf",
      "lines": 40
     }
    ]

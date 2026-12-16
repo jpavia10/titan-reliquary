@@ -5,6 +5,10 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-16] Claude: the daily free Gemini API run
+- Gemini 4 Hydrogen (HTTP 503 overloaded after its first reads) and 3.6 Flash answered 14 of 40 items of HW-gemini-api-verify-20261212-1 (15 calls, 22k tokens, no paid call); 25 coins wait for a model that has not read them yet.
+- 12 applied (re-reads held, C113 2007, C114 1914); D0290 (C041) and D0291 (C104) filed where 3.6 Flash saw no mint marks on coins with two; Muse arbitrates. Score 8 (Gemini API row 9). The 3-day gap in these runs (13-15 Dec) was this session being down, not a quota.
+
 ### [2026-12-13] Claude Duet: tr303, classic Study guard 2 (never writes after a failed read)
 - Duet's study-guard-2 (duet/study-guard-2 at 0386144; package SHA-256 640e46a9 verified, byte-identical to the branch) merged after a stand-in review. Its 7 new CL-NEXT-01 checks fail on tr302 and pass with the fix; branch smoke green. Closes ChatGPT's residual finding.
 - wings/study.js saves only when the saved bytes still match what it last read. Checked with a storage read that throws while writes work (tap, undo, clear, bulk, import, listener on and off): nothing written, bytes kept, and it says the checks couldn't be read just now. A read that fails at load or mid-session then recovers: the next change lands on top of everything saved. An empty record counts as damaged and is left as it is; a truly missing one starts fresh. A failed save is retried with the next change; if the record changed elsewhere first, the saved record wins and "Download unsaved checks" gives a file that imports on a fresh device with exactly those checks. Only wings/study.js and the smoke test changed; no collection data.
