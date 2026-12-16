@@ -1,1 +1,1 @@
-tr303 2026-12-13 tr303 classic Study guard 2 (873077c)
+tr304 2026-12-16 the daily free Gemini API run (914ff374)
