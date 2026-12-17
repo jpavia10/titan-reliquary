@@ -18,7 +18,7 @@
   "countries": 55,
   "photos": 327,
   "valuations": 750,
-  "spot_days": 97,
+  "spot_days": 98,
   "changes": 11707,
   "lots_by_kind": {
    "bullion": 21,
@@ -45,7 +45,7 @@
    "total": 0.1322
   }
  },
- "content_hash": "0a57de810e292a51332637e91a36f9fee8c6659d90eaf85c835d48fc7c8e6104",
+ "content_hash": "c1f1629abf6ff99d3f93be522472394b96b9d14f2819da80031959c77b84cc11",
  "files": [
   {
    "path": "CURATION_OPEN.md",
@@ -119,8 +119,8 @@
   },
   {
    "path": "prices/latest.json",
-   "sha256": "eb324be70fde7cdd733622d29cc6b685077e06d1f0dc81e911f751250078b92a",
-   "bytes": 147
+   "sha256": "fbd648e91d4b0f80724636d2e93d1dd9fe1e6416b992afd984e4a834b36cd41e",
+   "bytes": 148
   },
   {
    "path": "prices/numista_values.json",
@@ -129,8 +129,8 @@
   },
   {
    "path": "prices/spot_daily.jsonl",
-   "sha256": "6f3c3662850f633db69d9ec504af7ad90bb2354d48b3c897bf481dc0cb136edc",
-   "bytes": 16296
+   "sha256": "f34ecafff6c7a25d0e61431bbc31ec6cea0603b98a0a10b35848303d00182e81",
+   "bytes": 16456
   },
   {
    "path": "prices/wants_values_gemini_20261024-1910.json",
