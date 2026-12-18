@@ -5,6 +5,9 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-18] Claude: tr305, the daily free Gemini API run (25 of 40 answered, 24 applied)
+- gemini-4-hydrogen (until its free quota ran out, HTTP 429) and gemini-3.6-flash: 28 calls, 44,476 tokens, 0 cut short. HW-gemini-api-verify-20261216-1: 25 of 40 photo re-reads answered and merged (`changes_gemini-api_20261218-1014.jsonl`, 24 events applied, 0 rejected), 15 back to the pool (12 coins wait for a model that has not read them). Validate clean, test_pipeline, test_parity, test_homework and homework.py --check pass.
+
 ### [2026-12-16] Claude: the daily free Gemini API run
 - Gemini 4 Hydrogen (HTTP 503 overloaded after its first reads) and 3.6 Flash answered 14 of 40 items of HW-gemini-api-verify-20261212-1 (15 calls, 22k tokens, no paid call); 25 coins wait for a model that has not read them yet.
 - 12 applied (re-reads held, C113 2007, C114 1914); D0290 (C041) and D0291 (C104) filed where 3.6 Flash saw no mint marks on coins with two; Muse arbitrates. Score 8 (Gemini API row 9). The 3-day gap in these runs (13-15 Dec) was this session being down, not a quota.

@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-18T01:29:30Z",
+ "updated": "2026-12-18T10:15:46Z",
  "pools": {
   "cite": 26,
   "story-check": 9,
   "read-mint": 4,
-  "arbitrate": 31,
+  "arbitrate": 32,
   "fill": 41,
-  "verify": 272
+  "verify": 247
  },
  "agents": {
   "claude": {
    "confirmed": 429,
    "wrong": 3,
    "checks_done": 220,
-   "disagreements_open": 3,
+   "disagreements_open": 4,
    "canaries_caught": 0,
    "canaries_missed": 0,
    "checked_n": 432,
@@ -57,7 +57,7 @@
    "confirmed": 101,
    "wrong": 15,
    "checks_done": 101,
-   "disagreements_open": 8,
+   "disagreements_open": 9,
    "canaries_caught": 0,
    "canaries_missed": 0,
    "models": {
