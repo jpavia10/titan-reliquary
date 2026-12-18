@@ -1,70 +1,7 @@
 {
  "agent": "grok",
- "updated": "2026-12-17T02:26:59Z",
+ "updated": "2026-12-18T01:29:30Z",
  "assignments": [
-  {
-   "id": "HW-grok-arbitrate-20261210-1",
-   "agent": "grok",
-   "kind": "arbitrate",
-   "issued": "2026-12-10T05:39:31Z",
-   "lease_until": "2026-12-17T05:39:31Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
-   "items": [
-    {
-     "item": "arb:D0255",
-     "entity": "specimen",
-     "id": "C220",
-     "field": "issue.year"
-    },
-    {
-     "item": "arb:D0257",
-     "entity": "specimen",
-     "id": "C342",
-     "field": "issue.year"
-    },
-    {
-     "item": "arb:D0258",
-     "entity": "specimen",
-     "id": "C348",
-     "field": "issue.year"
-    }
-   ],
-   "items_full": [
-    {
-     "item": "arb:D0258",
-     "kind": "arbitrate",
-     "entity": "specimen",
-     "id": "C348",
-     "field": "issue.year",
-     "coins": [
-      "C348"
-     ],
-     "label": "D0258 C348 issue.year",
-     "authors": [
-      "gemini",
-      "gemini-api"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:gemini",
-       "source": "C348_rev.webp (\"Reverse reads EAST CARIBBEAN STATES 2004 around Golden Hind ship with 10 — 10 and TEN CENTS\") [phase 2; confidence high]",
-       "ts": "2026-11-19T01:07:00Z",
-       "value": 2004
-      },
-      "claim": {
-       "value": 2002,
-       "by": "model:gemini-api:gemini-3.6-flash",
-       "source": "C348_obv.webp: 2002 on C348_rev.webp (read by the Gemini API, gemini-3.6-flash)",
-       "ts": "2026-12-08T09:23:59Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    }
-   ]
-  },
   {
    "id": "HW-grok-arbitrate-20261214-1",
    "agent": "grok",
@@ -145,6 +82,57 @@
        "by": "model:gemini",
        "source": "C112_obv.webp: read '2008' along lower-right rim after 'ELIZABETH · II · D · G · REG · F · D'",
        "ts": "2026-12-05T18:27:00Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    }
+   ]
+  },
+  {
+   "id": "HW-grok-arbitrate-20261218-1",
+   "agent": "grok",
+   "kind": "arbitrate",
+   "issued": "2026-12-18T01:29:30Z",
+   "lease_until": "2026-12-25T01:29:30Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "arb:D0258",
+     "entity": "specimen",
+     "id": "C348",
+     "field": "issue.year"
+    }
+   ],
+   "items_full": [
+    {
+     "item": "arb:D0258",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C348",
+     "field": "issue.year",
+     "coins": [
+      "C348"
+     ],
+     "label": "D0258 C348 issue.year",
+     "authors": [
+      "gemini",
+      "gemini-api"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:gemini",
+       "source": "C348_rev.webp (\"Reverse reads EAST CARIBBEAN STATES 2004 around Golden Hind ship with 10 — 10 and TEN CENTS\") [phase 2; confidence high]",
+       "ts": "2026-11-19T01:07:00Z",
+       "value": 2004
+      },
+      "claim": {
+       "value": 2002,
+       "by": "model:gemini-api:gemini-3.6-flash",
+       "source": "C348_obv.webp: 2002 on C348_rev.webp (read by the Gemini API, gemini-3.6-flash)",
+       "ts": "2026-12-08T09:23:59Z"
       }
      },
      "blind": false,

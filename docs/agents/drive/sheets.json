@@ -87,27 +87,6 @@
     }
    ]
   },
-  "grok": {
-   "name": "Grok",
-   "sheets": [
-    {
-     "id": "HW-grok-arbitrate-20261210-1",
-     "kind": "arbitrate",
-     "due": "2026-12-17",
-     "path": "docs/agents/homework/sheets/HW-grok-arbitrate-20261210-1.jsonl",
-     "sha256": "58f796988f043f4e8b69b4ef326f5b89bb32000b7ec70fc7fb763e071b84ab16",
-     "lines": 1
-    },
-    {
-     "id": "HW-grok-arbitrate-20261214-1",
-     "kind": "arbitrate",
-     "due": "2026-12-21",
-     "path": "docs/agents/homework/sheets/HW-grok-arbitrate-20261214-1.jsonl",
-     "sha256": "7aefefe5dfd2a4eb8f9e4b524ee740ac6fde2a2db37cfe4791413d4982f24985",
-     "lines": 2
-    }
-   ]
-  },
   "chatgpt": {
    "name": "ChatGPT",
    "sheets": [
@@ -147,6 +126,27 @@
      "path": "docs/agents/homework/sheets/HW-muse-arbitrate-20261216-1.jsonl",
      "sha256": "211de5b8e2d319f8a6ab72a458a551e14aea6c17cd042c3fea8cf2642a3fe15f",
      "lines": 2
+    }
+   ]
+  },
+  "grok": {
+   "name": "Grok",
+   "sheets": [
+    {
+     "id": "HW-grok-arbitrate-20261214-1",
+     "kind": "arbitrate",
+     "due": "2026-12-21",
+     "path": "docs/agents/homework/sheets/HW-grok-arbitrate-20261214-1.jsonl",
+     "sha256": "7aefefe5dfd2a4eb8f9e4b524ee740ac6fde2a2db37cfe4791413d4982f24985",
+     "lines": 2
+    },
+    {
+     "id": "HW-grok-arbitrate-20261218-1",
+     "kind": "arbitrate",
+     "due": "2026-12-25",
+     "path": "docs/agents/homework/sheets/HW-grok-arbitrate-20261218-1.jsonl",
+     "sha256": "da93fe180d9c756ff6f7ce85b07495959c3e4125dc862bb7da7168d78a9fe657",
+     "lines": 1
     }
    ]
   },

@@ -1,7 +1,7 @@
 {
  "schema": "titan-homework/1",
  "about": "Assignment state of the research loop (tools/agents/homework.py; docs/agents/RESEARCH_LOOP.md). Generated: do not edit by hand. Assignments keep their items until answered or past the lease; `tried` remembers who could not do an item.",
- "updated": "2026-12-17T02:26:59Z",
+ "updated": "2026-12-18T01:29:30Z",
  "seq": {
   "grok-cite-20261009": 1,
   "grok-catno-20261009": 1,
@@ -265,7 +265,8 @@
   "grok-arbitrate-20261214": 1,
   "gemini-verify-20261215": 1,
   "gemini-api-verify-20261216": 1,
-  "muse-arbitrate-20261216": 1
+  "muse-arbitrate-20261216": 1,
+  "grok-arbitrate-20261218": 1
  },
  "assignments": [
   {
@@ -40967,9 +40968,13 @@
    "kind": "arbitrate",
    "issued": "2026-12-10T05:39:31Z",
    "lease_until": "2026-12-17T05:39:31Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "expired",
+   "closed": "2026-12-18T01:29:30Z",
+   "result": {
+    "items": 3,
+    "closed": 2,
+    "left": 1
+   },
    "items": [
     {
      "item": "arb:D0255",
@@ -42442,6 +42447,24 @@
      "entity": "specimen",
      "id": "C104",
      "field": "issue.mint_marks"
+    }
+   ]
+  },
+  {
+   "id": "HW-grok-arbitrate-20261218-1",
+   "agent": "grok",
+   "kind": "arbitrate",
+   "issued": "2026-12-18T01:29:30Z",
+   "lease_until": "2026-12-25T01:29:30Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "arb:D0258",
+     "entity": "specimen",
+     "id": "C348",
+     "field": "issue.year"
     }
    ]
   }
