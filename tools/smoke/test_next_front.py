@@ -424,7 +424,10 @@ def duet4(b, base, idx):
     # ---- a classic Study tab opened before a new-front mark keeps that mark when it saves its own
     c4 = ctx.new_page(); c4.on("pageerror", lambda e: errs.append("classic tab: " + str(e)[:200])); c4.goto(root + "?nosplash#study"); c4.wait_for_function("!!window.TitanStudy", timeout=30000)
     c4.evaluate("TitanStudy.openInventory('A001')"); c4.wait_for_selector("#study-inv-modal [data-slot='1945']", timeout=10000)
-    vol("A001"); tap("1944", "empty"); c4.wait_for_timeout(300)
+    vol("A001"); tap("1944", "empty")
+    # wait for the other tab's storage event rather than a fixed 0.3 s (CI missed it once, 19 Dec)
+    try: c4.wait_for_function("(TitanStudy.buildVolume('A001').slots.find((x) => x.key === '1944') || {}).mark === 'empty'", timeout=5000)
+    except Exception: pass
     seen = c4.evaluate("TitanStudy.buildVolume('A001').slots.find((x) => x.key === '1944').mark")
     c4.click("#study-inv-modal [data-slot='1945']"); c4.wait_for_timeout(300)
     m = (store() or {}).get("volumes", {}).get("A001", {}).get("marks", {})
