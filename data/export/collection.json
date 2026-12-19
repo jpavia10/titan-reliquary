@@ -1,10 +1,10 @@
 {
  "about": "Titan Reliquary full export (fix list #104): the master record of collection/ in one file, plus certainty per piece.",
- "generated_at": "2026-12-19T01:18:49Z",
- "content_hash": "e7a0ae02ebb68146",
+ "generated_at": "2026-12-19T10:04:07Z",
+ "content_hash": "adce5676a5156e8f",
  "schema": 2,
  "board": {
-  "ledger_version": "v3:e7a0ae02ebb68146",
+  "ledger_version": "v3:adce5676a5156e8f",
   "vault": 1636,
   "next_soft_beat": 1700,
   "grand": 5404.72,
@@ -42806,8 +42806,8 @@
     "phase": 2,
     "phase1_at": "2026-10-14T18:10:00Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-10-31T18:02:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-19T09:23:51Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -42894,8 +42894,8 @@
     "phase": 2,
     "phase1_at": "2026-11-04T17:30:51Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-11-19T01:01:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-19T09:23:51Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -46908,8 +46908,8 @@
     "phase": 2,
     "phase1_at": "2026-10-14T23:55:00Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-11-21T19:59:54Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-19T09:23:51Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -47349,8 +47349,8 @@
     "phase": 2,
     "phase1_at": "2026-11-09T17:31:02Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-12-12T12:55:23Z",
-    "phase2_by": "model:gemini-api:gemini-4-hydrogen"
+    "phase2_at": "2026-12-19T09:23:51Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -47438,8 +47438,8 @@
     "phase": 2,
     "phase1_at": "2026-11-09T20:15:02Z",
     "phase1_by": "model:muse-spark",
-    "phase2_at": "2026-12-12T12:55:23Z",
-    "phase2_by": "model:gemini-api:gemini-4-hydrogen"
+    "phase2_at": "2026-12-19T09:23:51Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -49863,8 +49863,8 @@
     "phase": 2,
     "phase1_at": "2026-10-08T18:15:00Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-11-18T17:10:00Z",
-    "phase2_by": "model:gemini"
+    "phase2_at": "2026-12-19T09:23:51Z",
+    "phase2_by": "model:gemini-api:gemini-3.6-flash"
    },
    "seller_type": null,
    "sentimental": null,
@@ -85162,9 +85162,9 @@
   "C003": {
    "denomination": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-18",
-    "source": "Standard Catalog of World Coins (Krause-Mishler KM# 21a.1) & ISO 4217 currency specification — denomination face value verified as 2.0 (2 fr",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-19",
+    "source": "C014_rev.webp: 2 Fr. on C014_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -85177,6 +85177,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-18"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-19"
      },
      {
       "a": "muse",
@@ -87993,9 +87999,9 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-18",
-    "source": "Standard Catalog of World Coins (Krause-Mishler KM# 21a.1) & ISO 4217 currency specification — denomination face value verified as 2.0 (2 fr",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-19",
+    "source": "C014_rev.webp: 2 Fr. on C014_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -88008,6 +88014,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-18"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-19"
      },
      {
       "a": "muse",
@@ -99943,9 +99955,9 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-18",
-    "source": "Standard Catalog of World Coins (Krause-Mishler KM# 21a.1) & ISO 4217 currency specification — denomination face value verified as 2.0 (2 fr",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-19",
+    "source": "C014_rev.webp: 2 Fr. on C014_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -99958,6 +99970,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-18"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-19"
      },
      {
       "a": "muse",
@@ -105566,9 +105584,9 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Claude + Gemini (model not recorded)",
-    "ts": "2026-11-18",
-    "source": "Numista N#185 (https://en.numista.com/catalogue/pieces185.html), Features -> Value row: 1.0 (1 franc · CHF)",
+    "by": "Claude + Gemini (model not recorded) + Gemini API (3.6 Flash)",
+    "ts": "2026-12-19",
+    "source": "C094_rev.webp: 1 Fr. on C094_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -105581,6 +105599,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-18"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-19"
      }
     ],
     "links": [
@@ -109994,9 +110018,9 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-18",
-    "source": "Standard Catalog of World Coins (Krause-Mishler KM# 21a.1) & ISO 4217 currency specification — denomination face value verified as 2.0 (2 fr",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-19",
+    "source": "C014_rev.webp: 2 Fr. on C014_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -110009,6 +110033,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-18"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-19"
      },
      {
       "a": "muse",
@@ -110246,9 +110276,9 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-18",
-    "source": "Standard Catalog of World Coins (Krause-Mishler KM# 21a.1) & ISO 4217 currency specification — denomination face value verified as 2.0 (2 fr",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-19",
+    "source": "C014_rev.webp: 2 Fr. on C014_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -110261,6 +110291,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-18"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-19"
      },
      {
       "a": "muse",
@@ -146046,15 +146082,21 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark 1.3 · Thinking)",
-    "ts": "2026-12-11",
-    "source": "C272_rev.webp (downloaded from https://jpavia10.github.io/titan-reliquary/photos/p1/C272_rev.webp, read 2026-12-11): large central numeral '",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark 1.3 · Thinking)",
+    "ts": "2026-12-19",
+    "source": "C272_obv.webp: large digit 2 on C272_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-19"
      },
      {
       "a": "muse",
@@ -149273,15 +149315,21 @@
    },
    "mint": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-10-24",
-    "source": "C285_obv.webp (Drive original) read enlarged 2026-10-24: a circular mint mark with the MK monogram inside it sits below the 2009 date, to th",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-19",
+    "source": "C285_obv.webp: Kremnica Mint mark (MK in circle) to the left of the coat of arms on C285_obv.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-10-23"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-19"
      },
      {
       "a": "muse",
@@ -152843,15 +152891,21 @@
    },
    "mint": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Grok (version not recorded)",
-    "ts": "2026-10-31",
-    "source": "C299_rev.webp (raw photo C299_Italy_1979_50Lire_rev.jpg): capital letter R (Rome mint mark) clearly read in the lower-right field below the ",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Grok (version not recorded)",
+    "ts": "2026-12-19",
+    "source": "C299_rev.webp: mint mark 'R' visible to the right of the lower leg below L.50 on C299_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-10-31"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-19"
      },
      {
       "a": "grok",
@@ -153992,15 +154046,21 @@
    },
    "mint": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-09",
-    "source": "C304_rev.webp - mint mark M° read above the 1981 date on the reverse (Mexico City)",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-19",
+    "source": "C304_rev.webp: mint mark Mo to the right of the central ring, above 1981 on C304_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-10-30"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-19"
      },
      {
       "a": "muse",
@@ -158809,15 +158869,21 @@
    },
    "mint": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-19",
-    "source": "C325_rev.webp (\"Reverse reads 1955 at left and L.50 at right with Vulcan at anvil; capital R mint mark (Rome) clearly visible below the 0 of",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-19",
+    "source": "C325_rev.webp: mint mark R visible at 4 o'clock on the lower right of C325_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-19"
      },
      {
       "a": "muse",
@@ -163571,15 +163637,21 @@
    },
    "mint": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-19",
-    "source": "C346_obv.webp (\"Morelos portrait side shows Mo (Mexico City) mint mark behind neck at right, with UN PESO and 1975\")",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-19",
+    "source": "C346_obv.webp: mint mark 'Mo' (an 'o' over an 'M') visible to the right behind Morelos' head on C346_obv.webp (read by the Gemini API, gemin",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-19"
      },
      {
       "a": "muse",
@@ -164244,15 +164316,21 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-19",
-    "source": "C349_rev.webp (\"Reverse reads SILVER JUBILEE · 50 CENTS around central starburst and emblems\")",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-19",
+    "source": "C349_obv.webp: Text '50 CENTS' on reverse photo C349_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-19"
      },
      {
       "a": "muse",
@@ -164881,15 +164959,21 @@
    },
    "mint": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-19",
-    "source": "C352_rev.webp (\"Reverse shows Mo (Mexico City) mint mark directly beneath radiant Phrygian cap between 20 and pyramid\")",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-19",
+    "source": "C352_obv.webp: mint mark Mo under the numeral 20 on C352_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-19"
      },
      {
       "a": "muse",

@@ -14,50 +14,39 @@
      "lines": 5
     },
     {
-     "id": "HW-chatgpt-arbitrate-20261212-1",
+     "id": "HW-chatgpt-arbitrate-20261219-1",
+     "kind": "arbitrate",
+     "due": "2026-12-26",
+     "path": "docs/agents/homework/sheets/HW-chatgpt-arbitrate-20261219-1.jsonl",
+     "sha256": "5400235f743fb196d6220d6c9c3a7ec9a2aa88665d1cca45d83fb892bb1d6619",
+     "lines": 6
+    }
+   ]
+  },
+  "muse": {
+   "name": "Muse",
+   "sheets": [
+    {
+     "id": "HW-muse-arbitrate-20261212-1",
      "kind": "arbitrate",
      "due": "2026-12-19",
-     "path": "docs/agents/homework/sheets/HW-chatgpt-arbitrate-20261212-1.jsonl",
-     "sha256": "04b5955d32eba369112840200744904fc658dd88f97ca14685cf37f5a6482968",
+     "path": "docs/agents/homework/sheets/HW-muse-arbitrate-20261212-1.jsonl",
+     "sha256": "bbf72f13778fc6526996aa297f7620f37fa8d20aa427c523d1564b015b3b04c2",
      "lines": 3
+    },
+    {
+     "id": "HW-muse-arbitrate-20261216-1",
+     "kind": "arbitrate",
+     "due": "2026-12-23",
+     "path": "docs/agents/homework/sheets/HW-muse-arbitrate-20261216-1.jsonl",
+     "sha256": "211de5b8e2d319f8a6ab72a458a551e14aea6c17cd042c3fea8cf2642a3fe15f",
+     "lines": 2
     }
    ]
   },
   "gemini": {
    "name": "Gemini",
    "sheets": [
-    {
-     "id": "HW-gemini-arbitrate-20261212-1",
-     "kind": "arbitrate",
-     "due": "2026-12-19",
-     "path": "docs/agents/homework/sheets/HW-gemini-arbitrate-20261212-1.jsonl",
-     "sha256": "29bbdc7ed5c6e5adfbf93000a81ab7a1a6df814498c00c70e73476a067829202",
-     "lines": 14
-    },
-    {
-     "id": "HW-gemini-verify-20261212-1",
-     "kind": "verify",
-     "due": "2026-12-19",
-     "path": "docs/agents/homework/sheets/HW-gemini-verify-20261212-1.jsonl",
-     "sha256": "c4d9725464cea96882b026ca837d923792a1f70476ff3ae397ce187da6af5962",
-     "lines": 1
-    },
-    {
-     "id": "HW-gemini-story-check-20261212-1",
-     "kind": "story-check",
-     "due": "2026-12-19",
-     "path": "docs/agents/homework/sheets/HW-gemini-story-check-20261212-1.jsonl",
-     "sha256": "fb267f1604b5309c8c8b2cffdbb55169f656eebd9b4eaeb8ccc79b22d1df7b5a",
-     "lines": 1
-    },
-    {
-     "id": "HW-gemini-arbitrate-20261212-2",
-     "kind": "arbitrate",
-     "due": "2026-12-19",
-     "path": "docs/agents/homework/sheets/HW-gemini-arbitrate-20261212-2.jsonl",
-     "sha256": "1b799a4d6aaaa6e56eb716be9107bc73c59f9ea19ea98caffcb5d5d12c2e266a",
-     "lines": 1
-    },
     {
      "id": "HW-gemini-read-mint-20261214-1",
      "kind": "read-mint",
@@ -105,27 +94,30 @@
      "path": "docs/agents/homework/sheets/HW-gemini-verify-20261219-1.jsonl",
      "sha256": "8073c5f06441b4234a0519512c10b7a92601145e7869488b0ee8c5c0adfb6340",
      "lines": 2
-    }
-   ]
-  },
-  "muse": {
-   "name": "Muse",
-   "sheets": [
-    {
-     "id": "HW-muse-arbitrate-20261212-1",
-     "kind": "arbitrate",
-     "due": "2026-12-19",
-     "path": "docs/agents/homework/sheets/HW-muse-arbitrate-20261212-1.jsonl",
-     "sha256": "bbf72f13778fc6526996aa297f7620f37fa8d20aa427c523d1564b015b3b04c2",
-     "lines": 3
     },
     {
-     "id": "HW-muse-arbitrate-20261216-1",
+     "id": "HW-gemini-arbitrate-20261219-1",
      "kind": "arbitrate",
-     "due": "2026-12-23",
-     "path": "docs/agents/homework/sheets/HW-muse-arbitrate-20261216-1.jsonl",
-     "sha256": "211de5b8e2d319f8a6ab72a458a551e14aea6c17cd042c3fea8cf2642a3fe15f",
-     "lines": 2
+     "due": "2026-12-26",
+     "path": "docs/agents/homework/sheets/HW-gemini-arbitrate-20261219-1.jsonl",
+     "sha256": "8cfb78acddeea1a693b9029a1116d3aff2783e48d5292cb3007fa4456622c2c3",
+     "lines": 15
+    },
+    {
+     "id": "HW-gemini-verify-20261219-2",
+     "kind": "verify",
+     "due": "2026-12-26",
+     "path": "docs/agents/homework/sheets/HW-gemini-verify-20261219-2.jsonl",
+     "sha256": "c26de62253d92be90d1a421db1d6fe1fd8193b2e5bd0cd067aff28cab5ffab73",
+     "lines": 1
+    },
+    {
+     "id": "HW-gemini-story-check-20261219-1",
+     "kind": "story-check",
+     "due": "2026-12-26",
+     "path": "docs/agents/homework/sheets/HW-gemini-story-check-20261219-1.jsonl",
+     "sha256": "e44485a5fcd5a3fde1ab977f49b224f056f16c91c6ed7f1a46ad8561fc6043e9",
+     "lines": 1
     }
    ]
   },
@@ -154,11 +146,11 @@
    "name": "Gemini API",
    "sheets": [
     {
-     "id": "HW-gemini-api-verify-20261218-1",
+     "id": "HW-gemini-api-verify-20261219-1",
      "kind": "verify",
-     "due": "2026-12-25",
-     "path": "docs/agents/homework/sheets/HW-gemini-api-verify-20261218-1.jsonl",
-     "sha256": "c983f4765a77566c6185fd509524f74058df9e684ab6626c1616cff87d3d5258",
+     "due": "2026-12-26",
+     "path": "docs/agents/homework/sheets/HW-gemini-api-verify-20261219-1.jsonl",
+     "sha256": "246dcf586d54d6e117de427cc73931c8a64121126b193bdc0b0e5fd2d8efd161",
      "lines": 40
     }
    ]

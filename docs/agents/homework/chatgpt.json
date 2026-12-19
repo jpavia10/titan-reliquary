@@ -1,6 +1,6 @@
 {
  "agent": "chatgpt",
- "updated": "2026-12-19T01:18:49Z",
+ "updated": "2026-12-19T10:04:07Z",
  "assignments": [
   {
    "id": "HW-chatgpt-fill-20261211-1",
@@ -148,11 +148,11 @@
    ]
   },
   {
-   "id": "HW-chatgpt-arbitrate-20261212-1",
+   "id": "HW-chatgpt-arbitrate-20261219-1",
    "agent": "chatgpt",
    "kind": "arbitrate",
-   "issued": "2026-12-12T06:48:51Z",
-   "lease_until": "2026-12-19T06:48:51Z",
+   "issued": "2026-12-19T10:04:07Z",
+   "lease_until": "2026-12-26T10:04:07Z",
    "status": "open",
    "closed": null,
    "result": null,
@@ -174,6 +174,24 @@
      "entity": "type",
      "id": "IT.KM.213",
      "field": "design.text"
+    },
+    {
+     "item": "arb:D0292",
+     "entity": "specimen",
+     "id": "C125",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "arb:D0293",
+     "entity": "specimen",
+     "id": "C341",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "arb:D0294",
+     "entity": "specimen",
+     "id": "C354",
+     "field": "issue.mint_marks"
     }
    ],
    "items_full": [
@@ -269,6 +287,106 @@
        "by": "model:muse-spark",
        "source": "Spot-check AGREE — read 2026-12-08: Numista N#132 https://en.numista.com/catalogue/pieces132.html, Obverse 'A detail of the Birth of Venus … encircled by the twelve stars of Europe. On the left the date and the monogram of Italian Republic. The mint mark is at right … Author's initials are below Venus' (Engraver: Claudia Momoni), Reverse map of Europe next to the face value (Engraver: Luc Luycx). Gemini's design.text (GT-AIFACTS-p1 line 22) matches in substance. [phase 2; confidence high]",
        "ts": "2026-12-08T02:01:19Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0292",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C125",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C125"
+     ],
+     "label": "D0292 C125 issue.mint_marks",
+     "authors": [
+      "claude",
+      "gemini-api"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:claude",
+       "source": "https://en.numista.com/catalogue/pieces3.html via Numista API v3 (api.numista.com/v3/types/3/issues, read 2026-12-07): the 1984 issue (id 88) carries Émile Rousseau's dolphin (1974-1994) with the Paris cornucopia. Third reader for D0170: Gemini's read stands. [phase 2; confidence high]",
+       "ts": "2026-12-07T02:30:00Z",
+       "value": [
+        "cornucopia",
+        "dolphin"
+       ]
+      },
+      "claim": {
+       "value": [],
+       "by": "model:gemini-api:gemini-3.6-flash",
+       "source": "C125_rev.webp: no mint letters visible on C125_rev.webp, only symbols (cornucopia and dolphin) flanking the date 1984 (read by the Gemini API, gemini-3.6-flash)",
+       "ts": "2026-12-18T09:55:36Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0293",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C341",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C341"
+     ],
+     "label": "D0293 C341 issue.mint_marks",
+     "authors": [
+      "gemini",
+      "gemini-api"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:gemini",
+       "source": "C341_rev.webp (\"Reverse shows mint mark letter A at top directly above the oak leaf, with 10 PFENNIG and 1968 below.\") [phase 2; confidence high]",
+       "ts": "2026-11-06T23:28:00Z",
+       "value": [
+        "A"
+       ]
+      },
+      "claim": {
+       "value": [],
+       "by": "model:gemini-api:gemini-3.6-flash",
+       "source": "C341_obv.webp: no mint mark letter present on obverse or reverse (C341_obv.webp, C341_rev.webp) (read by the Gemini API, gemini-3.6-flash)",
+       "ts": "2026-12-19T09:23:51Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0294",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C354",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C354"
+     ],
+     "label": "D0294 C354 issue.mint_marks",
+     "authors": [
+      "claude",
+      "gemini-api"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:claude",
+       "source": "https://en.numista.com/catalogue/pieces24942.html via Numista API v3 (api.numista.com/v3/types/24942/issues, read 2026-12-07): 2014 was struck at four mints; Noida's issue (id 239671) has the mint letter \"●\". Claude read photos/p1/C354_rev.webp: a round dot sits below 2014. Third reader for D0201: the record stands; Gemini's line cited C338's photo and described the dot while writing none. [phase 2; confidence high]",
+       "ts": "2026-12-07T02:30:00Z",
+       "value": [
+        "●"
+       ]
+      },
+      "claim": {
+       "value": [],
+       "by": "model:gemini-api:gemini-3.6-flash",
+       "source": "C354_obv.webp: no mint letters seen below the date on C354_rev.webp or on C354_obv.webp (only a symbol mark is under 2014) (read by the Gemini API, gemini-3.6-flash)",
+       "ts": "2026-12-19T09:23:51Z"
       }
      },
      "blind": false,

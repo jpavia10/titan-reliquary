@@ -8,3 +8,4 @@ Drafted from the merge and the cross-checks since (rubric: top of `collaborators
 | File | Draft | Place | Accepted | Accurate | Complete | Tier | Found by the pipeline |
 |---|---|---|---|---|---|---|---|
 | `changes_gemini-api_20261218-1014.jsonl` | **9 / 10** | 2 | 2 | 3 | 1 | 1 | 25 lines: 24 in the change log, 1 filed as disagreements; answered 25 of 40 items of HW-gemini-api-verify-20261216-1 (with its other files for the same sheet); cross-checked so far: 24 held, 0 wrong |
+| `changes_gemini-api_20261219-1003.jsonl` | **8 / 10** | 2 | 2 | 3 | 0 | 1 | 12 lines: 10 in the change log, 2 filed as disagreements; answered 12 of 40 items of HW-gemini-api-verify-20261218-1 (with its other files for the same sheet); cross-checked so far: 10 held, 0 wrong |

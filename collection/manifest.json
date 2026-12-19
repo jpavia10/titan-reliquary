@@ -19,7 +19,7 @@
   "photos": 327,
   "valuations": 750,
   "spot_days": 100,
-  "changes": 11731,
+  "changes": 11741,
   "lots_by_kind": {
    "bullion": 21,
    "housing": 4,
@@ -45,7 +45,7 @@
    "total": 0.1322
   }
  },
- "content_hash": "e7a0ae02ebb68146a0081f43ad7a732269b56f588f4c90b4064c7989ee3aeaba",
+ "content_hash": "adce5676a5156e8fd06d92b02ef1b9a9c6c6ed4b1afa4ce98ef71004d3c83f07",
  "files": [
   {
    "path": "CURATION_OPEN.md",
@@ -79,18 +79,18 @@
   },
   {
    "path": "changes.chain",
-   "sha256": "85b91cbc5d8aa56e6e1372a2fadefa744c1407002bf0d8d5722f64db4c725253",
-   "bytes": 463750
+   "sha256": "485406e3fea3a6439abaad198e2fb86327a8d9965cdfab122b243034d55b55bd",
+   "bytes": 464150
   },
   {
    "path": "changes.jsonl",
-   "sha256": "206b7323d3deddaf13fe98fd32a2895a94e7c5bd22261b4ec747a3d46b08961f",
-   "bytes": 8728348
+   "sha256": "fe3ec3e804da1a7e39afa2c692559969b0fe2c3a40744c1e9ef3c3819fbcdc9d",
+   "bytes": 8734721
   },
   {
    "path": "disagreements.jsonl",
-   "sha256": "a6960fe47ea03361bcbf29856c1056166fcc64c7ed08cd925b20c0cf3b1d1489",
-   "bytes": 451917
+   "sha256": "2d05b23c611e36cb3d2e2b3f276db3e039aeaec6a2972c608c4ea70a1f28715a",
+   "bytes": 454284
   },
   {
    "path": "lots.json",
@@ -334,8 +334,8 @@
   },
   {
    "path": "specimens/IT.json",
-   "sha256": "759a3df5624e186ab24164520262833ea77c65275adf6a75d5ea16c8a5f9f386",
-   "bytes": 26239
+   "sha256": "109ecdb5a37b08aac79a8b21694287011da5ff437f1a5b451e166078c7690106",
+   "bytes": 26281
   },
   {
    "path": "specimens/JM.json",
@@ -364,8 +364,8 @@
   },
   {
    "path": "specimens/MX.json",
-   "sha256": "6afedac20df49a3d7dd30bfe858b106bb41103052ea508e148800260b2b0556c",
-   "bytes": 45503
+   "sha256": "afd657cf3e3a5545383b2bd0bf5fd3261c10fd2e1f6c9f7768231d21fdd6c38c",
+   "bytes": 45522
   },
   {
    "path": "specimens/NG.json",
@@ -414,8 +414,8 @@
   },
   {
    "path": "specimens/SK.json",
-   "sha256": "bec5728afeb847a9537151d8db0aa7f8a6c81f136b01ff19a631cb9753dcf826",
-   "bytes": 3616
+   "sha256": "4d761f7753f8fe113ea8c5f8100d62f0af12d8f9518b16d62ae2357b7d65cd1e",
+   "bytes": 3637
   },
   {
    "path": "specimens/SU.json",
