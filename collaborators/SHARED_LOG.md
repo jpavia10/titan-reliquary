@@ -7,6 +7,7 @@
 
 ### [2026-12-19] Claude: tr306, the daily free Gemini API run (12 of 40 answered, 10 applied)
 - gemini-4-hydrogen was overloaded (HTTP 503) all morning, so gemini-3.6-flash did the run until it too returned 503: 19 calls, 32,909 tokens, 0 cut short. HW-gemini-api-verify-20261218-1: 12 photo re-reads answered (`changes_gemini-api_20261219-1003.jsonl`, 10 events applied, 0 rejected); 2 disagreements filed, not applied (D0293 C341 mint mark "A" vs none, D0294 C354 mint mark vs none); 38 items back to the pool. Validate clean, test_pipeline, test_parity, test_homework and homework.py --check pass.
+- CI after tr306: smoke failed twice on fixed waits in CL-NEXT-01 (the phone room pick read the backdrop before it switched; the classic Study tab read before the other tab's mark arrived), both passing locally. Each now waits for the state it checks (37709c78, bc45d9b4; checks unchanged); smoke green on bc45d9b4.
 
 ### [2026-12-18] Claude: tr305, the daily free Gemini API run (25 of 40 answered, 24 applied)
 - gemini-4-hydrogen (until its free quota ran out, HTTP 429) and gemini-3.6-flash: 28 calls, 44,476 tokens, 0 cut short. HW-gemini-api-verify-20261216-1: 25 of 40 photo re-reads answered and merged (`changes_gemini-api_20261218-1014.jsonl`, 24 events applied, 0 rejected), 15 back to the pool (12 coins wait for a model that has not read them). Validate clean, test_pipeline, test_parity, test_homework and homework.py --check pass.
