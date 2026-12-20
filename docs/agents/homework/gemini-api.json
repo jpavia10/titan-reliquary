@@ -1,13 +1,13 @@
 {
  "agent": "gemini-api",
- "updated": "2026-12-20T00:58:54Z",
+ "updated": "2026-12-20T09:39:33Z",
  "assignments": [
   {
-   "id": "HW-gemini-api-verify-20261219-1",
+   "id": "HW-gemini-api-verify-20261220-1",
    "agent": "gemini-api",
    "kind": "verify",
-   "issued": "2026-12-19T10:04:07Z",
-   "lease_until": "2026-12-26T10:04:07Z",
+   "issued": "2026-12-20T09:39:33Z",
+   "lease_until": "2026-12-27T09:39:33Z",
    "status": "open",
    "closed": null,
    "result": null,
@@ -1273,13 +1273,13 @@
      "coins": [
       "C023"
      ],
-     "label": "denomination of C023 · Austria · 1918 (model rotation: read before by not recorded)",
+     "label": "denomination of C023 · Austria · 1918 (model rotation: read before by gemini-3.6-flash, not recorded)",
      "authors": [
       "claude"
      ],
      "payload": {
       "fact": "denomination",
-      "author": "Claude (Opus) + Gemini (model not recorded)",
+      "author": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1301,6 +1301,7 @@
       "rotation_for": "gemini-api",
       "rotation_model": "gemini-4-hydrogen",
       "previous_models": [
+       "gemini-3.6-flash",
        "not recorded"
       ]
      },
@@ -1471,14 +1472,14 @@
      "coins": [
       "C077"
      ],
-     "label": "denomination of C077 · Switzerland · 1991 (model rotation: read before by not recorded)",
+     "label": "denomination of C077 · Switzerland · 1991 (model rotation: read before by gemini-3.6-flash, not recorded)",
      "authors": [
       "claude",
       "grok"
      ],
      "payload": {
       "fact": "denomination",
-      "author": "Claude (Opus) + Gemini (model not recorded) + Grok (version not recorded)",
+      "author": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash) + Grok (version not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1500,6 +1501,7 @@
       "rotation_for": "gemini-api",
       "rotation_model": "gemini-4-hydrogen",
       "previous_models": [
+       "gemini-3.6-flash",
        "not recorded"
       ]
      },
@@ -1745,13 +1747,13 @@
      "coins": [
       "C343"
      ],
-     "label": "denomination of C343 · Costa Rica · 2008 (model rotation: read before by not recorded)",
+     "label": "denomination of C343 · Costa Rica · 2008 (model rotation: read before by gemini-3.6-flash, not recorded)",
      "authors": [
       "muse"
      ],
      "payload": {
       "fact": "denomination",
-      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "author": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1780,6 +1782,7 @@
       "rotation_for": "gemini-api",
       "rotation_model": "gemini-4-hydrogen",
       "previous_models": [
+       "gemini-3.6-flash",
        "not recorded"
       ]
      },
@@ -1798,13 +1801,13 @@
      "coins": [
       "C341"
      ],
-     "label": "denomination of C341 · German Democratic Republic · 1968 (model rotation: read before by not recorded)",
+     "label": "denomination of C341 · German Democratic Republic · 1968 (model rotation: read before by gemini-3.6-flash, not recorded)",
      "authors": [
       "muse"
      ],
      "payload": {
       "fact": "denomination",
-      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "author": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1833,6 +1836,7 @@
       "rotation_for": "gemini-api",
       "rotation_model": "gemini-4-hydrogen",
       "previous_models": [
+       "gemini-3.6-flash",
        "not recorded"
       ]
      },

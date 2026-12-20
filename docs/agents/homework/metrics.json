@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:58:54Z",
+ "updated": "2026-12-20T09:39:33Z",
  "pools": {
   "cite": 26,
   "story-check": 9,
@@ -54,9 +54,9 @@
    "model_changed": "2026-12-06"
   },
   "gemini-api": {
-   "confirmed": 111,
+   "confirmed": 115,
    "wrong": 15,
-   "checks_done": 111,
+   "checks_done": 115,
    "disagreements_open": 11,
    "canaries_caught": 0,
    "canaries_missed": 0,
@@ -64,7 +64,7 @@
     "gemini-3.6-flash": {
      "confirmed": 4,
      "wrong": 14,
-     "checks_done": 26,
+     "checks_done": 27,
      "checked_n": 18,
      "error_rate": 0.778,
      "error_ci95": [
@@ -84,11 +84,11 @@
      ]
     }
    },
-   "checked_n": 126,
-   "error_rate": 0.119,
+   "checked_n": 130,
+   "error_rate": 0.115,
    "error_ci95": [
-    0.073,
-    0.187
+    0.071,
+    0.182
    ]
   },
   "muse": {

@@ -1,7 +1,7 @@
 {
  "schema": "titan-homework/1",
  "about": "Assignment state of the research loop (tools/agents/homework.py; docs/agents/RESEARCH_LOOP.md). Generated: do not edit by hand. Assignments keep their items until answered or past the lease; `tried` remembers who could not do an item.",
- "updated": "2026-12-20T00:58:54Z",
+ "updated": "2026-12-20T09:39:33Z",
  "seq": {
   "grok-cite-20261009": 1,
   "grok-catno-20261009": 1,
@@ -274,7 +274,8 @@
   "gemini-story-check-20261219": 1,
   "chatgpt-arbitrate-20261219": 1,
   "gemini-api-verify-20261219": 1,
-  "muse-arbitrate-20261220": 1
+  "muse-arbitrate-20261220": 1,
+  "gemini-api-verify-20261220": 1
  },
  "assignments": [
   {
@@ -43002,9 +43003,13 @@
    "kind": "verify",
    "issued": "2026-12-19T10:04:07Z",
    "lease_until": "2026-12-26T10:04:07Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "done",
+   "closed": "2026-12-20T09:39:33Z",
+   "result": {
+    "items": 40,
+    "closed": 0,
+    "left": 40
+   },
    "items": [
     {
      "item": "rotate:specimen:C162:issue.year",
@@ -43275,6 +43280,258 @@
      "entity": "specimen",
      "id": "C283",
      "field": "issue.mint_marks"
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-api-verify-20261220-1",
+   "agent": "gemini-api",
+   "kind": "verify",
+   "issued": "2026-12-20T09:39:33Z",
+   "lease_until": "2026-12-27T09:39:33Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "rotate:specimen:C162:issue.year",
+     "entity": "specimen",
+     "id": "C162",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C177:issue.year",
+     "entity": "specimen",
+     "id": "C177",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C229:issue.year",
+     "entity": "specimen",
+     "id": "C229",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C343:issue.year",
+     "entity": "specimen",
+     "id": "C343",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C344:issue.year",
+     "entity": "specimen",
+     "id": "C344",
+     "field": "issue.year"
+    },
+    {
+     "item": "rotate:specimen:C004:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C004",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C007:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C007",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C010:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C010",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C196:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C196",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C228:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C228",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C236:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C236",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C237:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C237",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C240:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C240",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C257:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C257",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C263:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C263",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C285:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C285",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C299:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C299",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C304:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C304",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C325:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C325",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C346:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C346",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:specimen:C352:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C352",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "rotate:type:AT.KM.2826:denomination.value",
+     "entity": "type",
+     "id": "AT.KM.2826",
+     "field": "denomination.value"
+    },
+    {
+     "item": "rotate:type:AT.X.2-groschen:denomination.value",
+     "entity": "type",
+     "id": "AT.X.2-groschen",
+     "field": "denomination.value"
+    },
+    {
+     "item": "rotate:type:AU.X.50-cents:denomination.value",
+     "entity": "type",
+     "id": "AU.X.50-cents",
+     "field": "denomination.value"
+    },
+    {
+     "item": "rotate:type:BS.X.25-cents:denomination.value",
+     "entity": "type",
+     "id": "BS.X.25-cents",
+     "field": "denomination.value"
+    },
+    {
+     "item": "rotate:type:CH.KM.21a.3:denomination.value",
+     "entity": "type",
+     "id": "CH.KM.21a.3",
+     "field": "denomination.value"
+    },
+    {
+     "item": "rotate:type:CH.KM.21a:denomination.value",
+     "entity": "type",
+     "id": "CH.KM.21a",
+     "field": "denomination.value"
+    },
+    {
+     "item": "rotate:type:CH.KM.24a.3:denomination.value",
+     "entity": "type",
+     "id": "CH.KM.24a.3",
+     "field": "denomination.value"
+    },
+    {
+     "item": "rotate:type:CH.KM.26c:denomination.value",
+     "entity": "type",
+     "id": "CH.KM.26c",
+     "field": "denomination.value"
+    },
+    {
+     "item": "rotate:type:CH.KM.27:denomination.value",
+     "entity": "type",
+     "id": "CH.KM.27",
+     "field": "denomination.value"
+    },
+    {
+     "item": "rotate:type:CH.KM.29a:denomination.value",
+     "entity": "type",
+     "id": "CH.KM.29a",
+     "field": "denomination.value"
+    },
+    {
+     "item": "rotate:type:CR.X.10-colones:denomination.value",
+     "entity": "type",
+     "id": "CR.X.10-colones",
+     "field": "denomination.value"
+    },
+    {
+     "item": "rotate:type:DD.X.10-pfennig:denomination.value",
+     "entity": "type",
+     "id": "DD.X.10-pfennig",
+     "field": "denomination.value"
+    },
+    {
+     "item": "rotate:type:DE.KM.106a:denomination.value",
+     "entity": "type",
+     "id": "DE.KM.106a",
+     "field": "denomination.value"
+    },
+    {
+     "item": "rotate:type:DE.KM.107:denomination.value",
+     "entity": "type",
+     "id": "DE.KM.107",
+     "field": "denomination.value"
+    },
+    {
+     "item": "rotate:type:DE.KM.140.1:denomination.value",
+     "entity": "type",
+     "id": "DE.KM.140.1",
+     "field": "denomination.value"
+    },
+    {
+     "item": "rotate:type:DE.KM.213:denomination.value",
+     "entity": "type",
+     "id": "DE.KM.213",
+     "field": "denomination.value"
+    },
+    {
+     "item": "rotate:type:DE.KM.214:denomination.value",
+     "entity": "type",
+     "id": "DE.KM.214",
+     "field": "denomination.value"
+    },
+    {
+     "item": "rotate:type:EC.X.10-cents:denomination.value",
+     "entity": "type",
+     "id": "EC.X.10-cents",
+     "field": "denomination.value"
+    },
+    {
+     "item": "rotate:type:FR.KM.1289:denomination.value",
+     "entity": "type",
+     "id": "FR.KM.1289",
+     "field": "denomination.value"
     }
    ]
   }
@@ -51140,6 +51397,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "attempted",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:type:AU.X.50-cents:denomination.value": [
@@ -51154,6 +51417,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "attempted",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:type:DE.KM.106a:denomination.value": [
@@ -51168,6 +51437,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:type:EC.X.10-cents:denomination.value": [
@@ -51176,6 +51451,12 @@
     "assignment": "HW-gemini-api-verify-20261205-1",
     "outcome": "left out",
     "ts": "2026-12-05T05:28:06Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:type:FR.KM.929:denomination.value": [
@@ -51306,6 +51587,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:specimen:C180:issue.year": [
@@ -51862,6 +52149,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:specimen:C234:issue.year": [
@@ -52022,6 +52315,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:specimen:C344:issue.year": [
@@ -52054,6 +52353,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:specimen:C345:issue.year": [
@@ -52282,6 +52587,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:specimen:C222:issue.year": [
@@ -52458,6 +52769,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:specimen:C228:issue.mint_marks": [
@@ -52478,6 +52795,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:specimen:C236:issue.mint_marks": [
@@ -52498,6 +52821,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:specimen:C237:issue.mint_marks": [
@@ -52518,6 +52847,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:specimen:C240:issue.mint_marks": [
@@ -52538,6 +52873,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:specimen:C257:issue.mint_marks": [
@@ -52558,6 +52899,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:specimen:C263:issue.mint_marks": [
@@ -52578,6 +52925,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:specimen:C231:issue.year": [
@@ -52646,6 +52999,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:specimen:C007:issue.mint_marks": [
@@ -52666,6 +53025,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:specimen:C010:issue.mint_marks": [
@@ -52686,6 +53051,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:specimen:C285:issue.mint_marks": [
@@ -52694,6 +53065,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "attempted",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:specimen:C299:issue.mint_marks": [
@@ -52702,6 +53079,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "attempted",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:specimen:C304:issue.mint_marks": [
@@ -52710,6 +53093,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "attempted",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:specimen:C325:issue.mint_marks": [
@@ -52718,6 +53107,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "attempted",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:specimen:C346:issue.mint_marks": [
@@ -52726,6 +53121,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "attempted",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:type:AT.KM.2826:denomination.value": [
@@ -52734,6 +53135,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "attempted",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:type:AT.X.2-groschen:denomination.value": [
@@ -52742,6 +53149,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "attempted",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:type:BS.X.25-cents:denomination.value": [
@@ -52750,6 +53163,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:type:CH.KM.21a.3:denomination.value": [
@@ -52758,6 +53177,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "attempted",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:type:CH.KM.21a:denomination.value": [
@@ -52766,6 +53191,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "attempted",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:type:CH.KM.24a.3:denomination.value": [
@@ -52774,6 +53205,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "attempted",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:type:CH.KM.26c:denomination.value": [
@@ -52782,6 +53219,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:type:CH.KM.27:denomination.value": [
@@ -52790,6 +53233,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:type:CH.KM.29a:denomination.value": [
@@ -52798,6 +53247,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:type:CR.X.10-colones:denomination.value": [
@@ -52806,6 +53261,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "attempted",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:type:DD.X.10-pfennig:denomination.value": [
@@ -52814,6 +53275,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "attempted",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:type:DE.KM.107:denomination.value": [
@@ -52822,6 +53289,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:type:DE.KM.140.1:denomination.value": [
@@ -52830,6 +53303,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:type:DE.KM.213:denomination.value": [
@@ -52838,6 +53317,12 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ],
   "rotate:type:DE.KM.214:denomination.value": [
@@ -52846,6 +53331,20 @@
     "assignment": "HW-gemini-api-verify-20261218-1",
     "outcome": "left out",
     "ts": "2026-12-19T10:04:07Z"
+   },
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
+   }
+  ],
+  "rotate:type:FR.KM.1289:denomination.value": [
+   {
+    "agent": "gemini-api",
+    "assignment": "HW-gemini-api-verify-20261219-1",
+    "outcome": "left out",
+    "ts": "2026-12-20T09:39:33Z"
    }
   ]
  },

@@ -1,10 +1,10 @@
 {
  "about": "Titan Reliquary full export (fix list #104): the master record of collection/ in one file, plus certainty per piece.",
- "generated_at": "2026-12-20T00:58:54Z",
- "content_hash": "77ac37728bdf2431",
+ "generated_at": "2026-12-20T09:39:33Z",
+ "content_hash": "6d0cb762edfaf328",
  "schema": 2,
  "board": {
-  "ledger_version": "v3:77ac37728bdf2431",
+  "ledger_version": "v3:6d0cb762edfaf328",
   "vault": 1636,
   "next_soft_beat": 1700,
   "grand": 5404.72,
@@ -90077,9 +90077,9 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded)",
-    "ts": "2026-10-23",
-    "source": "C023_rev.webp (C023_Germany_1918_20Pfennig_rev.jpeg): read large numeral '20' in the center of the oak wreath",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
+    "ts": "2026-12-20",
+    "source": "C023_rev.webp: large numeral 20 in the center of C023_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -90092,6 +90092,12 @@
       "m": null,
       "e": null,
       "ts": "2026-10-23"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-20"
      }
     ],
     "links": [
@@ -102219,9 +102225,9 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded) + Grok (version not recorded)",
-    "ts": "2026-11-18",
-    "source": "Numista N#189 (https://en.numista.com/catalogue/pieces189.html), Features -> Value row: 2.0 (2 francs · CHF)",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash) + Grok (version not recorded)",
+    "ts": "2026-12-20",
+    "source": "C077_rev.webp: 2 Fr. on C077_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -102234,6 +102240,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-18"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-20"
      },
      {
       "a": "grok",
@@ -162447,15 +162459,21 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-06",
-    "source": "C341_rev.webp (\"Reverse shows large numeral 10 in center below oak leaf and mint mark A, and above PFENNIG and 1968.\")",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-20",
+    "source": "C341_obv.webp: large digit '10' on C341_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-06"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-20"
      },
      {
       "a": "muse",
@@ -162897,15 +162915,21 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-19",
-    "source": "C343_rev.webp (\"Reverse reads large numeral 10 above COLONES inside wreath and B. C. C. R. below\")",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-20",
+    "source": "C343_obv.webp: large numeral '10' above 'COLONES' on C343_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-20"
      },
      {
       "a": "muse",
