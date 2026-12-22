@@ -1,152 +1,7 @@
 {
  "agent": "chatgpt",
- "updated": "2026-12-21T01:16:52Z",
+ "updated": "2026-12-22T01:19:33Z",
  "assignments": [
-  {
-   "id": "HW-chatgpt-fill-20261211-1",
-   "agent": "chatgpt",
-   "kind": "fill",
-   "issued": "2026-12-11T15:16:07Z",
-   "lease_until": "2026-12-21T15:16:07Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
-   "items": [
-    {
-     "item": "fill:CR.X.10-colones",
-     "entity": "type",
-     "id": "CR.X.10-colones",
-     "field": null
-    },
-    {
-     "item": "fill:GG.X.8-doubles",
-     "entity": "type",
-     "id": "GG.X.8-doubles",
-     "field": null
-    },
-    {
-     "item": "fill:IN.X.2-rupees",
-     "entity": "type",
-     "id": "IN.X.2-rupees",
-     "field": null
-    },
-    {
-     "item": "fill:JP.X.10-yen",
-     "entity": "type",
-     "id": "JP.X.10-yen",
-     "field": null
-    },
-    {
-     "item": "fill:MX.X.1-peso",
-     "entity": "type",
-     "id": "MX.X.1-peso",
-     "field": null
-    }
-   ],
-   "items_full": [
-    {
-     "item": "fill:CR.X.10-colones",
-     "kind": "fill",
-     "entity": "type",
-     "id": "CR.X.10-colones",
-     "field": null,
-     "coins": [
-      "C343"
-     ],
-     "label": "C343 · Costa Rica · 2008 · 10 colones · CRC (CR.X.10-colones)",
-     "authors": [],
-     "payload": {
-      "blank": [
-       "designers"
-      ],
-      "numista_url": "https://en.numista.com/3756"
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "fill:GG.X.8-doubles",
-     "kind": "fill",
-     "entity": "type",
-     "id": "GG.X.8-doubles",
-     "field": null,
-     "coins": [
-      "C347"
-     ],
-     "label": "C347 · Guernsey · 1893 · 8 doubles · GGP (GG.X.8-doubles)",
-     "authors": [],
-     "payload": {
-      "blank": [
-       "designers"
-      ],
-      "numista_url": "https://en.numista.com/5044"
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "fill:IN.X.2-rupees",
-     "kind": "fill",
-     "entity": "type",
-     "id": "IN.X.2-rupees",
-     "field": null,
-     "coins": [
-      "C354"
-     ],
-     "label": "C354 · India · 2014 · 2 rupees · INR (IN.X.2-rupees)",
-     "authors": [],
-     "payload": {
-      "blank": [
-       "designers"
-      ],
-      "numista_url": "https://en.numista.com/24942"
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "fill:JP.X.10-yen",
-     "kind": "fill",
-     "entity": "type",
-     "id": "JP.X.10-yen",
-     "field": null,
-     "coins": [
-      "C344",
-      "C353"
-     ],
-     "label": "C344 · Japan · Heisei 14 (2002) · 10 yen · JPY (JP.X.10-yen)",
-     "authors": [],
-     "payload": {
-      "blank": [
-       "designers"
-      ],
-      "numista_url": "https://en.numista.com/3047"
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "fill:MX.X.1-peso",
-     "kind": "fill",
-     "entity": "type",
-     "id": "MX.X.1-peso",
-     "field": null,
-     "coins": [
-      "C346"
-     ],
-     "label": "C346 · Mexico · 1975 · 1 peso · MXP (MX.X.1-peso)",
-     "authors": [],
-     "payload": {
-      "blank": [
-       "designers"
-      ],
-      "numista_url": "https://en.numista.com/1105"
-     },
-     "blind": false,
-     "inputs": []
-    }
-   ]
-  },
   {
    "id": "HW-chatgpt-arbitrate-20261219-1",
    "agent": "chatgpt",
@@ -388,6 +243,151 @@
        "source": "C354_obv.webp: no mint letters seen below the date on C354_rev.webp or on C354_obv.webp (only a symbol mark is under 2014) (read by the Gemini API, gemini-3.6-flash)",
        "ts": "2026-12-19T09:23:51Z"
       }
+     },
+     "blind": false,
+     "inputs": []
+    }
+   ]
+  },
+  {
+   "id": "HW-chatgpt-fill-20261222-1",
+   "agent": "chatgpt",
+   "kind": "fill",
+   "issued": "2026-12-22T01:19:33Z",
+   "lease_until": "2027-01-01T01:19:33Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "fill:CR.X.10-colones",
+     "entity": "type",
+     "id": "CR.X.10-colones",
+     "field": null
+    },
+    {
+     "item": "fill:GG.X.8-doubles",
+     "entity": "type",
+     "id": "GG.X.8-doubles",
+     "field": null
+    },
+    {
+     "item": "fill:IN.X.2-rupees",
+     "entity": "type",
+     "id": "IN.X.2-rupees",
+     "field": null
+    },
+    {
+     "item": "fill:JP.X.10-yen",
+     "entity": "type",
+     "id": "JP.X.10-yen",
+     "field": null
+    },
+    {
+     "item": "fill:MX.X.1-peso",
+     "entity": "type",
+     "id": "MX.X.1-peso",
+     "field": null
+    }
+   ],
+   "items_full": [
+    {
+     "item": "fill:CR.X.10-colones",
+     "kind": "fill",
+     "entity": "type",
+     "id": "CR.X.10-colones",
+     "field": null,
+     "coins": [
+      "C343"
+     ],
+     "label": "C343 · Costa Rica · 2008 · 10 colones · CRC (CR.X.10-colones)",
+     "authors": [],
+     "payload": {
+      "blank": [
+       "designers"
+      ],
+      "numista_url": "https://en.numista.com/3756"
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "fill:GG.X.8-doubles",
+     "kind": "fill",
+     "entity": "type",
+     "id": "GG.X.8-doubles",
+     "field": null,
+     "coins": [
+      "C347"
+     ],
+     "label": "C347 · Guernsey · 1893 · 8 doubles · GGP (GG.X.8-doubles)",
+     "authors": [],
+     "payload": {
+      "blank": [
+       "designers"
+      ],
+      "numista_url": "https://en.numista.com/5044"
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "fill:IN.X.2-rupees",
+     "kind": "fill",
+     "entity": "type",
+     "id": "IN.X.2-rupees",
+     "field": null,
+     "coins": [
+      "C354"
+     ],
+     "label": "C354 · India · 2014 · 2 rupees · INR (IN.X.2-rupees)",
+     "authors": [],
+     "payload": {
+      "blank": [
+       "designers"
+      ],
+      "numista_url": "https://en.numista.com/24942"
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "fill:JP.X.10-yen",
+     "kind": "fill",
+     "entity": "type",
+     "id": "JP.X.10-yen",
+     "field": null,
+     "coins": [
+      "C344",
+      "C353"
+     ],
+     "label": "C344 · Japan · Heisei 14 (2002) · 10 yen · JPY (JP.X.10-yen)",
+     "authors": [],
+     "payload": {
+      "blank": [
+       "designers"
+      ],
+      "numista_url": "https://en.numista.com/3047"
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "fill:MX.X.1-peso",
+     "kind": "fill",
+     "entity": "type",
+     "id": "MX.X.1-peso",
+     "field": null,
+     "coins": [
+      "C346"
+     ],
+     "label": "C346 · Mexico · 1975 · 1 peso · MXP (MX.X.1-peso)",
+     "authors": [],
+     "payload": {
+      "blank": [
+       "designers"
+      ],
+      "numista_url": "https://en.numista.com/1105"
      },
      "blind": false,
      "inputs": []

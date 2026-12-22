@@ -1,13 +1,64 @@
 {
  "agent": "grok",
- "updated": "2026-12-21T01:16:52Z",
+ "updated": "2026-12-22T01:19:33Z",
  "assignments": [
   {
-   "id": "HW-grok-arbitrate-20261214-1",
+   "id": "HW-grok-arbitrate-20261218-1",
    "agent": "grok",
    "kind": "arbitrate",
-   "issued": "2026-12-14T09:59:29Z",
-   "lease_until": "2026-12-21T09:59:29Z",
+   "issued": "2026-12-18T01:29:30Z",
+   "lease_until": "2026-12-25T01:29:30Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "arb:D0258",
+     "entity": "specimen",
+     "id": "C348",
+     "field": "issue.year"
+    }
+   ],
+   "items_full": [
+    {
+     "item": "arb:D0258",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C348",
+     "field": "issue.year",
+     "coins": [
+      "C348"
+     ],
+     "label": "D0258 C348 issue.year",
+     "authors": [
+      "gemini",
+      "gemini-api"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:gemini",
+       "source": "C348_rev.webp (\"Reverse reads EAST CARIBBEAN STATES 2004 around Golden Hind ship with 10 — 10 and TEN CENTS\") [phase 2; confidence high]",
+       "ts": "2026-11-19T01:07:00Z",
+       "value": 2004
+      },
+      "claim": {
+       "value": 2002,
+       "by": "model:gemini-api:gemini-3.6-flash",
+       "source": "C348_obv.webp: 2002 on C348_rev.webp (read by the Gemini API, gemini-3.6-flash)",
+       "ts": "2026-12-08T09:23:59Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    }
+   ]
+  },
+  {
+   "id": "HW-grok-arbitrate-20261222-1",
+   "agent": "grok",
+   "kind": "arbitrate",
+   "issued": "2026-12-22T01:19:33Z",
+   "lease_until": "2026-12-29T01:19:33Z",
    "status": "open",
    "closed": null,
    "result": null,
@@ -23,6 +74,24 @@
      "entity": "specimen",
      "id": "C112",
      "field": "issue.year"
+    },
+    {
+     "item": "arb:D0295",
+     "entity": "specimen",
+     "id": "C010",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "arb:D0296",
+     "entity": "specimen",
+     "id": "C257",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "arb:D0297",
+     "entity": "specimen",
+     "id": "C352",
+     "field": "issue.mint_marks"
     }
    ],
    "items_full": [
@@ -86,53 +155,104 @@
      },
      "blind": false,
      "inputs": []
-    }
-   ]
-  },
-  {
-   "id": "HW-grok-arbitrate-20261218-1",
-   "agent": "grok",
-   "kind": "arbitrate",
-   "issued": "2026-12-18T01:29:30Z",
-   "lease_until": "2026-12-25T01:29:30Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
-   "items": [
+    },
     {
-     "item": "arb:D0258",
-     "entity": "specimen",
-     "id": "C348",
-     "field": "issue.year"
-    }
-   ],
-   "items_full": [
-    {
-     "item": "arb:D0258",
+     "item": "arb:D0295",
      "kind": "arbitrate",
      "entity": "specimen",
-     "id": "C348",
-     "field": "issue.year",
+     "id": "C010",
+     "field": "issue.mint_marks",
      "coins": [
-      "C348"
+      "C010"
      ],
-     "label": "D0258 C348 issue.year",
+     "label": "D0295 C010 issue.mint_marks",
      "authors": [
-      "gemini",
+      "gemini-api",
+      "muse"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:muse-spark",
+       "source": "Numista N#731 https://en.numista.com/catalogue/pieces731.html (Netherlands 25 Cents - Beatrix, 1982-2001, KM#204): Mint = Royal Dutch Mint Utrecht, issue row '1996 [Bow and arrow] 24,840,000' (bow-and-arrow = Chris van Draanen, Mint Master 1989-2000, per N#147 Marks table); caduceus is the Utrecht mint mark paired with the mintmaster privy mark flanking the date (cf. Colnect Netherlands Beatrix coinage: privy mark left of year, caduceus mint mark right of year, Royal Dutch Mint). Photos C010_obv.webp (BEATRIX KONINGIN DER NEDERLANDEN) and C010_rev.webp (25 ct / 1996): a small bow-and-arrow mark immediately left of 1996 and a small caduceus immediately right of 1996, both visible in enlarged crop. issue.mint_marks = catalogue issue marks for that year/mint including symbolic privy/mint marks; 'no mint letters visible' does not refute them (read 2026-12-11) [phase 2; confidence high]",
+       "ts": "2026-12-11T18:12:43Z",
+       "value": [
+        "bow and arrow",
+        "caduceus"
+       ]
+      },
+      "claim": {
+       "value": [],
+       "by": "model:gemini-api:gemini-4-hydrogen",
+       "source": "C010_obv.webp: Both sides of the coin are fully visible: C010_obv.webp shows 'BEATRIX KONINGIN DER NEDERLANDEN' with no mint letters, and C010_rev.webp shows '25 ct' and '1996 (read by the Gemini API, gemini-4-hydrogen)",
+       "ts": "2026-12-22T00:47:31Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0296",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C257",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C257"
+     ],
+     "label": "D0296 C257 issue.mint_marks",
+     "authors": [
       "gemini-api"
      ],
      "payload": {
       "record": {
-       "by": "model:gemini",
-       "source": "C348_rev.webp (\"Reverse reads EAST CARIBBEAN STATES 2004 around Golden Hind ship with 10 — 10 and TEN CENTS\") [phase 2; confidence high]",
-       "ts": "2026-11-19T01:07:00Z",
-       "value": 2004
+       "by": "model:gemini-api:gemini-3.6-flash",
+       "source": "C257_rev.webp: mint mark Mo (small o above M) below the liberty cap under the 20 on C257_rev.webp (read by the Gemini API, gemini-3.6-flash) [phase 2; confidence high]",
+       "ts": "2026-12-12T12:55:23Z",
+       "value": [
+        "Mo"
+       ]
       },
       "claim": {
-       "value": 2002,
+       "value": [
+        "M"
+       ],
+       "by": "model:gemini-api:gemini-4-hydrogen",
+       "source": "C257_rev.webp: Letter M is visible below the Phrygian cap between 2 and 0 and above the mountain ridge on C257_rev.webp; any small 'o' above it is too worn/unclear to read. (read by the Gemini API, gemini-4-hydrogen)",
+       "ts": "2026-12-22T00:47:31Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0297",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C352",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C352"
+     ],
+     "label": "D0297 C352 issue.mint_marks",
+     "authors": [
+      "gemini-api"
+     ],
+     "payload": {
+      "record": {
        "by": "model:gemini-api:gemini-3.6-flash",
-       "source": "C348_obv.webp: 2002 on C348_rev.webp (read by the Gemini API, gemini-3.6-flash)",
-       "ts": "2026-12-08T09:23:59Z"
+       "source": "C352_obv.webp: mint mark Mo under the numeral 20 on C352_rev.webp (read by the Gemini API, gemini-3.6-flash) [phase 2; confidence high]",
+       "ts": "2026-12-19T09:23:51Z",
+       "value": [
+        "Mo"
+       ]
+      },
+      "claim": {
+       "value": [
+        "M"
+       ],
+       "by": "model:gemini-api:gemini-4-hydrogen",
+       "source": "C352_obv.webp: On C352_rev.webp, a capital letter M is visible centered below the '20' and above the volcano/mountain landscape; any superscript mark above the M is too worn a (read by the Gemini API, gemini-4-hydrogen)",
+       "ts": "2026-12-22T00:47:31Z"
       }
      },
      "blind": false,

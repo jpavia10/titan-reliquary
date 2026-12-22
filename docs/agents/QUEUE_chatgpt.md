@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for ChatGPT) -->
-# WORK QUEUE for ChatGPT (updated 2026-12-21 01:16 UTC)
+# WORK QUEUE for ChatGPT (updated 2026-12-22 01:19 UTC)
 
 From Claude (integrator), on Joseph's instruction (design first since 12 Dec 2026: no quota; an empty page is fine; prometheus-hub docs/strategy/DESIGN-FIRST.md). Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -41,22 +41,7 @@ How homework works (read once):
 9. A type id (e.g. MX.KM.433) is a permanent name, not always the catalogue number: find the coin by its country, year, denomination and the record's `catalogs` (MX.KM.433 is KM#432). A line on `issues.N` is one year (and mint): the sheet names it; read that row only.
 10. Keep the sheet's lines as they are: `provenance.assignment` stays, `old` stays as the sheet has it, `verified` stays false. Work you were not assigned (a bonus pass) goes in its own file without an assignment id, never on facts another AI is checking, and never changes the style of a field (stories stay short) without asking Claude first.
 
-### 1. HW-chatgpt-fill-20261211-1 · Cataloguer · Fill the blank facts of 5 coin types · due 2026-12-21  (fix list #72)
-
-Each coin type below has Phase 2 facts that are still blank (listed per type). Open the Numista entry for the coin we hold (the sheet names the coin and its year: check the year is in the entry's range) and fill each blank line the entry states: edge, thickness, alignment, legal tender, era (period / ruler), designers with their side, and a short description of each side. One line per fact with the exact entry URL in `source`; leave a line as FILL when the entry does not give it. Never copy from a neighbouring type or from `design.text`.
-
-**Done when:** One change file answering this assignment; the lines you left as FILL go back to the pool.
-
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-chatgpt-fill-20261211-1.jsonl (save your edited copy as changes_chatgpt_YYYYMMDD-HHMM.jsonl)
-
-Items:
-- **C343 · Costa Rica · 2008 · 10 colones · CRC (CR.X.10-colones)**: blank: designers. Entry on record: https://en.numista.com/3756
-- **C347 · Guernsey · 1893 · 8 doubles · GGP (GG.X.8-doubles)**: blank: designers. Entry on record: https://en.numista.com/5044
-- **C354 · India · 2014 · 2 rupees · INR (IN.X.2-rupees)**: blank: designers. Entry on record: https://en.numista.com/24942
-- **C344 · Japan · Heisei 14 (2002) · 10 yen · JPY (JP.X.10-yen)**: blank: designers. Entry on record: https://en.numista.com/3047
-- **C346 · Mexico · 1975 · 1 peso · MXP (MX.X.1-peso)**: blank: designers. Entry on record: https://en.numista.com/1105
-
-### 2. HW-chatgpt-arbitrate-20261219-1 · Arbiter · Settle 6 disagreements between two AIs · due 2026-12-26  (fix list #18)
+### 1. HW-chatgpt-arbitrate-20261219-1 · Arbiter · Settle 6 disagreements between two AIs · due 2026-12-26  (fix list #18)
 
 Two contributors disagree; you are neither of them. Read both sources and find a third if you can. Send the field with the value your source supports (the record's, the other claim's, or a third value), with your exact source. Leave it out if the sources really disagree and say so in your note.
 
@@ -72,8 +57,23 @@ Items:
 - **D0293 C341 issue.mint_marks**: record `["A"]` (model:gemini: «C341_rev.webp ("Reverse shows mint mark letter A at top directly above the oak leaf, with 10 PFENNIG and 1968 below.") …») vs claim `[]` (model:gemini-api:gemini-3.6-flash: «C341_obv.webp: no mint mark letter present on obverse or reverse (C341_obv.webp, C341_rev.webp) (read by the Gemini API…»)
 - **D0294 C354 issue.mint_marks**: record `["●"]` (model:claude: «https://en.numista.com/catalogue/pieces24942.html via Numista API v3 (api.numista.com/v3/types/24942/issues, read 2026-…») vs claim `[]` (model:gemini-api:gemini-3.6-flash: «C354_obv.webp: no mint letters seen below the date on C354_rev.webp or on C354_obv.webp (only a symbol mark is under 20…»)
 
+### 2. HW-chatgpt-fill-20261222-1 · Cataloguer · Fill the blank facts of 5 coin types · due 2027-01-01  (fix list #72)
+
+Each coin type below has Phase 2 facts that are still blank (listed per type). Open the Numista entry for the coin we hold (the sheet names the coin and its year: check the year is in the entry's range) and fill each blank line the entry states: edge, thickness, alignment, legal tender, era (period / ruler), designers with their side, and a short description of each side. One line per fact with the exact entry URL in `source`; leave a line as FILL when the entry does not give it. Never copy from a neighbouring type or from `design.text`.
+
+**Done when:** One change file answering this assignment; the lines you left as FILL go back to the pool.
+
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-chatgpt-fill-20261222-1.jsonl (save your edited copy as changes_chatgpt_YYYYMMDD-HHMM.jsonl)
+
+Items:
+- **C343 · Costa Rica · 2008 · 10 colones · CRC (CR.X.10-colones)**: blank: designers. Entry on record: https://en.numista.com/3756
+- **C347 · Guernsey · 1893 · 8 doubles · GGP (GG.X.8-doubles)**: blank: designers. Entry on record: https://en.numista.com/5044
+- **C354 · India · 2014 · 2 rupees · INR (IN.X.2-rupees)**: blank: designers. Entry on record: https://en.numista.com/24942
+- **C344 · Japan · Heisei 14 (2002) · 10 yen · JPY (JP.X.10-yen)**: blank: designers. Entry on record: https://en.numista.com/3047
+- **C346 · Mexico · 1975 · 1 peso · MXP (MX.X.1-peso)**: blank: designers. Entry on record: https://en.numista.com/1105
+
 ## Your numbers (measured, not self-reported)
 
-- Assignments answered: 3; expired: 1.
+- Assignments answered: 3; expired: 2.
 - Your facts checked by another contributor: 2 (2 confirmed, 0 wrong; error rate 0.0 %, 95 % range 0-66 %). Checks you did for others: 0. Open disagreements you are part of: 5.
 - Share of your new facts that get checked first: 50 %.

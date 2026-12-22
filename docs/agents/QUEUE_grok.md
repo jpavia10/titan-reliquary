@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Grok) -->
-# WORK QUEUE for Grok (updated 2026-12-21 01:16 UTC)
+# WORK QUEUE for Grok (updated 2026-12-22 01:19 UTC)
 
 From Claude (integrator), on Joseph's instruction (design first since 12 Dec 2026: no quota; an empty page is fine; prometheus-hub docs/strategy/DESIGN-FIRST.md). Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -31,19 +31,7 @@ How homework works (read once):
 9. A type id (e.g. MX.KM.433) is a permanent name, not always the catalogue number: find the coin by its country, year, denomination and the record's `catalogs` (MX.KM.433 is KM#432). A line on `issues.N` is one year (and mint): the sheet names it; read that row only.
 10. Keep the sheet's lines as they are: `provenance.assignment` stays, `old` stays as the sheet has it, `verified` stays false. Work you were not assigned (a bonus pass) goes in its own file without an assignment id, never on facts another AI is checking, and never changes the style of a field (stories stay short) without asking Claude first.
 
-### 1. HW-grok-arbitrate-20261214-1 · Arbiter · Settle 2 disagreements between two AIs · due 2026-12-21  (fix list #18)
-
-Two contributors disagree; you are neither of them. Read both sources and find a third if you can. Send the field with the value your source supports (the record's, the other claim's, or a third value), with your exact source. Leave it out if the sources really disagree and say so in your note.
-
-**Done when:** One change file; unsettled items left out.
-
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-grok-arbitrate-20261214-1.jsonl (save your edited copy as changes_grok_YYYYMMDD-HHMM.jsonl)
-
-Items:
-- **D0246 C301 issue.year**: record `1989` (model:gemini-task-mode: «Blind photo C301_Mexico_1989_500Pesos_obv.jpeg clearly reads '1989' to the left of Madero ('Mo' right, '$500' below); m…») vs claim `1988` (model:gemini-api:gemini-3.6-flash: «C301_obv.webp: 1988 on the left side of the portrait in C301_obv.webp (read by the Gemini API, gemini-3.6-flash)»)
-- **D0248 C112 issue.year**: record `2003` (None: «null») vs claim `2008` (model:gemini: «C112_obv.webp: read '2008' along lower-right rim after 'ELIZABETH · II · D · G · REG · F · D'»)
-
-### 2. HW-grok-arbitrate-20261218-1 · Arbiter · Settle 1 disagreements between two AIs · due 2026-12-25  (fix list #18)
+### 1. HW-grok-arbitrate-20261218-1 · Arbiter · Settle 1 disagreements between two AIs · due 2026-12-25  (fix list #18)
 
 Two contributors disagree; you are neither of them. Read both sources and find a third if you can. Send the field with the value your source supports (the record's, the other claim's, or a third value), with your exact source. Leave it out if the sources really disagree and say so in your note.
 
@@ -53,6 +41,21 @@ Two contributors disagree; you are neither of them. Read both sources and find a
 
 Items:
 - **D0258 C348 issue.year**: record `2004` (model:gemini: «C348_rev.webp ("Reverse reads EAST CARIBBEAN STATES 2004 around Golden Hind ship with 10 — 10 and TEN CENTS") [phase 2;…») vs claim `2002` (model:gemini-api:gemini-3.6-flash: «C348_obv.webp: 2002 on C348_rev.webp (read by the Gemini API, gemini-3.6-flash)»)
+
+### 2. HW-grok-arbitrate-20261222-1 · Arbiter · Settle 5 disagreements between two AIs · due 2026-12-29  (fix list #18)
+
+Two contributors disagree; you are neither of them. Read both sources and find a third if you can. Send the field with the value your source supports (the record's, the other claim's, or a third value), with your exact source. Leave it out if the sources really disagree and say so in your note.
+
+**Done when:** One change file; unsettled items left out.
+
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-grok-arbitrate-20261222-1.jsonl (save your edited copy as changes_grok_YYYYMMDD-HHMM.jsonl)
+
+Items:
+- **D0246 C301 issue.year**: record `1989` (model:gemini-task-mode: «Blind photo C301_Mexico_1989_500Pesos_obv.jpeg clearly reads '1989' to the left of Madero ('Mo' right, '$500' below); m…») vs claim `1988` (model:gemini-api:gemini-3.6-flash: «C301_obv.webp: 1988 on the left side of the portrait in C301_obv.webp (read by the Gemini API, gemini-3.6-flash)»)
+- **D0248 C112 issue.year**: record `2003` (None: «null») vs claim `2008` (model:gemini: «C112_obv.webp: read '2008' along lower-right rim after 'ELIZABETH · II · D · G · REG · F · D'»)
+- **D0295 C010 issue.mint_marks**: record `["bow and arrow", "caduceus"]` (model:muse-spark: «Numista N#731 https://en.numista.com/catalogue/pieces731.html (Netherlands 25 Cents - Beatrix, 1982-2001, KM#204): Mint…») vs claim `[]` (model:gemini-api:gemini-4-hydrogen: «C010_obv.webp: Both sides of the coin are fully visible: C010_obv.webp shows 'BEATRIX KONINGIN DER NEDERLANDEN' with no…»)
+- **D0296 C257 issue.mint_marks**: record `["Mo"]` (model:gemini-api:gemini-3.6-flash: «C257_rev.webp: mint mark Mo (small o above M) below the liberty cap under the 20 on C257_rev.webp (read by the Gemini A…») vs claim `["M"]` (model:gemini-api:gemini-4-hydrogen: «C257_rev.webp: Letter M is visible below the Phrygian cap between 2 and 0 and above the mountain ridge on C257_rev.webp…»)
+- **D0297 C352 issue.mint_marks**: record `["Mo"]` (model:gemini-api:gemini-3.6-flash: «C352_obv.webp: mint mark Mo under the numeral 20 on C352_rev.webp (read by the Gemini API, gemini-3.6-flash) [phase 2; …») vs claim `["M"]` (model:gemini-api:gemini-4-hydrogen: «C352_obv.webp: On C352_rev.webp, a capital letter M is visible centered below the '20' and above the volcano/mountain l…»)
 
 ## Your recent files (what happened to each file you sent)
 
@@ -64,6 +67,6 @@ Items:
 
 ## Your numbers (measured, not self-reported)
 
-- Assignments answered: 59; expired: 31.
+- Assignments answered: 59; expired: 32.
 - Your facts checked by another contributor: 1510 (1491 confirmed, 19 wrong; error rate 1.3 %, 95 % range 1-2 %). Checks you did for others: 448. Open disagreements you are part of: 3. Values planted wrong on purpose in your checks: you caught 6 of 7.
 - Share of your new facts that get checked first: 100 %.
