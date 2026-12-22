@@ -5,6 +5,9 @@
 > 2. When you complete a task or change code, append a concise dated entry here.
 > 3. Keep entries short and actionable so subsequent agents can get up to speed instantly without burning compute.
 
+### [2026-12-22] Claude: tr309, the daily free Gemini API run (1 answered, 1 applied)
+- gemini-4-hydrogen timed out and gemini-3.6-flash returned 503 after 18 calls (26,140 tokens, 0 cut short): 1 photo re-read answered and merged (`changes_gemini-api_20261222-0945.jsonl`, 0 rejected); the rest stay on the sheet for tomorrow. The 06:46 intake found nothing new. Validate clean, test_pipeline, test_parity, test_homework and homework.py --check pass.
+
 ### [2026-12-22] Claude: tr308, the missed 21 Dec free Gemini API run (20 of 40 answered, 17 applied)
 - The session was down from 20 Dec 21:46 to 22 Dec 00:46 UTC; the catch-up intake found nothing new in the Drive inbox or the exchange inbox. gemini-4-hydrogen was back: 39 calls, 67,337 tokens, 1 cut short. HW-gemini-api-verify-20261220-1: 20 photo re-reads answered (`changes_gemini-api_20261222-0119.jsonl`, 17 events applied, 0 rejected); 3 mint-mark disagreements filed, not applied (D0295 C010 privy marks vs none, D0296 C257 and D0297 C352 "Mo" vs "M"). Validate clean, test_pipeline, test_parity, test_homework and homework.py --check pass.
 

@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22T03:20:25Z",
+ "updated": "2026-12-22T09:46:02Z",
  "pools": {
   "cite": 26,
   "story-check": 9,
   "read-mint": 4,
   "arbitrate": 37,
   "fill": 41,
-  "verify": 225
+  "verify": 224
  },
  "agents": {
   "claude": {

@@ -1,10 +1,10 @@
 {
  "about": "Titan Reliquary full export (fix list #104): the master record of collection/ in one file, plus certainty per piece.",
- "generated_at": "2026-12-22T03:20:25Z",
- "content_hash": "a4b437287889db2d",
+ "generated_at": "2026-12-22T09:46:02Z",
+ "content_hash": "e3ae3ce7babe008a",
  "schema": 2,
  "board": {
-  "ledger_version": "v3:a4b437287889db2d",
+  "ledger_version": "v3:e3ae3ce7babe008a",
   "vault": 1636,
   "next_soft_beat": 1700,
   "grand": 5404.72,
@@ -46908,8 +46908,8 @@
     "phase": 2,
     "phase1_at": "2026-10-14T23:55:00Z",
     "phase1_by": "model:claude",
-    "phase2_at": "2026-12-19T09:23:51Z",
-    "phase2_by": "model:gemini-api:gemini-3.6-flash"
+    "phase2_at": "2026-12-22T09:24:19Z",
+    "phase2_by": "model:gemini-api:gemini-4-hydrogen"
    },
    "seller_type": null,
    "sentimental": null,
@@ -154058,9 +154058,9 @@
    },
    "mint": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
-    "ts": "2026-12-19",
-    "source": "C304_rev.webp: mint mark Mo to the right of the central ring, above 1981 on C304_rev.webp (read by the Gemini API, gemini-3.6-flash)",
+    "by": "Gemini (model not recorded) + Gemini API (4 Hydrogen) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-22",
+    "source": "C304_rev.webp: On C304_rev.webp (rotated 90 degrees counterclockwise), below the '$20' denomination (to the right of the '2' toward the rim,",
     "readers": [
      {
       "a": "gemini",
@@ -154070,9 +154070,9 @@
      },
      {
       "a": "gemini-api",
-      "m": "gemini-3.6-flash",
-      "e": "thinking low",
-      "ts": "2026-12-19"
+      "m": "gemini-4-hydrogen",
+      "e": "thinking: model default",
+      "ts": "2026-12-22"
      },
      {
       "a": "muse",

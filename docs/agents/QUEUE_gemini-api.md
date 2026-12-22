@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Gemini API) -->
-# WORK QUEUE for Gemini API (updated 2026-12-22 03:20 UTC)
+# WORK QUEUE for Gemini API (updated 2026-12-22 09:46 UTC)
 
 From Claude (integrator), on Joseph's instruction (design first since 12 Dec 2026: no quota; an empty page is fine; prometheus-hub docs/strategy/DESIGN-FIRST.md). Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -27,13 +27,13 @@ How homework works (read once):
 9. A type id (e.g. MX.KM.433) is a permanent name, not always the catalogue number: find the coin by its country, year, denomination and the record's `catalogs` (MX.KM.433 is KM#432). A line on `issues.N` is one year (and mint): the sheet names it; read that row only.
 10. Keep the sheet's lines as they are: `provenance.assignment` stays, `old` stays as the sheet has it, `verified` stays false. Work you were not assigned (a bonus pass) goes in its own file without an assignment id, never on facts another AI is checking, and never changes the style of a field (stories stay short) without asking Claude first.
 
-### 1. HW-gemini-api-verify-20261222-1 · Second reader · Check 40 facts another AI wrote · due 2026-12-29  (fix list #18)
+### 1. HW-gemini-api-verify-20261222-2 · Second reader · Check 40 facts another AI wrote · due 2026-12-29  (fix list #18)
 
 Each fact was written by ANOTHER contributor with one source. Find your own source for it: a different page is best, the same entry read again is fine. If your source agrees, send the value back unchanged with YOUR source: the fact becomes 'Checked' (two independent sources). If it disagrees, put your value in `new` with your source: nothing is overwritten; it is filed as a disagreement for a third reader or Joseph. Blind items (photo readings) do not show the current value: read the photo yourself.
 
 **Done when:** One change file; a fact you could not check is left out.
 
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-gemini-api-verify-20261222-1.jsonl (save your edited copy as changes_gemini-api_YYYYMMDD-HHMM.jsonl)
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-gemini-api-verify-20261222-2.jsonl (save your edited copy as changes_gemini-api_YYYYMMDD-HHMM.jsonl)
 
 Items:
 - **year of C162 · Thailand · 1 baht · THB (model rotation: read before by not recorded)** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C162 issue.year`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C162_rev.webp (original: https://drive.google.com/file/d/1bDx5EvtEB1JLAwWOC1Qg4mgukzAEn8K4/view); obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C162_obv.webp (original: https://drive.google.com/file/d/15bleUAMnnuCnM9if7TCmUNu6RfKqlnHn/view)
@@ -45,7 +45,6 @@ Items:
 - **mint of C237 · Germany · 1971 · 5 Pfennig · DEM (model rotation: read before by not recorded)** (blind: read it yourself; `new` = the mint letters as a list, e.g. ["D"], or [] when the coin has none) `specimen C237 issue.mint_marks`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C237_obv.webp (original: https://drive.google.com/file/d/1j9rBvi1gK3V5uwezphayj_dT8ZulysWk/view)
 - **mint of C240 · Italy · 1965 · 100 lire · ITL (model rotation: read before by gemini-task-mode)** (blind: read it yourself; `new` = the mint letters as a list, e.g. ["D"], or [] when the coin has none) `specimen C240 issue.mint_marks`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C240_rev.webp (original: https://drive.google.com/file/d/1EYCNaNZjAuuVbxcSucl3igc3w6KiU3yR/view)
 - **mint of C285 · Slovakia · 2009 · 5 euro cent · EUR (model rotation: read before by gemini-3.6-flash, not recorded)** (blind: read it yourself; `new` = the mint letters as a list, e.g. ["D"], or [] when the coin has none) `specimen C285 issue.mint_marks`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C285_obv.webp (original: https://drive.google.com/file/d/1I8raIzKXi15TWX8U-MAf48jVmXL1FjB1/view)
-- **mint of C304 · Mexico · 1981 · 20 pesos · MXP (model rotation: read before by gemini-3.6-flash, not recorded)** (blind: read it yourself; `new` = the mint letters as a list, e.g. ["D"], or [] when the coin has none) `specimen C304 issue.mint_marks`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C304_rev.webp
 - **denomination of C300 · Bahamas · 1984 (model rotation: read before by not recorded)** (blind: read it yourself; `new` = the face value as a number, e.g. 50 for 50 centavos, 0.5 for a half franc) `type BS.X.25-cents denomination.value`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C300_obv.webp
 - **denomination of C075 · Switzerland · 1982 (model rotation: read before by not recorded)** (blind: read it yourself; `new` = the face value as a number, e.g. 50 for 50 centavos, 0.5 for a half franc) `type CH.KM.26c denomination.value`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C075_obv.webp (original: https://drive.google.com/file/d/1RSpRgWBWzwLxzrqVz4XKYRC94SC7V1cP/view)
 - **denomination of C082 · Switzerland · 1979 (model rotation: read before by not recorded)** (blind: read it yourself; `new` = the face value as a number, e.g. 50 for 50 centavos, 0.5 for a half franc) `type CH.KM.27 denomination.value`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C082_obv.webp (original: https://drive.google.com/file/d/1VHjj9b0jZ-AhMm5XmsByEfjRdzFQZ89x/view)
@@ -76,6 +75,7 @@ Items:
 - **denomination of C344 · Japan · Heisei 14 (2002) (model rotation: read before by not recorded)** (blind: read it yourself; `new` = the face value as a number, e.g. 50 for 50 centavos, 0.5 for a half franc) `type JP.X.10-yen denomination.value`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C344_obv.webp (original: https://drive.google.com/file/d/1lneLJv0dvuH65FcKSFCM_0zfl-BFx6uR/view); rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C344_rev.webp (original: https://drive.google.com/file/d/1ULcFQWzCunwD0HkExJmTjE-hpUdPNG66/view)
 - **denomination of C340 · Japan · 2015 (model rotation: read before by not recorded)** (blind: read it yourself; `new` = the face value as a number, e.g. 50 for 50 centavos, 0.5 for a half franc) `type JP.X.100-yen denomination.value`. Photos: obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C340_obv.webp (original: https://drive.google.com/file/d/19MvmTdZdX_r4kv_kDxsoTSqUCwKlEbL1/view); rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C340_rev.webp (original: https://drive.google.com/file/d/1zUFy8NqtZQUGfY4_G4sI7YFJPYNpWA4l/view)
 - **denomination of C220 · Japan · 1982 (model rotation: read before by not recorded)** (blind: read it yourself; `new` = the face value as a number, e.g. 50 for 50 centavos, 0.5 for a half franc) `type JP.Y.73a denomination.value`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C220_rev.webp (original: https://drive.google.com/file/d/1BrB1q-McMnGiYY1oDceA7UKGEVq8xKfp/view)
+- **denomination of C210 · South Korea · 2000 (model rotation: read before by not recorded)** (blind: read it yourself; `new` = the face value as a number, e.g. 50 for 50 centavos, 0.5 for a half franc) `type KR.KM.35.2 denomination.value`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C210_rev.webp (original: https://drive.google.com/file/d/1NrDFcHend33O90cOD0GPiMPOXH2dUKLU/view)
 
 ## Projects (after the homework)
 
@@ -87,6 +87,6 @@ Whenever NOID photos appear in Drive STAGING, Claude runs each new photo through
 
 ## Your numbers (measured, not self-reported)
 
-- Assignments answered: 16; expired: 3.
+- Assignments answered: 17; expired: 3.
 - Your facts checked by another contributor: 131 (116 confirmed, 15 wrong; error rate 11.5 %, 95 % range 7-18 %). Checks you did for others: 116. Open disagreements you are part of: 16.
 - Share of your new facts that get checked first: 100 %.

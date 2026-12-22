@@ -1,13 +1,13 @@
 {
  "agent": "gemini-api",
- "updated": "2026-12-22T03:20:25Z",
+ "updated": "2026-12-22T09:46:02Z",
  "assignments": [
   {
-   "id": "HW-gemini-api-verify-20261222-1",
+   "id": "HW-gemini-api-verify-20261222-2",
    "agent": "gemini-api",
    "kind": "verify",
-   "issued": "2026-12-22T01:19:33Z",
-   "lease_until": "2026-12-29T01:19:33Z",
+   "issued": "2026-12-22T09:46:02Z",
+   "lease_until": "2026-12-29T09:46:02Z",
    "status": "open",
    "closed": null,
    "result": null,
@@ -64,12 +64,6 @@
      "item": "rotate:specimen:C285:issue.mint_marks",
      "entity": "specimen",
      "id": "C285",
-     "field": "issue.mint_marks"
-    },
-    {
-     "item": "rotate:specimen:C304:issue.mint_marks",
-     "entity": "specimen",
-     "id": "C304",
      "field": "issue.mint_marks"
     },
     {
@@ -250,6 +244,12 @@
      "item": "rotate:type:JP.Y.73a:denomination.value",
      "entity": "type",
      "id": "JP.Y.73a",
+     "field": "denomination.value"
+    },
+    {
+     "item": "rotate:type:KR.KM.35.2:denomination.value",
+     "entity": "type",
+     "id": "KR.KM.35.2",
      "field": "denomination.value"
     }
    ],
@@ -672,52 +672,6 @@
      "blind": true,
      "inputs": [
       "C285_obv.webp"
-     ]
-    },
-    {
-     "item": "rotate:specimen:C304:issue.mint_marks",
-     "kind": "verify",
-     "entity": "specimen",
-     "id": "C304",
-     "field": "issue.mint_marks",
-     "coins": [
-      "C304"
-     ],
-     "label": "mint of C304 · Mexico · 1981 · 20 pesos · MXP (model rotation: read before by gemini-3.6-flash, not recorded)",
-     "authors": [
-      "muse"
-     ],
-     "payload": {
-      "fact": "mint",
-      "author": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
-      "ledger": false,
-      "value": null,
-      "their_source": null,
-      "links": [],
-      "photos": [
-       {
-        "side": "rev",
-        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C304_rev.webp",
-        "file": "C304_rev.webp",
-        "original": "C304_Mexico_1981_20Pesos_rev.jpeg",
-        "drive": null
-       }
-      ],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false,
-      "rotation": true,
-      "rotation_for": "gemini-api",
-      "rotation_model": "gemini-4-hydrogen",
-      "previous_models": [
-       "gemini-3.6-flash",
-       "not recorded"
-      ]
-     },
-     "blind": true,
-     "inputs": [
-      "C304_rev.webp"
      ]
     },
     {
@@ -2108,6 +2062,51 @@
      "blind": true,
      "inputs": [
       "C220_rev.webp"
+     ]
+    },
+    {
+     "item": "rotate:type:KR.KM.35.2:denomination.value",
+     "kind": "verify",
+     "entity": "type",
+     "id": "KR.KM.35.2",
+     "field": "denomination.value",
+     "coins": [
+      "C210"
+     ],
+     "label": "denomination of C210 · South Korea · 2000 (model rotation: read before by not recorded)",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "denomination",
+      "author": "Claude (Opus) + Gemini (model not recorded)",
+      "ledger": false,
+      "value": null,
+      "their_source": null,
+      "links": [],
+      "photos": [
+       {
+        "side": "rev",
+        "url": "https://jpavia10.github.io/titan-reliquary/photos/p1/C210_rev.webp",
+        "file": "C210_rev.webp",
+        "original": "C210_South-Korea_2000_100Won_rev.jpeg",
+        "drive": "https://drive.google.com/file/d/1NrDFcHend33O90cOD0GPiMPOXH2dUKLU/view"
+       }
+      ],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false,
+      "rotation": true,
+      "rotation_for": "gemini-api",
+      "rotation_model": "gemini-4-hydrogen",
+      "previous_models": [
+       "not recorded"
+      ]
+     },
+     "blind": true,
+     "inputs": [
+      "C210_rev.webp"
      ]
     }
    ]
