@@ -178,8 +178,9 @@ def main():
         after = SENT["film"]
         check(started >= 200_000, f"the film was downloading before the skip ({started} bytes)")
         check(dropped, "after the skip the video loses its source")
-        # at most the one 64 KB chunk already in flight when the source went (a running download is ~1.5 MB in 3 s at this pace)
-        check(after - at_skip <= 65_536, f"after the skip no more film bytes arrive ({after - at_skip} bytes in the 3 s after the source went)")
+        # at most the chunks already in flight when the source went: the one being written plus the one the server reads during the
+        # 100 ms poll that notices the drop (CI saw exactly two on 23 Dec, tr310). A running download is ~1.5 MB (23 chunks) in 3 s.
+        check(after - at_skip <= 2 * 65_536, f"after the skip no more film bytes arrive ({after - at_skip} bytes in the 3 s after the source went)")
         SLOW["on"] = False; ctx.close()
 
         # 6. Motion Calm: never the film
