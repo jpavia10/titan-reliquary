@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Gemini) -->
-# WORK QUEUE for Gemini (updated 2026-12-22 09:46 UTC)
+# WORK QUEUE for Gemini (updated 2026-12-23 02:22 UTC)
 
 From Claude (integrator), on Joseph's instruction (design first since 12 Dec 2026: no quota; an empty page is fine; prometheus-hub docs/strategy/DESIGN-FIRST.md). Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -39,24 +39,7 @@ How homework works (read once):
 9. A type id (e.g. MX.KM.433) is a permanent name, not always the catalogue number: find the coin by its country, year, denomination and the record's `catalogs` (MX.KM.433 is KM#432). A line on `issues.N` is one year (and mint): the sheet names it; read that row only.
 10. Keep the sheet's lines as they are: `provenance.assignment` stays, `old` stays as the sheet has it, `verified` stays false. Work you were not assigned (a bonus pass) goes in its own file without an assignment id, never on facts another AI is checking, and never changes the style of a field (stories stay short) without asking Claude first.
 
-### 1. HW-gemini-verify-20261215-1 · Second reader · Check 1 facts another AI wrote · due 2026-12-22  (fix list #18)
-
-Each fact was written by ANOTHER contributor with one source. Find your own source for it: a different page is best, the same entry read again is fine. If your source agrees, send the value back unchanged with YOUR source: the fact becomes 'Checked' (two independent sources). If it disagrees, put your value in `new` with your source: nothing is overwritten; it is filed as a disagreement for a third reader or Joseph. Blind items (photo readings) do not show the current value: read the photo yourself.
-
-**Done when:** One change file; a fact you could not check is left out.
-
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-gemini-verify-20261215-1.jsonl (save your edited copy as changes_gemini_YYYYMMDD-HHMM.jsonl)
-
-Items:
-- **composition of C350 · East Caribbean States · 1991 · 10 cents · XCD** `type EC.X.10-cents composition.text` = `bimetallic (bronzital center / acmonital ring)` (written by Claude: «Numista API, read 2026-12-07: https://en.numista.com/catalogue/pieces932.html (N#932, KM#13, 1981-2000: Copper-nickel (75% Copper, 25% Nicke») [audit sample]
-
-Answer sheet (the same as the link):
-
-```jsonl
-{"ts": "2026-12-15T16:01:51Z", "by": "model:gemini", "entity": "type", "id": "EC.X.10-cents", "op": "set", "field": "composition.text", "old": "bimetallic (bronzital center / acmonital ring)", "new": "bimetallic (bronzital center / acmonital ring)", "source": "FILL (composition of C350 · East Caribbean States · 1991 · 10 cents · XCD): YOUR own exact source for this value (not the one shown), e.g. https://en.numista.com/catalogue/pieces1234.html + the row you read", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-15", "workflow": "homework-verify", "assignment": "HW-gemini-verify-20261215-1", "run_id": "HW-gemini-verify-20261215-1", "inputs": []}}
-```
-
-### 2. HW-gemini-fill-20261218-1 · Cataloguer · Fill the blank facts of 1 coin types · due 2026-12-28  (fix list #72)
+### 1. HW-gemini-fill-20261218-1 · Cataloguer · Fill the blank facts of 1 coin types · due 2026-12-28  (fix list #72)
 
 Each coin type below has Phase 2 facts that are still blank (listed per type). Open the Numista entry for the coin we hold (the sheet names the coin and its year: check the year is in the entry's range) and fill each blank line the entry states: edge, thickness, alignment, legal tender, era (period / ruler), designers with their side, and a short description of each side. One line per fact with the exact entry URL in `source`; leave a line as FILL when the entry does not give it. Never copy from a neighbouring type or from `design.text`.
 
@@ -73,7 +56,7 @@ Answer sheet (the same as the link):
 {"ts": "2026-12-18T10:15:46Z", "by": "model:gemini", "entity": "type", "id": "GT.KM.277.6a", "op": "set", "field": "design.designers", "old": [], "new": [], "source": "FILL (C202 · Guatemala · 2010 · 10 centavos · GTQ (GT.KM.277.6a)): the exact entry URL for the coin we hold + the line you read (`new` = a list with each side in brackets, e.g. [\"Arnold Machin (obverse)\", \"Stuart Devlin (reverse)\"]; leave FILL when the entry does not say)", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-18", "workflow": "homework-fill", "assignment": "HW-gemini-fill-20261218-1", "run_id": "HW-gemini-fill-20261218-1", "inputs": []}}
 ```
 
-### 3. HW-gemini-verify-20261219-1 · Second reader · Check 2 facts another AI wrote · due 2026-12-26  (fix list #18)
+### 2. HW-gemini-verify-20261219-1 · Second reader · Check 2 facts another AI wrote · due 2026-12-26  (fix list #18)
 
 Each fact was written by ANOTHER contributor with one source. Find your own source for it: a different page is best, the same entry read again is fine. If your source agrees, send the value back unchanged with YOUR source: the fact becomes 'Checked' (two independent sources). If it disagrees, put your value in `new` with your source: nothing is overwritten; it is filed as a disagreement for a third reader or Joseph. Blind items (photo readings) do not show the current value: read the photo yourself.
 
@@ -92,7 +75,7 @@ Answer sheet (the same as the link):
 {"ts": "2026-12-19T01:18:49Z", "by": "model:gemini", "entity": "specimen", "id": "C031", "op": "set", "field": "issue.mint_marks", "new": null, "source": "FILL (mint of C031 · Australia · 1943 · Threepence (3d) · AUD): the photo file you read it from, e.g. C031_obv.webp, and what you read on the coin (write null in new when you cannot read it)", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-19", "workflow": "homework-verify", "assignment": "HW-gemini-verify-20261219-1", "run_id": "HW-gemini-verify-20261219-1", "inputs": [{"file": "C031_obv.webp"}, {"file": "C031_rev.webp"}]}}
 ```
 
-### 4. HW-gemini-arbitrate-20261219-1 · Arbiter · Settle 15 disagreements between two AIs · due 2026-12-26  (fix list #18)
+### 3. HW-gemini-arbitrate-20261219-1 · Arbiter · Settle 15 disagreements between two AIs · due 2026-12-26  (fix list #18)
 
 Two contributors disagree; you are neither of them. Read both sources and find a third if you can. Send the field with the value your source supports (the record's, the other claim's, or a third value), with your exact source. Leave it out if the sources really disagree and say so in your note.
 
@@ -137,7 +120,7 @@ Answer sheet (the same as the link):
 {"ts": "2026-12-19T10:04:07Z", "by": "model:gemini", "entity": "specimen", "id": "C060", "op": "set", "field": "year", "old": null, "new": null, "source": "FILL (D0285 C060 year): exact entry URL + the table row you read", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-19", "workflow": "homework-arbitrate", "assignment": "HW-gemini-arbitrate-20261219-1", "run_id": "HW-gemini-arbitrate-20261219-1", "inputs": []}}
 ```
 
-### 5. HW-gemini-verify-20261219-2 · Second reader · Check 1 facts another AI wrote · due 2026-12-26  (fix list #18)
+### 4. HW-gemini-verify-20261219-2 · Second reader · Check 1 facts another AI wrote · due 2026-12-26  (fix list #18)
 
 Each fact was written by ANOTHER contributor with one source. Find your own source for it: a different page is best, the same entry read again is fine. If your source agrees, send the value back unchanged with YOUR source: the fact becomes 'Checked' (two independent sources). If it disagrees, put your value in `new` with your source: nothing is overwritten; it is filed as a disagreement for a third reader or Joseph. Blind items (photo readings) do not show the current value: read the photo yourself.
 
@@ -154,7 +137,7 @@ Answer sheet (the same as the link):
 {"ts": "2026-12-19T10:04:07Z", "by": "model:gemini", "entity": "specimen", "id": "C046", "op": "set", "field": "issue.year", "new": null, "source": "FILL (year of C046 · Germany · 2 euro cent · EUR): the photo file you read it from, e.g. C046_obv.webp, and what you read on the coin (write null in new when you cannot read it)", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-19", "workflow": "homework-verify", "assignment": "HW-gemini-verify-20261219-2", "run_id": "HW-gemini-verify-20261219-2", "inputs": [{"file": "C046_obv.webp"}]}}
 ```
 
-### 6. HW-gemini-story-check-20261219-1 · Fact-checker · Fact-check 1 coin stories · due 2026-12-26  (fix list #73)
+### 5. HW-gemini-story-check-20261219-1 · Fact-checker · Fact-check 1 coin stories · due 2026-12-26  (fix list #73)
 
 Check each story against its own record (below) and the exact catalogue entry. If every claim holds, send the story back unchanged with source 'checked against <entry URL>: all claims hold'. If a claim is wrong, change only that sentence and say in source what was wrong and which entry shows it. You never get a story you wrote.
 
@@ -171,7 +154,7 @@ Answer sheet (the same as the link):
 {"ts": "2026-12-19T10:04:07Z", "by": "model:gemini", "entity": "specimen", "id": "C046", "op": "set", "field": "story", "old": "A 2011 German 2-euro-cent coin. Germany's side shows an oak twig, designed by Rolf Lederbogen, ringed by the 12 European stars. The other side, shared by every euro country, was designed by Luc Luycx. Struck in copper-plated steel.", "new": "A 2011 German 2-euro-cent coin. Germany's side shows an oak twig, designed by Rolf Lederbogen, ringed by the 12 European stars. The other side, shared by every euro country, was designed by Luc Luycx. Struck in copper-plated steel.", "source": "FILL (C046 · Germany · 2011 · 2 euro cent · EUR): checked against <exact entry URL>: all claims hold (or: what was wrong + the entry that shows it)", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-19", "workflow": "homework-story-check", "assignment": "HW-gemini-story-check-20261219-1", "run_id": "HW-gemini-story-check-20261219-1", "inputs": []}}
 ```
 
-### 7. HW-gemini-read-mint-20261222-1 · Photo reader · Read the mint mark on 1 coins from their photos · due 2026-12-29  (fix list #57)
+### 6. HW-gemini-read-mint-20261222-1 · Photo reader · Read the mint mark on 1 coins from their photos · due 2026-12-29  (fix list #57)
 
 Phase 1 cannot finish until every coin's mint mark is read. Open each coin's photo (GitHub link or Drive original), find the mint mark where this country puts it, and send `issue.mint_marks` (e.g. ["D"]) and `issue.mint_text` (e.g. "D (Denver), left of the date", or "no mint mark (Philadelphia)") with the photo file name in `source`. If the side with the mark is not in the photo, or you cannot read it at full zoom, leave the coin out: it goes on Joseph's shoot list. Never guess.
 
@@ -189,7 +172,7 @@ Answer sheet (the same as the link):
 {"ts": "2026-12-22T01:19:33Z", "by": "model:gemini", "entity": "specimen", "id": "C300", "op": "set", "field": "issue.mint_text", "old": "not read (no photo of this coin yet)", "new": "not read (no photo of this coin yet)", "source": "FILL (C300 · Bahamas · 1984 · 25 cents · BSD): the photo file you read it from, e.g. C300_obv.webp, and where on the coin the mark is", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-22", "workflow": "homework-read-mint", "assignment": "HW-gemini-read-mint-20261222-1", "run_id": "HW-gemini-read-mint-20261222-1", "inputs": [{"file": "C300_obv.webp"}]}}
 ```
 
-### 8. HW-gemini-verify-20261222-1 · Second reader · Check 13 facts another AI wrote · due 2026-12-29  (fix list #18)
+### 7. HW-gemini-verify-20261222-1 · Second reader · Check 13 facts another AI wrote · due 2026-12-29  (fix list #18)
 
 Each fact was written by ANOTHER contributor with one source. Find your own source for it: a different page is best, the same entry read again is fine. If your source agrees, send the value back unchanged with YOUR source: the fact becomes 'Checked' (two independent sources). If it disagrees, put your value in `new` with your source: nothing is overwritten; it is filed as a disagreement for a third reader or Joseph. Blind items (photo readings) do not show the current value: read the photo yourself.
 
@@ -230,7 +213,7 @@ Answer sheet (the same as the link):
 {"ts": "2026-12-22T01:19:33Z", "by": "model:gemini", "entity": "type", "id": "DE.KM.210", "op": "set", "field": "issues.2.mintage", "new": null, "source": "FILL (mintage of C037 · Germany · 2002 · 10 euro cent · EUR): YOUR own exact source for this value (not the one shown), e.g. https://en.numista.com/catalogue/pieces1234.html + the row you read (this line is the 2002 J issue: read the 2002 J (that mint only, not all mints added) row, not the type's first year)", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-22", "workflow": "homework-verify", "assignment": "HW-gemini-verify-20261222-1", "run_id": "HW-gemini-verify-20261222-1", "inputs": []}}
 ```
 
-### 9. HW-gemini-cite-20261222-1 · Cataloguer · Cite the catalogue facts of 1 coin types · due 2026-12-29  (fix list #72)
+### 8. HW-gemini-cite-20261222-1 · Cataloguer · Cite the catalogue facts of 1 coin types · due 2026-12-29  (fix list #72)
 
 For each coin type below, open its Numista entry (or find it) and send the facts listed under `ask`, each as its own line with the exact entry URL and the table row you read in `source`. Where the record is already right, send the same value back with your source (a re-citation is how a guess becomes Reference). Leave a line out when the entry does not give that fact; leave a whole type out when there is no entry (say why in one line of your note).
 
@@ -245,6 +228,23 @@ Answer sheet (the same as the link):
 
 ```jsonl
 {"ts": "2026-12-22T01:19:33Z", "by": "model:gemini", "entity": "type", "id": "CZ.X.5-korun", "op": "set", "field": "issues.1.mintage", "old": 11617000, "new": 11617000, "source": "FILL (CZ 5 korun (CZ.X.5-korun)): exact entry URL + the table row you read (this line is the 2008 b issue: read the 2008 b (that mint only, not all mints added) row, not the type's first year)", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-22", "workflow": "homework-cite", "assignment": "HW-gemini-cite-20261222-1", "run_id": "HW-gemini-cite-20261222-1", "inputs": []}}
+```
+
+### 9. HW-gemini-verify-20261223-1 · Second reader · Check 1 facts another AI wrote · due 2026-12-30  (fix list #18)
+
+Each fact was written by ANOTHER contributor with one source. Find your own source for it: a different page is best, the same entry read again is fine. If your source agrees, send the value back unchanged with YOUR source: the fact becomes 'Checked' (two independent sources). If it disagrees, put your value in `new` with your source: nothing is overwritten; it is filed as a disagreement for a third reader or Joseph. Blind items (photo readings) do not show the current value: read the photo yourself.
+
+**Done when:** One change file; a fact you could not check is left out.
+
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-gemini-verify-20261223-1.jsonl (save your edited copy as changes_gemini_YYYYMMDD-HHMM.jsonl)
+
+Items:
+- **composition of C350 · East Caribbean States · 1991 · 10 cents · XCD** `type EC.X.10-cents composition.text` = `Copper-nickel (1981-2000); Copper-nickel (2002-2007)` (written by Claude: «Numista API, read 2026-12-07: https://en.numista.com/catalogue/pieces932.html (N#932, KM#13, 1981-2000: Copper-nickel (75% Copper, 25% Nicke») [audit sample]
+
+Answer sheet (the same as the link):
+
+```jsonl
+{"ts": "2026-12-23T02:22:25Z", "by": "model:gemini", "entity": "type", "id": "EC.X.10-cents", "op": "set", "field": "composition.text", "old": "Copper-nickel (1981-2000); Copper-nickel (2002-2007)", "new": "Copper-nickel (1981-2000); Copper-nickel (2002-2007)", "source": "FILL (composition of C350 · East Caribbean States · 1991 · 10 cents · XCD): YOUR own exact source for this value (not the one shown), e.g. https://en.numista.com/catalogue/pieces1234.html + the row you read", "verified": false, "phase": 2, "confidence": "high", "provenance": {"model": "FILL: the exact model and version your Gemini app shows (e.g. Gemini 3 Pro)", "effort": "FILL: the effort or mode you ran at (e.g. Thinking, Expert, Heavy, Fast)", "prompt_version": "HOMEWORK@2026-12-23", "workflow": "homework-verify", "assignment": "HW-gemini-verify-20261223-1", "run_id": "HW-gemini-verify-20261223-1", "inputs": []}}
 ```
 
 ## Projects (after the homework)
@@ -271,6 +271,6 @@ Parked (2026-10-29): Claude now builds the depth and 3D work in the app itself (
 
 ## Your numbers (measured, not self-reported)
 
-- Assignments answered: 83; expired: 29.
+- Assignments answered: 83; expired: 30.
 - Your facts checked by another contributor: 1628 (1588 confirmed, 40 wrong; error rate 2.5 %, 95 % range 2-3 %). Checks you did for others: 693. Open disagreements you are part of: 10. Values planted wrong on purpose in your checks: you caught 22 of 22.
 - Share of your new facts that get checked first: 100 %.

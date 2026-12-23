@@ -1,59 +1,7 @@
 {
  "agent": "gemini",
- "updated": "2026-12-22T09:46:02Z",
+ "updated": "2026-12-23T02:22:25Z",
  "assignments": [
-  {
-   "id": "HW-gemini-verify-20261215-1",
-   "agent": "gemini",
-   "kind": "verify",
-   "issued": "2026-12-15T16:01:51Z",
-   "lease_until": "2026-12-22T16:01:51Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
-   "items": [
-    {
-     "item": "verify:type:EC.X.10-cents:composition.text",
-     "entity": "type",
-     "id": "EC.X.10-cents",
-     "field": "composition.text"
-    }
-   ],
-   "items_full": [
-    {
-     "item": "verify:type:EC.X.10-cents:composition.text",
-     "kind": "verify",
-     "entity": "type",
-     "id": "EC.X.10-cents",
-     "field": "composition.text",
-     "coins": [
-      "C350"
-     ],
-     "label": "composition of C350 · East Caribbean States · 1991 · 10 cents · XCD",
-     "authors": [
-      "claude"
-     ],
-     "payload": {
-      "fact": "composition",
-      "author": "Claude",
-      "ledger": false,
-      "value": "Copper-nickel (1981-2000); Copper-nickel (2002-2007)",
-      "their_source": "Numista API, read 2026-12-07: https://en.numista.com/catalogue/pieces932.html (N#932, KM#13, 1981-2000: Copper-nickel (75% Copper, 25% Nicke",
-      "links": [
-       "https://en.numista.com/catalogue/pieces932.html",
-       "https://en.numista.com/catalogue/pieces5712.html"
-      ],
-      "photos": [],
-      "audit": true,
-      "lookup_blind": false,
-      "recheck": false,
-      "ai_guess": false
-     },
-     "blind": false,
-     "inputs": []
-    }
-   ]
-  },
   {
    "id": "HW-gemini-fill-20261218-1",
    "agent": "gemini",
@@ -1634,6 +1582,58 @@
        "qualifier": null
       }
      }
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-verify-20261223-1",
+   "agent": "gemini",
+   "kind": "verify",
+   "issued": "2026-12-23T02:22:25Z",
+   "lease_until": "2026-12-30T02:22:25Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "verify:type:EC.X.10-cents:composition.text",
+     "entity": "type",
+     "id": "EC.X.10-cents",
+     "field": "composition.text"
+    }
+   ],
+   "items_full": [
+    {
+     "item": "verify:type:EC.X.10-cents:composition.text",
+     "kind": "verify",
+     "entity": "type",
+     "id": "EC.X.10-cents",
+     "field": "composition.text",
+     "coins": [
+      "C350"
+     ],
+     "label": "composition of C350 · East Caribbean States · 1991 · 10 cents · XCD",
+     "authors": [
+      "claude"
+     ],
+     "payload": {
+      "fact": "composition",
+      "author": "Claude",
+      "ledger": false,
+      "value": "Copper-nickel (1981-2000); Copper-nickel (2002-2007)",
+      "their_source": "Numista API, read 2026-12-07: https://en.numista.com/catalogue/pieces932.html (N#932, KM#13, 1981-2000: Copper-nickel (75% Copper, 25% Nicke",
+      "links": [
+       "https://en.numista.com/catalogue/pieces932.html",
+       "https://en.numista.com/catalogue/pieces5712.html"
+      ],
+      "photos": [],
+      "audit": true,
+      "lookup_blind": false,
+      "recheck": false,
+      "ai_guess": false
+     },
+     "blind": false,
+     "inputs": []
     }
    ]
   }
