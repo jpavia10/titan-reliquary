@@ -1,13 +1,13 @@
 {
  "agent": "gemini-api",
- "updated": "2026-12-23T02:22:25Z",
+ "updated": "2026-12-23T19:04:56Z",
  "assignments": [
   {
-   "id": "HW-gemini-api-verify-20261222-2",
+   "id": "HW-gemini-api-verify-20261223-1",
    "agent": "gemini-api",
    "kind": "verify",
-   "issued": "2026-12-22T09:46:02Z",
-   "lease_until": "2026-12-29T09:46:02Z",
+   "issued": "2026-12-23T19:04:56Z",
+   "lease_until": "2026-12-30T19:04:56Z",
    "status": "open",
    "closed": null,
    "result": null,
@@ -1133,13 +1133,13 @@
      "coins": [
       "C007"
      ],
-     "label": "denomination of C007 · France · 1963 (model rotation: read before by not recorded)",
+     "label": "denomination of C007 · France · 1963 (model rotation: read before by gemini-3.6-flash, not recorded)",
      "authors": [
       "claude"
      ],
      "payload": {
       "fact": "denomination",
-      "author": "Claude (Opus) + Gemini (model not recorded)",
+      "author": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1161,6 +1161,7 @@
       "rotation_for": "gemini-api",
       "rotation_model": "gemini-4-hydrogen",
       "previous_models": [
+       "gemini-3.6-flash",
        "not recorded"
       ]
      },
@@ -1178,13 +1179,13 @@
      "coins": [
       "C033"
      ],
-     "label": "denomination of C033 · France · 1969 (model rotation: read before by not recorded)",
+     "label": "denomination of C033 · France · 1969 (model rotation: read before by gemini-3.6-flash, not recorded)",
      "authors": [
       "claude"
      ],
      "payload": {
       "fact": "denomination",
-      "author": "Claude (Opus) + Gemini (model not recorded)",
+      "author": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1206,6 +1207,7 @@
       "rotation_for": "gemini-api",
       "rotation_model": "gemini-4-hydrogen",
       "previous_models": [
+       "gemini-3.6-flash",
        "not recorded"
       ]
      },
@@ -1223,13 +1225,13 @@
      "coins": [
       "C351"
      ],
-     "label": "denomination of C351 · France · 1867 (model rotation: read before by not recorded)",
+     "label": "denomination of C351 · France · 1867 (model rotation: read before by gemini-3.6-flash, not recorded)",
      "authors": [
       "muse"
      ],
      "payload": {
       "fact": "denomination",
-      "author": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
+      "author": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1258,6 +1260,7 @@
       "rotation_for": "gemini-api",
       "rotation_model": "gemini-4-hydrogen",
       "previous_models": [
+       "gemini-3.6-flash",
        "not recorded"
       ]
      },
@@ -1877,13 +1880,13 @@
      "coins": [
       "C219"
      ],
-     "label": "denomination of C219 · Jamaica · 2015 (model rotation: read before by not recorded)",
+     "label": "denomination of C219 · Jamaica · 2015 (model rotation: read before by gemini-3.6-flash, not recorded)",
      "authors": [
       "claude"
      ],
      "payload": {
       "fact": "denomination",
-      "author": "Claude (Opus) + Gemini (model not recorded)",
+      "author": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
       "ledger": false,
       "value": null,
       "their_source": null,
@@ -1905,6 +1908,7 @@
       "rotation_for": "gemini-api",
       "rotation_model": "gemini-4-hydrogen",
       "previous_models": [
+       "gemini-3.6-flash",
        "not recorded"
       ]
      },

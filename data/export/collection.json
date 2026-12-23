@@ -1,10 +1,10 @@
 {
  "about": "Titan Reliquary full export (fix list #104): the master record of collection/ in one file, plus certainty per piece.",
- "generated_at": "2026-12-23T02:22:25Z",
- "content_hash": "07697672ecfe0bfd",
+ "generated_at": "2026-12-23T19:04:56Z",
+ "content_hash": "bf7a0595043e7094",
  "schema": 2,
  "board": {
-  "ledger_version": "v3:07697672ecfe0bfd",
+  "ledger_version": "v3:bf7a0595043e7094",
   "vault": 1636,
   "next_soft_beat": 1700,
   "grand": 5404.72,
@@ -86145,9 +86145,9 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded)",
-    "ts": "2026-11-05",
-    "source": "C007_rev.webp — read '10 CENTIMES' in center above '1963'",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
+    "ts": "2026-12-23",
+    "source": "C007_rev.webp: 10 CENTIMES on C007_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -86160,6 +86160,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-23"
      }
     ],
     "n": 2
@@ -92395,9 +92401,9 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded)",
-    "ts": "2026-11-05",
-    "source": "C033_rev.webp — read '1/2 FRANC' at top above olive branch",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
+    "ts": "2026-12-23",
+    "source": "C033_rev.webp: 1/2 FRANC on C033_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -92410,6 +92416,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-23"
      }
     ],
     "n": 2
@@ -98314,9 +98326,9 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded)",
-    "ts": "2026-11-05",
-    "source": "C033_rev.webp — read '1/2 FRANC' at top above olive branch",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
+    "ts": "2026-12-23",
+    "source": "C033_rev.webp: 1/2 FRANC on C033_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -98329,6 +98341,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-23"
      }
     ],
     "n": 2
@@ -98767,9 +98785,9 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded)",
-    "ts": "2026-11-05",
-    "source": "C007_rev.webp — read '10 CENTIMES' in center above '1963'",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
+    "ts": "2026-12-23",
+    "source": "C007_rev.webp: 10 CENTIMES on C007_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -98782,6 +98800,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-23"
      }
     ],
     "n": 2
@@ -98986,9 +99010,9 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded)",
-    "ts": "2026-11-05",
-    "source": "C007_rev.webp — read '10 CENTIMES' in center above '1963'",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
+    "ts": "2026-12-23",
+    "source": "C007_rev.webp: 10 CENTIMES on C007_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -99001,6 +99025,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-23"
      }
     ],
     "n": 2
@@ -112064,9 +112094,9 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded)",
-    "ts": "2026-11-05",
-    "source": "C007_rev.webp — read '10 CENTIMES' in center above '1963'",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
+    "ts": "2026-12-23",
+    "source": "C007_rev.webp: 10 CENTIMES on C007_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -112079,6 +112109,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-23"
      }
     ],
     "n": 2
@@ -112302,9 +112338,9 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded)",
-    "ts": "2026-11-05",
-    "source": "C007_rev.webp — read '10 CENTIMES' in center above '1963'",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
+    "ts": "2026-12-23",
+    "source": "C007_rev.webp: 10 CENTIMES on C007_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -112317,6 +112353,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-23"
      }
     ],
     "n": 2
@@ -133470,9 +133512,9 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded)",
-    "ts": "2026-11-05",
-    "source": "C219_rev.webp — read 'ONE DOLLAR' along bottom rim below Jamaican coat of arms",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
+    "ts": "2026-12-23",
+    "source": "C219_rev.webp: ONE DOLLAR on C219_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -133485,6 +133527,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-23"
      }
     ],
     "n": 2
@@ -133958,9 +134006,9 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Claude (Opus) + Gemini (model not recorded)",
-    "ts": "2026-11-05",
-    "source": "C033_rev.webp — read '1/2 FRANC' at top above olive branch",
+    "by": "Claude (Opus) + Gemini (model not recorded) + Gemini API (3.6 Flash)",
+    "ts": "2026-12-23",
+    "source": "C033_rev.webp: 1/2 FRANC on C033_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "claude",
@@ -133973,6 +134021,12 @@
       "m": null,
       "e": null,
       "ts": "2026-11-05"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-23"
      }
     ],
     "n": 2
@@ -164758,15 +164812,21 @@
    },
    "denomination": {
     "level": "checked",
-    "by": "Gemini (model not recorded) + Muse (Spark, version not recorded)",
-    "ts": "2026-11-19",
-    "source": "C351_rev.webp (\"Reverse reads EMPIRE FRANCAIS above eagle with K mint mark and DIX CENTIMES (10 centimes) below\")",
+    "by": "Gemini (model not recorded) + Gemini API (3.6 Flash) + Muse (Spark, version not recorded)",
+    "ts": "2026-12-23",
+    "source": "C351_obv.webp: DIX CENTIMES text visible along the lower border of C351_rev.webp (read by the Gemini API, gemini-3.6-flash)",
     "readers": [
      {
       "a": "gemini",
       "m": null,
       "e": null,
       "ts": "2026-11-19"
+     },
+     {
+      "a": "gemini-api",
+      "m": "gemini-3.6-flash",
+      "e": "thinking low",
+      "ts": "2026-12-23"
      },
      {
       "a": "muse",

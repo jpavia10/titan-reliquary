@@ -19,7 +19,7 @@
   "photos": 327,
   "valuations": 750,
   "spot_days": 104,
-  "changes": 11763,
+  "changes": 11767,
   "lots_by_kind": {
    "bullion": 21,
    "housing": 4,
@@ -45,7 +45,7 @@
    "total": 0.1322
   }
  },
- "content_hash": "07697672ecfe0bfddab959e2e98017d2555c6357c1ff678a47620a6e8f555b13",
+ "content_hash": "bf7a0595043e7094f56341e70a4c74d1de9a01e21b856328501dbd8ee8ea9184",
  "files": [
   {
    "path": "CURATION_OPEN.md",
@@ -79,13 +79,13 @@
   },
   {
    "path": "changes.chain",
-   "sha256": "0c741720c7c1ecbb0f42fd1007458814ab29e34b620c7b9ed267720cb42e813a",
-   "bytes": 465030
+   "sha256": "3de1d1114633ac03a98f33bd7f66d8fccdcf25b883787b1d703358f4d7c7befe",
+   "bytes": 465190
   },
   {
    "path": "changes.jsonl",
-   "sha256": "f66fabbba2f24092b8a006db2babf37542ec1fa782243aa779ce338735aeaae2",
-   "bytes": 8749525
+   "sha256": "703caf6e5ac13e7b367846ae2600d8b60acefbcd4db56f92f4f5fac9d3e62605",
+   "bytes": 8751977
   },
   {
    "path": "disagreements.jsonl",

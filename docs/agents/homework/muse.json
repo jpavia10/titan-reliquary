@@ -1,101 +1,7 @@
 {
  "agent": "muse",
- "updated": "2026-12-23T02:22:25Z",
+ "updated": "2026-12-23T19:04:56Z",
  "assignments": [
-  {
-   "id": "HW-muse-arbitrate-20261216-1",
-   "agent": "muse",
-   "kind": "arbitrate",
-   "issued": "2026-12-16T16:23:12Z",
-   "lease_until": "2026-12-23T16:23:12Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
-   "items": [
-    {
-     "item": "arb:D0290",
-     "entity": "specimen",
-     "id": "C041",
-     "field": "issue.mint_marks"
-    },
-    {
-     "item": "arb:D0291",
-     "entity": "specimen",
-     "id": "C104",
-     "field": "issue.mint_marks"
-    }
-   ],
-   "items_full": [
-    {
-     "item": "arb:D0290",
-     "kind": "arbitrate",
-     "entity": "specimen",
-     "id": "C041",
-     "field": "issue.mint_marks",
-     "coins": [
-      "C041"
-     ],
-     "label": "D0290 C041 issue.mint_marks",
-     "authors": [
-      "claude",
-      "gemini-api"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:claude",
-       "source": "https://en.numista.com/catalogue/pieces4.html via Numista API v3 (api.numista.com/v3/types/4/issues, read 2026-12-07): the 1974 issue (id 116) carries Raymond Joly's owl with the Paris cornucopia. Third reader for D0168: Gemini's read stands. [phase 2; confidence high]",
-       "ts": "2026-12-07T02:30:00Z",
-       "value": [
-        "cornucopia",
-        "owl"
-       ]
-      },
-      "claim": {
-       "value": [],
-       "by": "model:gemini-api:gemini-3.6-flash",
-       "source": "C041_rev.webp: no mint letters on reverse of C041_rev.webp, only cornucopia and owl privy marks flanking 1974 (read by the Gemini API, gemini-3.6-flash)",
-       "ts": "2026-12-16T15:53:04Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    },
-    {
-     "item": "arb:D0291",
-     "kind": "arbitrate",
-     "entity": "specimen",
-     "id": "C104",
-     "field": "issue.mint_marks",
-     "coins": [
-      "C104"
-     ],
-     "label": "D0291 C104 issue.mint_marks",
-     "authors": [
-      "claude",
-      "gemini-api"
-     ],
-     "payload": {
-      "record": {
-       "by": "model:claude",
-       "source": "https://en.numista.com/catalogue/pieces731.html via Numista API v3 (api.numista.com/v3/types/731/issues, read 2026-12-07): the 1996 issue (id 19410) carries the mark of Chris van Draanen, mint master 1989-2000 (bow and arrow), beside the Utrecht caduceus. Third reader for D0169: the star and the grape-like cluster were misreads of the worn bow and arrow. [phase 2; confidence high]",
-       "ts": "2026-12-07T02:30:00Z",
-       "value": [
-        "bow and arrow",
-        "caduceus"
-       ]
-      },
-      "claim": {
-       "value": [],
-       "by": "model:gemini-api:gemini-3.6-flash",
-       "source": "C104_rev.webp: no mint letter on reverse in C104_rev.webp (read by the Gemini API, gemini-3.6-flash)",
-       "ts": "2026-12-16T15:53:04Z"
-      }
-     },
-     "blind": false,
-     "inputs": []
-    }
-   ]
-  },
   {
    "id": "HW-muse-arbitrate-20261220-1",
    "agent": "muse",
@@ -220,6 +126,100 @@
        "by": "model:gemini-api:gemini-3.6-flash",
        "source": "C283_obv.webp: mint mark G below the year 2002 on C283_obv.webp (read by the Gemini API, gemini-3.6-flash)",
        "ts": "2026-12-12T12:55:23Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    }
+   ]
+  },
+  {
+   "id": "HW-muse-arbitrate-20261223-1",
+   "agent": "muse",
+   "kind": "arbitrate",
+   "issued": "2026-12-23T19:04:56Z",
+   "lease_until": "2026-12-30T19:04:56Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "arb:D0290",
+     "entity": "specimen",
+     "id": "C041",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "arb:D0291",
+     "entity": "specimen",
+     "id": "C104",
+     "field": "issue.mint_marks"
+    }
+   ],
+   "items_full": [
+    {
+     "item": "arb:D0290",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C041",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C041"
+     ],
+     "label": "D0290 C041 issue.mint_marks",
+     "authors": [
+      "claude",
+      "gemini-api"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:claude",
+       "source": "https://en.numista.com/catalogue/pieces4.html via Numista API v3 (api.numista.com/v3/types/4/issues, read 2026-12-07): the 1974 issue (id 116) carries Raymond Joly's owl with the Paris cornucopia. Third reader for D0168: Gemini's read stands. [phase 2; confidence high]",
+       "ts": "2026-12-07T02:30:00Z",
+       "value": [
+        "cornucopia",
+        "owl"
+       ]
+      },
+      "claim": {
+       "value": [],
+       "by": "model:gemini-api:gemini-3.6-flash",
+       "source": "C041_rev.webp: no mint letters on reverse of C041_rev.webp, only cornucopia and owl privy marks flanking 1974 (read by the Gemini API, gemini-3.6-flash)",
+       "ts": "2026-12-16T15:53:04Z"
+      }
+     },
+     "blind": false,
+     "inputs": []
+    },
+    {
+     "item": "arb:D0291",
+     "kind": "arbitrate",
+     "entity": "specimen",
+     "id": "C104",
+     "field": "issue.mint_marks",
+     "coins": [
+      "C104"
+     ],
+     "label": "D0291 C104 issue.mint_marks",
+     "authors": [
+      "claude",
+      "gemini-api"
+     ],
+     "payload": {
+      "record": {
+       "by": "model:claude",
+       "source": "https://en.numista.com/catalogue/pieces731.html via Numista API v3 (api.numista.com/v3/types/731/issues, read 2026-12-07): the 1996 issue (id 19410) carries the mark of Chris van Draanen, mint master 1989-2000 (bow and arrow), beside the Utrecht caduceus. Third reader for D0169: the star and the grape-like cluster were misreads of the worn bow and arrow. [phase 2; confidence high]",
+       "ts": "2026-12-07T02:30:00Z",
+       "value": [
+        "bow and arrow",
+        "caduceus"
+       ]
+      },
+      "claim": {
+       "value": [],
+       "by": "model:gemini-api:gemini-3.6-flash",
+       "source": "C104_rev.webp: no mint letter on reverse in C104_rev.webp (read by the Gemini API, gemini-3.6-flash)",
+       "ts": "2026-12-16T15:53:04Z"
       }
      },
      "blind": false,
