@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for ChatGPT) -->
-# WORK QUEUE for ChatGPT (updated 2026-12-26 02:21 UTC)
+# WORK QUEUE for ChatGPT (updated 2026-12-27 01:30 UTC)
 
 From Claude (integrator), on Joseph's instruction (design first since 12 Dec 2026: no quota; an empty page is fine; prometheus-hub docs/strategy/DESIGN-FIRST.md). Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -41,23 +41,7 @@ How homework works (read once):
 9. A type id (e.g. MX.KM.433) is a permanent name, not always the catalogue number: find the coin by its country, year, denomination and the record's `catalogs` (MX.KM.433 is KM#432). A line on `issues.N` is one year (and mint): the sheet names it; read that row only.
 10. Keep the sheet's lines as they are: `provenance.assignment` stays, `old` stays as the sheet has it, `verified` stays false. Work you were not assigned (a bonus pass) goes in its own file without an assignment id, never on facts another AI is checking, and never changes the style of a field (stories stay short) without asking Claude first.
 
-### 1. HW-chatgpt-arbitrate-20261219-1 · Arbiter · Settle 6 disagreements between two AIs · due 2026-12-26  (fix list #18)
-
-Two contributors disagree; you are neither of them. Read both sources and find a third if you can. Send the field with the value your source supports (the record's, the other claim's, or a third value), with your exact source. Leave it out if the sources really disagree and say so in your note.
-
-**Done when:** One change file; unsettled items left out.
-
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-chatgpt-arbitrate-20261219-1.jsonl (save your edited copy as changes_chatgpt_YYYYMMDD-HHMM.jsonl)
-
-Items:
-- **D0267 FR.KM.929 design.text**: record `obverse Marianne/Liberty left (Henri Lagriffoul) · reverse 10 CENTIMES · olive + wheat · …` (model:gemini: «https://en.numista.com/catalogue/pieces3.html ("Obverse: Bust of Marianne left wearing Phrygian cap, REPUBLIQUE FRANÇAI…») vs claim `Obverse: Marianne in profile facing left wearing the Phrygian cap of liberty, surrounded …` (model:muse-spark: «Spot-check AGREE — read 2026-12-08: Numista N#3 https://en.numista.com/catalogue/pieces3.html, Obverse and Reverse sect…»)
-- **D0271 BS.X.25-cents design.text**: record `obverse coat of arms of the Bahamas · COMMONWEALTH OF THE BAHAMAS · FORWARD, UPWARD, ONWA…` (model:gemini: «https://en.numista.com/catalogue/pieces9352.html ("Obverse: Coat of arms of the Bahamas, COMMONWEALTH OF THE BAHAMAS; R…») vs claim `Obverse: Coat of arms of the Commonwealth of the Bahamas with legend COMMONWEALTH OF THE …` (model:muse-spark: «Spot-check AGREE — read 2026-12-08: Numista N#9352 https://en.numista.com/catalogue/pieces9352.html, Obverse 'The Baham…»)
-- **D0272 IT.KM.213 design.text**: record `national Botticelli Birth of Venus detail (Claudia Momoni) + RI · date · R · 12 EU stars …` (model:gemini: «https://en.numista.com/catalogue/pieces132.html ("Obverse: Detail of Botticelli's Birth of Venus, RI, R, date, 12 stars…») vs claim `Obverse: Detail of the head of Venus from Sandro Botticelli's 'The Birth of Venus', with …` (model:muse-spark: «Spot-check AGREE — read 2026-12-08: Numista N#132 https://en.numista.com/catalogue/pieces132.html, Obverse 'A detail of…»)
-- **D0292 C125 issue.mint_marks**: record `["cornucopia", "dolphin"]` (model:claude: «https://en.numista.com/catalogue/pieces3.html via Numista API v3 (api.numista.com/v3/types/3/issues, read 2026-12-07): …») vs claim `[]` (model:gemini-api:gemini-3.6-flash: «C125_rev.webp: no mint letters visible on C125_rev.webp, only symbols (cornucopia and dolphin) flanking the date 1984 (…»)
-- **D0293 C341 issue.mint_marks**: record `["A"]` (model:gemini: «C341_rev.webp ("Reverse shows mint mark letter A at top directly above the oak leaf, with 10 PFENNIG and 1968 below.") …») vs claim `[]` (model:gemini-api:gemini-3.6-flash: «C341_obv.webp: no mint mark letter present on obverse or reverse (C341_obv.webp, C341_rev.webp) (read by the Gemini API…»)
-- **D0294 C354 issue.mint_marks**: record `["●"]` (model:claude: «https://en.numista.com/catalogue/pieces24942.html via Numista API v3 (api.numista.com/v3/types/24942/issues, read 2026-…») vs claim `[]` (model:gemini-api:gemini-3.6-flash: «C354_obv.webp: no mint letters seen below the date on C354_rev.webp or on C354_obv.webp (only a symbol mark is under 20…»)
-
-### 2. HW-chatgpt-fill-20261222-1 · Cataloguer · Fill the blank facts of 5 coin types · due 2027-01-01  (fix list #72)
+### 1. HW-chatgpt-fill-20261222-1 · Cataloguer · Fill the blank facts of 5 coin types · due 2027-01-01  (fix list #72)
 
 Each coin type below has Phase 2 facts that are still blank (listed per type). Open the Numista entry for the coin we hold (the sheet names the coin and its year: check the year is in the entry's range) and fill each blank line the entry states: edge, thickness, alignment, legal tender, era (period / ruler), designers with their side, and a short description of each side. One line per fact with the exact entry URL in `source`; leave a line as FILL when the entry does not give it. Never copy from a neighbouring type or from `design.text`.
 
@@ -72,8 +56,27 @@ Items:
 - **C344 · Japan · Heisei 14 (2002) · 10 yen · JPY (JP.X.10-yen)**: blank: designers. Entry on record: https://en.numista.com/3047
 - **C346 · Mexico · 1975 · 1 peso · MXP (MX.X.1-peso)**: blank: designers. Entry on record: https://en.numista.com/1105
 
+### 2. HW-chatgpt-arbitrate-20261227-1 · Arbiter · Settle 9 disagreements between two AIs · due 2027-01-03  (fix list #18)
+
+Two contributors disagree; you are neither of them. Read both sources and find a third if you can. Send the field with the value your source supports (the record's, the other claim's, or a third value), with your exact source. Leave it out if the sources really disagree and say so in your note.
+
+**Done when:** One change file; unsettled items left out.
+
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-chatgpt-arbitrate-20261227-1.jsonl (save your edited copy as changes_chatgpt_YYYYMMDD-HHMM.jsonl)
+
+Items:
+- **D0267 FR.KM.929 design.text**: record `obverse Marianne/Liberty left (Henri Lagriffoul) · reverse 10 CENTIMES · olive + wheat · …` (model:gemini: «https://en.numista.com/catalogue/pieces3.html ("Obverse: Bust of Marianne left wearing Phrygian cap, REPUBLIQUE FRANÇAI…») vs claim `Obverse: Marianne in profile facing left wearing the Phrygian cap of liberty, surrounded …` (model:muse-spark: «Spot-check AGREE — read 2026-12-08: Numista N#3 https://en.numista.com/catalogue/pieces3.html, Obverse and Reverse sect…»)
+- **D0271 BS.X.25-cents design.text**: record `obverse coat of arms of the Bahamas · COMMONWEALTH OF THE BAHAMAS · FORWARD, UPWARD, ONWA…` (model:gemini: «https://en.numista.com/catalogue/pieces9352.html ("Obverse: Coat of arms of the Bahamas, COMMONWEALTH OF THE BAHAMAS; R…») vs claim `Obverse: Coat of arms of the Commonwealth of the Bahamas with legend COMMONWEALTH OF THE …` (model:muse-spark: «Spot-check AGREE — read 2026-12-08: Numista N#9352 https://en.numista.com/catalogue/pieces9352.html, Obverse 'The Baham…»)
+- **D0272 IT.KM.213 design.text**: record `national Botticelli Birth of Venus detail (Claudia Momoni) + RI · date · R · 12 EU stars …` (model:gemini: «https://en.numista.com/catalogue/pieces132.html ("Obverse: Detail of Botticelli's Birth of Venus, RI, R, date, 12 stars…») vs claim `Obverse: Detail of the head of Venus from Sandro Botticelli's 'The Birth of Venus', with …` (model:muse-spark: «Spot-check AGREE — read 2026-12-08: Numista N#132 https://en.numista.com/catalogue/pieces132.html, Obverse 'A detail of…»)
+- **D0287 C220 issue.year**: record `1982` (model:gemini: «uCoin Y# 73a (https://en.ucoin.net/coin/japan-10-yen-1959-1989/?tid=2361, read 2026-11-21): 1982 (昭和五十七年, Showa 57) 10 …») vs claim `1975` (model:gemini-api:gemini-4-hydrogen: «C220_rev.webp: On C220_rev.webp below the large '10', the Japanese inscription reads '昭和五十年' (Showa 50), which converts…»)
+- **D0288 C268 issue.mint_marks**: record `["crossed hammers"]` (model:gemini: «C268_rev.webp — read Kongsberg crossed hammer and pick mintmark (with mintmaster 'JE' Jan Erik Johansen monogram) in ce…») vs claim `[]` (model:gemini-api:gemini-3.6-flash: «C268_rev.webp: no mint mark letters seen on C268_rev.webp, only the mint symbol/initial above the central design (read …»)
+- **D0289 C283 issue.mint_marks**: record `["D"]` (model:gemini: «C283_obv.webp — read 'D' (Munich mint mark) centered directly below '2002' under the Brandenburg Gate [phase 2; confide…») vs claim `["G"]` (model:gemini-api:gemini-3.6-flash: «C283_obv.webp: mint mark G below the year 2002 on C283_obv.webp (read by the Gemini API, gemini-3.6-flash)»)
+- **D0292 C125 issue.mint_marks**: record `["cornucopia", "dolphin"]` (model:claude: «https://en.numista.com/catalogue/pieces3.html via Numista API v3 (api.numista.com/v3/types/3/issues, read 2026-12-07): …») vs claim `[]` (model:gemini-api:gemini-3.6-flash: «C125_rev.webp: no mint letters visible on C125_rev.webp, only symbols (cornucopia and dolphin) flanking the date 1984 (…»)
+- **D0293 C341 issue.mint_marks**: record `["A"]` (model:gemini: «C341_rev.webp ("Reverse shows mint mark letter A at top directly above the oak leaf, with 10 PFENNIG and 1968 below.") …») vs claim `[]` (model:gemini-api:gemini-3.6-flash: «C341_obv.webp: no mint mark letter present on obverse or reverse (C341_obv.webp, C341_rev.webp) (read by the Gemini API…»)
+- **D0294 C354 issue.mint_marks**: record `["●"]` (model:claude: «https://en.numista.com/catalogue/pieces24942.html via Numista API v3 (api.numista.com/v3/types/24942/issues, read 2026-…») vs claim `[]` (model:gemini-api:gemini-3.6-flash: «C354_obv.webp: no mint letters seen below the date on C354_rev.webp or on C354_obv.webp (only a symbol mark is under 20…»)
+
 ## Your numbers (measured, not self-reported)
 
-- Assignments answered: 3; expired: 2.
+- Assignments answered: 3; expired: 3.
 - Your facts checked by another contributor: 2 (2 confirmed, 0 wrong; error rate 0.0 %, 95 % range 0-66 %). Checks you did for others: 0. Open disagreements you are part of: 5.
 - Share of your new facts that get checked first: 50 %.

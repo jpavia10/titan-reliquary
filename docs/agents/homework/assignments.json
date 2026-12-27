@@ -1,7 +1,7 @@
 {
  "schema": "titan-homework/1",
  "about": "Assignment state of the research loop (tools/agents/homework.py; docs/agents/RESEARCH_LOOP.md). Generated: do not edit by hand. Assignments keep their items until answered or past the lease; `tried` remembers who could not do an item.",
- "updated": "2026-12-26T02:21:11Z",
+ "updated": "2026-12-27T01:30:16Z",
  "seq": {
   "grok-cite-20261009": 1,
   "grok-catno-20261009": 1,
@@ -286,7 +286,11 @@
   "gemini-api-verify-20261223": 1,
   "muse-arbitrate-20261223": 1,
   "grok-arbitrate-20261225": 1,
-  "gemini-verify-20261226": 1
+  "gemini-verify-20261226": 1,
+  "gemini-arbitrate-20261227": 1,
+  "gemini-verify-20261227": 1,
+  "gemini-story-check-20261227": 1,
+  "chatgpt-arbitrate-20261227": 1
  },
  "assignments": [
   {
@@ -42864,9 +42868,13 @@
    "kind": "arbitrate",
    "issued": "2026-12-19T10:04:07Z",
    "lease_until": "2026-12-26T10:04:07Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "expired",
+   "closed": "2026-12-27T01:30:16Z",
+   "result": {
+    "items": 15,
+    "closed": 0,
+    "left": 15
+   },
    "items": [
     {
      "item": "arb:D0265",
@@ -42966,9 +42974,13 @@
    "kind": "verify",
    "issued": "2026-12-19T10:04:07Z",
    "lease_until": "2026-12-26T10:04:07Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "expired",
+   "closed": "2026-12-27T01:30:16Z",
+   "result": {
+    "items": 1,
+    "closed": 0,
+    "left": 1
+   },
    "items": [
     {
      "item": "verify:specimen:C046:issue.year",
@@ -42984,9 +42996,13 @@
    "kind": "story-check",
    "issued": "2026-12-19T10:04:07Z",
    "lease_until": "2026-12-26T10:04:07Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "expired",
+   "closed": "2026-12-27T01:30:16Z",
+   "result": {
+    "items": 1,
+    "closed": 0,
+    "left": 1
+   },
    "items": [
     {
      "item": "story:C046",
@@ -43002,9 +43018,13 @@
    "kind": "arbitrate",
    "issued": "2026-12-19T10:04:07Z",
    "lease_until": "2026-12-26T10:04:07Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "expired",
+   "closed": "2026-12-27T01:30:16Z",
+   "result": {
+    "items": 6,
+    "closed": 0,
+    "left": 6
+   },
    "items": [
     {
      "item": "arb:D0267",
@@ -43306,9 +43326,13 @@
    "kind": "arbitrate",
    "issued": "2026-12-20T00:58:54Z",
    "lease_until": "2026-12-27T00:58:54Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "expired",
+   "closed": "2026-12-27T01:30:16Z",
+   "result": {
+    "items": 3,
+    "closed": 0,
+    "left": 3
+   },
    "items": [
     {
      "item": "arb:D0287",
@@ -44640,6 +44664,210 @@
      "item": "verify:specimen:C031:issue.mint_marks",
      "entity": "specimen",
      "id": "C031",
+     "field": "issue.mint_marks"
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-arbitrate-20261227-1",
+   "agent": "gemini",
+   "kind": "arbitrate",
+   "issued": "2026-12-27T01:30:16Z",
+   "lease_until": "2027-01-03T01:30:16Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "arb:D0265",
+     "entity": "type",
+     "id": "JP.Y.73a",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0266",
+     "entity": "type",
+     "id": "GB.KM.988",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0268",
+     "entity": "type",
+     "id": "JP.Y.74",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0269",
+     "entity": "type",
+     "id": "RU.X.20-roubles",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0270",
+     "entity": "type",
+     "id": "AU.X.10-cents.2",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0273",
+     "entity": "type",
+     "id": "SU.Y.126a",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0274",
+     "entity": "type",
+     "id": "DE.KM.108",
+     "field": "period"
+    },
+    {
+     "item": "arb:D0275",
+     "entity": "specimen",
+     "id": "C011",
+     "field": "mint"
+    },
+    {
+     "item": "arb:D0276",
+     "entity": "specimen",
+     "id": "C032",
+     "field": "year"
+    },
+    {
+     "item": "arb:D0277",
+     "entity": "specimen",
+     "id": "C036",
+     "field": "mint"
+    },
+    {
+     "item": "arb:D0278",
+     "entity": "specimen",
+     "id": "C040",
+     "field": "year"
+    },
+    {
+     "item": "arb:D0279",
+     "entity": "specimen",
+     "id": "C058",
+     "field": "year"
+    },
+    {
+     "item": "arb:D0280",
+     "entity": "specimen",
+     "id": "C068",
+     "field": "year"
+    },
+    {
+     "item": "arb:D0281",
+     "entity": "specimen",
+     "id": "C166",
+     "field": "year"
+    },
+    {
+     "item": "arb:D0285",
+     "entity": "specimen",
+     "id": "C060",
+     "field": "year"
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-verify-20261227-1",
+   "agent": "gemini",
+   "kind": "verify",
+   "issued": "2026-12-27T01:30:16Z",
+   "lease_until": "2027-01-03T01:30:16Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "verify:specimen:C046:issue.year",
+     "entity": "specimen",
+     "id": "C046",
+     "field": "issue.year"
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-story-check-20261227-1",
+   "agent": "gemini",
+   "kind": "story-check",
+   "issued": "2026-12-27T01:30:16Z",
+   "lease_until": "2027-01-03T01:30:16Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "story:C046",
+     "entity": "specimen",
+     "id": "C046",
+     "field": "story"
+    }
+   ]
+  },
+  {
+   "id": "HW-chatgpt-arbitrate-20261227-1",
+   "agent": "chatgpt",
+   "kind": "arbitrate",
+   "issued": "2026-12-27T01:30:16Z",
+   "lease_until": "2027-01-03T01:30:16Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "arb:D0267",
+     "entity": "type",
+     "id": "FR.KM.929",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0271",
+     "entity": "type",
+     "id": "BS.X.25-cents",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0272",
+     "entity": "type",
+     "id": "IT.KM.213",
+     "field": "design.text"
+    },
+    {
+     "item": "arb:D0287",
+     "entity": "specimen",
+     "id": "C220",
+     "field": "issue.year"
+    },
+    {
+     "item": "arb:D0288",
+     "entity": "specimen",
+     "id": "C268",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "arb:D0289",
+     "entity": "specimen",
+     "id": "C283",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "arb:D0292",
+     "entity": "specimen",
+     "id": "C125",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "arb:D0293",
+     "entity": "specimen",
+     "id": "C341",
+     "field": "issue.mint_marks"
+    },
+    {
+     "item": "arb:D0294",
+     "entity": "specimen",
+     "id": "C354",
      "field": "issue.mint_marks"
     }
    ]

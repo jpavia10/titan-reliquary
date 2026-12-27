@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:21:11Z",
+ "updated": "2026-12-27T01:30:16Z",
  "pools": {
   "cite": 26,
   "story-check": 9,
@@ -432,7 +432,7 @@
  ],
  "open_assignments": {
   "grok": 2,
-  "muse": 2,
+  "muse": 1,
   "gemini": 9,
   "chatgpt": 2,
   "gemini-api": 1
