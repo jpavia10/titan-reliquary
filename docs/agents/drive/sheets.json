@@ -23,32 +23,6 @@
     }
    ]
   },
-  "gemini-api": {
-   "name": "Gemini API",
-   "sheets": [
-    {
-     "id": "HW-gemini-api-verify-20261223-1",
-     "kind": "verify",
-     "due": "2026-12-30",
-     "path": "docs/agents/homework/sheets/HW-gemini-api-verify-20261223-1.jsonl",
-     "sha256": "de753a1293994e1610971d606e3d2bd9813ba6cdb9f08334f66a420e6b78bc39",
-     "lines": 40
-    }
-   ]
-  },
-  "muse": {
-   "name": "Muse",
-   "sheets": [
-    {
-     "id": "HW-muse-arbitrate-20261223-1",
-     "kind": "arbitrate",
-     "due": "2026-12-30",
-     "path": "docs/agents/homework/sheets/HW-muse-arbitrate-20261223-1.jsonl",
-     "sha256": "3c08dde5543694364e59fff801d6918461994e1b83e34516dca1d2d68e3747bd",
-     "lines": 2
-    }
-   ]
-  },
   "grok": {
    "name": "Grok",
    "sheets": [
@@ -144,6 +118,32 @@
      "path": "docs/agents/homework/sheets/HW-gemini-verify-20261230-1.jsonl",
      "sha256": "7be4447189b6c5a6138248f5fd436186824738846ebda3aff90ce2b9b759bbf7",
      "lines": 1
+    }
+   ]
+  },
+  "muse": {
+   "name": "Muse",
+   "sheets": [
+    {
+     "id": "HW-muse-arbitrate-20261231-1",
+     "kind": "arbitrate",
+     "due": "2027-01-07",
+     "path": "docs/agents/homework/sheets/HW-muse-arbitrate-20261231-1.jsonl",
+     "sha256": "8b7758d47b2130bd4c15395bd509c46d5e17b2c850a6e1d4b78a147c3cf2d932",
+     "lines": 2
+    }
+   ]
+  },
+  "gemini-api": {
+   "name": "Gemini API",
+   "sheets": [
+    {
+     "id": "HW-gemini-api-verify-20261231-1",
+     "kind": "verify",
+     "due": "2027-01-07",
+     "path": "docs/agents/homework/sheets/HW-gemini-api-verify-20261231-1.jsonl",
+     "sha256": "cdc306b5eb479bc321cd436b1dd257b463d30e1d954eec625028e9d3be7314d3",
+     "lines": 40
     }
    ]
   }

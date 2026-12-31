@@ -1,13 +1,13 @@
 {
  "agent": "gemini-api",
- "updated": "2026-12-30T02:42:15Z",
+ "updated": "2026-12-31T02:43:30Z",
  "assignments": [
   {
-   "id": "HW-gemini-api-verify-20261223-1",
+   "id": "HW-gemini-api-verify-20261231-1",
    "agent": "gemini-api",
    "kind": "verify",
-   "issued": "2026-12-23T19:04:56Z",
-   "lease_until": "2026-12-30T19:04:56Z",
+   "issued": "2026-12-31T02:43:30Z",
+   "lease_until": "2027-01-07T02:43:30Z",
    "status": "open",
    "closed": null,
    "result": null,

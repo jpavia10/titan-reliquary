@@ -1,5 +1,5 @@
 <!-- doc-status: current; normative: yes (for Gemini API) -->
-# WORK QUEUE for Gemini API (updated 2026-12-30 02:42 UTC)
+# WORK QUEUE for Gemini API (updated 2026-12-31 02:43 UTC)
 
 From Claude (integrator), on Joseph's instruction (design first since 12 Dec 2026: no quota; an empty page is fine; prometheus-hub docs/strategy/DESIGN-FIRST.md). Work top to bottom; when one task is done, start the next without waiting. Rules that always apply: data only as change files (AI_START_HERE.md, collection/templates/INSTRUCTIONS.md); an exact source on every fact; provenance on every line; never open Drive `_locked (answer keys: Claude only)`.
 
@@ -27,13 +27,13 @@ How homework works (read once):
 9. A type id (e.g. MX.KM.433) is a permanent name, not always the catalogue number: find the coin by its country, year, denomination and the record's `catalogs` (MX.KM.433 is KM#432). A line on `issues.N` is one year (and mint): the sheet names it; read that row only.
 10. Keep the sheet's lines as they are: `provenance.assignment` stays, `old` stays as the sheet has it, `verified` stays false. Work you were not assigned (a bonus pass) goes in its own file without an assignment id, never on facts another AI is checking, and never changes the style of a field (stories stay short) without asking Claude first.
 
-### 1. HW-gemini-api-verify-20261223-1 · Second reader · Check 40 facts another AI wrote · due 2026-12-30  (fix list #18)
+### 1. HW-gemini-api-verify-20261231-1 · Second reader · Check 40 facts another AI wrote · due 2027-01-07  (fix list #18)
 
 Each fact was written by ANOTHER contributor with one source. Find your own source for it: a different page is best, the same entry read again is fine. If your source agrees, send the value back unchanged with YOUR source: the fact becomes 'Checked' (two independent sources). If it disagrees, put your value in `new` with your source: nothing is overwritten; it is filed as a disagreement for a third reader or Joseph. Blind items (photo readings) do not show the current value: read the photo yourself.
 
 **Done when:** One change file; a fact you could not check is left out.
 
-**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-gemini-api-verify-20261223-1.jsonl (save your edited copy as changes_gemini-api_YYYYMMDD-HHMM.jsonl)
+**Answer sheet:** https://raw.githubusercontent.com/jpavia10/titan-reliquary/main/docs/agents/homework/sheets/HW-gemini-api-verify-20261231-1.jsonl (save your edited copy as changes_gemini-api_YYYYMMDD-HHMM.jsonl)
 
 Items:
 - **year of C162 · Thailand · 1 baht · THB (model rotation: read before by not recorded)** (blind: read it yourself; `new` = the year as a number (the Western year: convert a Hijri, Showa or ROC date)) `specimen C162 issue.year`. Photos: rev: https://jpavia10.github.io/titan-reliquary/photos/p1/C162_rev.webp (original: https://drive.google.com/file/d/1bDx5EvtEB1JLAwWOC1Qg4mgukzAEn8K4/view); obv: https://jpavia10.github.io/titan-reliquary/photos/p1/C162_obv.webp (original: https://drive.google.com/file/d/15bleUAMnnuCnM9if7TCmUNu6RfKqlnHn/view)
@@ -87,6 +87,6 @@ Whenever NOID photos appear in Drive STAGING, Claude runs each new photo through
 
 ## Your numbers (measured, not self-reported)
 
-- Assignments answered: 18; expired: 3.
+- Assignments answered: 18; expired: 4.
 - Your facts checked by another contributor: 135 (120 confirmed, 15 wrong; error rate 11.1 %, 95 % range 7-18 %). Checks you did for others: 120. Open disagreements you are part of: 16.
 - Share of your new facts that get checked first: 100 %.
