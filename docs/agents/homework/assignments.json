@@ -1,7 +1,7 @@
 {
  "schema": "titan-homework/1",
  "about": "Assignment state of the research loop (tools/agents/homework.py; docs/agents/RESEARCH_LOOP.md). Generated: do not edit by hand. Assignments keep their items until answered or past the lease; `tried` remembers who could not do an item.",
- "updated": "2026-12-31T02:43:30Z",
+ "updated": "2027-01-01T02:44:58Z",
  "seq": {
   "grok-cite-20261009": 1,
   "grok-catno-20261009": 1,
@@ -298,7 +298,9 @@
   "grok-arbitrate-20261229": 1,
   "gemini-verify-20261230": 1,
   "muse-arbitrate-20261231": 1,
-  "gemini-api-verify-20261231": 1
+  "gemini-api-verify-20261231": 1,
+  "chatgpt-fill-20270101": 1,
+  "grok-arbitrate-20270101": 1
  },
  "assignments": [
   {
@@ -43766,9 +43768,13 @@
    "kind": "fill",
    "issued": "2026-12-22T01:19:33Z",
    "lease_until": "2027-01-01T01:19:33Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "expired",
+   "closed": "2027-01-01T02:44:58Z",
+   "result": {
+    "items": 5,
+    "closed": 0,
+    "left": 5
+   },
    "items": [
     {
      "item": "fill:CR.X.10-colones",
@@ -44672,9 +44678,13 @@
    "kind": "arbitrate",
    "issued": "2026-12-25T02:35:43Z",
    "lease_until": "2027-01-01T02:35:43Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "expired",
+   "closed": "2027-01-01T02:44:58Z",
+   "result": {
+    "items": 1,
+    "closed": 0,
+    "left": 1
+   },
    "items": [
     {
      "item": "arb:D0258",
@@ -45389,6 +45399,66 @@
      "entity": "type",
      "id": "KR.KM.35.2",
      "field": "denomination.value"
+    }
+   ]
+  },
+  {
+   "id": "HW-chatgpt-fill-20270101-1",
+   "agent": "chatgpt",
+   "kind": "fill",
+   "issued": "2027-01-01T02:44:58Z",
+   "lease_until": "2027-01-11T02:44:58Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "fill:CR.X.10-colones",
+     "entity": "type",
+     "id": "CR.X.10-colones",
+     "field": null
+    },
+    {
+     "item": "fill:GG.X.8-doubles",
+     "entity": "type",
+     "id": "GG.X.8-doubles",
+     "field": null
+    },
+    {
+     "item": "fill:IN.X.2-rupees",
+     "entity": "type",
+     "id": "IN.X.2-rupees",
+     "field": null
+    },
+    {
+     "item": "fill:JP.X.10-yen",
+     "entity": "type",
+     "id": "JP.X.10-yen",
+     "field": null
+    },
+    {
+     "item": "fill:MX.X.1-peso",
+     "entity": "type",
+     "id": "MX.X.1-peso",
+     "field": null
+    }
+   ]
+  },
+  {
+   "id": "HW-grok-arbitrate-20270101-1",
+   "agent": "grok",
+   "kind": "arbitrate",
+   "issued": "2027-01-01T02:44:58Z",
+   "lease_until": "2027-01-08T02:44:58Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "arb:D0258",
+     "entity": "specimen",
+     "id": "C348",
+     "field": "issue.year"
     }
    ]
   }
