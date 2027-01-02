@@ -1,7 +1,7 @@
 {
  "schema": "titan-homework/1",
  "about": "Assignment state of the research loop (tools/agents/homework.py; docs/agents/RESEARCH_LOOP.md). Generated: do not edit by hand. Assignments keep their items until answered or past the lease; `tried` remembers who could not do an item.",
- "updated": "2027-01-01T02:44:58Z",
+ "updated": "2027-01-02T02:42:04Z",
  "seq": {
   "grok-cite-20261009": 1,
   "grok-catno-20261009": 1,
@@ -300,7 +300,8 @@
   "muse-arbitrate-20261231": 1,
   "gemini-api-verify-20261231": 1,
   "chatgpt-fill-20270101": 1,
-  "grok-arbitrate-20270101": 1
+  "grok-arbitrate-20270101": 1,
+  "gemini-verify-20270102": 1
  },
  "assignments": [
   {
@@ -44700,9 +44701,13 @@
    "kind": "verify",
    "issued": "2026-12-26T02:21:11Z",
    "lease_until": "2027-01-02T02:21:11Z",
-   "status": "open",
-   "closed": null,
-   "result": null,
+   "status": "expired",
+   "closed": "2027-01-02T02:42:04Z",
+   "result": {
+    "items": 2,
+    "closed": 0,
+    "left": 2
+   },
    "items": [
     {
      "item": "verify:type:AU.KM.37:issues.1.mintage",
@@ -45459,6 +45464,30 @@
      "entity": "specimen",
      "id": "C348",
      "field": "issue.year"
+    }
+   ]
+  },
+  {
+   "id": "HW-gemini-verify-20270102-1",
+   "agent": "gemini",
+   "kind": "verify",
+   "issued": "2027-01-02T02:42:04Z",
+   "lease_until": "2027-01-09T02:42:04Z",
+   "status": "open",
+   "closed": null,
+   "result": null,
+   "items": [
+    {
+     "item": "verify:type:AU.KM.37:issues.1.mintage",
+     "entity": "type",
+     "id": "AU.KM.37",
+     "field": "issues.1.mintage"
+    },
+    {
+     "item": "verify:specimen:C031:issue.mint_marks",
+     "entity": "specimen",
+     "id": "C031",
+     "field": "issue.mint_marks"
     }
    ]
   }
